@@ -1,0 +1,18 @@
+Pazar|Ticaret|1|İlk arsa|Gelir ve ilk kervan|Yerel esnaf / uzak ticaret|Kervansaray ve çarşı|Kervan yolu
+Ambar|İaşe|1|İlk arsa|Erzak ve depolama|Kış stoku / sefer ikmali|Değirmen ve imaret|Hasat düzeni
+Talim alanı|Ordu|1|İlk arsa|Okçu ve atlı|Menzil / hareket|Demirhane ve ahır|Ok meydanı
+Demirhane|Zanaat|1|Talim alanı 1|Teçhizat üretimi|Zırh / koşum|Dökümhane|Demirci ocağı
+Kervansaray|Ticaret|1|Pazar 1 ve ekonomi 2|Teslim geliri|Hız / güvenlik|Kalıcı ticaret hattı|Kervan yolu
+Değirmen|İaşe|1|Ambar 2|Tahılı una dönüştürür|Verim / dayanıklılık|Fırın ve iaşe ağı|Hasat düzeni
+Ahır|Ordu|1|Talim alanı 2|Atlı kapasitesi|Keşif / yük hayvanı|Hızlı ulak hattı|Menzil yarışı
+Gözetleme kulesi|Savunma|1|Talim alanı 2|Erken uyarı|Görüş / haberleşme|Kale tahkimatı|Ok meydanı
+Çarşı|Ticaret|2|Bursa ve pazar 3|Esnaf sözleşmesi|Üretici / tüccar|Dokuma atölyesi|Çarşı günü
+İmaret|Şehir|2|Bursa ve ambar 3|İaşe ile toplumsal destek|Yolcu / mahalle|Vakıf ağı|Hasat düzeni
+Dokuma atölyesi|Zanaat|2|Çarşı 2|Değerli kumaş üretimi|Yün / ipek|Usta ve çırak zinciri|Çarşı günü
+Medrese|Eğitim|2|İznik ve ekonomi 6|Uzman yetiştirir|Hesap / idare|Kütüphane|Kâtip masası
+İskele|Deniz|2|İzmit ve pazar 3|Kıyı taşımacılığı|Yük / geçiş|Tersane|Boğaz nöbeti
+Kale tahkimatı|Savunma|3|Gözetleme kulesi 3|Savunma mevzileri|Sur / sığınak|Hudut savunması|Ok meydanı
+Tersane|Deniz|4|İskele 4 ve ekonomi 9|Gemi üretimi|Konvoy / harp gemisi|Filo yönetimi|Boğaz nöbeti
+Kütüphane|Eğitim|5|Medrese 3|Kayıtları ve eserleri korur|Arşiv / harita|Bilgi mirası|Kâtip masası
+Dökümhane|Kuşatma|7|Demirhane 5 ve ekonomi 15|Ağır top üretimi|Hassasiyet / hareket|Kuşatma lojistiği|Demirci ocağı
+Su kemeri|Şehir|10|İmaret 4 ve ekonomi 24|Mahalleleri suya bağlar|Konut / külliye|Şehir ustalığı|Kervan yolu

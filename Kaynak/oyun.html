@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Beylikten Cihana • Söğüt ve Bursa</title>
+<style>
+:root{--dark:#0c2929;--deep:#102f2c;--alt:#1d4941;--leaf:#195243;--par:#faf3df;--page:#fffaf0;--text:#2c352c;--dim:#536057;--gold:#f7d591;--brown:#895036;--red:#87372c;--line:#dbd0b4;--serif:Georgia,'Liberation Serif',serif}
+*{box-sizing:border-box}html{min-height:100%;background:var(--dark)}
+body{margin:0;font:15px/1.42 'Segoe UI',Arial,sans-serif;color:var(--text);background:radial-gradient(ellipse at 55% 10%,#25554c 0,#102e2c 60%,#0a2424 100%);min-height:100vh;font-variant-numeric:tabular-nums}
+button{cursor:pointer;font:inherit;line-height:1.3;color:inherit;border:0;background:none;padding:0;touch-action:manipulation}button:disabled{cursor:default;filter:saturate(.35);opacity:.58}button:focus-visible,summary:focus-visible{outline:3px solid #f5a632;outline-offset:2px}button svg,.symbol{flex-shrink:0}
+h1,h2,h3,p,ul,ol,dl{margin:0}h1,h2,h3{font-family:var(--serif);line-height:1.12;font-weight:600;letter-spacing:-.015em}h1{color:#fff3d6;font-weight:450;font-size:clamp(25px,2.15vw,37px)}h2{font-size:25px}h3{font-size:21px}small,.sub,.hint{color:var(--dim);font-size:13px;line-height:1.42}.sub{margin:5px 0 10px}
+button.main,button.soft{display:flex;align-items:center;justify-content:center;gap:7px;color:#fffdf6;border-radius:7px;background:var(--leaf);font-size:14px;font-weight:700;min-height:43px;padding:10px 13px;border:1px solid #0a4937;box-shadow:0 2px 0 #0c342e}
+button.main:not(:disabled):hover{background:#206c56}button.main.warm{background:#98422e;border-color:#79311e;box-shadow:0 2px 0 #633425}button.main.warm:not(:disabled):hover{background:#a75038}
+button.soft{background:#fffaf0;color:#304c3c;border:1px solid #cabc9a;box-shadow:0 2px 0 #cdbe9e}button.soft:not(:disabled):hover{background:#f4e6c9}
+button.main:active,button.soft:active{transform:translateY(1px);box-shadow:none}
+button.wide{width:100%}.stamp{color:var(--brown);text-transform:uppercase;font-size:11px;font-weight:750;letter-spacing:1.3px;display:block;line-height:1.4}
+.shell{width:min(1320px,97%,calc((100vh - 181px)*1.20 + 354px));margin:auto;min-width:min(96%,1020px)}
+header,.flex,.toolbar,.nav,.wallet,.flexstart,.btrow{display:flex;align-items:center;gap:10px}.flexstart{align-items:flex-start}.flex,header{justify-content:space-between}
+header{padding:12px 0 11px;gap:12px}header .brand{display:flex;gap:12px;align-items:center}
+.brand .sig{width:38px;height:43px;flex-shrink:0}.brand .stamp{color:#c6d7c9;letter-spacing:1.1px;font-size:10px;margin-bottom:2px}
+.toolbar{align-items:center;gap:6px}.toolbar button{display:flex;align-items:center;justify-content:center;gap:5px;padding:6px 10px;border-radius:7px;min-height:36px;color:#f7ebd1;background:#193b38;border:1px solid #527067;font-size:13px}
+.toolbar button:hover{background:#33564d}.toolbar button[aria-pressed=true]{background:var(--gold);color:var(--dark)}
+main{display:grid;grid-template-columns:minmax(0,1fr) 328px;gap:13px;align-items:stretch}
+.land,.console{border-radius:13px;overflow:hidden;border:1px solid #ab9358;box-shadow:0 7px 28px #0717154d}
+.land{min-width:0;position:relative;background:#122f2d;align-self:start}
+.wallet{padding:9px 12px;background:#193933;color:#fff2cb;display:grid;grid-template-columns:1.03fr 1fr 1fr 1.12fr;gap:1px}
+.resource{display:flex;align-items:center;gap:8px;justify-content:center;text-align:left;border-right:1px solid #587066;min-width:0;min-height:38px}
+.resource:last-child{border:0}.resource small{display:block;font-size:11px;line-height:1.2;color:#c7dacf}
+.resource b{font:600 21px/1.15 var(--serif);color:#fff0d1}.resource em{font-size:12px;color:#ace1ac;font-style:normal;margin-left:4px}
+#scene{aspect-ratio:6/5;position:relative;isolation:isolate;overflow:hidden;user-select:none;touch-action:manipulation}
+#map,#targets{position:absolute;width:100%;height:100%;inset:0}#map{background:#8ea65d;width:100%;height:100%}#targets{z-index:2;pointer-events:none}
+#targets button{position:absolute;pointer-events:auto;display:grid;align-items:end;justify-items:center;transform:translate(-50%,-72%);min-width:43px;min-height:43px;width:13.4%;height:15%;border:none;border-radius:36%}
+#targets button.empty{align-items:center;transform:translate(-50%,-50%);width:14%;height:12%}
+#targets button .tag{position:absolute;bottom:-7px;white-space:nowrap;padding:3px 8px;background:#162e26ef;color:#fff6df;border-radius:5px;border:1px solid #e2d19f98;box-shadow:0 2px 3px #0b261f40;font-size:clamp(11px,.95vw,14px);font-weight:650;line-height:1.22}
+#targets button .tag i{font-style:normal;margin-left:4px;color:#ffdf98}
+#targets button.neutral .tag{background:#30384aef;border-color:#cddee4}
+#targets button.active .tag,#targets button:hover .tag{color:#322f20;background:#ffe19d;border-color:#fff0c8}
+#targets button.active .tag i,#targets button:hover .tag i{color:#724116}
+#targets button .plus{display:grid;place-items:center;color:#fceabe;font-size:25px;font-weight:400;line-height:1;width:32px;height:32px;border:1px solid #f8d78e;background:#255646;border-radius:50%;box-shadow:0 3px 0 #152f22cc,0 1px 7px #5141286e}
+#targets button.active .plus,#targets button:hover .plus{background:#f8d88f;color:#402c19;border-color:#fff7c4}
+@keyframes mark{0%,100%{transform:translateY(-2px)}50%{transform:translateY(3px)}}
+#targets button.suggest:before{content:"";width:0;height:0;position:absolute;top:-8px;left:calc(50% - 9px);border-inline:9px solid transparent;border-top:13px solid #ffe188;filter:drop-shadow(0 2px 2px #562d0c);animation:mark 1.2s infinite}
+#targets button.empty.suggest:before{top:calc(50% - 36px)}
+#targets button:focus-visible{outline:3px solid #fff8e2}
+#toast{z-index:3;pointer-events:none;position:absolute;top:10px;left:50%;transform:translateX(-50%);background:#102c28ee;border:1px solid #e6c989;color:#fff5d9;border-radius:8px;padding:9px 14px;line-height:1.36;width:max-content;max-width:90%;font-size:14px;text-align:center;box-shadow:0 3px 9px #0003}
+#toast:empty{display:none}
+#pausesheet{position:absolute;z-index:5;inset:0;background:#102b2999;display:grid;place-items:center}#pausesheet button{padding:13px 22px;border-radius:8px;background:var(--par);font-weight:700;color:var(--leaf)}
+.nav{display:grid;grid-template-columns:repeat(4,1fr);padding:5px 7px;gap:6px;background:#163a33}
+.nav button{border-radius:6px;padding:7px 4px;display:flex;align-items:center;justify-content:center;gap:6px;color:#fff0ce;min-height:42px;font-size:14px}
+.nav button[aria-pressed=true]{color:#47321b;background:#ecd6a6}.nav button:hover{background-color:#34544a}.nav button[aria-pressed=true]:hover{background:#fff1c9}
+.console{background:var(--par);display:flex;flex-direction:column;min-width:0;max-height:100%}
+#objective{background:linear-gradient(115deg,#793225,#973f2e);padding:16px 17px;color:#fff1cb;position:relative;border-bottom:2px solid #c5a568}
+#objective .stamp{color:#f3d298;font-size:10px}#objective h2{margin-top:5px;font-weight:500;font-size:25px}
+#objective p{font-size:14px;line-height:1.38;color:#fff6e6;margin-top:6px}#objective button{text-align:left;width:100%}#objective .num{font:italic 16px var(--serif)}
+.segments{margin:13px 0 0;display:flex;gap:5px;height:4px}.segments i{background:#fff7d44a;flex:1;border-radius:2px}.segments i.completed{background:#f1cb7c}
+#info{position:relative;flex:1;min-height:0}
+#infoPane{position:absolute;inset:0;overflow-y:auto;scrollbar-width:thin;padding:15px 16px}
+#infoPane h2{margin:4px 0 8px}#infoPane h3{margin-bottom:6px}
+.actionList{display:grid;gap:7px}.option{position:relative;border-radius:8px;padding:8px 9px;border:1px solid #d7c9a7;display:grid;grid-template-columns:42px minmax(0,1fr) auto;align-items:center;gap:8px;text-align:left;width:100%;min-height:60px;background:#fffbf1}
+.option:not(:disabled):hover,.option.select{border-color:#847c4b;background:#e5ebd5}
+.option b{font-size:14px}.option small{display:block;font-size:12px;line-height:1.28;margin-top:2px}
+.option .price,.price{font-weight:700;font-size:13px;color:#754c20}
+.pic{width:42px;height:42px;background:#f0e6cb;border-radius:8px;display:grid;place-items:center}
+.summary{padding:11px 0 0;margin-top:12px;border-top:1px solid var(--line);font-size:13px}
+.btrow{gap:7px;flex-wrap:wrap;margin:9px 0}.smallbtn{font-size:13px;font-weight:700;color:#21563d;text-decoration:underline;text-underline-offset:3px;padding:7px 0}
+button.back{display:flex;gap:4px;color:var(--leaf);font-size:13px;font-weight:650;margin-bottom:8px;align-items:center;min-height:26px}
+.miniBar{height:7px;border-radius:5px;overflow:hidden;background:#d6d5b9;margin:7px 0}.miniBar i{height:100%;display:block;border-radius:4px;background:#357458}
+.log{border-top:1px solid #d6c395;padding:10px 15px;background:#ecdfc2;color:#543e28;font-size:13px;min-height:63px;line-height:1.34}
+.log b{font-size:11px;text-transform:uppercase;letter-spacing:1.2px;color:#855535;display:block;margin-bottom:2px}
+footer{color:#c6d6c9;font-size:12px;display:flex;justify-content:space-between;padding:10px 3px 13px;gap:9px}
+footer button{text-decoration:underline;color:#f9de9d;text-underline-offset:3px}
+dialog{padding:0;border:1px solid #be9f67;border-radius:14px;width:min(94%,540px);max-height:94vh;background:var(--page);color:var(--text);box-shadow:0 18px 90px #00191590;overscroll-behavior:contain}
+dialog::backdrop{background:#061d1ac2;backdrop-filter:blur(2px)}
+.modalHead{position:sticky;top:0;background:var(--deep);color:#fff2ce;padding:15px 20px;display:flex;align-items:center;justify-content:space-between;z-index:4}
+.modalHead button{font-size:27px;line-height:1;width:38px;height:38px;background:#335247;border-radius:50%}
+#modalBody{padding:19px 21px 22px}#modalBody p{font-size:15px;margin:8px 0 15px}#modalBody ul{padding-left:18px;font-size:15px}#modalBody li{margin-bottom:10px}
+#modalBody .hint{font-size:13px}
+.puzzle{position:relative;margin:15px auto;width:min(100%,350px);display:grid;grid-template-columns:repeat(4,1fr);background:#4b5839;gap:3px;border-radius:12px;padding:6px}
+.tile{aspect-ratio:1;display:block;position:relative;border-radius:4px;overflow:hidden;background:#9bb36c}.tile svg{display:block;width:100%;height:100%}.tile.lit{background:#6e9a5d}.tile:hover{outline:2px solid #ebb450;outline-offset:-3px}
+#forge{background:#382f2b;display:block;width:100%;margin:12px 0;border-radius:11px;touch-action:manipulation}
+.reveal{font:bold 18px/1.4 var(--serif);color:var(--leaf);padding:9px 0}button.note{font-size:13px;color:#714a29;background:#f0e0bd;border-radius:5px;padding:8px 11px;font-weight:600}
+.token{margin:7px 0;padding:9px 10px;border-radius:8px;background:#f0e4c7;color:#554125;font-size:13px}.token b{display:block;font-size:14px}
+.roles{display:grid;gap:8px}.roles .option{grid-template-columns:42px 1fr auto}
+.reward{background:#e2ead2;color:#315331;border-radius:7px;padding:10px 12px;font-size:14px;margin:12px 0}
+[hidden]{display:none!important}
+@media(max-width:1000px){.shell{width:97%;min-width:0}main{grid-template-columns:minmax(0,1fr) 290px;gap:10px}#infoPane{padding:12px}.wallet{padding:8px}.resource{gap:5px}#objective{padding:12px 14px}.option{gap:7px;padding:6px}.log{min-height:55px}.nav button{font-size:13px}#targets button .tag{font-size:11px}.brand .stamp{font-size:9px}}
+@media(max-width:800px){.shell{width:min(100%,680px)}header{padding:9px 12px}h1{font-size:26px}.brand .sig{width:30px;height:35px}header .brand{gap:8px}.toolbar{gap:4px}.toolbar button{font-size:13px;min-height:36px;padding:6px 9px}.toolbar button span{display:none}main{display:flex;flex-direction:column;gap:0}.land,.console{width:100%;border-radius:0;border-inline:0}.console{border-top:0}
+#objective{padding:10px 14px}#objective h2{font-size:21px;margin:2px 0 0}#objective p{margin-top:4px;font-size:13px}.segments{margin-top:8px;height:3px}#infoPane{position:static;padding:14px;overflow:visible}#infoPane h2{font-size:23px}.actionList.bld{grid-template-columns:1fr 1fr}.option{min-height:62px}footer{flex-wrap:wrap;padding:12px 14px 18px}#targets button .tag{font-size:12px;padding:4px 6px;bottom:-3px}#targets button .plus{width:31px;height:31px;font-size:23px}
+.wallet{padding:6px}.log{min-height:0}.nav{padding:4px}.nav button{min-height:40px} .resource b{font-size:19px} .resource small{font-size:11px}
+}
+@media(max-width:530px){.resource svg{width:23px;height:23px}.resource b{font-size:17px}.resource em{font-size:10px;margin-left:2px}.resource small{font-size:10px}h1{font-size:23px}.brand .stamp{font-size:8px;letter-spacing:.7px}header .brand{gap:7px}.toolbar button{padding:6px 8px}.nav{gap:2px}.nav button{flex-direction:column;gap:2px;font-size:12px;padding:3px 0;min-height:48px}.nav button svg{width:21px;height:21px}#targets button .tag{bottom:-4px;font-size:10px;padding:2px 4px}#targets button .plus{width:27px;height:27px;font-size:22px}#targets button.empty.suggest:before{top:calc(50% - 31px)}#targets button.suggest:before{border-top-width:11px;top:-9px}#infoPane .option .price{font-size:12px}.bld .option{grid-template-columns:34px minmax(0,1fr);gap:3px 6px;padding:8px}.bld .option small{font-size:11px}.bld .price{grid-column:2}.pic{width:34px;height:34px}.pic svg{width:31px;height:31px}.bld .option .pic{grid-row:1/3}.option b{font-size:13px}.stamp{font-size:10px}.resource{gap:3px}#toast{top:6px;font-size:12px;padding:6px 8px}dialog{max-height:92svh}#modalBody{padding:15px}.modalHead{padding:10px 15px}}
+@media(max-width:365px){.brand .sig{display:none}header{padding-inline:7px}h1{font-size:22px}.toolbar button{padding:4px 7px}.wallet{padding-inline:1px}.resource svg{width:19px}.resource em{font-size:9px}.resource b{font-size:16px}.resource small{font-size:9px}.nav button{font-size:11px}.actionList.bld{grid-template-columns:1fr}#targets button .tag{font-size:9px}.option.bld{padding:4px}}
+@media(prefers-reduced-motion:reduce){#targets button.suggest:before{animation:none}}
+</style>
+</head><body>
+<div class="shell"><header><div class="brand"><svg class="sig" viewBox="0 0 40 48" aria-hidden="true"><path d="M2 2H38V34L20 46 2 34Z" fill="#993f2b" stroke="#f1cc88" stroke-width="2"/><g fill="none" stroke="#ffdda0" stroke-width="1.5"><path d="M20 7 34 21 20 35 6 21Z"/><path d="M10 11H30V31H10Z"/><path fill="#ffdda0" d="M20 15 26 21 20 27 14 21Z"/></g></svg><div><span class="stamp">Söğüt ve Bursa</span><h1>Beylikten Cihana</h1></div></div>
+<div class="toolbar"><button id="pause" aria-label="Oyunu duraklat" title="Duraklat">❚❚</button><button id="speed" title="Oyun hızı" aria-label="Oyun hızını değiştir">1×</button><button id="help" aria-label="Nasıl oynanır">? <span>Rehber</span></button><button id="reset" aria-label="Yeni oyun" title="Yeni oyun">↻</button></div></header>
+<main><section class="land" aria-label="Yerleşim ve sefer haritası">
+<div class="wallet" id="wallet"></div>
+<div id="scene"><canvas id="map" width="1620" height="1350" aria-label="Söğüt yerleşimi, Dimbos geçidi ve Bursa’yı gösteren temsilî harita"></canvas><div id="targets"></div><div id="toast" role="status"></div><div id="pausesheet" hidden><button id="resume">▶ Devam et</button></div></div>
+<nav class="nav" id="nav" aria-label="Beylik yönetimi"></nav>
+</section>
+<aside class="console" id="console"><div id="objective"></div><div id="info"><div id="infoPane"></div></div><div class="log" id="log"></div></aside></main>
+<footer><span id="save">Yalnızca bu cihazda</span><span>Tek oyunculu örnek · Harita ölçeksizdir · <button id="historical">Tarih notları</button></span></footer>
+</div>
+<dialog id="dialog"><div class="modalHead"><h2 id="modalTitle"></h2><button id="close" aria-label="Kapat">×</button></div><div id="modalBody"></div></dialog>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),clamp=(n,a,b)=>Math.max(a,Math.min(b,n)),num=n=>Math.floor(n).toLocaleString('tr-TR');
+const ico=(type,n=32)=>{
+const all={
+ coin:'<ellipse cx="19" cy="26" rx="13" ry="6" fill="#9b591e"/><path d="M6 22v5q12 9 26 0v-5" fill="#d28928"/><ellipse cx="19" cy="22" rx="13" ry="6" fill="#ffdb60" stroke="#fff09f"/><circle cx="15" cy="15" r="12" fill="#d09726"/><circle cx="14" cy="13" r="11" fill="#ffe586" stroke="#9f6722"/><circle cx="14" cy="13" r="8" fill="#f3ba37" stroke="#d4961b"/><path d="m14 7 5 6-5 6-5-6z" fill="#ffef9a"/>',
+ food:'<path d="M19 33Q18 19 11 8M22 33L24 12" fill="none" stroke="#f2c764" stroke-width="3"/><g fill="#ffe198" stroke="#b38029"><path d="M13 14Q4 12 5 3q8 1 8 11M15 20Q4 20 3 12q9-1 12 8M18 28Q7 29 6 21q9-1 12 7M15 15Q20 9 15 3q-5 4 0 12M19 24q6-8 1-13-6 5-1 13M24 16q-4-9 2-14 6 9-2 14M24 23q1-10 10-10 0 8-10 10M23 31q0-8 10-9-2 9-10 9"/></g>',
+ army:'<path d="M4 5q14-7 28 0v13Q31 28 18 35 5 28 4 18Z" fill="#f2d18e" stroke="#7f4a2c"/><path d="M7 7q10-5 22 0v11q0 8-11 14Q7 24 7 18Z" fill="#97392e"/><path d="M18 5V32Q7 24 7 18V7Z" fill="#bc5538"/><path d="M18 9 26 17 18 25 10 17Z" fill="none" stroke="#f8d778" stroke-width="2"/><circle cx="18" cy="17" r="3" fill="#ffe3a8"/>',
+ eco:'<path d="M3 30h30M4 27V17h6v10m5 0V12h6v15m5 0V7h6v20" stroke="#e2af56" stroke-width="2" fill="#f3d887"/><path d="M4 14 14 8l5 1 10-7 -1 5m1-5h-5" stroke="#b1d49c" fill="none" stroke-width="2"/>',
+ market:'<path d="M6 14h24v18H6Z" fill="#92633a"/><path d="M8 14h20v10H8z" fill="#513d2a"/><path d="M3 14 8 5h20l5 9v5H3Z" fill="#b95035"/><path d="M10 5 8 14v5h5l2-14m6 0 1 14h6l-3-14" fill="#ffe6b3"/><path d="M4 24h28v6H4Z" fill="#d9a459"/><circle cx="10" cy="23" r="3" fill="#8eaf4b"/><circle cx="17" cy="23" r="3" fill="#e6bc44"/>',
+ barn:'<path d="M5 14v18h26V14l-13-8z" fill="#a76a36"/><path d="M2 15 18 3l16 12-3 2-13-8-13 8z" fill="#71382c"/><path d="M12 21h12v11H12Z" fill="#704c2a"/><path d="M13 21 23 32m0-11L13 32M6 17h24" stroke="#d4a86a" stroke-width="2"/>',
+ forge:'<path d="M6 29h24v4H6zm1-4 5-6-5-1-6-6h32l-4 6-5 1 4 6z" fill="#45595b"/><path d="m26 8-14 18" stroke="#925431" stroke-width="4"/><path d="m18 5 4-5 12 9-4 6z" fill="#778886"/><path d="m13 10-4-5M8 10 3 8" stroke="#dd8a25" stroke-width="2"/>',
+ inn:'<path d="M4 15h28v15H4Z" fill="#b17a42"/><path d="M2 16 8 7h20l6 9" fill="#9a4636"/><path d="M13 30V20q5-7 10 0v10z" fill="#433c2b"/><path d="M17 9V1h10l-4 3 4 3h-9" fill="#b13020"/>',
+ drill:'<circle cx="17" cy="18" r="15" fill="#8d3629" stroke="#6c5435"/><circle cx="17" cy="18" r="11" fill="#ffdd9e"/><circle cx="17" cy="18" r="7" fill="#ad4834"/><circle cx="17" cy="18" r="3" fill="#ffdfa0"/><path d="M17 18 33 2m-1 6h-5V3" stroke="#4b4d34" stroke-width="2" fill="none"/>',
+ build:'<path d="M4 29h27M7 29V15l11-7 11 7v14M3 16 18 5l15 11M15 29V19h6v10" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>',
+ people:'<g stroke="currentColor" fill="none" stroke-width="2.5"><circle cx="13" cy="11" r="6"/><path d="M2 30q0-11 11-11t11 11ZM23 5q9 4 2 12M25 19q8 1 8 11h-5"/></g>',
+ side:'<g fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="18" cy="18" r="15"/><circle cx="18" cy="18" r="9"/><path d="m18 10 5 9-5 6-5-6Z"/></g>',
+ campaign:'<path d="M7 33V4m0 2q6-4 12 0t12-1v15q-5 4-12 0t-12 0" stroke="currentColor" stroke-width="2.5" fill="none"/>'
+};return '<svg aria-hidden="true" viewBox="0 0 36 36" width="'+n+'" height="'+n+'">'+(all[type]||all.army)+'</svg>'};
+const plots=[[153,466],[345,428],[657,498],[593,653],[200,665]],home=[382,584],muster=[499,515],pass=[695,215],siege=[351,233],fort=[189,155];
+const fork=[536,283],south=[463,400],north=[524,310],mid=[497,354];
+const firstRoad=[muster,[469,457],south,mid,north,fork,[611,267],pass];
+const secondRoad=[pass,[609,264],fork,[449,273],siege];
+const wagonRoad=[home,[445,519],[461,450],south,mid,north,fork,[449,273],siege];
+const map=$('map'),ctx=map.getContext('2d'),bg=document.createElement('canvas'),unit=1.8;bg.width=map.width;bg.height=map.height;
+let g=bg.getContext('2d');g.scale(unit,unit);ctx.scale(unit,unit);
+let seed=201411;function rand(){seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296}
+const ir=(l,h)=>Math.round(l+rand()*(h-l)),pick=a=>a[Math.floor(a.length*rand())];
+function path(points,fill,stroke,w=1,close=true){g.beginPath();for(let i=0;i<points.length;i++)i?g.lineTo(...points[i]):g.moveTo(...points[i]);if(close)g.closePath();if(fill){g.fillStyle=fill;g.fill()}if(stroke){g.lineWidth=w;g.strokeStyle=stroke;g.stroke()}}
+const line=(p,c,w=1)=>path(p,null,c,w,false);
+function oval(x,y,a,b,c,rot=0){g.beginPath();g.ellipse(x,y,a,b,rot,0,Math.PI*2);g.fillStyle=c;g.fill()}
+function rect(x,y,w,h,c){g.fillStyle=c;g.fillRect(x,y,w,h)}
+function at(x,y,s,fn){g.save();g.translate(x,y);g.scale(s,s);fn();g.restore()}
+function bez(pts,color,width){g.beginPath();g.moveTo(...pts[0]);for(let i=1;i<pts.length;i++)g.bezierCurveTo(...pts[i]);g.lineWidth=width;g.strokeStyle=color;g.stroke()}
+function diamond(x,y,a,b,fill,edge,width=1){path([[x-a,y],[x,y-b],[x+a,y],[x,y+b]],fill,edge,width)}
+function poly(points,c,w=1){path(points,c,null,w)}
+function block(x,y,w,d,h,left,right,top){
+ poly([[x-w,y-h],[x,y+d-h],[x,y+d],[x-w,y]],left);
+ poly([[x,y+d-h],[x+w,y-h],[x+w,y],[x,y+d]],right);
+ diamond(x,y-h,w,d,top)
+}
+function flag(x,y,h,blue=false,t=0){line([[x,y+1],[x,y-h]],'#623e28',2.5);oval(x,y-h,2.5,2.5,'#ffe1a3');
+ const z=y-h+3,f=Math.sin(t*3+x)*2.5;path([[x+1,z],[x+12,z-2+f*.35],[x+26,z+1+f],[x+19,z+7+f],[x+25,z+14+f],[x+10,z+11+f*.3],[x+1,z+13]],blue?'#335d87':'#b73a29','#603d2c',.65);
+ diamond(x+8,z+6,3,3.5,'#ffdf6b')
+}
+function pine(x,y,s){at(x,y,s,()=>{
+ oval(7,1,16,6,'#21462238',.24);rect(-2,-17,5,18,'#6f4828');
+ for(let i=0;i<3;i++){let t=i*-10,w=16-i*3;
+ poly([[-w,t-6],[0,t-31],[w,t-6],[w*.6,t-7],[4,t-3],[-w*.7,t-3]],'#214f37');
+ poly([[-w,t-7],[0,t-31],[1,t-8],[-8,t-5]],i?'#428154':'#386d43');
+ poly([[-w,t-8],[0,t-31],[-w*.36,t-11]],i===2?'#8bb965':'#669850');
+ poly([[0,t-31],[w-1,t-9],[5,t-10]],'#306448')
+ }
+})}
+function tree(x,y,s){at(x,y,s,()=>{oval(6,2,19,6,'#27442044',.22);rect(-2,-17,5,18,'#684527');line([[0,-7],[10,-18]],'#684527',2.5);
+ const a=rand()>.36?['#365c33','#5c893d','#8db343','#baca59']:['#7b602b','#a97729','#cd9732','#f2c351'];
+ for(let [u,v,k] of [[6,-20,13],[-7,-17,12],[0,-28,13],[8,-15,8],[-3,-20,9]]){
+ oval(u,v,k,k-1,a[0]);oval(u-1,v-3,k-1,k-2,a[1]);oval(u-4,v-6,k*.65,k*.56,a[2]);oval(u-5,v-8,k*.38,k*.3,a[3])}
+})}
+function rock(x,y,s){at(x,y,s,()=>{oval(4,2,13,5,'#3b441e37');poly([[-11,-2],[-7,-12],[3,-15],[12,-6],[9,2],[-2,4]],'#626657');poly([[-11,-2],[-7,-12],[3,-15],[0,-4]],'#bec1a4');poly([[3,-15],[12,-6],[4,-3],[0,-4]],'#979c85')})}
+function mountain(x,y,s){at(x,y,s,()=>{oval(5,0,88,28,'#4b684535');poly([[-85,4],[-49,-47],[-31,-60],[-7,-105],[11,-116],[38,-69],[43,-44],[82,-1],[35,12]],'#676f5a');
+ poly([[-85,4],[-49,-47],[-31,-60],[-7,-105],[11,-116],[-3,-52],[-40,-9]],'#b2af89');
+ poly([[-52,0],[4,-80],[-2,-52],[15,-74],[23,-16],[6,-30],[-6,8]],'#868b6b');
+ poly([[10,-114],[38,-69],[43,-44],[82,-1],[41,-15],[28,-45]],'#515e52');
+ poly([[-6,-103],[11,-116],[30,-81],[17,-88],[14,-71],[4,-88],[-16,-71]],'#dedbc1');
+ for(let j=0;j<12;j++)rock(ir(-78,73),ir(-12,15),rand()*.75+.45)
+})}
+function fence(ax,ay,bx,by,n){for(let z of [6,12])line([[ax,ay-z],[bx,by-z]],'#8a6336',3);for(let i=0;i<=n;i++){let x=ax+(bx-ax)*i/n,y=ay+(by-ay)*i/n;rect(x-2,y-15,5,16,'#69482a');rect(x-2,y-15,2,14,'#bc9358')}}
+function crops(x,y,s){at(x,y,s,()=>{
+ diamond(0,0,71,36,'#806532','#a28246',4);diamond(0,-2,69,33,'#a47532');
+ for(let j=0;j<11;j++){
+ let p=-66+j*5.9,q=-2-j*2.85;line([[p,q],[p+66,q+31]],'#d4a745',5);
+ for(let m=0;m<18;m++)line([[p+m*3.65,q+m*1.73+1],[p+m*3.65-1,q+m*1.73-ir(3,9)]],pick(['#f1c14c','#e5ae40','#ffe38b']),1.8)}
+ fence(-71,0,0,36,5);fence(0,36,71,0,5)})}
+function tent(x,y,s){at(x,y,s,()=>{
+ oval(8,2,41,13,'#293d1f42',.07);poly([[-32,-24],[32,-24],[32,-2],[4,10],[-32,0]],'#a47b49');
+ poly([[-32,-24],[0,-13],[0,9],[-32,0]],'#ead5a4');
+ for(let i of [-30,-24,-16,-8,5,15,25])line([[i,-25],[i,7-Math.abs(i)*.25]],'#8f3e2d',2);
+ poly([[-36,-20],[-12,-45],[10,-47],[36,-21],[2,-9]],'#f0d7a0');poly([[10,-47],[36,-21],[2,-9],[-7,-14]],'#c59b5e');
+ for(let i of [-27,-15,9,24])poly([[0,-45],[i-3,-13-Math.abs(i)*.27],[i+2,-13-Math.abs(i)*.27]],'#ae4834');
+ line([[-36,-20],[2,-9],[36,-21]],'#913628',4);poly([[-14,5],[-12,-10],[-5,-8],[-5,7]],'#402e23');rect(-9,-46,17,6,'#7b3e2b')
+})}
+function hut(x,y,s){at(x,y,s,()=>{
+ oval(5,2,31,11,'#293d1f42');block(0,0,23,11,19,'#efce93','#ad8353','#d3bc80');rect(-14,-8,7,12,'#543727');rect(9,-8,6,6,'#483623');
+ poly([[-28,-18],[-6,-40],[7,-39],[27,-18],[0,-6]],'#91412a');
+ poly([[-28,-18],[-6,-40],[7,-39],[0,-6]],'#d07344');
+ for(let i=0;i<3;i++)line([[-23+i*5,-17+i*2],[-5+i*3,-37]],'#e69754',1.8);
+ line([[-27,-17],[0,-6],[27,-18]],'#6d3624',2)
+})}
+function terrain(){
+ g.lineJoin='round';g.lineCap='round';let grad=g.createLinearGradient(20,700,790,30);grad.addColorStop(0,'#9db558');grad.addColorStop(.48,'#afc66e');grad.addColorStop(1,'#759b57');g.fillStyle=grad;g.fillRect(0,0,900,750);
+ for(let j=0;j<4700;j++){let s=ir(2,28);oval(ir(0,900),ir(0,750),s,s*.46,pick(['#ffef9440','#63a35333','#bcc85745','#5f98521f','#43793a16']),rand()*.5-.25)}
+ for(let j=0;j<3500;j++){const x=ir(0,900),y=ir(0,750);line([[x,y],[x-2,y-4],[x+1,y],[x+3,y-3]],pick(['#64833c59','#c9dc7388','#fff79491']),1)}
+ for(let j=0;j<280;j++){let x=ir(0,900),y=ir(0,750);for(let k=0;k<4;k++)oval(x+ir(-8,8),y+ir(-5,5),1.9,1.6,pick(['#ffdf77','#e87a3c','#fff2be']))}
+ for(const [x,y,s] of [[-18,80,1.3],[82,66,1],[176,29,1.3],[298,63,1.1],[379,76,1.5],[500,65,1.25],[562,118,.82],[668,62,1.2],[749,95,1.1],[847,134,1.7],[914,171,1.31],[861,224,.79]])mountain(x,y,s);
+ let trees=[];
+ for(let [x,y,w,h,n] of [[326,76,283,47,44],[10,124,65,82,20],[855,189,61,95,26],[721,99,131,36,16],[723,322,114,33,17],[380,142,50,26,8],[27,385,69,68,28],[76,583,42,116,27],[63,728,88,50,16],[807,549,90,125,34],[817,681,129,70,48],[692,744,144,21,25],[371,765,196,35,41],[609,64,85,13,16],[86,271,80,28,13],[293,551,42,10,5]])for(let i=0;i<n;i++)trees.push([x+ir(-w,w),y+ir(-h,h),rand()*.73+.62]);
+ trees.sort((a,b)=>a[1]-b[1]).forEach(([x,y,s])=>(rand()>.42?pine:tree)(x,y,s));
+ for(let [x,y,s] of [[236,378,.72],[726,623,.77],[112,546,.7],[744,452,.6],[417,703,.65],[452,165,.72],[442,207,.62]])crops(x,y,s);
+ for(let [x,y,s] of [[353,130,.72],[405,124,.61],[392,145,.8],[263,195,.72],[711,554,.78],[743,577,.64],[94,612,.76],[147,588,.68],[100,580,.56],[323,690,.86],[785,279,.64],[568,434,.65]])hut(x,y,s);
+ const pts=[[-30,180],[87,199,77,339,210,312],[320,296,374,281,497,354],[595,417,681,347,744,372],[834,410,799,523,933,549]];
+ for(const [c,w] of [['#648344',65],['#8ea94f',59],['#c5b374',53],['#e4cb92',46],['#42796c',42],['#3f9c9b',38],['#62b8ba',27],['#58a9b1',20]])bez(pts,c,w);
+ for(let j=1;j<pts.length;j++){
+ let [x,y]=pts[j-1].slice(-2),[u,v,m,n,w,z]=pts[j];for(let k=0;k<44;k++){let t=k/44,l=1-t,X=l**3*x+3*l*l*t*u+3*l*t*t*m+t**3*w,Y=l**3*y+3*l*l*t*v+3*l*t*t*n+t**3*z;
+ oval(X+ir(-8,8),Y+ir(-10,10),ir(3,10),.9,'#c0f2df96');if(k%5===0)rock(X+ir(-6,6),Y+(k%2?-1:1)*ir(19,31),rand()*.4+.22)
+ }}
+ const roads=[[[26,692],[216,614,230,547,381,582],[527,668,682,697,775,611]],[[376,580],[290,565,227,534,154,467]],[[374,581],[363,511,361,499,345,427]],[[682,489],[589,520,553,533,447,516]],[[383,570],[477,535,454,408,497,354],[536,288,506,304,558,278],[602,268,664,250,696,213],[710,172,764,129,852,152]],[[543,284],[493,288,413,265,351,233],[290,207,222,197,188,153]],[[389,584],[327,629,250,641,201,666]],[[426,606],[467,652,522,696,592,650]]];
+ for(let [c,w] of [['#96a055',33],['#ba9a5b',26],['#d5b376',23],['#e6c887',15]])for(let r of roads)bez(r,c,w);
+ at(...mid,1,()=>{g.rotate(.51);rect(-23,-39,46,78,'#624937');for(let j=-40;j<40;j+=6){rect(-22,j,44,5.6,pick(['#b47740','#c6924e','#e1aa64']));rect(-21,j,44,1,'#ffcf88')}
+ for(let x of [-20,19]){rect(x,-40,3,79,'#86542e');for(let y=-39;y<=39;y+=19)oval(x,y,4,4,'#69492d')}
+ });for(let [x,y] of [[477,300],[548,304],[437,395],[501,399],[300,355],[789,342],[83,486],[790,495],[767,161],[297,212],[627,434],[398,313]]){rock(x,y,.68);rock(x+13,y+3,.44)}
+ for(let [x,y] of [...plots,home]){oval(x,y+1,75,41,'#7c863737');diamond(x,y,71,36,'#ab8d52');diamond(x,y-3,69,34,'#dec17e');diamond(x,y-3,59,29,'#cfaf6d','#f0da92',1.5)}
+ for(let j=0;j<3;j++)tent(636+j*37,162+11*j,.51);
+ fence(624,196,660,212,4);fence(712,209,758,181,4);
+ for(let [x,y] of [[84,516],[283,451],[598,464],[301,674],[659,665],[116,386],[815,415],[742,212],[373,201],[554,157],[590,200]])tree(x,y,.87)
+}
+terrain();g=ctx;
+function tower(x,y,s){at(x,y,s,()=>{
+ block(0,0,24,11,45,'#e5cea0','#ae9371','#dcc79b');block(0,-41,28,13,11,'#f4dcae','#c5ae83','#827765');
+ for(let j=0;j<4;j++)for(let side of [-1,1])block((6+j*6)*side,-53+9-j*3,4,2,6,side===1?'#e2c99d':'#ffe9b6','#aa8b66','#f5e0ad');
+ for(let i of [-13,10]){rect(i,-27,4,11,'#5d5248');rect(i,-28,3,4,'#3e423e')}
+})}
+function fortress(owned,t){
+ at(...fort,1.05,()=>{
+ oval(4,4,108,40,'#233e235e');diamond(0,0,105,45,'#9b815d');
+ tower(-39,-27,.9);tower(43,-26,.92);block(-3,-27,40,16,39,'#d6b984','#997655','#e0c491');
+ tower(-5,-46,.76);poly([[-30,-80],[-6,-113],[18,-81],[-5,-71]],'#914734');poly([[-30,-80],[-6,-113],[-5,-71]],'#c1663f');
+ flag(-6,-106,31,!owned,t);
+ for(let x of [-30,15])hut(x,-6,.87);
+ poly([[-92,2],[0,40],[0,2],[-92,-36]],'#e0c69b');poly([[92,2],[0,40],[0,2],[92,-36]],'#a58e6f');line([[-92,-36],[0,2],[92,-36]],'#f9e2b5',5);
+ for(let side of [-1,1]){for(let j=1;j<12;j++)block(j*7.5*side,2-j*3.15,4.6,2.2,8,'#fbe6ba','#b39875','#f4daaa');for(let k=0;k<3;k++)line([[side*72,-22+k*10],[side*22,-2+k*10]],'#7c654f50',1.1)}
+ tower(-81,2,.89);tower(81,2,.89);tower(-24,32,.83);tower(24,32,.83);
+ g.beginPath();g.moveTo(-13,37);g.lineTo(-13,19);g.quadraticCurveTo(-12,0,0,0);g.quadraticCurveTo(12,0,13,19);g.lineTo(13,37);g.fillStyle='#443329';g.fill();
+ for(let x=-10;x<13;x+=4)rect(x,12,2,24,'#88613d');rect(-12,22,24,3,'#45362d');
+ flag(29,-10,43,!owned,t);flag(-82,-43,31,!owned,t)
+ })
+}
+function plotArt(x,y,item,t){
+ let {type:k,lv}=item;at(x,y,1,()=>{
+ oval(4,1,53,22,'#57402346');if(lv>1){fence(-66,-4,0,27,6);fence(0,27,66,-4,6)}
+ if(k==='market'){
+ for(let i of [-1,1])at(i*19,i*-5,.8,()=>{
+ block(0,-3,26,12,15,'#976436','#81522f','#d9b771');
+ for(let d of [-22,22])rect(d,-43,4,43,'#754426');
+ for(let j=0;j<6;j++) {const x=-30+j*10,c=j%2?'#f6e4b5':'#b94730';poly([[x+7,-54],[x+17,-54],[x+10,-34],[x,-34]],c);rect(x,-34,10,6,c);oval(x+5,-29,5,3,c)}
+ for(let j=0;j<6;j++)oval(-18+j*7,-16+Math.abs(j-3)*-1.4,4,4,j%2?'#92a93f':'#d86b2c')});
+ if(lv>1)hut(-27,-19,.76)
+ }else if(k==='barn'){
+ hut(-12,-1,1.46);for(let i=0;i<4;i++){let X=14+(i%2)*14,Y=8-i*6;oval(X,Y,11,7,'#9f682e');rect(X-11,Y-11,22,10,'#c08d3d');oval(X,Y-10,11,7,'#f1cd5d');rect(X-3,Y-15,4,18,'#ab732f')}
+ }else if(k==='drill'){
+ tent(-14,-7,.85);for(let j=0;j<2;j++){let x=14+j*17;line([[x-7,-1],[x,-20],[x+9,0]],'#633d29',3);for(let n=3;n>0;n--)oval(x,-18,n*3,n*4,n%2?'#ae3927':'#ffdfb5')}
+ for(let i=0;i<3;i++)line([[-45+i*9,5],[-43+i*9,-34]],'#533d2e',2);
+ }else if(k==='forge'){
+ hut(-9,-2,1.42);block(6,-20,9,5,48,'#a9896c','#6e594b','#877665');
+ for(let m=0;m<4;m++){let x=(m*7+t*10)%27;oval(6+x*.35,-68-x,5+x/5,5+x/5,'rgba(237,233,206,'+((27-x)/65)+')')}
+ block(24,2,15,7,15,'#56534b','#464236','#f09c31');for(let j=0;j<4;j++)oval(17+5*j,-20+Math.sin(t*5+j)*2,3,7,'#ffca3d')
+ }else{hut(-21,-5,.9);hut(18,-7,1.23);block(0,10,26,10,19,'#d3ab6a','#997452','#b6683a');rect(-4,-1,9,18,'#4c3325');flag(21,-44,27,false,t)}
+ if(lv===3){flag(-40,-11,52,false,t);block(38,6,10,5,10,'#9d683c','#80532d','#e4b973')}
+ })
+}
+function buildingLayer(t){
+ fortress(S.done,t);
+ at(...pass,1,()=>{tower(0,0,1.03);flag(-2,-50,38,!S.pass,t);if(!S.pass){foot(-40,7,true,t,0);foot(40,7,true,t,.84)}});
+ if(S.camp||S.era===2){tent(siege[0]-10,siege[1],.85);flag(siege[0]-10,siege[1]-39,34,false,t)}
+ else{at(...siege,1,()=>{oval(0,0,42,18,'#8c834772');for(let j=-1;j<=1;j++){line([[j*16,-4],[j*16+4,-27]],'#764c35',3);poly([[j*16+5,-30],[j*16+12,-27],[j*16+3,-23]],'#cec69c')}})}
+ tent(home[0]-33,home[1]-4,.69);tent(...home,1.38);tent(home[0]+38,home[1]+3,.66);flag(home[0],home[1]-54,48,false,t);
+ S.plots.forEach((o,i)=>{if(o)plotArt(...plots[i],o,t);else{g.setLineDash([8,6]);diamond(plots[i][0],plots[i][1]-3,63,31,'#d9c4873d','#fff0b8',1.9);g.setLineDash([])}})
+}
+function foot(x,y,blue,t,phase,kind='bow',moving=false){at(x,y,1,()=>{
+ const dy=moving?Math.sin(t*13+phase*8)*2:0;oval(2,2,10,4,'#2927164a');
+ if(kind==='horse'){
+ for(let j=0;j<4;j++)line([[-7+j*5,-6],[-7+j*5+(j%2?dy:-dy),2]],'#3f3225',2.7);
+ oval(0,-8+dy*.4,12,6,'#84492d');oval(-10,-13+dy*.4,5,8,'#9f6240',-.45);oval(-14,-13+dy*.4,5,3,'#583b2c');g.translate(2,-6+dy*.45)
+ }else{line([[-3,1],[-3+dy,-9],[3,-9],[3-dy,1]],'#523628',3.1);g.translate(0,dy*.55)}
+ rect(-5,-16,10,11,blue?'#2f5175':'#a03e26');oval(0,-18,5,5,'#dba970');oval(0,-21,5.3,3.9,blue?'#c4d2d0':'#fff1c8');rect(-5,-21,10,2,blue?'#4e6572':'#a33b27');
+ line([[7,-5],[7,-26]],'#523723',1.5);
+ if(kind==='horse'||blue){oval(-5,-10,4.8,5.2,blue?'#426eab':'#b84426');oval(-5,-10,2,2,'#ead987');poly([[5,-26],[9,-26],[7,-30]],'#e0daba')}
+ else{g.beginPath();g.arc(6,-14,11,-1.55,1.49);g.lineWidth=2;g.strokeStyle='#573c2a';g.stroke()}
+})}
+function travel(points,u){
+ let lengths=points.slice(1).map((p,i)=>Math.hypot(p[0]-points[i][0],p[1]-points[i][1])),d=clamp(u,0,1)*lengths.reduce((a,b)=>a+b,0);
+ for(let i=0;i<lengths.length;i++){if(d<=lengths[i])return points[i].map((c,j)=>c+(points[i+1][j]-c)*d/lengths[i]);d-=lengths[i]}
+ return points.at(-1)
+}
+function moving(t){
+ let pts=S.trip===1?firstRoad:S.trip===2?secondRoad:null;
+ let loc=pts?travel(pts,S.progress):S.camp?[358,244]:S.pass?[657,224]:muster;
+ S.troops.forEach((k,j)=>{let row=Math.floor(j/3),col=(j%3)-1;foot(loc[0]+col*23+(row%2)*9,loc[1]+row*18+(S.trip===1?3:0),false,t,j,k,!!S.trip)});
+ if(S.wagon||S.sent){let [x,y]=S.wagon?travel(wagonRoad,S.wprogress):[397,249];at(x,y,1,()=>{rect(-14,-12,28,13,'#80492d');oval(0,-14,14,9,'#eddbaf');rect(-13,-14,26,6,'#c8ad7c');for(let i of [-9,9]){oval(i,0,5,5,'#453322');oval(i,0,2,2,'#bf9256')}})}
+ if(S.trip||S.wagon){let p=S.trip?S.progress:S.wprogress;const [x,y]=S.trip?loc:travel(wagonRoad,p);rect(x-31,y-54,62,8,'#2e3e25');rect(x-29,y-52,58*p,4,'#fada6e')}
+ if(S.siege>0&&!S.done){rect(126,61,125,11,'#352e20');rect(128,63,121*S.siege,7,'#e2af41')}
+}
+function paint(t){ctx.drawImage(bg,0,0,900,750);buildingLayer(t);moving(t)}
+const key='bc-sogut-bursa-3';
+const defs={
+ market:['Pazar',45,'Her tur hazineye +8. Kervan yolunu açar.'],
+ barn:['Ambar',35,'Her tur +9 erzak üretir.'],
+ drill:['Talim alanı',50,'Okçu ve atlı yetiştirir.'],
+ forge:['Demirhane',48,'Demircilik oyununu açar. Orduya +3 güç.'],
+ inn:['Kervansaray',62,'Her tur +4 gelir. Kervan ödülüne +15.']
+};
+const names=Object.keys(defs);
+function base(){return {v:3,era:1,gold:170,food:100,xp:0,plots:[null,null,null,null,null],troops:['horse','bow'],pass:false,camp:false,trip:0,progress:0,wagon:false,wprogress:0,sent:false,siege:0,besieging:false,done:false,sec:0,turns:0,roadWins:0,smithWins:0,steel:0,hero:'',wins:{},merchant:'',smith:'',log:'Söğüt’te bir yapı yeri seç. İlk yatırımın pazar, ambar ya da talim alanı olabilir.'}}
+let S=base(),canSave=false;try{const a=JSON.parse(localStorage.getItem(key));if(a?.v===3&&Array.isArray(a.plots)&&a.plots.length===5&&Array.isArray(a.troops))S={...base(),...a};localStorage.setItem(key,JSON.stringify(S));canSave=true}catch{}
+function save(){if(canSave)try{localStorage.setItem(key,JSON.stringify(S))}catch{canSave=false}$('save').textContent=canSave?'İlerleme bu tarayıcıya kaydedilir.':'İlerleme yalnızca bu sekmede tutulur.'}
+const building=k=>S.plots.find(p=>p?.type===k),lvl=k=>building(k)?.lv||0;
+const thresholds=[0,30,75,135,210],eco=()=>thresholds.filter(n=>n<=S.xp).length;
+const roster={
+ ayse:['Ayşe Hatun','Kurgusal tüccar','Pazarın varsa tur başına +2 gelir.','Pazar kur.',()=>lvl('market')>0,'market'],
+ ali:['Ali Usta','Kurgusal demirci','Demircilik ödülüne +1 ordu gücü.','Demirhane kur.',()=>lvl('forge')>0,'forge'],
+ selma:['Selma Ana','Kurgusal ambar sorumlusu','Ambarın varsa tur başına +3 erzak.','Ambar kur.',()=>lvl('barn')>0,'food'],
+ sinan:['Kervancı Sinan','Kurgusal kervancı','Her başarılı kervan için +10 hazine.','Bir kervan yolunu tamamla.',()=>S.roadWins>0,'inn'],
+ mihal:['Köse Mihal','Tarihî kişi · Rehber','Harekât süresini %25 kısaltır.','Talim alanı kur.',()=>lvl('drill')>0,'campaign'],
+ akca:['Akça Koca','Tarihî kişi · Uç beyi','Orduya +4 güç verir.','Geçidi emniyete al.',()=>S.pass,'army'],
+ konur:['Konuralp','Tarihî kişi · Uç beyi','Teslim görüşmelerini %30 hızlandırır.','Bursa önünde kamp kur.',()=>S.camp,'drill']
+};
+const rank=k=>Math.min(3,1+Math.floor((S.wins[k]||0)/3));
+function helpHero(k){return S.hero===k?rank(k):0}
+const gain=()=>3+lvl('market')*8+lvl('inn')*4+2*helpHero('ayse')+eco()-1+(S.merchant==='market'?2:0);
+const farm=()=>2+lvl('barn')*9+3*helpHero('selma')+(S.smith==='barn'?3:0);
+const force=()=>S.troops.reduce((n,k)=>n+(k==='horse'?14:11),0)+Math.max(0,lvl('drill')-1)*3+lvl('forge')*3+4*helpHero('akca')+S.steel+(S.smith==='drill'?4:0);
+const worth=()=>S.gold+10*gain();
+function improve(n){const last=eco();S.xp+=n;if(eco()>last)return ' Ekonomi '+eco()+'. seviyeye ulaştı.';return ''}
+function grant(){if(S.hero)S.wins[S.hero]=(S.wins[S.hero]||0)+1}
+let section='build',selected=-1,chosen='',person='',paused=false,speed=1,anim=0,old=0,lastPaint=0,to=0,modalMode='',menuState='';
+function toast(t){$('toast').textContent=t;clearTimeout(to);to=setTimeout(()=>$('toast').textContent='',3000)}
+function record(t,notify=true){S.log=t;if(notify)toast(t);else{clearTimeout(to);$('toast').textContent=''}save();drawUI()}
+const story=()=>{
+ if(S.done)return [7,'Bursa teslim oldu','Şehrini büyütmeye, ustalarını geliştirmeye ve kervan göndermeye devam edebilirsin.','town'];
+ if(S.era===2)return [6,S.besieging?'Görüşmeler sürüyor':'Bursa 1326',S.besieging?'Ordu ve iaşe hazır. Şehrin teslimi için görüşmeler sürüyor.':'Bursa’ya dokun. En az 55 güç ve 30 erzakla teslim görüşmesini başlat.','fort'];
+ if(S.camp&&S.sent)return [5,'Orhan Gazi’ye devir','Bey otağına dokun. Şehri, hazineyi ve orduyu Orhan Gazi’ye devret.','town'];
+ if(S.pass&&(!S.sent||!S.camp))return [4,'Bursa ablukası',!S.camp?S.trip===2?'Birlikler Bursa önlerine ilerliyor.':'Abluka alanına dokunup orduyu gönder.':S.wagon?'Erzak arabası köprüden geçiyor.':'Bey otağından 40 erzakla bir araba gönder.',!S.camp?'camp':'town'];
+ if(S.trip||force()>=38&&lvl('drill')&&(lvl('market')||lvl('barn')))return [3,'Geçidi tut',S.trip?'Birlikler geçide ilerliyor.':'Dimbos geçidine dokunup orduyu gönder. Harekât 15 erzak tutar.','pass'];
+ if(lvl('drill')&&(lvl('market')||lvl('barn')))return [2,'Atlıları topla','Talim alanına dokun. Bir atlı veya iki okçu yetiştirerek 38 güce ulaş.','drill'];
+ return [1,'Söğüt’te ilk yapılar',!lvl('market')&&!lvl('barn')?'Boş bir arsaya dokun. Pazar ya da ambar kur. Ardından talim alanı aç.':'Başka bir arsaya talim alanı kur. Sefer dışında ticarete de devam edebilirsin.','empty']
+};
+function req(k){
+ if(lvl(k))return 'Kuruldu';
+ if(k==='inn'&&(!lvl('market')||eco()<2))return 'Pazar ve ekonomi 2 gerekli';
+ if(k==='forge'&&!lvl('drill'))return 'Talim alanı gerekli';
+ return ''
+}
+function cost(o){return 24+o.lv*18}
+function pay(a,b){if(S.gold<a||S.food<b){toast('Eksik kaynak için üretim turunu bekle veya bir yan oyun oyna.');return false}S.gold-=a;S.food-=b;return true}
+function build(k,i){
+ if(!defs[k])return;
+ if(req(k)){toast(req(k));return}
+ if(i<0){chosen=k;selected=-1;toast(defs[k][0]+' için boş bir arsaya dokun.');drawUI();return}
+ if(S.plots[i]){toast('Boş bir arsa seç.');return}if(!pay(defs[k][1],0))return;
+ S.plots[i]={type:k,lv:1};selected=-1;chosen='';section='build';grant();
+ record(defs[k][0]+' kuruldu.'+improve(15));
+}
+function upgrade(i){const o=S.plots[i];if(!o||o.lv>=3||!pay(cost(o),12))return;o.lv++;grant();record(defs[o.type][0]+' seviye '+o.lv+' oldu.'+improve(20))}
+function train(k){if(!lvl('drill')||S.troops.length>=7||S.trip||S.besieging)return;if(!pay(...(k==='bow'?[10,15]:[18,10])))return;
+ S.troops.push(k);grant();record((k==='bow'?'Okçu':'Atlı')+' birliği katıldı. Ordu gücü '+force()+'.')}
+function plot(k){
+ selected=-1;chosen='';section=k==='town'?'town':'campaign';person=k;drawUI();reach();
+}
+function tapPlot(i){if(chosen&&!S.plots[i]){build(chosen,i);return}selected=i;chosen='';section='build';drawUI();reach()}
+function reach(){if(innerWidth<=800){const nav=$('nav');if($('infoPane').getBoundingClientRect().top>innerHeight-185)nav.scrollIntoView({block:'center'})}}
+function runAction(a){
+ if(a==='pass'&&lvl('drill')&&(lvl('market')||lvl('barn'))&&force()>=38&&!S.pass&&!S.trip&&pay(0,15)){S.trip=1;S.progress=0;record('Ordu Dimbos geçidine gidiyor.')}
+ if(a==='camp'&&S.pass&&!S.camp&&!S.trip){S.trip=2;S.progress=0;record('Ordu abluka alanına yürüyor.')}
+ if(a==='wagon'&&S.camp&&!S.sent&&!S.wagon&&pay(0,40)){S.wagon=true;S.wprogress=0;record('Erzak arabası yola çıktı.')}
+ if(a==='hand'&&S.sent&&S.camp&&S.era===1){S.era=2;section='campaign';person='fort';record('Orhan Gazi dönemi başladı. Yerleşim ve kaynakların korundu.',false);inheritance()}
+ if(a==='fort'&&S.era===2&&S.sent&&S.camp&&force()>=55&&!S.done&&!S.besieging&&pay(0,30)){S.besieging=true;record('Orhan Gazi’nin elçileri teslim şartlarını görüşüyor.')}
+}
+function tick(dt){
+ S.sec+=dt;
+ if(S.sec>=4){S.sec-=4;S.turns++;S.gold+=gain();S.food+=farm();save();refresh()}
+ if(S.trip){
+ S.progress+=dt/((S.trip===1?8:6)*(1-.25*Number(S.hero==='mihal')-.05*Math.max(0,helpHero('mihal')-1)));
+ if(S.progress>=1){let first=S.trip===1;S.trip=0;S.progress=0;grant();section='campaign';
+ if(first){S.pass=true;person='camp';record('Geçit güvende. Akça Koca göreve hazır.')}else{S.camp=true;person='town';section='town';record('Abluka hattı kuruldu. Otağdan erzak gönder.')}}
+ }
+ if(S.wagon){S.wprogress+=dt/7;if(S.wprogress>=1){S.wagon=false;S.sent=true;grant();record('Kervan ulaştı. Otağda yönetimi devredebilirsin.'+improve(12))}}
+ if(S.besieging){S.siege+=dt*(1+.3*Number(S.hero==='konur')+.1*Math.max(0,helpHero('konur')-1))/8;if(S.siege>=1){S.siege=1;S.done=true;S.besieging=false;S.gold+=60;grant();record('Bursa teslim oldu. Hazineye 60 birim eklendi.'+improve(30),false);winPage()}}
+}
+function loop(t){
+ const dt=Math.max(0,Math.min(.14,(t-old)/1000));old=t;
+ if(!paused&&!$('dialog').open&&!document.hidden){anim+=dt*speed;tick(dt*speed);if(t-lastPaint>42){paint(anim);lastPaint=t}}
+ else if(modalMode==='forge'&&$('dialog').open)forgeloop(dt);
+ requestAnimationFrame(loop)
+}
+function option(func,pic,title,desc,tag='',disable=false,cls=''){return '<button class="option '+cls+'" onclick="'+func+'" '+(disable?'disabled':'')+'><span class="pic">'+ico(pic,34)+'</span><span><b>'+title+'</b><small>'+desc+'</small></span><span class="price">'+tag+'</span></button>'}
+const bt=(func,txt,cl='main wide',di=false)=>'<button class="'+cl+'" '+(di?'disabled':'')+' onclick="'+func+'">'+txt+'</button>';
+const back=()=>bt("switchTo('build')",'← Yapılar','back');
+function refresh(){
+ const stats=[['coin','Hazine',num(S.gold),'+'+gain()],['food','Erzak',num(S.food),'+'+farm()],['army','Ordu',force(),''],['eco','Ekonomi','Sv. '+eco(),'']];
+ $('wallet').innerHTML=stats.map(([k,name,n,plus])=>'<button aria-label="'+name+' '+n+'" class="resource" onclick="'+(k==='army'?"switchTo('campaign')":"plot('town')")+'">'+ico(k,31)+'<span><small>'+name+'</small><b>'+n+'</b><em>'+plus+'</em></span></button>').join('');
+ $('log').innerHTML='<b>Günce</b>';$('log').append(document.createTextNode(S.log));
+ if($('wealthNum'))$('wealthNum').textContent=num(worth());
+}
+function switchTo(s){section=s;selected=-1;chosen='';person='';drawUI();reach()}
+function focusGoal(){let target=story()[3];if(target==='empty')tapPlot(S.plots.findIndex(p=>!p));else if(target==='drill')tapPlot(S.plots.findIndex(p=>p?.type==='drill'));else plot(target)}
+function drawUI(){
+ refresh();const [step,goal,desc,target]=story();
+ $('objective').innerHTML='<button id="focusGoal" title="Hedefi aç"><span class="flex"><span class="stamp">'+(S.era===1?'1. Seviye · Osman Gazi':'2. Seviye · Orhan Gazi')+'</span><span class="num">'+(S.done?'✓':step+' / 6')+'</span></span><h2>'+goal+'</h2><p>'+desc+'</p><span class="segments">'+[1,2,3,4,5,6].map(n=>'<i class="'+(step>n?'completed':'')+'"></i>').join('')+'</span></button>';$('focusGoal').onclick=focusGoal;
+ const panels={build:'Yapılar',campaign:'Sefer',people:'Kişiler',side:'Yan oyunlar'};
+ $('nav').innerHTML=Object.entries(panels).map(([s,title])=>'<button aria-pressed="'+(section===s||s==='build'&&section==='town')+'" onclick="switchTo(\''+s+'\')">'+ico(s,24)+title+'</button>').join('');
+ const nodes=[['town',home,'Otağ',''],['pass',pass,S.pass?'Geçit ✓':'Dimbos',''],['camp',siege,S.camp?'Ordugâh':'Abluka',''],['fort',fort,'Bursa',S.done?'✓':'']];
+ let markup='';
+ const mapBtn=(x,y,label,short,func,style,aria)=>'<button aria-label="'+aria+'" style="left:'+x/9+'%;top:'+y/7.5+'%" class="'+style+'" onclick="'+func+'">'+(label?'<span class="tag">'+label+(short?'<i>'+short+'</i>':'')+'</span>':'<span class="plus">+</span>')+'</button>';
+ for(let [k,[x,y],label,short] of nodes){markup+=mapBtn(x,y,label,short,"plot('"+k+"')",(target===k&&!S.done?' suggest':'')+(person===k?' active':'')+((k==='pass'&&!S.pass)||(k==='fort'&&!S.done)?' neutral':''),label)}
+ const first=S.plots.findIndex(o=>!o);
+ for(let [j,[x,y]] of plots.entries()){
+ let p=S.plots[j],flagged=target==='empty'&&first===j||target==='drill'&&p?.type==='drill'||chosen&&!p;
+ markup+=mapBtn(x,y,p?(isReady(p.type)?'◆ ':'')+defs[p.type][0]:'',p?p.lv:'','tapPlot('+j+')',(!p?'empty':'')+(flagged?' suggest':'')+(selected===j?' active':''),p?defs[p.type][0]+' seviye '+p.lv:'Boş arsa '+(j+1));
+ }
+ $('targets').innerHTML=markup;
+ const pane=$('infoPane');let h='';const id=section+'-'+selected;let oldScroll=id===menuState?pane.scrollTop:0;menuState=id;
+ if(section==='build'){
+ if(selected>=0&&S.plots[selected])h=showBuilding(selected);
+ else{
+ const empty=S.plots.some(p=>!p);
+ h=(selected<0?'':back())+'<span class="stamp">'+(selected<0?'Söğüt · '+S.plots.filter(Boolean).length+' / 5 yapı':'Arsa '+(selected+1))+'</span><h2>'+(chosen?'Arsa seç':selected<0?'Yerleşimi büyüt':'Buraya inşa et')+'</h2><p class="sub">'+(chosen?defs[chosen][0]+' için haritadaki bir + işaretine dokun.':selected>=0?'Bir yapıya dokununca bedeli hazineden düşülür.':empty?'Haritada boş bir yer seç veya aşağıdan yapıya dokun.':'Yükseltmek için bir yapıya dokun.')+'</p><div class="actionList bld">';
+ for(let k of names){let [label,price,summary]=defs[k],cond=req(k);
+ if(lvl(k)&&selected>=0)continue;
+ let exists=!!lvl(k);h+=option(exists?'tapPlot('+S.plots.indexOf(building(k))+')':"build('"+k+"',"+selected+")",k,label,exists?'Geliştirme ve yönetim':cond||summary,exists?'Sv. '+lvl(k):price+' H',!!cond&&!exists,chosen===k?'select':'')}
+ h+='</div><div class="summary"><small>H = hazine, E = erzak. Her 4 oyun saniyesinde üretim yapılır. Bir yapıyı seçerek 3. seviyeye kadar geliştirebilirsin.</small></div>';
+ if(chosen)h+=bt("switchTo('build')",'Seçimi bırak','smallbtn')
+ }
+ }else if(section==='campaign')h=showCampaign();
+ else if(section==='people')h=showPeople();
+ else if(section==='side')h=showGames();
+ else h=showTown();
+ pane.innerHTML=h;pane.scrollTop=oldScroll;paint(anim)
+}
+const stories={
+ merchant:['Ayşe Hatun','Üç esnafın borcu','Pazar kur. Kişiler’den Ayşe Hatun’u görevlendirip bir kervanı ulaştır.','Üç esnaf borcunu mal ile ödedi. Bu malları dağıtmak için pazar ya da kervansaraya dokun.','Pazardaki tezgâhların geliri Bursa çarşısına taşındı.','Uzak kervanlar Bursa’ya mal taşıyor.'],
+ smith:['Ali Usta','İlk sipariş','Demirhane kur. Kişiler’den Ali Usta’yı görevlendirip ilk siparişi tamamla.','Ali Usta’nın demiri hazır. Teslim etmek için talim alanına ya da ambara dokun.','Yeni zırhlar Bursa muhafızlarına kaldı.','Yeni aletler Bursa için tahıl üretiyor.']
+};
+const paths={
+ market:['merchant','Esnaf tezgâhları','Tezgâhları çoğalt','Her tur +2 hazine','pazar',4],
+ inn:['merchant','Uzak ticaret','Uzak hat kur','Her kervanda +15 hazine','kervansaray',5],
+ drill:['smith','Zırhlı birlikler','Zırh teslim et','Orduya +4 güç','talim alanı',4],
+ barn:['smith','Yeni tarım aletleri','Aletleri teslim et','Her tur +3 erzak','ambar',5]
+};
+function isReady(k){return paths[k]&&S[paths[k][0]]==='ready'}
+function activate(which){
+ if(S[which])return '';
+ S[which]='ready';return ' '+stories[which][1]+' açıldı. '+stories[which][3]
+}
+function settle(k){
+ if(!lvl(k)||!isReady(k))return;
+ const [which,title,action,effect]=paths[k];
+ if(!pay(20,0))return;
+ S[which]=k;grant();
+ record(title+' teslimatı tamamlandı. '+effect+'.'+improve(15));
+}
+function delivery(k){
+ if(!isReady(k))return '';
+ const [which,title,action,effect]=paths[k];
+ const other=Object.keys(paths).find(n=>n!==k&&paths[n][0]===which);
+ return '<div class="token"><b>◆ '+stories[which][1]+'</b>'+effect+'. Diğer yol için '+paths[other][4]+' üzerinden teslimat yapabilirsin. İlk teslimat bu öyküyü tamamlar.<div class="btrow">'+bt("settle('"+k+"')",action+' · 20 H','main wide warm')+'</div></div>'
+}
+function traces(onlyDone=false){
+ return Object.keys(stories).map(k=>{
+ const [name,title,how,goal]=stories[k],p=paths[S[k]];
+ if(p)return '<div class="token"><b>✓ '+p[1]+' · '+name+'</b>'+p[3]+'. '+(S.done?stories[k][p[5]]:'Bu katkı şehrinde kalır.')+'</div>';
+ if(onlyDone)return '';
+ return '<div class="token"><b>'+(S[k]==='ready'?'◆ ':'')+title+' · '+name+'</b>'+(S[k]==='ready'?goal+' İlk teslimat kalıcıdır.':how)+'</div>'
+ }).join('')
+}
+function showBuilding(i){const p=S.plots[i],k=p.type,m=p.lv;
+ const desc={market:'Tur başına '+8*m+' hazine. Kervan yolu açık.',barn:'Tur başına '+9*m+' erzak.',drill:'Birlik eğitimi açık. Toplam eğitim katkısı +'+3*(m-1)+' güç.',forge:'Orduya +'+3*m+' güç. Demircilik oyunu açık.',inn:'Tur başına '+4*m+' hazine. Yol ödülüne +'+15*m+' hazine.'};
+ const next={market:'+8 hazine / tur',barn:'+9 erzak / tur',drill:'+3 ordu gücü',forge:'+3 ordu gücü',inn:'+4 hazine / tur, +15 yol ödülü'};
+ let s=back()+'<span class="stamp">Arsa '+(i+1)+' · Seviye '+m+' / 3</span><h2>'+defs[k][0]+'</h2><p class="sub">'+desc[k]+'</p>';
+ s+=delivery(k);if(k==='drill')s+=trainPanel();if(k==='market'||k==='inn')s+=bt('startRoad()','Kervan yolunu oyna','main wide');
+ if(k==='forge')s+=bt('startForge()','Demir döv','main wide');
+ s+='<div class="summary">'+(m===3?'<b>Bu örnekte en yüksek yapı seviyesine ulaştın.</b>':'<p class="sub">Sonraki seviye '+next[k]+' sağlar. +20 ekonomi deneyimi.</p>'+bt('upgrade('+i+')','Yükselt · '+cost(p)+' H / 12 E','soft wide'))+'</div>';
+ if(k==='market'&&!lvl('inn'))s+='<div class="token">Ekonomi 2 olduğunda boş arsaya kervansaray kurabilirsin.</div>';
+ if(paths[k]&&S[paths[k][0]]===k)s+='<div class="token"><b>✓ '+paths[k][1]+'</b>'+paths[k][3]+'. Bu katkı üretim ve güç toplamına dahildir.</div>';if(k==='drill'&&!lvl('forge'))s+='<div class="token">Yeni dal açıldı. Boş arsaya demirhane kurabilirsin.</div>';return s
+}
+function trainPanel(){return '<div class="flex"><b>Birlikler '+S.troops.length+' / 7</b><b>'+force()+' güç</b></div><p class="sub">'+S.troops.filter(k=>k==='horse').length+' atlı ve '+S.troops.filter(k=>k==='bow').length+' okçu birliği</p><div class="actionList">'+
+ option("train('horse')",'army','Atlı yetiştir','+14 güç','18 H / 10 E',S.troops.length>=7||S.trip||S.besieging)+option("train('bow')",'drill','Okçu yetiştir','+11 güç','10 H / 15 E',S.troops.length>=7||S.trip||S.besieging)+'</div>'}
+function showCampaign(){
+ const q=story(),root=!person;let s='<span class="stamp">Ordu gücü '+force()+'</span><h2>'+({pass:'Dimbos geçidi',camp:'Bursa önleri',fort:'Bursa'}[person]||'Sefer hazırlığı')+'</h2>';
+ if(S.done)return s+'<div class="reward">Bursa 1326’da teslim oldu. Bu kısa sefer burada tamamlandı.</div>'+bt('winPage()','Mirası incele')+'<div class="btrow">'+bt("switchTo('side')",'Yan oyunlara git','soft wide')+'</div>';
+ if(person==='fort'&&S.era===1)s+='<p class="sub">Bursa’yı Orhan Gazi döneminde teslim alabilirsin. Önce abluka ve iaşe hattını tamamla.</p>';
+ if(person==='camp'&&!S.pass)s+='<p class="sub">Abluka için önce Dimbos geçidini emniyete al.</p>';
+ if(!S.pass){
+ const ready=lvl('drill')&&(lvl('market')||lvl('barn'))&&force()>=38;
+ s+='<div class="token"><b>Geçidi emniyete al</b>38 güç, bir üretim yapısı ve talim alanı gerekir. Harekât 15 erzak harcar.</div>';
+ if(ready)s+=bt("runAction('pass')",S.trip?'Birlikler yolda':'Geçide ordu gönder · 15 E','main wide',S.trip);
+ else if(!lvl('drill')||(!lvl('market')&&!lvl('barn')))s+=bt("switchTo('build')",'Eksik yapıları kur');
+ }else if(!S.camp)s+='<p class="sub">Geçit senin kontrolünde. Birlikleri Bursa önlerindeki abluka hattına kaydır.</p>'+bt("runAction('camp')",S.trip?'Ordu ilerliyor':'Abluka kur','main wide',S.trip);
+ else if(!S.sent)s+='<p class="sub">Ordugâh hazır. İaşe arabası olmadan kuşatma sürdürülemez.</p>'+bt("runAction('wagon')",S.wagon?'Kervan yolda':'Erzak gönder · 40 E','main wide',S.wagon);
+ else if(S.era===1)s+='<p class="sub">Abluka ve ikmal tamamlandı. Taht devri için otağa dön.</p>'+bt("plot('town')",'Bey otağına git');
+ else s+='<p class="sub">1326. Erzakla ordu hazır olduğunda Bursa’nın teslim şartlarını görüş. Gerekli güç 55, erzak 30.</p>'+bt("runAction('fort')",S.besieging?'Görüşmeler sürüyor':'Teslimi görüş · 30 E','main wide warm',force()<55||S.besieging);
+ if(lvl('drill')&&!S.trip&&!S.besieging)s+='<div class="summary">'+trainPanel()+'</div>';return s;
+}
+function showTown(){
+ const e=eco(),amt=e<5?thresholds[e]:210;
+ return '<span class="stamp">Bey otağı</span><h2>Ekonomi seviyesi '+e+'</h2><div class="miniBar"><i style="width:'+Math.min(100,S.xp/amt*100)+'%"></i></div><p class="sub">'+(e<5?S.xp+' / '+amt+' deneyim. Yapı kurarak, yükselterek veya yan oyunlarla ilerle.':'Bu örneğin en yüksek ekonomi seviyesindesin.')+'</p>'+
+ (S.camp&&!S.sent?bt("runAction('wagon')",S.wagon?'Erzak arabası yolda':'Erzak gönder · 40 E','main wide',S.wagon):'')+
+ (S.camp&&S.sent&&S.era===1?bt("runAction('hand')",'Orhan Gazi’ye devret','main wide warm'):'')+
+ (S.done?bt('winPage()','Bursa’nın mirasını incele'):'')+
+ '<div class="token"><b>Servet puanı <span id="wealthNum">'+num(worth())+'</span></b>Hazine ile on turluk net gelirin toplamı. Her tur +'+gain()+' hazine ve +'+farm()+' erzak.</div>'+
+ traces(true)+'<div class="token"><b>Yapı dalları</b>Pazar ve ekonomi 2, kervansarayı açar. Talim alanı demirhaneyi açar. Her ekonomi seviyesi +1 gelir sağlar.</div>'+
+ '<p class="sub">Görevli kişi <b>'+(S.hero?roster[S.hero][0]:'Henüz yok')+'</b></p>'+bt("switchTo('people')",'Görevli seç','soft wide')+'<div class="btrow">'+bt("switchTo('build')",'Yapılara dön','smallbtn')+'</div>';
+}
+function showPeople(){
+ return '<span class="stamp">Kadro · '+Object.values(roster).filter(a=>a[4]()).length+' / 7</span><h2>Görev ver</h2><p class="sub">Aynı anda bir kişi görev alır. Yapı, eğitim, sefer ve yan oyun başarılarında deneyim kazanır. Her üç başarıda bir seviye artar. Üst sınır 3. Ayşe Hatun ve Ali Usta’nın öyküleri Yan oyunlar sekmesinde.</p><div class="roles">'+Object.entries(roster).sort((a,b)=>Number(b[1][4]())-Number(a[1][4]())).map(([k,[name,desc,effect,req,ok,img]])=>{
+ const text=k==='mihal'?'Sonraki iki seviyede oran %30 ve %35 olur.':k==='konur'?'İlerledikçe %40 ve %50 olur.':'Her seviyede bu kadar daha artar.';
+ return option("assign('"+k+"')",img,name,desc+'<br>'+(ok()?effect+' '+text:req),!ok()?'Kilitli':(S.hero===k?'✓ ':'')+'Sv. '+rank(k),!ok(),S.hero===k?'select':'')
+ }).join('')+'</div>'
+}
+function assign(k){if(roster[k]?.[4]()){S.hero=k;record(roster[k][0]+' göreve geldi. '+roster[k][2])}}
+function showGames(){
+ return '<span class="stamp">Bağımsız ilerleme</span><h2>Yan oyunlar</h2><p class="sub">İki oyun da ana seferden bağımsız tekrar oynanır. Şehir, yan oyun açıkken duraklar.</p><div class="actionList">'+
+ option(lvl('market')?'startRoad()':"switchTo('build')",'market','Kervan yolu',lvl('market')?'Yolu bağla, kervanını pazara ulaştır.':'Önce pazar kur.',lvl('market')?'Oyna':'Yapılar')+
+ option(lvl('forge')?'startForge()':"switchTo('build')",'forge','Demirci ocağı',lvl('forge')?'Doğru anda üç vuruş yap.':'Talim alanı ve demirhane kur.',lvl('forge')?'Oyna':'Yapılar')+'</div>'+
+ '<h3 style="margin:15px 0 0">Yan öyküler</h3>'+traces()+
+ '<div class="token"><b>Kervancı Sinan · '+S.roadWins+' sefer</b>'+(S.roadWins>0?'Kadroya katıldı. Üçüncü teslimattan itibaren her kervanda +10 hazine alırsın.':'İlk başarılı teslimattan sonra Sinan göreve gelebilir.')+'</div>'+
+ '<div class="token"><b>Demirci Ali · '+S.smithWins+' sipariş</b>Teçhizatın orduya +'+S.steel+' güç veriyor. Teçhizat katkısı en çok 12 olabilir.</div>'+
+ '<p class="sub">Yan oyunlardaki karakterler kurgusaldır.</p>'
+}
+function modal(type,title,html){modalMode=type;$('modalTitle').textContent=title;$('modalBody').innerHTML=html;if(!$('dialog').open)$('dialog').showModal();$('dialog').scrollTop=0}
+function closeModal(){$('dialog').close();modalMode='';old=performance.now()}
+$('close').onclick=closeModal;$('dialog').onclose=()=>{modalMode='';old=performance.now()};
+function inheritance(){modal('hand','Orhan Gazi dönemi','<span class="stamp">Seviye 2 · Bursa 1326</span><p>Osman Gazi’nin başlattığı ablukayı Orhan Gazi sürdürüyor. Şehri ve geçidi yeniden kurman gerekmiyor.</p><div class="token"><b>Devraldığın beylik</b>'+S.plots.filter(Boolean).length+' yapı, '+num(S.gold)+' hazine, '+num(S.food)+' erzak, '+force()+' ordu gücü. Ekonomi seviyen '+eco()+'.</div>'+traces(true)+'<p>En az 55 güç ve 30 erzak hazır olduğunda Bursa’ya dokun ve teslim şartlarını görüş.</p>'+bt('closeModal()','Haritaya dön'))}
+function winPage(){modal('win','Bursa teslim oldu','<span class="stamp">Seviye 2 · Orhan Gazi</span><p>Bursa’nın 1326’da teslim alınmasıyla bu kısa sefer sona erdi. Yerleşim, yan oyunlar ve ustalıklar açık kalır.</p><div class="reward">Servet '+num(worth())+' · Ordu '+force()+' · Ekonomi '+eco()+'</div><p>'+S.plots.filter(Boolean).length+' yapı kurdun, '+S.roadWins+' kervan teslim ettin ve '+S.smithWins+' demircilik siparişi tamamladın.</p>'+traces(true)+'<p class="hint">Tam oyun planında sırada Bursa çarşısı, Pelekanon ve İznik var. Bu örnek ilk iki dönemden seçili anları kapsar.</p>'+bt("closeModal();switchTo('build')",'Şehre dön'))}
+$('help').onclick=()=>modal('help','Nasıl oynanır','<ul><li><b>Şehir kur.</b> Haritadaki + işaretine, sonra yapıya dokun. Kurulu yapıya dokununca yükseltmeler açılır. Üretim dört oyun saniyesinde bir gelir.</li><li><b>Dilediğin yoldan büyü.</b> Pazardan ticarete, talim alanından demirciliğe geç. Kişiler menüsünden bir görevli seç. Ekonomi ve binalar, ana hikâyeden ayrı gelişir.</li><li><b>Yan öyküleri keşfet.</b> Ayşe Hatun’la kervan götür veya Ali Usta’yla demir döv. Haritada ◆ işaretli yapılardan birine teslimat yap. Her öykü farklı bir kalıcı katkı bırakır.</li><li><b>Orduyu yola çıkar.</b> Geçit için 38, Bursa için 55 güç gerekir. Kırmızı görev alanına dokunarak sıradaki hedefi açabilirsin.</li><li><b>Otağa dön.</b> Erzak gönderip Orhan Gazi’ye devret. Şehrin yerinde kalır.</li></ul><p class="hint">H hazineyi, E erzağı gösterir. Hız düğmesiyle akışı değiştirebilirsin. Bu örnekte gerçek para ve çevrimiçi oyuncu yoktur.</p>'+bt('closeModal()','Oyna'));
+$('historical').onclick=()=>modal('history','Tarih ve oyun kurgusu','<p>Söğüt, Dimbos ve Bursa arasındaki mesafeler ile yönler oynanış için değiştirildi. Yapı yerleri, süreler, ekonomi, beceriler ve yol görevleri kurgudur.</p><p>Osman döneminde başlayan Bursa ablukası, Orhan döneminde 1326’da şehrin teslimiyle sonuçlandı. Burada bu uzun tarihî süreç birkaç harekete sığdırıldı.</p><p>Köse Mihal, Akça Koca ve Konuralp tarihî kişilerdir. Bu örnekteki görevlendirmeleri temsilîdir. Diğer dört görevli kurgusaldır.</p><p class="hint">Başvuru eserleri arasında TDV İslâm Ansiklopedisi’nin Osman I, Orhan ve Bursa maddeleri bulunur.</p>'+bt('closeModal()','Haritaya dön'));
+$('reset').onclick=()=>modal('reset','Yeni oyun','<p>Bu tarayıcıdaki mevcut beylik, yapılar ve yan oyun ilerlemesi silinecek.</p><div class="btrow">'+bt('closeModal()','Vazgeç','soft')+bt('newGame()','Yeniden başla','main warm')+'</div>');
+function newGame(){S=base();closeModal();speed=1;$('speed').textContent='1×';paused=false;pauseUI();switchTo('build');save();window.scrollTo(0,0)}
+function pauseUI(){$('pausesheet').hidden=!paused;$('pause').setAttribute('aria-pressed',String(paused));$('pause').textContent=paused?'▶':'❚❚';$('pause').setAttribute('aria-label',paused?'Oyuna devam et':'Oyunu duraklat');$('pause').title=paused?'Devam et':'Duraklat'}
+$('pause').onclick=()=>{paused=!paused;pauseUI()};$('resume').onclick=$('pause').onclick;
+$('speed').onclick=()=>{speed=speed===1?2:speed===2?4:1;$('speed').textContent=speed+'×'};
+window.addEventListener('pagehide',save);
+const routes=[
+ [4,5,1,2,6,10,11],[4,8,9,5,6,2,3,7,11],[4,0,1,5,9,13,14,10,11],[4,5,9,10,6,7,11],[4,8,12,13,9,5,1,2,6,10,11],[4,0,1,2,6,5,9,13,14,15,11]];
+const rot=n=>((n<<1)&15)|(n>>3);
+let board=[],baseBoard=[],roadsDone=false,actions=0;
+function pathCell(from,to){return from-4===to?1:from+1===to?2:from+4===to?4:8}
+function reachable(){
+ if(!(board[4]&8))return new Set();
+ const reached=new Set([4]),q=[4];while(q.length){const a=q.shift();
+ for(let [dir,opp,n] of [[1,4,a-4],[2,8,a+1],[4,1,a+4],[8,2,a-1]]){if(n<0||n>15||dir===2&&a%4===3||dir===8&&a%4===0||reached.has(n))continue;if(board[a]&dir&&board[n]&opp){reached.add(n);q.push(n)}}}return reached;
+}
+function startRoad(){
+ if(!lvl('market'))return;
+ actions=0;roadsDone=false;const q=routes[S.roadWins%routes.length];
+ board=Array.from({length:16},()=>Math.random()>.48?5:3);
+ q.forEach((i,j)=>board[i]=(j?pathCell(i,q[j-1]):8)|(j===q.length-1?2:pathCell(i,q[j+1])));
+ baseBoard=board.slice();
+ board=board.map(n=>{for(let i=0,t=1+Math.floor(Math.random()*3);i<t;i++)n=rot(n);return n});
+ if(board[4]&8)for(let i=0;i<3&&board[4]&8;i++)board[4]=rot(board[4]);
+ modal('road','Kervan yolu','<span class="stamp">Yolculuk '+(1+S.roadWins)+'</span><p>Parçalara dokunarak yolu döndür. Sol kenardaki sarı girişten sağdaki kırmızı çıkışa kesintisiz bir hat kur. Bağlanan yol sarıya döner.</p><div class="puzzle" id="puzzle"></div><div class="flex"><span id="roadcount" class="hint"></span>'+bt("tipRoad()","Bir parçayı düzelt","note")+'</div><div id="roadresult" role="status"></div>');
+ paintRoad()
+}
+function spin(i){if(roadsDone)return;board[i]=rot(board[i]);actions++;paintRoad();$('puzzle')?.children[i]?.focus({preventScroll:true})}
+function tipRoad(){if(roadsDone)return;const i=routes[S.roadWins%routes.length].find(a=>baseBoard[a]!==board[a]);if(i!==undefined){board[i]=baseBoard[i];actions++;paintRoad()}}
+function paintRoad(){
+ const connected=reachable(),won=connected.has(11)&&(board[11]&2);
+ const paths=['50 0','100 50','50 100','0 50'];
+ $('puzzle').innerHTML=board.map((n,i)=>{
+ const lit=connected.has(i);let d='';for(let k=0;k<4;k++)if(n&(1<<k))d+='M50 50L'+paths[k]+' ';
+ let marks=i===4?'<path d="M2 28 28 50 2 72Z" fill="#ffe076" stroke="#5f4516" stroke-width="3"/>':i===11?'<path d="M76 29 98 50 76 71Z" fill="#c23923" stroke="#ffebae" stroke-width="3"/>':'';
+ return '<button class="tile '+(lit?'lit':'')+'" onclick="spin('+i+')" aria-label="Yol '+(i+1)+' · '+['kuzey','doğu','güney','batı'].filter((a,k)=>n&(1<<k)).join(' ve ')+'"><svg viewBox="0 0 100 100"><circle cx="19" cy="23" r="9" fill="#466c3d"/><circle cx="17" cy="20" r="7" fill="#689348"/><circle cx="80" cy="79" r="6" fill="#729043"/><path d="'+d+'" stroke="#68542d" stroke-width="31" stroke-linecap="round"/><path d="'+d+'" stroke="'+(lit?'#ffda6e':'#d3b987')+'" stroke-width="25" stroke-linecap="round"/>'+marks+'</svg></button>'}).join('');
+ $('roadcount').textContent=actions+' hamle';
+ if(won&&!roadsDone){roadsDone=true;S.roadWins++;const coins=28+15*lvl('inn')+10*helpHero('sinan')+(S.roadWins>=3?10:0)+(S.merchant==='inn'?15:0);S.gold+=coins;grant();const extra=S.hero==='ayse'?activate('merchant'):'';const msg='Kervan ulaştı. +'+coins+' hazine, +12 ekonomi deneyimi.'+improve(12)+(S.roadWins===1?' Sinan kadrona katıldı.':'')+extra;record(msg,false);$('roadresult').innerHTML='<div class="reward">'+msg+'</div><div class="btrow">'+bt('startRoad()','Yeni yol','soft')+bt('closeModal()','Şehre dön','main')+'</div>'}
+}
+let armtime=0,hits=[],forgeOver=false,slow=false,px=0,center=0;
+function startForge(){
+ if(!lvl('forge'))return;armtime=0;hits=[];forgeOver=false;slow=false;
+ modal('forge','Demirci ocağı','<span class="stamp">Sipariş '+(S.smithWins+1)+'</span><p>İbre altın renkli alana girdiğinde <b>Vur</b> düğmesine bas. Üç vuruştan ikisi isabet ederse siparişi tamamlarsın.</p><canvas id="forge" width="720" height="410" aria-label="Örs, çekiç ve isabet alanı"></canvas><div class="flex"><span id="strikeStatus" role="status">0 / 3 vuruş</span>'+bt('slowForge()','Yavaşlat','note')+'</div><div id="forgeResult" style="margin-top:12px">'+bt('strike()','Vur','main wide warm')+'</div>');
+ $('forge').onclick=strike;forgeloop(0)
+}
+function slowForge(){if(forgeOver)return;slow=!slow;$('strikeStatus').nextElementSibling.textContent=slow?'Normal hız':'Yavaşlat'}
+function forgeloop(dt){
+ if(forgeOver||!$('forge'))return;armtime+=dt*(slow?.46:1);
+ const c=$('forge').getContext('2d');c.save();c.scale(2,2);g=c;
+ let grd=c.createLinearGradient(10,5,10,201);grd.addColorStop(0,'#352622');grd.addColorStop(1,'#523427');rect(0,0,360,205,grd);
+ for(let j=0;j<6;j++)for(let i=-1;i<8;i++)rect(i*54+(j%2)*26,j*20,52,18,j%2?'#50352b':'#493029');
+ let glow=g.createRadialGradient(180,108,0,180,108,152);glow.addColorStop(0,'#eb8527ac');glow.addColorStop(1,'#49231111');rect(0,0,360,163,glow);
+ for(let j=0;j<22;j++)oval((j*71+25)%349,147-(25*j+22*armtime)%135,1.2,2.3,'#efac52aa');
+ rect(0,142,360,23,'#271f1e');rect(0,141,360,4,'#98714b');
+ poly([[107,85],[235,85],[235,108],[206,108],[200,125],[224,137],[224,144],[132,144],[132,136],[155,125],[152,110],[119,104],[86,86]],'#34454a');
+ poly([[88,85],[235,85],[235,94],[103,94]],'#b6c2b6');line([[92,86],[234,86]],'#f2dfb6',3);rect(143,76,112,9,'#da6120');rect(148,76,81,6,'#ffd96b');
+ const swing=.23+Math.sin(armtime*6)*.08;g.save();g.translate(288,69);g.rotate(swing);rect(-116,-6,132,13,'#bc8249');rect(-113,-7,117,4,'#dfb880');rect(-137,-25,43,48,'#708384');rect(-139,-25,48,9,'#a9b7af');rect(-137,16,43,8,'#b1b3a4');g.restore();
+ center=[210,133,182][hits.length]||180;px=180+140*Math.sin(armtime*2.5-1.55);
+ rect(22,167,316,22,'#171e1b');rect(center-36,168,72,20,'#dca73b');rect(center-21,168,42,20,'#f9d06c');rect(px-2,163,5,31,'#fff8d8');poly([[px-7,156],[px+7,156],[px,164]],'#fff3d0');
+ c.restore();g=ctx
+}
+function strike(){
+ if(forgeOver)return;const ok=Math.abs(px-center)<=36;hits.push(ok);const n=hits.filter(Boolean).length;
+ $('strikeStatus').textContent=(ok?'İsabet':'Kaçtı')+' · '+hits.length+' / 3 vuruş · '+n+' isabet';
+ if(hits.length<3){forgeloop(0);return}
+ forgeOver=true;let msg='Sipariş tamamlanmadı. Kaynak kaybetmedin. İstersen ibreyi yavaşlatabilirsin.';
+ if(n>=2){S.smithWins++;const bonus=Math.min(12-S.steel,n+helpHero('ali'));S.steel+=bonus;S.gold+=10;grant();msg='Sipariş hazır. +'+bonus+' güç, +10 hazine ve +12 ekonomi deneyimi.'+improve(12)+(S.hero==='ali'?activate('smith'):'');record(msg,false)}
+ $('forgeResult').innerHTML='<div class="reward">'+msg+'</div><div class="btrow">'+bt('startForge()','Tekrar dene','soft')+bt('closeModal()','Şehre dön','main')+'</div>';
+}
+drawUI();save();requestAnimationFrame(loop);
+</script></body></html>

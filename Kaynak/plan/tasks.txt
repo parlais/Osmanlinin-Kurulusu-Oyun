@@ -1,0 +1,58 @@
+A|Tasarım|4|Dönem ve miras kuralını yaz|1.01, 1.09, 1.12 ve 2.01 için giriş ve çıkış koşulları belirli.|—
+A|Yazılım|6|Haritada yapım ve hareketi sına|Haritada iki yatırım yolunun farklı sonuçlara ulaştığı gösteriliyor.|A1
+A|Görsel|6|Telefon ekranlarını çiz|Harita, inşaat ve sonuç ekranı 360 piksel genişlikte okunuyor.|A1
+A|Tarih|2|Kuruluş kaynaklarını karşılaştır|Bafeus, Bursa ve taht geçişinin kaynakları belli. Rivayetler işaretli.|—
+A|Tasarım|3|Beş kişiyle ilk testi yap|En az dördü hangi kararın sonraki dönemi etkilediğini anlatıyor.|A2, A3, A4, A6, A7
+A|Görsel|4|Üç boyutlu sahne için görsel dili belirle|Taş, ahşap, kumaş ve insan için görsel referanslar arşivde. İlk iki örnek oyun kamerasında ayırt ediliyor.|A1
+A|Yazılım|3|İki telefon için ölçüm planı kur|Bir giriş ve bir orta sınıf cihaz seçilmiş. Kare süresi, bellek ve ısınma kayıtları alınabiliyor.|A1
+B|Yazılım|8|Oyun saatini ve kayıt sistemini kur|Kaynak değişimleri tekrar üretilebiliyor. Kayıt aynı oyun anına dönüyor.|A5
+B|Tasarım|8|Söğüt ve Bafeus görevlerini yaz|Sekiz görevde amaç, seçim, bedel, geri bildirim ve kurtarma adımı var.|A4
+B|Görsel|12|Haritayı ve birlikleri hazırla|İki sahne, üç birlik simgesi ve seçimlerin okunur maliyeti hazır.|A3
+B|Yazılım|7|İki alt seviyeyi telefonda oynat|1.01 ve 1.09 bir test kaydıyla bağlanıyor. İki yol da tamamlanıyor.|B1, B2, B3, B7, B8, B9
+B|Tarih|1|İlk sekiz görevi denetle|Bafeus tarihi ve unvanlar kontrol edilmiş, kurmaca açıkça ayrılmış.|B2
+B|Tasarım|5|Kaynak dengesini ölç|İki rotanın servet ve ordu farkı ölçülüyor. Hiçbir rotada kilitlenme yok.|B4
+B|Görsel|12|Söğüt arazisi ve ilk yapıları modelle|Üç yapı, geçit ve köprü için kaynak görsel, 3B model ve oyun kamerası yan yana incelenmiş.|A6
+B|Yazılım|7|İzometrik kamerayı ve dokunmayı uygula|Yaklaşma, döndürme ve sürükleme sonrasında etiketler doğru yapıyı gösteriyor.|A7, B1
+B|Animasyon|8|Atlı ve okçu için temel hareketleri kur|Binek ve yaya zemine basıyor. Köprü geçişi ve iki ayrı yürüyüş hızı çalışıyor.|A6, B3
+C|Tasarım|8|Abluka ve Bursa görevlerini yaz|1.12 ve 2.01 için sekiz görev, iki miras etkisi ve bir telafi yolu tanımlı.|B6
+C|Yazılım|8|Hükümdar geçişini uygula|Hazine, net gelir, erzak ve ordu devrediliyor. Dönemi biten kişiler ayrılıyor.|B4
+C|Görsel|12|Bursa ve devir ekranını çiz|Önceki yatırımların etkisi iki ekranda da sayı ve metinle okunuyor.|C1
+C|Yazılım|7|Bursa’nın teslimini bağla|Orhan devreye girmeden 2.01 açılmıyor. Çift ödül kaydı oluşmuyor.|C1, C2
+C|Tarih|2|Bursa anlatısını denetle|1326 teslimi, müzakere ve şehir iaşesi ayrıştırılmış. İnceleme kaydı mevcut.|C1
+C|Tasarım|5|On kişiyle devir testi yap|En az sekizi devri tamamlıyor. En az yedisi mirastaki farkı açıklıyor.|C3, C4, C5, C7, C8
+C|Görsel|8|Bursa surlarını ve otağı modelle|Abluka ve teslim, sancak ve birlik yerleşiminden ayırt ediliyor. Şehir surlarının dönem incelemesi hazır.|B7
+C|Yazılım|5|Abluka sahnesinde görünürlüğü koru|Görüşü kapatan ağaçlar azaltılıyor. İkmal arabası haritada ve devirden sonra doğru yerde.|C7, C2
+D|Tasarım|5|İki gelişim dalını dengele|Dönem değişmeden her iki daldan gelir ve asker kazanılabiliyor.|C6
+D|Yazılım|6|Beş yapıyı ve ekonomiyi bağla|Yapı 1–3 ve ekonomi 1–5 bağımsız artıyor. Eski kayıt yeni şemaya taşınıyor.|D1, B1
+D|Görsel|7|Yapıların üç gelişim aşamasını modelle|Beş yapının üçer gelişim durumu telefonda ayırt ediliyor.|D1
+D|Tasarım|4|Yedi görevliyi ve iki yan öyküyü yaz|Dönem, koşul, ödül ve ikinci yol her kişi için belirli.|C5
+D|Yazılım|5|Kervan ve demirci oyunlarını bağla|Her iki oyun da tekrar açılıyor. Ödül aynı sonuçtan ikinci kez alınamıyor.|D2
+D|Görsel|6|Kadroyu ve yan oyunları görselleştir|Yedi kişi simgesi, dönebilen yol parçaları ve örs geri bildirimi hazır.|D4
+D|Yazılım|4|Kadro ve miras kurallarını uygula|Görevli değişimi katkıyı yeniliyor. Şehir ve uzmanlıklar korunuyor.|C2, D4
+D|Tarih|1|Kadro takvimini incele|Gerçek ve kurgu kişiler ayrı etiketli. Tarihî kişiler zamanında ayrılıyor.|D4
+D|Tasarım|4|Yan görevlerle bir oturumu dene|Beş oyuncudan en az üçü ana seferi sürdürmeden bir yan dalı ilerletiyor.|D5, D7, D10, D11, D12
+D|Görsel|13|Yedi görevli için dönem kıyafetleri üret|Kıyafet ve aletler görsel kaynakla karşılaştırıldı. Tarihî yüzler temsilî olarak işaretli.|D4, A6
+D|Animasyon|12|Görevli modellerini hareketlendirmeye hazırla|Ortak iskelet, araç tutuşları ve bekleme duruşları denendi. Kıyafetlerde belirgin kesişme yok.|D4, B9
+D|Yazılım|8|3B kadro ve ayrıntı düzeylerini uygula|Kamera yaklaşınca ayrıntılı model açılıyor. Haritada düşük ayrıntıya geçerken görev kaybolmuyor.|D2, D4, B8
+E|Sunucu|8|Hesap ve eşleşme kayıtlarını kur|Yinelenen isteklere tek ödül veriliyor. Hata sonrası kayıt geri yükleniyor.|D9
+E|Yazılım|8|Talim hesaplarını ortaklaştır|İstemci önizlemesiyle sunucunun sonucu 1.000 sabit örnekte aynı.|D9
+E|Tasarım|8|Eşleşme sınırlarını dene|Farklı dönem, sınırda eşleşme, boş havuz ve aşırı güç örnekleri kayıtlı.|D9
+E|Görsel|10|Rakip ve sonuç ekranını tasarla|Oyuncu güç, servet, erzak ve taktik payını görebiliyor.|E3
+E|Yazılım|6|Kayıtlı rakip planını bağla|İki ayrı test hesabı kayıtlı savunma düzenlerine karşı oynayabiliyor.|E1, E2
+E|Tasarım|4|Kural açıklarını kontrol et|Düşük donanımla kayıt, tekrar puan toplama ve kayıp hâlleri denenmiş.|E5, E7
+E|Animasyon|3|Talim sonucunu birlik hareketleriyle anlat|Kayıtlı planın sonucu birlik hareketlerinden ve ekrandaki puan dökümünden izlenebiliyor.|E4, D11
+F|Sunucu|8|Eşleşmeyi sunucuda doğrula|Dönem, alt seviye, yedi günlük güç ve servet sınırları ihlal edilemiyor.|E6
+F|Yazılım|9|Android deneme sürümünü kur|İki hedef cihazda açılıyor. Kayıt yükleniyor. Bağlantı yoksa ne yapılacağı açıklanıyor.|E5
+F|Görsel|9|Okunurluk ve erişimi iyileştir|Metin büyütme, simge açıklamaları ve dokunma alanları iki cihazda sınanmış.|E4
+F|Tarih|2|Dört alt seviyeye son görüş ver|Tarih çizelgesi, tasvir, unvan ve kahraman takviminde açık kritik hata yok.|C5
+F|Tasarım|9|Yirmi kişilik kapalı testi yürüt|İlk karar, devir, ikinci rota ve talim sonuçları kişi sayılarıyla kaydedilmiş.|F1, F2, F3, F4, F7, F8
+F|Yazılım|5|Kritik hataları gider|Kayıt kaybı, çift ödül ve görevi kilitleyen sorun kalmıyor.|F5
+F|Yazılım|5|Telefon performansını ölç ve iyileştir|İki cihazda 20 dakikalık oturum raporu var. Karelerin en az %95’i 33,4 ms içinde çiziliyor.|E5, D12
+F|Görsel|6|Harita ayrıntılarını küçük ekrana uyarla|Sahnede yapı etiketleri ve birlikler örtüşmüyor. Düşük kalite ayarında aynı hedefler seçilebiliyor.|F3, D10
+G|Tasarım|4|Test sonuçlarını değerlendir|Devir, tekrar oynama ve anlaşılır sonuç ölçüleri eşiklerle karşılaştırılmış.|F6
+G|Yazılım|6|Düzeltmeleri yeniden sına|Kayıt, eşleşme ve bağlantı kesintisi senaryoları tekrarlanmış.|F6
+G|Sunucu|3|İşletim ihtiyacını çıkar|Deneme trafiği ile barındırma, yedekleme ve destek yükü ölçülmüş.|F5
+G|Görsel|5|Kullanılabilir 3B modelleri listele|Yeni bölüm için özgün modeller, tekrar kullanılacak parçalar ve hak durumları listelenmiş.|F3
+G|Tarih|1|İkinci içerik grubunu seç|Sonraki beş alt seviyeye kaynak ve inceleme ihtiyacı atanmış.|F4
+G|Tasarım|3|Üretim kararını kaydet|Devam, düzeltme veya küçültme kararı ile kalan süre ve bedel güncellenmiş.|G1, G2, G3, G4, G5, G7
+G|Animasyon|3|Yeni döneme aktarılacak hareketleri ayır|Yaya ve atlı için yeniden kullanılacak hareketler ve sonraki bölümün kayıkçı ihtiyacı belli.|E7, F5

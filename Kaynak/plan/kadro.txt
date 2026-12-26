@@ -1,0 +1,36 @@
+Köse Mihal|1–2|Rehber|Yürüyüş yolunu kısaltır|Geçiş güvencesi|kose-mihal
+Akça Koca|1–2|Uç beyi|Geçit birliğini güçlendirir|Sakarya hattı|akca-koca
+Konuralp|1–2|Uç beyi|Abluka hazırlığını hızlandırır|Kale yolları|orhan
+Nilüfer Hatun|2|Şehir ve vakıf|Yeni bir hayır işi seçeneği açar|Bursa çevresi|nilufer-hatun
+Dâvûd-i Kayserî|2|Eğitim|İlk öğretim halkasını kurar|İznik medresesi|davud-i-kayseri
+Süleyman Paşa|2|Komutan|Boğaz geçişine ek taşıma hakkı verir|Gelibolu’ya geçiş|suleyman-pasa
+Lala Şahin Paşa|3|Komutan|Trakya’da iki kolu eşgüdüm içinde tutar|Edirne yolu|lala-sahin-pasa
+Evrenos Bey|3–4|Uç beyi|Batı hattında bir ek keşif yapar|Dağ geçitleri|evrenosogullari
+Timurtaş Paşa|3–4|Komutan|Dağınık birlikleri daha çabuk toplar|Anadolu kolu|timurtas-pasa
+Çandarlı Ali Paşa|3–4|Vezir|Elçilikte bir müzakere turu kazandırır|Balkan heyeti|candarli-ali-pasa
+Bayezid Paşa|F–5|Vezir|Yerel desteği bir sonraki şehre taşır|Amasya’dan dönüş|bayezid-pasa
+Hacı İvaz Paşa|F–5|Savunma ve imar|Onarım ekibini savunmaya da ayırır|Bursa’nın onarımı|haci-ivaz-pasa--mimar
+Turahan Bey|6|Uç beyi|İleri hattın yol bilgisini açar|Rumeli geçitleri|turahan-bey
+Çandarlı Halil Paşa|6–7|Vezir|Bir kararın mali sonucunu önceden gösterir|İki saltanat arasında|candarli-halil-pasa
+Zağanos Paşa|7|Kuşatma|Kara ve deniz emirlerini eşleştirir|Haliç hattı|zaganos-pasa
+Ali Kuşçu|7|Bilim ve eğitim|Hesap ve gözlem görevini açar|İstanbul’da ilim|ali-kuscu
+Gedik Ahmed Paşa|7|Komutan|Uzak garnizona ek ikmal sağlar|Kefe seferi|gedik-ahmed-pasa
+Kemal Reis|8|Denizci|Konvoy için güvenli kıyı rotası bulur|Modon yolu|kemal-reis
+Pîrî Reis|8–10|Denizci ve haritacı|Keşfedilmiş kıyıyı haritaya işler|Harita defteri|piri-reis
+Hadım Sinan Paşa|9|Komutan|Öncü birliğe menzil deposu açar|Mısır yolu|hadim-sinan-pasa
+İdrîs-i Bitlisî|9|Diplomasi|Yerel beylerle görüşme açar|Doğu ittifakları|idris-i-bitlisi
+Barbaros Hayreddin Paşa|10|Kaptan|Filonun rüzgâraltı manevrasını açar|Preveze|barbaros-hayreddin-pasa
+Hürrem Sultan|10|Vakıf ve şehir|İmarete kalıcı gelir tahsis eder|Vakıf bütçesi|hurrem-sultan
+Mimar Sinan|10|Mimarlık|Birden çok yapıyı ortak su hattına bağlar|Süleymaniye|sinan
+Ayşe Hatun|1–2|Tüccar|Pazarın net gelirini artırır|Üç esnafın borcu|Kurgu
+Ali Usta|1–2|Demirci|Başarılı siparişte ek teçhizat kazandırır|İlk sipariş|Kurgu
+Selma Ana|1–2|Ambar sorumlusu|Hasat kaybını azaltır|Kışa kalan erzak|Kurgu
+Kervancı Sinan|1–2|Kervancı|Teslim gelirini artırır|Kapanan geçit|Kurgu
+Eleni Usta|2|Dokumacı|Yün ve ipek için yeni tezgâh açar|İlk dokuma|Kurgu
+Yusuf Reis|2–3|Kayıkçı|Boğazda ikinci yük hattı açar|Sisli geçiş|Kurgu
+Marko Usta|3–4|Köprü ustası|Hasarlı köprüyü geçici olarak açar|Taşan nehir|Kurgu
+Zehra|4–5|Kâtip|Kayıp defterlerden birini geri getirir|Dağılmış kayıtlar|Kurgu
+Ester|6–7|Tercüman|Elçi teklifinin gizli giderini gösterir|İki dilde barış|Kurgu
+Niko|7–8|Gemi ustası|Hasarlı tekneyi sefere hazırlar|Tersane borcu|Kurgu
+Meryem|8–9|Şifacı|Yorgun birliklerin toparlanmasını hızlandırır|Depremden sonra|Kurgu
+Hasan|10|Su yolu ustası|Şantiyenin su ihtiyacını azaltır|Kırık kemer|Kurgu

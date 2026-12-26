@@ -1,0 +1,29 @@
+/* A date strip stays in the same place when switching from the model to the plates. */
+.beyFace,.beyStudy{background-image:var(--sheet);background-repeat:no-repeat}
+.study .artBar{display:flex;align-items:center;gap:7px;justify-content:space-between;margin:11px 0 7px}
+.study .artBar strong{display:block;font:600 21px/1.12 var(--serif);margin-top:2px}
+.study .artBar .stamp{display:block;font-size:10px;letter-spacing:1px}
+.study .artBar button{white-space:nowrap;padding:9px 12px}
+.ageSteps{display:flex;align-items:stretch;gap:5px;background:#e8dbc3;padding:4px;border-radius:11px}
+.ageSteps button{flex:1 1 0;min-width:0;min-height:38px;padding:6px 2px;color:#53402c;background:transparent;border-radius:8px;letter-spacing:.015em}
+.ageSteps b{display:block;font:600 18px/1.05 var(--serif)}
+.ageSteps small{display:block;font-size:12px;margin-top:2px}
+.ageSteps button:hover{background:#fbf5e5}
+.ageSteps button[aria-pressed=true]{color:#fff6dc;background:#194f46;box-shadow:0 1px 3px #21170c26,inset 0 0 0 1px #163a35}
+.ageSteps button[aria-pressed=true] small{color:#f0cd93}
+#heroCanvas.royalStudio{isolation:isolate;background:radial-gradient(ellipse at 46% 41%,#728071,#3a524a 57%,#102620)}
+.studyViews{display:flex;align-items:flex-start;gap:4px;margin:10px auto 7px;border-radius:10px;overflow:hidden;background:#f1e6d2}
+.studyViews .beyStudy{flex:var(--plate-w) 1 0px;min-width:0;border-radius:0;margin:0;height:auto;width:auto;max-height:none}
+#modalBody .study p{margin:12px 0 7px;font-size:14px;line-height:1.4}
+#modalBody .study p.hint{font-size:13px;margin:7px 0 8px;line-height:1.42}
+.study .rotatebar{margin:0 0 8px}
+.study .notes{border-top:1px solid #d6c4a6;padding:7px 0 0;margin-top:11px;color:#58472f}
+.study .notes summary{cursor:pointer;font-size:14px;font-weight:650;padding:6px 0}
+.study .notes a{color:#14544a;display:inline-block;font-size:14px;margin:4px 15px 3px 0;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:480px){
+ .ageSteps b{font-size:16px}.ageSteps small{font-size:11px}.study .artBar strong{font-size:18px}
+ .study .artBar .stamp{font-size:9px;letter-spacing:.45px}
+ .study .artBar button{padding:9px 8px}
+ .study .dynastyTools{margin-top:10px}
+ #modalBody .study p{font-size:13px}
+}

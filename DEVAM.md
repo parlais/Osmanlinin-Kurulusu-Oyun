@@ -1,0 +1,45 @@
+# Beylikten Cihana · Yeni oturum için devir notu
+
+Herhangi bir kodlama asistanına veya CLI aracına şu metni vererek devam edebilirsin.
+
+> Türkçe devam et. Önce DEVAM.md, README.md ve Kontrol-Plani.md dosyalarını oku. git status ve git log -3 --oneline ile mevcut durumu incele. Çalışma ağacındaki değişiklikleri koru. Projeyi derleyip doğrula. Kullanıcının yeni talebini uygula. Yeni bir hedef vermediyse aşağıdaki ilk açık işi öner. Yapılanları ve doğrulamayı bu notta güncelle.
+
+## Temiz kurulum
+
+Git, Node.js 22 veya 24, npm ve Python 3.10+ yeterli. İlk kurulumda npm paketlerini indirmek için internet gerekir. Komutlar depo kökünden çalışır.
+
+```sh
+git clone https://github.com/parlais/Osmanlinin-Kurulusu-Oyun.git
+cd Osmanlinin-Kurulusu-Oyun
+cd Kaynak/oyun3d
+npm ci
+node pack.mjs
+node hanedan-paket.mjs
+cd ../plan
+python3 make_site.py
+python3 dogrula.py
+cd ../..
+python3 -m http.server 8080 --bind 127.0.0.1
+```
+
+Depoyu zaten açtıysan ilk iki satırı geç. Windows'ta python3 komutu yerine gerekirse py -3 kullan. Son satır yerel inceleme içindir. Durdurmak için Ctrl+C kullan.
+
+- [Oyun](http://127.0.0.1:8080/Kaynak/oyun3d/Sogut-ve-Bursa.html)
+- [Fatih'in iki tarihini karşılaştır](http://127.0.0.1:8080/Kaynak/oyun3d/Hanedanin-Yillari.html)
+- [Dönem ve görev planı](http://127.0.0.1:8080/Kaynak/plan/Beylikten-Cihana.html)
+
+## Tasarım kararları
+
+- Küçük ekip için uzun soluklu, izometrik, oyun gerçekçiliğinde 3B strateji. Oyuncu şehir, ekonomi, karakter, yan öykü, mini oyun ve fetihlerle ilerler. Aynı dönemde servet ve güç farklı olabilir. Soru cevap testi istenmiyor.
+- Osman Gazi'den Kanuni'ye 10 hükümdar ve Fetret geçişi var. 120 alt seviye ve 480 görev planlandı. Oynanabilir prototip Söğüt, Dimbos, Orhan'a devir ve Bursa 1326 ile sınırlı. Gerçek oyuncu eşleştirmesi ve sunucu henüz yok.
+- Hükümdarlar sarıklı. 32 görünüm ilerleme aşamalarına bağlandı. Gerçek saatle yaşlanma yok. Osman 1280'ler, talim alanı ile pazar veya ambar kurulunca 1302, geçitten sonra 1320'ler, devirde Orhan 1326. Galerideki yıl seçimi kaydı değiştirmez.
+- Fatih'in yüzü özellikle önemli. 1444, 1453, 1465 ve 1480 için ayrı çalışmalar var. Son yorumlar henüz kullanıcı tarafından onaylanmadı. Yüz, yaş ve giysi için Referanslar.md dosyasına bak. Bellini tablosunun müze açıklamasından yararlanıldı. Yüzler tarihsel yorumdur.
+- Yeni nesne ve kişiler için fotoğraf, tarihi kaynak veya özgün üretilmiş görsel referans kullan. Tripo ile Osman denemesi önceki oturumda ağ erişimine takıldı. Bu çalışma yerel geometriyle üretildi. Önceki oturum izni yeni ücretli işlemleri kapsamıyor.
+
+## Kaynak haritası ve kontroller
+
+- Kaynak/oyun.html oyun durumu, kayıt, ekonomi ve sefer kurallarını içerir. Derlenen HTML dosyalarında elle değişiklik yapma.
+- Kaynak/oyun3d içinde vakit.js tarih ve görev eşlemesini, otag.js etkin portreyi, beyler.js hanedan arayüzünü, mukayese.js çift görünümü yönetir. nisan.js ölçüler, yontu.js ve suret.js yüz ve sarık, libas.js, terzi.js ve takim.js giysi, portre.js bütün model içindir. glb.js dışa aktarır.
+- 25 WebP referans depoda. 59 statik GLB, oyunun 3B atölyesinden yeniden üretilebilir. Ayrı model arşivi, kullanıcı kaydı, bulut bağlantısı veya API anahtarı gerekmez.
+- Kaynak/plan içinde bolumler.txt, donemler.txt, kadro.txt, yapilar.txt ve tasks.txt esas veridir. make_site.py planı üretir. dogrula.py yapısal denetim yapar. Oynanış için Kontrol-Plani.md adımlarını ayrıca uygula.
+- İlk açık iş, son yüzleri özellikle Fatih'in dört yaşını kullanıcıyla değerlendirmek. Ardından Bursa sonrası Orhan seferini genişletmeden önce 1.01, 1.09, 1.12 ve 2.01 akışını kayıt yükleyerek ve dar ekranda sınamak. Hedef ve kapsam için Belgeler altındaki yol haritasına bak.

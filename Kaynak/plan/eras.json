@@ -1,0 +1,1143 @@
+[
+  {
+    "id": "1",
+    "name": "Osman Gazi",
+    "dates": "13. yüzyıl sonu ve 14. yüzyıl başı",
+    "idea": "Söğüt çevresindeki obaları bir araya getir. Yenişehir’den Bursa önlerine uzanan hattı Orhan’a devret.",
+    "heroes": "Köse Mihal ve Akça Koca",
+    "feature": "Uçlarda keşif ve ittifak",
+    "sources": [
+      "osman-i",
+      "sogut",
+      "akca-koca",
+      "kose-mihal"
+    ],
+    "list": [
+      [
+        "1.01",
+        "Söğüt’te ilk kış",
+        "Obaları say",
+        "Kışlağı yerleştir",
+        "Sürüleri paylaştır",
+        "Kışlık erzağı ayır"
+      ],
+      [
+        "1.02",
+        "Yaylak yolu",
+        "Geçitleri keşfet",
+        "Göç sırasını kur",
+        "Dar geçidi koru",
+        "Sürüyü sağ salim indir"
+      ],
+      [
+        "1.03",
+        "Karacahisar çevresi",
+        "Kale yollarını çiz",
+        "Yaya birliğini hazırla",
+        "İkmal noktasını savun",
+        "Çevre köyleri bağla"
+      ],
+      [
+        "1.04",
+        "Pazarın güvenliği",
+        "Tezgâh yeri seç",
+        "Pazar vergisini belirle",
+        "Kervana eşlik et",
+        "Gelirle nöbetçi tut"
+      ],
+      [
+        "1.05",
+        "Komşu tekfurlar",
+        "Elçiyi seç",
+        "Geçiş güvencesi iste",
+        "Köprüde gerilimi düşür",
+        "Geçiş bedelini öde"
+      ],
+      [
+        "1.06",
+        "Bilecik ve çevresi",
+        "Patikaları incele",
+        "Obaları topla",
+        "Kale geçişini denetle",
+        "Tedarik hattını taşı"
+      ],
+      [
+        "1.07",
+        "Yenişehir’de merkez",
+        "Yerleşim yeri seç",
+        "Ambarı doldur",
+        "Uç birliğini yerleştir",
+        "Beylik düzenini kur"
+      ],
+      [
+        "1.08",
+        "İznik yolları",
+        "Göl kıyısını tara",
+        "Gözcü yerleştir",
+        "Yardım kolunu izle",
+        "Geri dönüş yolu aç"
+      ],
+      [
+        "1.09",
+        "Bafeus 1302",
+        "İzcileri dinle",
+        "Atlıları topla",
+        "Bizans birliğini karşıla",
+        "Zaferden sonra birlikleri dağıt"
+      ],
+      [
+        "1.10",
+        "Dimbos geçidi",
+        "Ova girişini gözle",
+        "Yedekleri ayır",
+        "Dar hatta dayan",
+        "Bursa çevresine ulaş"
+      ],
+      [
+        "1.11",
+        "Sakarya’daki kaleler",
+        "Orhan’a görev ver",
+        "Keşif kolunu seç",
+        "Geçiş noktasını tut",
+        "Haber yolunu güvene al"
+      ],
+      [
+        "1.12",
+        "Bursa önlerinde",
+        "Gözetleme yeri belirle",
+        "Erzak yolunu bağla",
+        "Ablukayı sürdür",
+        "Orhan’a yönetimi devret"
+      ]
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Orhan Gazi",
+    "dates": "1320’ler–1362",
+    "idea": "Bursa’yı teslim al, İznik ve İzmit’le ticaret bağları kur. Rumeli’ye geçişi hazırla.",
+    "heroes": "Süleyman Paşa",
+    "feature": "Şehir yönetimi ve deniz geçişi",
+    "sources": [
+      "orhan",
+      "bursa",
+      "suleyman-pasa",
+      "gelibolu"
+    ],
+    "list": [
+      [
+        "2.01",
+        "Bursa 1326",
+        "Kuşatma hattını denetle",
+        "İkmal açığını kapat",
+        "Teslim şartlarını görüş",
+        "Şehrin iaşesini sağla"
+      ],
+      [
+        "2.02",
+        "Bursa çarşısı",
+        "Zanaatkârları dinle",
+        "Dükkânları yerleştir",
+        "Mal akışını düzenle",
+        "Ücret dengesini koru"
+      ],
+      [
+        "2.03",
+        "Pelekanon 1329",
+        "Kıyıdan haber al",
+        "Yamaçları tut",
+        "Yardım ordusunu karşıla",
+        "İznik yolunu denetle"
+      ],
+      [
+        "2.04",
+        "İznik 1331",
+        "Göl yolunu kontrol et",
+        "Erzak stokunu böl",
+        "Teslimi müzakere et",
+        "Şehir idaresini kur"
+      ],
+      [
+        "2.05",
+        "İznik’te eğitim",
+        "Öğretim yeri ayır",
+        "Gelir kaynağı bul",
+        "Hoca ve öğrenci çağır",
+        "Vakıf giderlerini karşıla"
+      ],
+      [
+        "2.06",
+        "İzmit 1337",
+        "Körfezi gözetle",
+        "Kara yolunu emniyete al",
+        "Kale teslimini yönet",
+        "Limana yük indir"
+      ],
+      [
+        "2.07",
+        "Karesi kıyıları",
+        "Yerel beylerle görüş",
+        "Kıyı üslerini bağla",
+        "Denizcileri görevlendir",
+        "Geçiş filosu kur"
+      ],
+      [
+        "2.08",
+        "Boğazdaki ittifak",
+        "Bizans elçisini dinle",
+        "Yardım şartlarını belirle",
+        "Geçiş vakti seç",
+        "Birliği geri getir"
+      ],
+      [
+        "2.09",
+        "Süleyman Paşa’nın birliği",
+        "Atlı sayısını belirle",
+        "Kayıkları hazırla",
+        "Gece geçişi planla",
+        "Köprübaşını besle"
+      ],
+      [
+        "2.10",
+        "Çimpe hattı",
+        "Yarımadayı keşfet",
+        "Nöbet yerlerini kur",
+        "Ulak yolunu koru",
+        "Kış için tahıl gönder"
+      ],
+      [
+        "2.11",
+        "Gelibolu 1354",
+        "Deprem hasarını incele",
+        "Sığınaklar aç",
+        "Surları onar",
+        "İskele düzenini kur"
+      ],
+      [
+        "2.12",
+        "Trakya yolları",
+        "Menzilleri araştır",
+        "Ailelere yer göster",
+        "İki yaka arasında yük taşı",
+        "Hudutları Murad’a devret"
+      ]
+    ]
+  },
+  {
+    "id": "3",
+    "name": "I. Murad",
+    "dates": "1362–1389",
+    "idea": "Anadolu ve Rumeli’de iki ayrı cepheyi besle. Kosova’ya yedek kuvvet ulaştır.",
+    "heroes": "Evrenos Bey",
+    "feature": "Uçların eşgüdümü",
+    "sources": [
+      "murad-i",
+      "evrenosogullari",
+      "kosova-savaslari",
+      "germiyanogullari",
+      "hamidogullari"
+    ],
+    "list": [
+      [
+        "3.01",
+        "İki yakada yönetim",
+        "Birlikleri say",
+        "Sınır beyi ata",
+        "Ulakları eşleştir",
+        "İki cepheye pay ayır"
+      ],
+      [
+        "3.02",
+        "Edirne’nin yolları",
+        "Meriç’i incele",
+        "Pazarları bağla",
+        "Köprü nöbeti kur",
+        "Kentte ambar aç"
+      ],
+      [
+        "3.03",
+        "Filibe ovası",
+        "Ovadaki yolları tara",
+        "Garnizon yerini seç",
+        "Kervan geçişini sağla",
+        "Hasadı paylaştır"
+      ],
+      [
+        "3.04",
+        "Rumeli uçları",
+        "Evrenos’a kol ayır",
+        "Batı hattını izle",
+        "Dağ geçidini tut",
+        "Sınır haberini ulaştır"
+      ],
+      [
+        "3.05",
+        "Çirmen 1371",
+        "Keşif raporunu karşılaştır",
+        "Nehir kıyısını gözle",
+        "Uç kuvvetlerini destekle",
+        "Yaralıları cepheden çıkar"
+      ],
+      [
+        "3.06",
+        "Anadolu’da denge",
+        "Komşu güçleri incele",
+        "Elçilere söz ver",
+        "Yedekleri böl",
+        "Doğu hattını koru"
+      ],
+      [
+        "3.07",
+        "Germiyan ile bağ",
+        "Kütahya’ya elçi yolla",
+        "Evlilik görüşmesini yürüt",
+        "Devir kayıtlarını incele",
+        "Yerel idareyi bağla"
+      ],
+      [
+        "3.08",
+        "Hamid toprakları",
+        "Geçitlerin değerini ölç",
+        "Satın alma bütçesi ayır",
+        "Yerel beylerle görüş",
+        "Yeni yolu işler tut"
+      ],
+      [
+        "3.09",
+        "Sofya çevresi",
+        "Dağ yolunu bul",
+        "Kışlık yem ayır",
+        "Dar boğazı aç",
+        "Batı koluna ulaş"
+      ],
+      [
+        "3.10",
+        "Karaman cephesi",
+        "Hudut haberini teyit et",
+        "Rumeli’den destek çağır",
+        "Süvari hattını yönet",
+        "Ateşkesi uygula"
+      ],
+      [
+        "3.11",
+        "Balkan ittifakı",
+        "Elçi ağını kullan",
+        "Geçiş riskini tart",
+        "Kolları buluştur",
+        "Kosova’ya erzak yolla"
+      ],
+      [
+        "3.12",
+        "Birinci Kosova 1389",
+        "Kanatları yerleştir",
+        "Merkezi destekle",
+        "Yedekleri zamanında sür",
+        "Taht geçişini güvene al"
+      ]
+    ]
+  },
+  {
+    "id": "4",
+    "name": "Yıldırım Bayezid",
+    "dates": "1389–1402",
+    "idea": "Niğbolu’ya yetiş. Ankara yenilgisinde ordu ve devlet kayıtlarından kurtarabildiğini kurtar.",
+    "heroes": "Yıldırım Bayezid",
+    "feature": "Hızlı intikal ve geri çekilme",
+    "sources": [
+      "bayezid-i",
+      "nigbolu-savasi",
+      "ankara-savasi"
+    ],
+    "list": [
+      [
+        "4.01",
+        "Bayezid’in ilk emirleri",
+        "Uç beylerini topla",
+        "Taht haberini duyur",
+        "Rumeli düzenini koru",
+        "Anadolu yollarını aç"
+      ],
+      [
+        "4.02",
+        "Batı Anadolu hattı",
+        "Beylikleri haritala",
+        "Kıyı kuvveti ayır",
+        "Kale devirlerini yönet",
+        "Sancakları bağla"
+      ],
+      [
+        "4.03",
+        "Boğazda baskı",
+        "Geçişleri gözetle",
+        "Kıyıya depo kur",
+        "İstanbul yolunu denetle",
+        "Kuşatma giderini karşıla"
+      ],
+      [
+        "4.04",
+        "Tuna’daki kaleler",
+        "İskeleleri araştır",
+        "Nehir nöbeti kur",
+        "Sınır kalesine ulaş",
+        "İkinci hattı hazırla"
+      ],
+      [
+        "4.05",
+        "Niğbolu 1396",
+        "Yardım çağrısını al",
+        "Kuşatmadan birlik çek",
+        "Tuna’ya yetiş",
+        "Kale savunmasını güçlendir"
+      ],
+      [
+        "4.06",
+        "Konya seferi",
+        "İç yolları gözle",
+        "Yem ihtiyacını hesapla",
+        "Konya önlerinde düzen al",
+        "İdareyi devral"
+      ],
+      [
+        "4.07",
+        "Doğuda yeni hat",
+        "Sivas yolunu incele",
+        "Amasya’ya haber gönder",
+        "Kervanları yönlendir",
+        "Doğu kolunu hazır tut"
+      ],
+      [
+        "4.08",
+        "Timur’un ilerleyişi",
+        "Elçi mektuplarını tart",
+        "Sivilleri güvene al",
+        "Haberleşme ağını yenile",
+        "Birlikleri geri çağır"
+      ],
+      [
+        "4.09",
+        "Çubuk ovası",
+        "Su kaynaklarını bul",
+        "Yürüyüş hızını seç",
+        "Yorgun taburları dinlendir",
+        "Yedek yolu işaretle"
+      ],
+      [
+        "4.10",
+        "Ankara 1402",
+        "Kanat düzeni kur",
+        "Dağılan birlikleri topla",
+        "Geri çekilme yolunu aç",
+        "Kayıtları kurtar"
+      ]
+    ]
+  },
+  {
+    "id": "F",
+    "name": "Fetret Devri",
+    "dates": "1402–1413",
+    "idea": "Taht mücadelesinde dağılan ağları birleştir. Bu üç görev dizisi boyunca ana seviye 4’te kalır.",
+    "heroes": "Mehmed Çelebi ve Mûsâ Çelebi",
+    "feature": "Meşruiyet ve müzakere",
+    "sources": [
+      "fetret-devri",
+      "mehmed-i"
+    ],
+    "list": [
+      [
+        "F.01",
+        "Dağılan idare",
+        "Kalan depoları say",
+        "Şehzadelerin güçlerini tanı",
+        "Amasya yolunu tut",
+        "Sığınanları yerleştir"
+      ],
+      [
+        "F.02",
+        "Bursa ve Edirne",
+        "Ulakları ayır",
+        "Bağlılıkları izle",
+        "Boğaz geçişini müzakere et",
+        "Erzak akışını canlandır"
+      ],
+      [
+        "F.03",
+        "Çamurlu 1413",
+        "Müttefikleri birleştir",
+        "Rakip safları izle",
+        "Mehmed’in kuvvetlerini yönet",
+        "Birliği yeniden sağla"
+      ]
+    ]
+  },
+  {
+    "id": "5",
+    "name": "Çelebi Mehmed",
+    "dates": "1413–1421",
+    "idea": "İki yakadaki idareyi birleştir. Yeniden kurduğun gelir düzenini Murad’a devret.",
+    "heroes": "Çelebi Mehmed",
+    "feature": "Yeniden inşa",
+    "sources": [
+      "mehmed-i",
+      "osmanlilar",
+      "gelibolu"
+    ],
+    "list": [
+      [
+        "5.01",
+        "Yeniden birleşme",
+        "İki defteri karşılaştır",
+        "Çifte vergiyi kaldır",
+        "Görevleri yenile",
+        "Ortak hesap aç"
+      ],
+      [
+        "5.02",
+        "Bursa’nın onarımı",
+        "Hasarı belirle",
+        "Yapı ustası çağır",
+        "Çarşıyı yeniden aç",
+        "Kent gelirini toparla"
+      ],
+      [
+        "5.03",
+        "Karaman ile sınır",
+        "Geçitleri tut",
+        "Barış şartı belirle",
+        "Kervanların dönüşünü sağla",
+        "Sınır nöbetini düzenle"
+      ],
+      [
+        "5.04",
+        "Ege’de ticaret",
+        "İskele seç",
+        "Gemilere erzak yükle",
+        "Deniz yolunu koru",
+        "Tüccar kaybını karşıla"
+      ],
+      [
+        "5.05",
+        "Gelibolu açıkları",
+        "Denizcileri dinle",
+        "Gemileri gruplandır",
+        "Hasarlı filoyu geri çek",
+        "Kıyı savunmasını onar"
+      ],
+      [
+        "5.06",
+        "Rumeli’de huzursuzluk",
+        "Şikâyetleri ayır",
+        "Yol emniyetini sağla",
+        "Yerel temsilcilerle görüş",
+        "Köylerin ikmalini yenile"
+      ],
+      [
+        "5.07",
+        "Bursa’da imar",
+        "Vakıf arazisini seç",
+        "Giderleri sınırla",
+        "İnşaatı aşamalandır",
+        "Aşevine gelir bağla"
+      ],
+      [
+        "5.08",
+        "Yeni tahtın hazırlığı",
+        "Batı sınırını yokla",
+        "Edirne’ye haber gönder",
+        "Şehzadeye ulak gönder",
+        "Düzeni Murad’a bırak"
+      ]
+    ]
+  },
+  {
+    "id": "6",
+    "name": "II. Murad",
+    "dates": "1421–1444 ve 1446–1451",
+    "idea": "II. Mehmed’in ilk saltanatını ara bölümde yönet. Varna ve ikinci Kosova’da ordunun düzenini koru.",
+    "heroes": "Çandarlı Halil Paşa",
+    "feature": "Taht değişimi ve diplomasi",
+    "sources": [
+      "murad-ii",
+      "mehmed-ii",
+      "varna-muharebesi",
+      "kosova-savaslari",
+      "bucuktepe-vakasi"
+    ],
+    "list": [
+      [
+        "6.01",
+        "Bursa’da cülus",
+        "Taht haberini ulaştır",
+        "Beyleri dinle",
+        "Geçiş güvencesi al",
+        "Maaşları dağıt"
+      ],
+      [
+        "6.02",
+        "Mustafa meselesi",
+        "Bağlılıkları araştır",
+        "Boğaz trafiğini izle",
+        "Rumeli desteğini topla",
+        "Taht krizini çöz"
+      ],
+      [
+        "6.03",
+        "İstanbul önleri 1422",
+        "Toplanma yeri seç",
+        "Surları gözle",
+        "Anadolu’dan haber al",
+        "Kuşatmayı sonlandır"
+      ],
+      [
+        "6.04",
+        "Anadolu’da denge",
+        "İç hatları aç",
+        "Kardeş mücadelesini izle",
+        "Barış görüşmesini yönet",
+        "Kuvvetleri dağıt"
+      ],
+      [
+        "6.05",
+        "Selanik 1430",
+        "Limanı incele",
+        "Kara yolunu tut",
+        "Surlar önünde düzen al",
+        "Liman halkına erzak ulaştır"
+      ],
+      [
+        "6.06",
+        "Tuna’ya yürüyüş",
+        "Nehir filosu ayır",
+        "Geçit nöbeti kur",
+        "Kalelerin iaşesini üstlen",
+        "Serhat raporunu birleştir"
+      ],
+      [
+        "6.07",
+        "Uzun seferin kışı",
+        "Dağ yollarını denetle",
+        "Boşaltma planı yap",
+        "Kar altında hattı tut",
+        "Barış görüşmesine hazırlan"
+      ],
+      [
+        "6.08",
+        "Tahtın ilk devri 1444",
+        "Antlaşma şartlarını incele",
+        "Divanı hazırla",
+        "Mehmed’e yetki devret",
+        "Genç hükümdarla karar al"
+      ],
+      [
+        "6.09",
+        "Varna 1444",
+        "Yeni tehdidi değerlendir",
+        "Murad’ı ordunun başına çağır",
+        "Kıyı kanadını koru",
+        "Zafer haberini Edirne’ye götür"
+      ],
+      [
+        "6.10",
+        "Edirne 1446",
+        "Ocaktaki gerilimi dinle",
+        "Ulufe açığını kapat",
+        "Murad’ın dönüşünü yönet",
+        "İdareyi yeniden düzenle"
+      ],
+      [
+        "6.11",
+        "İkinci Kosova 1448",
+        "Rakip güzergâhı tahmin et",
+        "Yürüyüşü hızlandır",
+        "Savunma hattını yenile",
+        "Geri çekilenleri izle"
+      ],
+      [
+        "6.12",
+        "Tahtın ikinci devri",
+        "Serhatları güvenceye al",
+        "Hazineyi say",
+        "Manisa’ya haber gönder",
+        "Mehmed’in cülusunu hazırla"
+      ]
+    ]
+  },
+  {
+    "id": "7",
+    "name": "Fatih Sultan Mehmed",
+    "dates": "1451–1481",
+    "idea": "İstanbul’un fethini kara ve denizden hazırla. Sonrasında kentin iaşesini ve imarını üstlen.",
+    "heroes": "Zağanos Paşa ve Gedik Ahmed Paşa",
+    "feature": "Kuşatma ve imar",
+    "sources": [
+      "mehmed-ii",
+      "istanbul",
+      "otlukbeli-savasi",
+      "gedik-ahmed-pasa",
+      "kefe",
+      "egriboz",
+      "belgrad"
+    ],
+    "list": [
+      [
+        "7.01",
+        "Yeni saltanat 1451",
+        "Divanı topla",
+        "Kaleleri denetle",
+        "Anadolu’da güvence al",
+        "Boğaz planını çiz"
+      ],
+      [
+        "7.02",
+        "Rumeli Hisarı 1452",
+        "Taş kaynağını seç",
+        "Usta kollarını kur",
+        "Kule işlerini sırala",
+        "Boğaz geçişini denetle"
+      ],
+      [
+        "7.03",
+        "Toplar ve yollar",
+        "Döküm takvimi yap",
+        "Çekim hayvanlarını ayır",
+        "Köprüleri güçlendir",
+        "Topları surlara ulaştır"
+      ],
+      [
+        "7.04",
+        "Haliç’e giriş",
+        "Kıyı zincirini incele",
+        "Gemi rotası seç",
+        "Kızakları hazırla",
+        "Filoyu Haliç’e indir"
+      ],
+      [
+        "7.05",
+        "İstanbul 1453",
+        "Kara ve denizi eşleştir",
+        "Onarım hızını izle",
+        "Son hücumu yönet",
+        "Şehirde güvenliği sağla"
+      ],
+      [
+        "7.06",
+        "Payitahtın iaşesi",
+        "Fırınları say",
+        "Limanı işler tut",
+        "Su yollarını onar",
+        "Mahalleleri iaşeye bağla"
+      ],
+      [
+        "7.07",
+        "Belgrad 1456",
+        "Tuna yolunu gözle",
+        "Kuşatmayı destekle",
+        "Karşı saldırıyı tut",
+        "Birlikleri geri çek"
+      ],
+      [
+        "7.08",
+        "Mora ve geçitleri",
+        "Kaleleri sırala",
+        "Yarımada hattını kur",
+        "İki koldan ilerle",
+        "Kıyı üslerini bağla"
+      ],
+      [
+        "7.09",
+        "Trabzon 1461",
+        "Dağ yolunu araştır",
+        "Filoyla buluşma saati seç",
+        "Şehrin teslimini yönet",
+        "Karadeniz ticaretini aç"
+      ],
+      [
+        "7.10",
+        "Bosna hattı",
+        "Vadi geçişini seç",
+        "Elçileri kabul et",
+        "Kalelere ikmal ulaştır",
+        "Yerel güvenceyi uygula"
+      ],
+      [
+        "7.11",
+        "Eğriboz 1470",
+        "Dar boğazı ölç",
+        "Yüzer geçiş kur",
+        "Kara birliğini geçir",
+        "Ada ikmalini sürdür"
+      ],
+      [
+        "7.12",
+        "Otlukbeli 1473",
+        "Doğu yolunu tara",
+        "Geçit kaybını telafi et",
+        "Merkezi koru",
+        "Takip mesafesi belirle"
+      ],
+      [
+        "7.13",
+        "Kefe 1475",
+        "Gedik Ahmed’e filo ayır",
+        "Kuzey rotasını seç",
+        "Kefe limanını denetle",
+        "Ticaret şartlarını görüş"
+      ],
+      [
+        "7.14",
+        "Venedik ile barış",
+        "Savaş giderini çıkar",
+        "Elçiye yetki ver",
+        "Liman tavizlerini tart",
+        "Ticaret yolunu yeniden aç"
+      ],
+      [
+        "7.15",
+        "Otranto ve son sefer",
+        "Adriyatik’i gözle",
+        "Sefer kolunu çıkar",
+        "Uzak garnizonu besle",
+        "Taht haberini ulaştır"
+      ]
+    ]
+  },
+  {
+    "id": "8",
+    "name": "II. Bayezid",
+    "dates": "1481–1512",
+    "idea": "Cem meselesi ile kıyı güvenliğini birlikte yönet. Deprem sonrasında İstanbul’u onar.",
+    "heroes": "Kemal Reis",
+    "feature": "Deniz ticareti ve afet yönetimi",
+    "sources": [
+      "bayezid-ii",
+      "cem-sultan",
+      "modon",
+      "sahkulu-baba-tekeli"
+    ],
+    "list": [
+      [
+        "8.01",
+        "İki şehzade",
+        "Taht yollarını incele",
+        "Bursa’dan haber al",
+        "Yenişehir’de düzen kur",
+        "Cem’in çekilişini izle"
+      ],
+      [
+        "8.02",
+        "Cem ve diplomasi",
+        "Rodos’tan haber al",
+        "Elçi bütçesi belirle",
+        "Avrupa saraylarını izle",
+        "Anlaşma risklerini tart"
+      ],
+      [
+        "8.03",
+        "Kili ve Akkirman 1484",
+        "Tuna’dan ikmal yolla",
+        "Kili önüne ulaş",
+        "Akkirman hattını kur",
+        "Kırım yolunu bağla"
+      ],
+      [
+        "8.04",
+        "Çukurova cephesi",
+        "Toros yolunu tara",
+        "İkmal gecikmesini yönet",
+        "Kale nöbetini değiştir",
+        "Barış masasına dön"
+      ],
+      [
+        "8.05",
+        "Donanmanın yenilenmesi",
+        "Kereste havzası seç",
+        "Ustaları paylaştır",
+        "Kemal Reis’e görev ver",
+        "Gemileri sınamaya çıkar"
+      ],
+      [
+        "8.06",
+        "Modon ve Koron",
+        "İyon Denizi’ni gözle",
+        "Liman kuşatmasını hazırla",
+        "Kara desteğini eşleştir",
+        "Kıyı hatlarını birleştir"
+      ],
+      [
+        "8.07",
+        "Kıyılarda barış",
+        "Venedik heyetini karşıla",
+        "Gümrük gelirini tart",
+        "Gemileri onarıma çek",
+        "Ticaret geçişlerini başlat"
+      ],
+      [
+        "8.08",
+        "İstanbul depremi 1509",
+        "Enkaz yollarını aç",
+        "İçme suyu dağıt",
+        "Geçici barınak kur",
+        "Surları yeniden onar"
+      ],
+      [
+        "8.09",
+        "Şahkulu isyanı",
+        "Yerel raporları karşılaştır",
+        "Göç yollarını koru",
+        "Anadolu’da asayişi sağla",
+        "Zarar gören köyleri destekle"
+      ],
+      [
+        "8.10",
+        "Tahtın Selim’e devri",
+        "Şehzade taleplerini dinle",
+        "Ocak desteğini değerlendir",
+        "Çatışmayı sınırla",
+        "İdareyi Selim’e teslim et"
+      ]
+    ]
+  },
+  {
+    "id": "9",
+    "name": "Yavuz Sultan Selim",
+    "dates": "1512–1520",
+    "idea": "Doğu seferlerini hazırla. Mısır’a uzanan ikmal hattında su, erzak ve zamanı dengele.",
+    "heroes": "Hadım Sinan Paşa",
+    "feature": "Uzun mesafeli ikmal",
+    "sources": [
+      "selim-i",
+      "caldiran-savasi",
+      "ridaniye-savasi",
+      "hadim-sinan-pasa",
+      "mercidabik-muharebesi"
+    ],
+    "list": [
+      [
+        "9.01",
+        "Selim’in cülusu",
+        "Merkez kuvvetini topla",
+        "Sancak haberlerini al",
+        "Taht çekişmesini yönet",
+        "Doğu seferini görüş"
+      ],
+      [
+        "9.02",
+        "Doğuya yürüyüş",
+        "Menzil planı yap",
+        "Hayvan yemi ayır",
+        "Uzayan hattı kısalt",
+        "Yorgun birlikleri dinlendir"
+      ],
+      [
+        "9.03",
+        "Çaldıran 1514",
+        "Saha keşfi yap",
+        "Topçu hattını yerleştir",
+        "Kanat açığını kapat",
+        "Tebriz yolunu güvene al"
+      ],
+      [
+        "9.04",
+        "Turnadağ 1515",
+        "Dağ kolunu seç",
+        "Yerel kuvvetleri topla",
+        "Geçitlerde düzen kur",
+        "Doğu bağlantısını koru"
+      ],
+      [
+        "9.05",
+        "Mercidâbık 1516",
+        "Halep yoluna çık",
+        "Keşif haberini doğrula",
+        "Saha toplarını koru",
+        "Şehre iaşe ulaştır"
+      ],
+      [
+        "9.06",
+        "Şam’dan Sina’ya",
+        "Kuyuları işaretle",
+        "Su yüklerini dağıt",
+        "Çöl geçişini zamanla",
+        "Mısır sınırına ulaş"
+      ],
+      [
+        "9.07",
+        "Ridâniye 1517",
+        "Savunma hattını incele",
+        "Topların görüşünden çık",
+        "Yan koldan ilerle",
+        "Kahire’de güvenlik sağla"
+      ],
+      [
+        "9.08",
+        "Mısır idaresi",
+        "Vergi kayıtlarını incele",
+        "İskenderiye’ye yük ayır",
+        "Dönüş kolunu planla",
+        "Süleyman’a devlet işlerini bırak"
+      ]
+    ]
+  },
+  {
+    "id": "10",
+    "name": "Kanuni Sultan Süleyman",
+    "dates": "1520–1566",
+    "idea": "Belgrad’dan Zigetvar’a kara seferlerini, deniz gücünü ve imarı dengele. Zirvede sezonluk rekabet sürer.",
+    "heroes": "Barbaros Hayreddin Paşa ve Mimar Sinan",
+    "feature": "Çok cepheli yönetim",
+    "sources": [
+      "suleyman-i",
+      "preveze-deniz-muharebesi",
+      "irakeyn-seferi",
+      "sigetvar",
+      "suleymaniye-camii-ve-kulliyesi",
+      "amasya-antlasmasi",
+      "malta"
+    ],
+    "list": [
+      [
+        "10.01",
+        "Kanuni’nin ilk divanı",
+        "Eyalet raporlarını al",
+        "Hazine yükünü incele",
+        "Atamaları dengele",
+        "Tuna seferini kararlaştır"
+      ],
+      [
+        "10.02",
+        "Belgrad 1521",
+        "Nehir yolunu hazırla",
+        "Sava geçişini kur",
+        "Kaleyi kuşat",
+        "Belgrad’a garnizon yerleştir"
+      ],
+      [
+        "10.03",
+        "Rodos 1522",
+        "Filo yükünü dağıt",
+        "Kuşatma mevzisi seç",
+        "Müzakere yolu aç",
+        "Tahliye şartlarını uygula"
+      ],
+      [
+        "10.04",
+        "Mohaç 1526",
+        "Köprü yerini seç",
+        "Ova zeminini incele",
+        "Merkezi kademeli çek",
+        "Budin yolunu aç"
+      ],
+      [
+        "10.05",
+        "Viyana 1529",
+        "Yağmurda ikmali düzenle",
+        "Kuşatma süresini tart",
+        "Kış riskini değerlendir",
+        "Orduyu düzen içinde çek"
+      ],
+      [
+        "10.06",
+        "Akdeniz’de yeni komuta",
+        "Kıyı haberlerini birleştir",
+        "Barbaros’a görev ver",
+        "Tersane payını artır",
+        "Filo görevlerini ayır"
+      ],
+      [
+        "10.07",
+        "Irakeyn seferi",
+        "Doğu kolunu besle",
+        "Dağ yolunu aş",
+        "Bağdat’ta düzen kur",
+        "Dönüş yolunu güvene al"
+      ],
+      [
+        "10.08",
+        "Preveze 1538",
+        "Koyları incele",
+        "Rüzgârı hesaba kat",
+        "Merkez filoyu yönet",
+        "Deniz yolunu açık tut"
+      ],
+      [
+        "10.09",
+        "Budin 1541",
+        "Tuna’dan yük aktar",
+        "Şehir savunmasını izle",
+        "Yeni idareyi kur",
+        "Kalelere pay dağıt"
+      ],
+      [
+        "10.10",
+        "Estergon 1543",
+        "Nehir iskelesi seç",
+        "Kale mevzilerini incele",
+        "Teslimi görüş",
+        "Tuna savunmasını tamamla"
+      ],
+      [
+        "10.11",
+        "Batı ile müzakere",
+        "Batı elçilerini kabul et",
+        "Gelir ve harcı karşılaştır",
+        "Sınır devriyesi ayır",
+        "Doğu için yedek tut"
+      ],
+      [
+        "10.12",
+        "Süleymaniye’de ilk taş",
+        "Mimar Sinan’ı görevlendir",
+        "Şantiye yolunu seç",
+        "Taş sevkiyatını düzenle",
+        "Vakıf bütçesi oluştur"
+      ],
+      [
+        "10.13",
+        "Doğu sınırında kış",
+        "Menzil depolarını denetle",
+        "Kışlak düzeni kur",
+        "Uzak kaleleri besle",
+        "Barış için haber gönder"
+      ],
+      [
+        "10.14",
+        "Amasya 1555",
+        "Elçilik heyetini karşıla",
+        "Geçiş şartlarını incele",
+        "Uzlaşma metnini görüş",
+        "Hudut birliklerini bilgilendir"
+      ],
+      [
+        "10.15",
+        "Süleymaniye ve şehir",
+        "Kubbe işini tamamla",
+        "Su hattını bağla",
+        "İmareti iaşeye aç",
+        "Bakım gelirini güvenceye al"
+      ],
+      [
+        "10.16",
+        "Malta 1565",
+        "Deniz ikmalini kur",
+        "Kuşatma kayıplarını azalt",
+        "Hava şartlarını tart",
+        "Filoyu geri çek"
+      ],
+      [
+        "10.17",
+        "Zigetvar 1566",
+        "Son seferi hazırla",
+        "Yürüyüş hızını ayarla",
+        "Kuşatmayı sürdür",
+        "Komuta düzenini koru"
+      ],
+      [
+        "10.18",
+        "Kanuni’nin mirası",
+        "Sefer defterini kapat",
+        "Vakıfların durumunu incele",
+        "Hanedan tarihini tamamla",
+        "Son dönem sancağını seç"
+      ]
+    ]
+  }
+]

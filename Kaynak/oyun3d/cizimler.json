@@ -1,0 +1,87 @@
+{
+ "osman-yas": {
+  "base": "Yas-01-Osman",
+  "width": 1254,
+  "height": 1254
+ },
+ "orhan-yas": {
+  "base": "Yas-02-Orhan",
+  "width": 1254,
+  "height": 1254
+ },
+ "murad1-yas": {
+  "base": "Yas-03-Murad-I",
+  "width": 1254,
+  "height": 1254
+ },
+ "bayezid1-yas": {
+  "base": "Yas-04-Bayezid-I",
+  "width": 1254,
+  "height": 1254
+ },
+ "celebi-yas": {
+  "base": "Yas-05-Celebi-Mehmed",
+  "width": 1254,
+  "height": 1254
+ },
+ "murad2-yas": {
+  "base": "Yas-06-Murad-II",
+  "width": 1254,
+  "height": 1254
+ },
+ "fatih-yas": {
+  "base": "Yas-07-Fatih",
+  "width": 1536,
+  "height": 1024
+ },
+ "bayezid2-yas": {
+  "base": "Yas-08-Bayezid-II",
+  "width": 1254,
+  "height": 1254
+ },
+ "yavuz-yas": {
+  "base": "Yas-09-Yavuz",
+  "width": 1254,
+  "height": 1254
+ },
+ "kanuni-yas": {
+  "base": "Yas-10-Kanuni",
+  "width": 1536,
+  "height": 1024
+ },
+ "osman": {
+  "base": "Kiyafet-Osman",
+  "width": 1536,
+  "height": 1024
+ },
+ "early": {
+  "base": "Kiyafet-Orhan-Murad-I",
+  "width": 1536,
+  "height": 1024
+ },
+ "palace": {
+  "base": "Kiyafet-Fatih",
+  "width": 1536,
+  "height": 1024
+ },
+ "sefer": {
+  "base": "Kiyafet-Bayezid-I-Celebi",
+  "width": 1536,
+  "height": 1024
+ },
+ "kayser": {
+  "base": "Kiyafet-Murad-II-Bayezid-II",
+  "width": 1536,
+  "height": 1024
+ },
+ "cihan": {
+  "base": "Kiyafet-Yavuz-Kanuni",
+  "width": 1536,
+  "height": 1024
+ },
+ "post": {
+  "base": "Kurk-Doku",
+  "width": 1254,
+  "height": 1254
+ }
+}
