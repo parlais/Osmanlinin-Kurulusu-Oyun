@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.webp binary
+*.png binary
+*.docx binary
+*.xlsx binary
+*.glb binary
+Kaynak/oyun3d/Sogut-ve-Bursa.html -text -diff linguist-generated=true
+Kaynak/oyun3d/Hanedanin-Yillari.html -text -diff linguist-generated=true
+Kaynak/plan/Beylikten-Cihana.html -text -diff linguist-generated=true
+Belgeler/Cizimden-Oyuna.html -text -diff linguist-generated=true

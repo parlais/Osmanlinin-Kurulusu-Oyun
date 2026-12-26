@@ -11,18 +11,11 @@ Git, Node.js 22 veya 24, npm ve Python 3.10+ yeterli. İlk kurulumda npm paketle
 ```sh
 git clone https://github.com/parlais/Osmanlinin-Kurulusu-Oyun.git
 cd Osmanlinin-Kurulusu-Oyun
-cd Kaynak/oyun3d
-npm ci
-node pack.mjs
-node hanedan-paket.mjs
-cd ../plan
-python3 make_site.py
-python3 dogrula.py
-cd ../..
+python3 derle.py
 python3 -m http.server 8080 --bind 127.0.0.1
 ```
 
-Depoyu zaten açtıysan ilk iki satırı geç. Windows'ta python3 komutu yerine gerekirse py -3 kullan. Son satır yerel inceleme içindir. Durdurmak için Ctrl+C kullan.
+Depoyu zaten açtıysan ilk iki satırı geç. Dosyalar hazırsa yalnızca kontrol için `python3 derle.py --kontrol` yeterli. Bağımlılıkları baştan kurmak için `python3 derle.py --kur` kullan. Windows'ta python3 komutu yerine gerekirse py -3 kullan. Son satır yerel inceleme içindir. Durdurmak için Ctrl+C kullan.
 
 - [Oyun](http://127.0.0.1:8080/Kaynak/oyun3d/Sogut-ve-Bursa.html)
 - [Fatih'in iki tarihini karşılaştır](http://127.0.0.1:8080/Kaynak/oyun3d/Hanedanin-Yillari.html)

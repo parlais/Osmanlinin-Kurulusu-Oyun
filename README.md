@@ -8,6 +8,10 @@ Bu çalışma iki ayrı deneme içerir. İlkinde Osman ve Orhan dönemlerinin k�
 
 [Tasarım ve yol haritası](Belgeler/Oyun-Tasarimi-ve-Yol-Haritasi.docx) ile [üretim ve maliyet planı](Belgeler/Uretim-Plani.xlsx) **Belgeler** klasöründedir. Bu çalışma alanında oyun, dönem planı ve karşılaştırma ekranı hazır. Başka bir klasöre yalnızca kaynakları aldıysan aşağıdaki komutları çalıştır.
 
+## Tek komutla başlama
+
+Depo kökünde `python3 derle.py` çalıştır. İlk çalıştırmada npm paketleri kurulur. Oyun, karşılaştırma ekranı ve dönem planı oluşturulur. Hazır dosyaları yeniden derlemeden denetlemek için `python3 derle.py --kontrol` yeterli. [DEVAM.md](DEVAM.md) içinde yerel sunucu ve diğer CLI araçları için adımları bulabilirsin.
+
 ## Oyunu oluşturma
 
 Node.js 22 veya 24 ve npm ile proje kökünden çalıştır.
