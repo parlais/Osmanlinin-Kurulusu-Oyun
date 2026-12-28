@@ -52,6 +52,10 @@ Her çizimin üst sırasında önden, alt sırasında profilden görünümler va
 
 **Teknik kayıt.** Kaynak/oyun3d altında vakit.js alt seviyeler ile yıl eşiklerini, nisan.js yüz ve sarık ölçülerini, cizimler.json referans dosyalarını tutar. suret.js başı ve sarığı, libas.js, terzi.js ve takim.js gövdeyi ve kıyafeti kurar. Oyundaki 32 görünüm ayrı üç boyutlu modellerdir. Aynı padişahın yüzü belirlenmiş öykü eşiklerinde değişir. Modellerin arasında sürekli bir geçiş veya hareket iskeleti yoktur.
 
+## Pilot model
+
+[Kaynak/pilot-fatih](Kaynak/pilot-fatih/README.md) içindeki Fatih 1453 denemesi oyuna bağlı değildir. Baş, göz ve beden tabanı Blender'ın [Human Base Meshes 1.4.1](https://download.blender.org/demo/asset-bundles/human-base-meshes/human-base-meshes-bundle-v1.4.1.zip) paketinden alındı. Kullanılan gerçekçi baş ve erkek beden, paketin varlık kaydında Dan Ulrich imzalı ve CC0 lisanslıdır. Yüz ve kumaş dokuları Yas-07-Fatih.webp ile Kiyafet-Fatih.webp çizimlerinden türetildi. Yüz noktaları yerelde çalışan MediaPipe Face Mesh ile bulundu.
+
 ## Yeni bir varlık eklerken
 
 1. Adı, işlevi, tarih aralığı ve ilk görüneceği alt seviyeyi kaydet. Belgelenmiş bilgi ile görsel yorumu ayır.
