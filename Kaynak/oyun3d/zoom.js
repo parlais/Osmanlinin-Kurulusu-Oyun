@@ -168,10 +168,10 @@ function showRole(key,container,pose){
  }
  const royalty=stageInCode(key);
  const prop=!royalty&&!Object.hasOwn(outfits,key);
- studio.keyLight.intensity=royalty?1.05:1.92;
- studio.soft.intensity=royalty?2.36:1.94;
- studio.soft.groundColor.setHex(royalty?0xfff7ef:0xf6ece0);
- studio.hairLight.intensity=royalty?1.49:2.27;
+ studio.keyLight.intensity=royalty?2.35:1.92;
+ studio.soft.intensity=royalty?1.62:1.94;
+ studio.soft.groundColor.setHex(royalty?0xc9b8a4:0xf6ece0);
+ studio.hairLight.intensity=royalty?1.9:2.27;
  studio.platform.visible=!prop;
  studio.display.domElement.setAttribute('aria-label',prop?'Döndürülebilen sahne modeli':'Döndürülebilen karakter modeli');
  if(modelName!==key){

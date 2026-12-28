@@ -5,9 +5,9 @@ function details(root,point,reach,key,n,robe,coat,trunk){
  const p=plate('osman'),S=skinMaker(root,p,point);
  const sign=n%2===0?1:-1;
  for(let side of [-1,1]){
-  const x0=168*reach,arm=side*x0;
-  const palm=[[475,0,16,16,35],[486,0,16,16,39],[499,-1,17,18,44],
-   [508,0,18,20,46],[522,-1,18,20,48],[533,-1,16,18,47],[539,-1,12,15,46],[543,-1,.34,1,46]];
+  const x0=131*reach,arm=side*x0;
+  const palm=[[475,0,13.5,14.5,29],[486,0,13.5,15,32],[499,-1,14.5,17,37],
+   [508,0,15.5,19,39],[522,-1,15.5,19,41],[533,-1,14,17,40],[539,-1,10.5,14,39],[543,-1,.34,1,39]];
   S(side<0?'Sağ el':'Sol el',32,28,(a,v)=>{
    const h=tween(475,543,v),[dx,rx,rz,cz]=loftRow(palm,h);
    const x=dx+Math.sin(a)*side*rx,z=cz+Math.cos(a)*rz;
@@ -17,19 +17,19 @@ function details(root,point,reach,key,n,robe,coat,trunk){
   for(let j=0;j<5;j++){
    const thumb=j===4;
    const y0=thumb?502:522+(j-1.5)**2*1.8;
-   const span=[52,55,52,46,48][j];
+   const span=[45,48,45,39,40][j];
    S(['İşaret parmağı','Orta parmak','Yüzük parmağı','Serçe parmak','Başparmak'][j],12,17,(a,v)=>{
-    const [dx,r,dz]=thumb?loftRow([[0,-7,7.2,53],[.31,-18,8,59],[.63,-21,6.8,61],[.84,-23,6.5,60],[.95,-23,5.4,59],[1,-22,.14,59]],v):
-     loftRow([[0,-2,5.8,0],[.24,-1.3,5.2,1],[.51,-5,5.3,2],[.78,-12,4.7,3],[.89,-16,4.4,2],[.95,-18,4.2,1],[.985,-18.75,2.82,.5],[1,-19,.21,0]],v);
+    const [dx,r,dz]=thumb?loftRow([[0,-6,6.2,50],[.31,-14,6.9,55],[.63,-17,5.9,57],[.84,-18,5.6,56],[.95,-18,4.7,55],[1,-17,.14,55]],v):
+     loftRow([[0,-2,5,0],[.24,-1.3,4.6,1],[.51,-5,4.6,2],[.78,-11,4.1,3],[.89,-14,3.9,2],[.95,-15.6,3.7,1],[.985,-16.2,2.5,.5],[1,-16.4,.21,0]],v);
     const rot=side*Math.sin(a),r0=r*(j===3?.865:1);
     const y=y0+span*v+rot*r0*sm(.44,.83,v)*(thumb?.21:.69);
     const x=dx+(thumb?0:3.9+(j-1.5)*3.74)+rot*r0;
-    const z=dz+(thumb?0:58-j*7.5)+Math.cos(a)*r0;
+    const z=dz-7+(thumb?0:55-j*6.6)+Math.cos(a)*r0;
     const fx=thumb?924+rot*r0*.62:loftRow([[0,947],[.29,946],[.65,938],[1,927]],v)[0]+rot*r0*.83;
     return [arm+x*side,y,z,fx,thumb?526+v*22:537+v*34,0,0,0,.9+.08*Math.cos(a)-.04*j]
    },52,58)
   }
-  const trousers=[[737,54,63,63],[795,58,64,64],[824,58,61,65],[839,60,57,59],[848,60,48,51],[853,60,34,43],[860,61,30,35]];
+  const trousers=[[737,58,52,55],[795,65,53,56],[824,67,50,56],[839,67,46,51],[848,67,40,45],[853,67,33,39],[860,67,29,34]];
   const shift=side*sign*11;
   S('Şalvar',50,27,(a,v)=>{
    const y=tween(737,860,v),c=Math.cos(a),sn=Math.sin(a);
@@ -48,13 +48,13 @@ function details(root,point,reach,key,n,robe,coat,trunk){
    const [xc,rx,rz,zc]=loftRow(boots,y);
    const z=zc+c*rz;
    const wrinkle=gauss(y-937,27)*Math.cos(3*a+.5*y)*1.4;
-   const x=side*(xc+z*.116)+sn*(rx+wrinkle);
+   const x=side*(xc+5+z*.116)+sn*(rx+wrinkle)*.96;
    const fore=loftRow([[844,839,25],[869,847,24],[920,842,20],[953,843,20],[980,854,21],[1006,861,22]],y);
    return [x,y,z+shift,fore[0]+fore[1]*sn*side,lim(y,859,1009),1184-18*sn*side,lim(y,858,1007),sm(1.33,1.91,Math.abs(a)),y<1000?.96:.64]
   },260,210);
   S('Çizme tabanı',36,2,(a,v)=>{
    const z=41+Math.cos(a)*73*(1-v);
-   return [side*(71+z*.116)+Math.sin(a)*28*(1-v),1010,z+shift]
+   return [side*(76+z*.116)+Math.sin(a)*27*(1-v),1010,z+shift]
   },0,0,{color:0x2d211c})
  }
  // Dark inner facing of cuffs and hem is recessed from the edge.
@@ -66,18 +66,18 @@ function details(root,point,reach,key,n,robe,coat,trunk){
  S('Kemer kesesi',36,25,(a,v)=>{
   const y=tween(394,458,v),r=.95-.33*Math.pow(2*v-1,8);
   const x=-55+Math.sin(a)*27*r-.105*(y-410);
-  const z=64+(x+56)*.58+14*Math.cos(a)*r;
+  const z=54+(x+56)*.58+14*Math.cos(a)*r;
   return [x,y,z,719+Math.sin(a)*19*r-4*v,399+58*v]
  },182,102);
  const bladeRows=[[344,66,1,12,69],[348,65,8,12,71],[355,68,10,12,72],[365,72,8,10,70],[399,84,8,10,69],
   [406,86,11,11,68],[439,91,11,11,69],[501,105,9,9,67],[581,125,9,9,60],[642,147,8,8,50],[674,163,5,6,42],[683,168,.7,.8,40]];
  S('Kılıç · kabza ve kın',32,84,(a,v)=>{
   const y=tween(344,683,v),[xc,r,w,zc]=loftRow(bladeRows,y);
-  const x=xc+r*Math.sin(a),z=zc+w*Math.cos(a);
+  const x=xc-5+r*Math.sin(a),z=zc-9+w*Math.cos(a);
   return [x,y,z,779+xc+Math.sin(a)*r*.68,y]
  },130,410,{rough:.69,metal:.18});
  S('Balçak · tunç',32,8,(a,v)=>{
-  const x=84+Math.sin(a)*25*(1-.12*Math.pow(2*v-1,6));
-  return [x,402+v*6-(x-84)*.27,69+13*Math.cos(a),850+Math.sin(a)*8,402+v*4]
+  const x=79+Math.sin(a)*25*(1-.12*Math.pow(2*v-1,6));
+  return [x,402+v*6-(x-79)*.27,60+13*Math.cos(a),850+Math.sin(a)*8,402+v*4]
  },100,60,{rough:.58,metal:.38});
 }

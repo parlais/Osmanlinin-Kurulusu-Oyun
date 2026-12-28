@@ -15,11 +15,13 @@ function royalDress(root,key,n,d,k){
  const {f,b,sleeve,back,tone=0xffffff,style=[1,1,1,1,1,0]}=robe;
  const [shoulder,waist,hip,depth,reach,lean]=style;
  const slim=child?.91:1;
- const dy=child?22:0;
+ const dy=child?13:0;
  // Each layer occupies its own physical depth, including the fold at the
  // opening, a fitted belt line and the baggy shirt beneath the sleeve.
  function point(x,y,z){
-  return [(x*slim+lean*sm(382,170,y))*k,(1010-y-dy*sm(818,135,y))*k,z*k]
+  // Lower the collar and shoulder line onto the measured slope.
+  const drop=22*sm(255,140,y);
+  return [(x*slim+lean*sm(382,170,y))*k,(1010-y-drop-dy*sm(818,135,y))*k,z*k]
  }
  const S=skinMaker(root,im,point);
  const garment=(spec,y,x,cos)=>{const [cx,neck,bb,end,hem,chest,mid,skirt,bottom=cx]=spec;
@@ -29,22 +31,22 @@ function royalDress(root,key,n,d,k){
   return [tween(cx,bottom,sm(268,775,y))+xx*x*(cos>=0?1:-1),yy]
  };
  const rows=[
-  [125,35,35,1],[138,37,39,1],[145,43,42,1],[149,56*shoulder,44,1],[164,102*shoulder,52,-1],
-  [177,123*shoulder,58,-3],[194,131*shoulder,63,-4],
-  [219,125*shoulder,69,-3],[246,112*shoulder,73,-1],[273,104*shoulder,73,0],
-  [296,100*shoulder,72,0],[324,93*waist,70,1],[342,91*waist,69,2],
-  [356,92*waist,70,2],[365,90*waist,69,3],[370,86*waist,67,4],
-  [373,89*waist,69,4],[395,89.8*waist,70,4],[399,88*waist,70.2,4],
-  [402,88.9*waist,70,4],[411,93*waist,73,4],[455,105*hip,79,3],
-  [499,112*hip,84,1],[557,122*hip,88,1],[665,137*hip,96,0],[767,153*hip,103,-2],
-  [799,158*hip,105,-2],[804,155*hip,102,-2]];
+  [125,37,36,1],[138,38,38,1],[145,41,40,0],[151,52*shoulder,43,-1],[163,73*shoulder,47,-3],
+  [177,91*shoulder,51,-5],[194,101*shoulder,56,-5],
+  [219,104*shoulder,61,-3],[246,101*shoulder,64,-1],[273,96*shoulder,64,0],
+  [296,91*shoulder,62,0],[324,83*waist,59,1],[342,80*waist,58,2],
+  [356,80*waist,58,2],[365,79*waist,58,3],[370,76*waist,56,4],
+  [373,79*waist,58,4],[395,79.8*waist,59,4],[399,78*waist,59,4],
+  [402,79*waist,59,4],[411,83*waist,62,4],[455,96*hip,69,3],
+  [499,105*hip,75,1],[557,116*hip,81,1],[665,132*hip,89,0],[767,148*hip,96,-2],
+  [799,153*hip,98,-2],[804,150*hip,95,-2]];
  function trunk(a,y){
   const t=Math.sin(a),c=Math.cos(a),h=Math.abs(a);
   const [rx,rz,cz]=loftRow(rows,y);
   const lower=sm(389,707,y),belly=sm(287,334,y)*sm(376,361,y);
   const drape=(Math.cos(12*a+.5*Math.sin(y*.02))*.6+Math.cos(21*a+Math.sin(y*.011+6*a))*.56+.37*Math.sin(29*a+.006*y));
   const collar=sm(164,206,y)*sm(373,348,y);
-  let rad=(2.6*lower+.64*sm(398,511,y))*drape*sm(.05,.49,h)
+  let rad=(4.1*lower+.64*sm(398,511,y))*drape*sm(.05,.49,h)
    +belly*1.93*Math.cos(y*.41+4*Math.sin(a*2.5))*sm(.1,.75,h)
    +collar*(.9*Math.sin(15*a+y*.019)+2.2*gauss(Math.abs(t)-.37,.27));
   rad+=Math.max(0,c*4-3)*(1.72*gauss(Math.abs(t-.032)-.09,.071)-.83*gauss(t-.032,.021));
@@ -57,7 +59,11 @@ function royalDress(root,key,n,d,k){
   const t=Math.sin(a),c=Math.cos(a),h=Math.abs(a);
   const y0=tween(125,804,v),crease=(3.4*Math.cos(6*a+.09)+2*Math.sin(13*a)+.93*Math.cos(27*a))*sm(498,800,y0);
   const [x,z]=trunk(a,y0);
-  const sample=t*(.989-.089*sm(.55,1,Math.abs(t)));
+  // Spread the weave by arc length around the flanks instead of
+  // projecting a few edge pixels across the full depth of the skirt.
+  const arc=Math.sign(a)*(1-Math.abs(h-pi/2)/(pi/2));
+  const flat=tween(t,arc,.8*sm(.35,1.25,pi/2-Math.abs(h-pi/2))*sm(150,215,y0));
+  const sample=flat*(.989-.075*sm(.55,1,Math.abs(flat)));
   const fore=garment(f,y0,sample,1),rear=garment(b,y0,sample,-1);
   const dip=sm(177,125,y0)*Math.max(0,c)*(12+7*gauss(h,.226));
   // The painted collar ends below the throat. Sample a continuous piece
@@ -66,6 +72,8 @@ function royalDress(root,key,n,d,k){
   const hemline=370-lim((f[3]-f[2]-30)/2,0,22);
   fore[1]=tween(fore[1],tween(join,f[2],(y0-125)/(hemline-125)),sm(1.35,.85,h)*sm(353,313,y0));
   rear[1]+=sm(177,125,y0)*3;
+  const over=34*(1-Math.abs(c))*sm(150,164,y0)*sm(214,176,y0);
+  fore[1]+=over;rear[1]+=over;
   const side=sm(1.21,1.84,h);
   // Register the high-resolution neckline from the same age as the face.
   const [cx,ey,span,,,chin]=d.f,fx=cx+x*span/34;
@@ -85,19 +93,19 @@ function royalDress(root,key,n,d,k){
   return [x*r,125+dip-1.2*Math.sin(2*pi*v)+14*v*v,z*r,xf,yf+11,xr,yr+6,sm(1.2,1.83,h),.74-.43*v]
  },336,44,{invert:true,color:tone});
  const sleeveShape=[
-  [166,104,1,2,-3],[173,111,19,21,-3],[185,116,29,34,-2],[203,119,36,40,0],
-  [229,124,38,43,1],[269,130,37,43,0],[303,135,35,41,-4],[331,139,33,37,-6],[348,142,33,36,-5],
-  [357,144,32,36,-3],[370,150,33,35,2],[391,155,32,33,9],[420,160,29,31,17],[439,164,27,28,23],[460,166,23,25,30],[465,167,23,26,32],
-  [474,168,22,24,34],[487,168,21.5,24,38],[490,168,19,21,39]];
+  [166,82,1,2,-5],[172,84,12,16,-5],[184,88,20,26,-4],[203,93,25,31,-3],
+  [229,98,27,32,-2],[269,105,26,31,-2],[303,110,24.5,29,-4],[331,114,24,28,-5],[348,117,24,27.5,-4],
+  [357,119,23.5,27,-2],[370,121,24,27,2],[391,124,23.5,26,8],[420,127,22,24.5,15],[439,129,20.5,23,20],[460,130,18.5,21,26],[465,130.5,18.5,21.5,27],
+  [474,131,18,20.5,29],[487,131,17.5,20,32],[490,131,15.5,18,33]];
  for(let side of [-1,1]){
   S(side===1?'Sol kol · manşet':'Sağ kol · manşet',56,74,(a,v)=>{
    let y=tween(166,490,v),c=Math.cos(a),sn=Math.sin(a);
    let [loc,rx,rz,cz]=loftRow(sleeveShape,y);
-   const fold=gauss(y-362,36)*2.8*Math.sin(y*.45+2.9*Math.sin(a)+.4*Math.sin(y))*sm(.04,.7,v);
+   const fold=gauss(y-362,36)*1.5*Math.sin(y*.45+2.9*Math.sin(a)+.4*Math.sin(y))*sm(.04,.7,v);
    const drape=Math.sin(7*a+.029*y)*.67+Math.cos(12*a+.08*y)*.45;
    const edge=(drape+fold)*sm(168,210,y)*sm(473,445,y);
-   loc=loc*reach+(shoulder-1)*106*sm(379,216,y);
-   if(robe.mantle==='wolf')loc-=16*sm(324,262,y);const x=side*loc+sn*(rx+edge),z=cz+(rz+edge)*c;
+   loc=loc*reach+(shoulder-1)*84*sm(379,216,y);
+   if(robe.mantle==='wolf')loc-=7*sm(324,262,y);const x=side*loc+sn*(rx+edge),z=cz+(rz+edge)*c;
    const [xf,wf]=loftRow(sleeve,y),[xb,wb]=loftRow(back,y);
    const frontY=tween(sleeve[0][3]||sleeve[0][0],sleeve.at(-1)[3]||sleeve.at(-1)[0],v);
    const backY=tween(back[0][3]||back[0][0],back.at(-1)[3]||back.at(-1)[0],v);
@@ -106,7 +114,7 @@ function royalDress(root,key,n,d,k){
   },300,370,{color:tone})
  }
  if(robe.mantle==='wolf'&&n!==0){
-  const furRows=[[136,55,40,34,-3],[145,83,54,35,-2],[170,128,68,43,-2],[205,156,80,54,-1],[236,171,90,72,0],[268,178,88,90,1],[296,180,84,100,2],[323,179,78,103,1],[336,171,67,108,1]];
+  const furRows=[[136,52,42,34,-3],[145,72,51,35,-3],[170,104,60,41,-3],[205,126,69,50,-2],[236,136,76,64,-1],[268,141,76,77,0],[296,143,73,84,1],[323,143,69,87,1],[336,137,60,91,1]];
   const fibre=plate('post'),wool=skinMaker(root,fibre,point);
   wool('Omuz kürkü · kurt postu',134,66,(a,v,u)=>{
    const y=tween(136,336,v),[rx,rz,start,cz]=loftRow(furRows,y);
@@ -157,13 +165,13 @@ function pelisse(root,point,key,robe,shoulder,waist,depth,rows){
   const [rx,rz,cz]=loftRow(rows,y);
   const under=cz+rz*depth*Math.pow(Math.max(.02,1-(x/rx)**2),.432);
   z=tween(z,under,along);
-  const tuft=.66*Math.sin(phase*.42+v*22)+.61*Math.cos(17*phase/13-v*7)+.99*Math.cos(71*v+s*42);
+  const tuft=.42*Math.sin(phase*.42+v*22)+.2*Math.cos(17*phase/13-v*7)+.3*Math.cos(71*v+s*42);
   const tip=sm(end-.055,end,s);
   const rim=sm(.143,.004,Math.min(v,1-v));
   const across=sm(.09,.28,s);
   const sx=fibre.w*(.50+side*tween(1.46*s,.282-.14*(2*v-1),across))+7*Math.cos(17*s+2*v)+1.83*Math.sin(64*s);
   const sy=fibre.h*(.059+tween(.223*v+.012,.838*s,across))+10*Math.sin(9*v+5*s);
-  const puff=7+9*Math.sin(pi*v)+tuft+7.2*(fibre.light(sx,sy)-.32)-rim*9-tip*21;
+  const puff=7+9*Math.sin(pi*v)+tuft+4*(fibre.light(sx,sy)-.32)-rim*9-tip*21;
   y-=puff*sm(.442,.199,s)*.84;
   x+=puff*.39*sm(.04,.21,s)*sm(.51,.267,s);
   z+=puff*(sm(.224,.40,s)-.69*sm(.175,.008,s));

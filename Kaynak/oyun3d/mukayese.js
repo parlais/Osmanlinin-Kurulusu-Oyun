@@ -103,9 +103,9 @@ function startModel(){
  renderer.setClearColor(0x000000,0);
  renderer.userData={scale:software?1.22:Math.min(2.2,Math.max(1.7,devicePixelRatio||1))};
  room=new T.Scene();camera=new T.OrthographicCamera(-1,1,1,-1,.01,35);
- const sun=new T.DirectionalLight(0xfff4e7,1.05),rim=new T.DirectionalLight(0xffdab2,1.49);
- sun.position.set(-4,5,4);rim.position.set(3,4,-4);
- room.add(sun,rim,new T.HemisphereLight(0xfffafa,0xfff7ef,2.36));
+ const sun=new T.DirectionalLight(0xfff1df,2.35),rim=new T.DirectionalLight(0xffdab2,1.9);
+ sun.position.set(-5,4.4,3.6);rim.position.set(3,4,-4);
+ room.add(sun,rim,new T.HemisphereLight(0xfbf8ff,0xc9b8a4,1.62));
  const mesh=new T.CylinderGeometry(.47,.50,.06,64);
  basePlate=new T.Mesh(mesh,new T.MeshStandardMaterial({color:0x355443,roughness:.86}));
  basePlate.position.y=-.033;

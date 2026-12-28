@@ -1,7 +1,7 @@
 // Frontal registration fixes feature spacing. The measured profile fixes
 // brow, nasal bridge, lip and chin depth independently for every period.
 function effigy(S,data,im){
- const {f,s,t,round=0,young=0,cap=.21}=data;
+ const {f,s,t,round=0,young=0,cap=.21,gaunt=0}=data;
  const [cx,ey,pup,nose,lip,chin,half,tilt]=f;
  const [ear,sy,brow,tip,ty,lab,ly,jaw,jy,earline]=s;
  const D=pup/90,P=(sy-jy)/(ey-chin)*D,W=half/D;
@@ -12,7 +12,8 @@ function effigy(S,data,im){
  const frontX=(x,y)=>cx+D*x+tilt*sm(-12,low,y);
  const [top,radius,fore,rim,back,peak,stop,sfore,nape]=t;
  const forward=Z(tip),atLips=Z(lab),atJaw=Z(jaw);
- const scaleJaw=young?-.075:0;
+ // Taper the jaw towards the chin. Rounder sitters keep more of it.
+ const J=.05*round-.035*young;
  // radius, posterior, front plane, central projection, breadth of projection
  const sections=[
   [-148,.5,0,2,0,15],[-122,W*.85,-103,96,0,17],
@@ -27,16 +28,16 @@ function effigy(S,data,im){
   [.974*base,W*.978,-95,136,(forward-136)*.76,16.2],
   [base,W*.974,-93,136,(forward-136)*.51,15.7],
   [base+6,W*.972,-89,137,4,15.8],
-  [lips-11,W*.964,-77,atLips-8,8,33],
-  [lips-4,W*.946,-70,atLips-7,7,32],
-  [lips,W*.937,-65,atLips-8,6,31],
-  [lips+5,W*.923,-58,atLips-8,7,28],
-  [lips+12,W*.908,-47,atLips-10,4,27],
-  [lips+(low-lips)*.35,W*(.876+scaleJaw),-30,atJaw-5,2.5,25],
-  [lips+(low-lips)*.54,W*(.8+scaleJaw),4,atJaw-.5,1.4,29],
-  [lips+(low-lips)*.76,W*(.646+scaleJaw),46,atJaw,1,23],
-  [lips+(low-lips)*.9,W*.448,78,atJaw-5,.5,17],
-  [low-1.7,W*.197,104,atJaw-14,0,11],[low,.25,121,122,0,10]
+  [lips-11,W*(.943+J*.4),-77,atLips-8,8,33],
+  [lips-4,W*(.922+J*.5),-70,atLips-7,7,32],
+  [lips,W*(.909+J*.6),-65,atLips-8,6,31],
+  [lips+5,W*(.891+J*.7),-58,atLips-8,7,28],
+  [lips+12,W*(.866+J*.8),-47,atLips-10,4,27],
+  [lips+Math.max(17,(low-lips)*.35),W*(.822+J),-30,atJaw-5,2.5,25],
+  [lips+(low-lips)*.54,W*(.735+J),4,atJaw-.5,1.4,29],
+  [lips+(low-lips)*.76,W*(.585+J),46,atJaw,1,23],
+  [lips+(low-lips)*.9,W*(.405+J*.6),78,atJaw-5,.5,17],
+  [low-1.7,W*.18,104,atJaw-14,0,11],[low,.25,121,122,0,10]
  ];
  const last=low-1;
  const root=(fore-ey)/D;
@@ -83,6 +84,7 @@ function effigy(S,data,im){
    extra-=gauss(dx-86,15)*gauss(y+5,21)*3;
    extra+=gauss(dx-61,25)*gauss(y-31,21)*6.4;
    extra+=gauss(dx-53,30)*gauss(y-61,33)*(round*4+young*8-1.5);
+   extra-=gaunt*(gauss(dx-62,21)*gauss(y-62,27)*6.5+gauss(dx-49,20)*gauss(y-23,8)*2.2);
    extra-=gauss(dx-5,4)*gauss(y-base-9,9)*.65;
    extra-=gauss(x,31)*gauss(y-lips,1.8)*1.72;
    extra+=gauss(dx-22,38)*gauss(y-lips-31,23)*(1-young)*1.7;
@@ -110,7 +112,7 @@ function effigy(S,data,im){
   // jaw but taper into the coat before the embroidered rim.
   const neck=sm(96,153,y);
   const x=tween(W*(.74-.073*young)+14*v,young?66:79,neck)*sn;
-  const z=5+(c>0?88:tween(89,young?60:70,neck))*c+10*v;
+  const z=5+(c>0?tween(88,young?58:76,neck):tween(89,young?60:70,neck))*c+10*v;
   const sx=ear+lim(z*.47,-7,21)*zS,py=earline+P*(39+sm(73,196,y)*33);
   const ao=.96-.23*gauss(y-low+4,29)*Math.max(0,c)-.17*sm(113,164,y);
   const fy=chin+Math.min(36,im.h/2-chin-4)*(.07+.89*sm(low-8,low+41,y)-.19*Math.abs(sn));
@@ -118,7 +120,7 @@ function effigy(S,data,im){
  },400,176);
  S('Saç · kulak arkası',100,45,(a,v,u)=>{
   const q=1.63+u*(tau-3.26),c=Math.cos(q),sn=Math.sin(q);
-  const y=tween(-19,Math.min(183,low)*.67+4*Math.sin(13*q)+12*sm(.2,.7,-c),v);
+  const y=tween(-19,Math.min(183,low)*.67+1.6*Math.sin(5*q+.8)+.9*Math.sin(17*q)+12*sm(.2,.7,-c),v);
   const r=.98+.092*Math.sin(v*pi)-.32*Math.pow(v,8)+.009*Math.cos(33*q+2*Math.sin(12*v));
   const x=sn*W*r,z=2+c*116*r-7;
   const sx=ear-34*zS+z*.241*zS+Math.sin(6*q)*6,py=earline+P*(15+(y-44)*.435+Math.cos(7*q)*4);
@@ -147,16 +149,16 @@ function effigy(S,data,im){
   return [x,tween(lim(y,yl,yh),tween(yl,yh,v),.61)]
  };
  const turban=[
-  [0,.003,.003],[.04,.40,.38],[.14,.725,.71],[.29,.91,.90],
-  [.46,.986,.988],[.61,1,1],[.74,.984,.972],[.86,.942,.93],
-  [.946,.866,.883],[.98,.799,.82],[1,.707,.73]
+  [0,.003,.003],[.03,.27,.26],[.09,.50,.49],[.18,.71,.70],[.30,.875,.87],
+  [.44,.968,.97],[.57,1,1],[.70,.99,.98],[.80,.955,.945],[.88,.90,.895],
+  [.945,.825,.835],[.98,.765,.78],[1,.69,.715]
  ];
  const coif=(a,v)=>{
   const u=Math.abs(a),c=Math.cos(a),x=Math.sin(a);
   const seam=sm(.07,1.62,u);
   const lowY=tween(tween(root,(rim-ey)/D,seam),backY,sm(1.58,3.06,u));
   const turn=sm(.935,1,v);v=Math.min(1,v/.966);
-  let baseY=-edge+cap*edge*.68+Math.sin(a+.27)*7*sm(.01,.39,v);
+  let baseY=-edge+cap*edge*.30+Math.sin(a+.27)*7*sm(.01,.39,v);
   const height=tween(baseY,lowY,v)-6*Math.sin(a*2+.5)*v-5*turn;
   const [rx,rz]=th(turban,v);
   let h=tween(.5*(ahead+behind),6,sm(.44,1,v));
@@ -170,13 +172,14 @@ function effigy(S,data,im){
    ay=tween(top+(ey-top)*(.11+.72*cap+.31*Math.pow(Math.abs(X)/frontRadius,3)),fore-10,v)+snug(a,v)
   }
   const weight=sm(.63,1.22,u)*(1-sm(1.99,2.63,u));
-  const l=tween(im.light(ax,ay),im.light(bx,by),weight);
-  const bump=sm(.01,.14,v)*((l-.71)*11+noise*1.05);
+  // Relief follows whole folds, so average out the thread of the cloth.
+  let l=0;for(const [p,q] of [[0,0],[-6,0],[6,0],[0,-5],[0,5]])l+=tween(im.light(ax+p,ay+q),im.light(bx+p,by+q),weight)/5;
+  const bump=sm(.01,.14,v)*((l-.71)*24+noise*1.1);
   const pad=1-turn*.61;
   return [(X+bump*x)*pad,height,(Z0+bump*c)*pad,ax,ay,bx,by,weight,.97+.03*Math.cos(a+.41)-.18*sm(.9,1,v)-.32*turn]
  };
  function snug(a,v){return Math.sin(2*a)*5*(1-v)}
- S('sarik · katlanmış beyaz tülbent',192,72,coif,1152,352);
+ S('sarik · katlanmış beyaz tülbent',240,104,coif,1152,420);
  // Soft felt core peeks through the linen, slightly tilted away from centre.
  if(cap>0){
  // Keep the felt UVs inside the dark apex of the actual cap. Its centre
@@ -193,7 +196,7 @@ function effigy(S,data,im){
   const c=Math.cos(a),r=Math.pow(v,data.roundCap||.54)*(1.23-.39*sm(.54,1,v))+.006;
   const x=Math.sin(a)*r*crownW-6*(1-v);
   const z=-2+c*r*crownW;
-  const y=-edge+v*edge*(cap+.225);
+  const y=-edge-edge*.035+v*edge*(cap+.26);
   const fx=middle+x*D*lim(total/(crownW*D)*.32,.078,.223),fy=top+Math.max(5,(ey-top)*cap*(.29+.25*v));
   return [x,y,z,fx,fy,fx,fy,0,.96-.12*v+.036*Math.sin(15*a+v*3)*v]
  },400,104);
