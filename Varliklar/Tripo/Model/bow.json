@@ -1,0 +1,15 @@
+{
+  "asset": "bow",
+  "source_model_id": "01a2c58c-ae54-7a97-b841-82a5f98ff669",
+  "export_id": "01a2c58e-3d2a-78b9-bac7-16c27d751454",
+  "task_id": "01a2c58e-3d1e-76dc-8a44-896106d1f392",
+  "bytes": 5510652,
+  "sha256": "4720f15cee4ec06c95f2262bc05140ea4cc0c0c4d8c8105b4c4203cd1e92166a",
+  "triangles": 11288,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

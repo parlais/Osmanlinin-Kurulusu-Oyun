@@ -1,0 +1,15 @@
+{
+  "asset": "idris",
+  "source_model_id": "01a2c5d1-5061-7e2d-8fcf-f6b6fe2866b8",
+  "export_id": "01a2c5d1-668a-74bb-a9e3-f044f7a16bfb",
+  "task_id": "01a2c5d1-667f-7cb2-b816-5a00fd93eaf5",
+  "bytes": 6724284,
+  "sha256": "2718ba1b692a5767c50676111773a84e050b247bf45a8e71acd2648cf78573e2",
+  "triangles": 11446,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "asset": "sheep",
+  "source_model_id": "01a2c503-5177-7afd-b3a4-e532d72f074e",
+  "export_id": "01a2c503-ec1b-7533-b2bc-82d66f581e40",
+  "task_id": "01a2c503-ec10-7b42-bbe6-a13d851c4cd0",
+  "bytes": 4991448,
+  "sha256": "40b23d79b7325d28b4b933acfcff5b5813a665ac541c5625c2ed771d33cef1e0",
+  "triangles": 11992,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

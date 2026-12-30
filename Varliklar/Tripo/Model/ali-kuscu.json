@@ -1,0 +1,15 @@
+{
+  "asset": "ali-kuscu",
+  "source_model_id": "01a2c5b5-2bf4-7317-81b6-018d35fb446a",
+  "export_id": "01a2c5b5-3494-7da1-8bf8-5875d6c4faf5",
+  "task_id": "01a2c5b5-348a-7549-b70c-c13b63c6d197",
+  "bytes": 5784384,
+  "sha256": "a07fb6a85674e1e9c56cd0f6d623e0392c01751ab1e2e14ae2648cd9436758c7",
+  "triangles": 11524,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

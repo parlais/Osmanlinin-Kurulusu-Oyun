@@ -1,0 +1,359 @@
+{
+  "id": "sam",
+  "name": "Şam",
+  "center": [33.51725, 36.3034],
+  "epochs": [
+    {
+      "year": 1516,
+      "label": "Eylül • Surlu şehir ve Mısır hazırlığı",
+      "focus": "emevi",
+      "scene": "sina"
+    },
+    {
+      "year": 1518,
+      "label": "Sâlihiye’de Selimiye",
+      "focus": "selim",
+      "scene": "sina"
+    },
+    {
+      "year": 1559,
+      "label": "Beredâ kıyısında Süleymaniye",
+      "focus": "tekke",
+      "scene": "kanuni-mirasi"
+    }
+  ],
+  "note": "Doğuda Şark Kapısı, batıda Câbiye Kapısı, kuzeybatıda kale ve sur dışında Sâlihiye yer alır. Düz Cadde’nin iki ucu, kapılar ve bugünkü nehir yatağı coğrafi dayanaklardır. Hatların arası yaklaşık çizildi. Günümüzdeki çarşı çatıları ve sonraki yüzyıllara ait saraylar gösterilmedi.",
+  "sources": [
+    {
+      "id": "sam",
+      "title": "TDV • Şam, tarih ve eserler",
+      "url": "https://islamansiklopedisi.org.tr/sam--suriye",
+      "note": "1516’da şehrin alınışı, sur içindeki merkezler ve Sâlihiye’de 1518 yapıları."
+    },
+    {
+      "id": "emevi",
+      "title": "TDV • Emeviyye Camii",
+      "url": "https://islamansiklopedisi.org.tr/emeviyye-camii",
+      "note": "Cami planı, avlu, üç minare ve Memlük dönemi onarımları."
+    },
+    {
+      "id": "kale",
+      "title": "Museum With No Frontiers • Şam Kalesi",
+      "url": "https://islamicart.museumwnf.org/database_item.php?id=monuments%3BISL%3Bsy%3BMon01%3B7%3Ben",
+      "note": "Eyyûbî çekirdeği, kuleleri, nehirle ilişkisi ve sonraki değişiklikler."
+    },
+    {
+      "id": "turbe",
+      "title": "Museum With No Frontiers • Selâhaddin’in türbesi",
+      "url": "https://islamicart.museumwnf.org/database_item.php?id=monument;isl;sy;mon01;14;en",
+      "note": "Kare mekân, almaşık taş örgü ve çokgen kasnak. Sonraki dönem çinileri kullanılmadı."
+    },
+    {
+      "id": "surlar",
+      "title": "IFPO • Şam’ın kapıları ve surları",
+      "url": "https://books.openedition.org/ifpo/12410?lang=fr",
+      "note": "Kent kapılarının savunma elemanları ve geçiş tipleri."
+    },
+    {
+      "id": "sark",
+      "title": "Archnet • Bâbüşşarkī",
+      "url": "https://www.archnet.org/sites/6854",
+      "note": "Roma kapısının güncel koordinatı ve 1960’lardaki yeniden yapım."
+    },
+    {
+      "id": "hamam",
+      "title": "Museum With No Frontiers • Nûreddin Hamamı",
+      "url": "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Bsy%3BMon01%3B13%3Ben",
+      "note": "Çarşı içindeki hamamın katmanları. Kesin dönem planı bilinmediğinden yalnız yer imi var."
+    },
+    {
+      "id": "ibnarabi",
+      "title": "Archnet • İbnü’l-Arabî Türbesi",
+      "url": "https://www.archnet.org/sites/1837",
+      "note": "Yapı grubunun düzeni için kullanıldı. 1516 ve 1518 tarihleri arasında TDV’deki 1518 bitişi esas alındı."
+    },
+    {
+      "id": "suleyman",
+      "title": "TDV • Süleymaniye Külliyesi, Şam",
+      "url": "https://islamansiklopedisi.org.tr/suleymaniye-kulliyesi",
+      "note": "1554–1559 yapım dönemi ile medrese ve arasta eklerinin ayrımı."
+    },
+    {
+      "id": "tekke",
+      "title": "Archnet • Takiyya al-Sulaymaniyya",
+      "url": "https://next.archnet.org/sites/3079",
+      "note": "Beredâ kenarında cami ve konaklama kanatlarının düzeni."
+    },
+    {
+      "id": "sefer",
+      "title": "TDV • Selim I",
+      "url": "https://islamansiklopedisi.org.tr/selim-i",
+      "note": "Kış hazırlıkları, Gazze ve Arîş üzerinden Mısır güzergâhı."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "emevi",
+      "name": "Emeviyye Camii",
+      "point": [33.511579, 36.3066526],
+      "model": "damascus-umayyad",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Emevî çekirdeği, doğu ve batıdaki Roma burçları üzerine yükselen iki minare ve kuzey minaresiyle avlunun çevresine yayılır. Batı minaresinde Kayıtbay dönemi esas alındı.",
+      "sources": [ "emevi", "sam", "osm" ],
+      "yaw": 3.055,
+      "osm": "way/315255977"
+    },
+    {
+      "id": "kale",
+      "name": "Şam Kalesi",
+      "point": [33.5118946, 36.3021347],
+      "model": "damascus-citadel",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Şehirle aynı düzlemdeki kale kuzeybatı köşesini tutar. Beredâ kıyısında Eyyûbî genişlemesiyle dışa taşan iri kuleler savunma hattını güçlendirdi.",
+      "sources": [ "kale", "sam", "osm" ],
+      "yaw": 0.045,
+      "osm": "way/166612328"
+    },
+    {
+      "id": "turbe",
+      "name": "Selâhaddin Eyyûbî Türbesi",
+      "point": [33.5121806, 36.3059066],
+      "model": "damascus-saladin",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Caminin kuzeybatısındaki türbede çokgen kasnak kare gövdeden kubbeye geçiş sağlar. Sonraki iç süslemeler bu kesite eklenmedi.",
+      "sources": [ "turbe", "osm" ],
+      "yaw": 1.47,
+      "osm": "way/1265266352"
+    },
+    {
+      "id": "sark",
+      "name": "Bâbüşşarkī • Doğu Kapısı",
+      "point": [33.5094316, 36.3178521],
+      "model": "damascus-east",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Düz Cadde’nin doğu ucu. Roma geçişi Ortaçağ’da tahkim edildi. Geçit gözlerinin açık ve kapalı durumu yorumdur. Bugün görülen kapıda yakın dönem onarımları var.",
+      "sources": [ "surlar", "sark", "osm" ],
+      "yaw": 1.49,
+      "osm": "node/354570900"
+    },
+    {
+      "id": "cabiye",
+      "name": "Bâbülcâbiye • Batı Kapısı",
+      "point": [33.5083266, 36.3014879],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Uzun doğu–batı caddesinin batı ağzı. Hat kapıdan kapıya uzanan ana ekseni gösterir.",
+      "sources": [ "sam", "surlar", "osm" ],
+      "yaw": -1.61,
+      "osm": "node/9226036845"
+    },
+    {
+      "id": "tuma",
+      "name": "Bâbütûmâ",
+      "point": [33.5137255, 36.3151862],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kuzeydoğudaki kapı ile nehir arasındaki dar geçiş sur hattının yönünü açıklar.",
+      "sources": [ "sam", "surlar", "osm" ],
+      "yaw": 2.65,
+      "osm": "way/999242810"
+    },
+    {
+      "id": "hamam",
+      "name": "Nûreddin Hamamı",
+      "point": [33.5096097, 36.3065378],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Çarşı içindeki Zengî hamamı farklı dönemlerde yenilendi. Bugünkü büyük soyunmalık kubbesini erken tarihe taşımamak için konumuyla gösterildi.",
+      "sources": [ "hamam", "osm" ],
+      "yaw": 0,
+      "osm": "way/318156607"
+    },
+    {
+      "id": "selim",
+      "name": "Selimiye • İbnü’l-Arabî Türbesi",
+      "point": [33.5294586, 36.287942],
+      "model": "damascus-salim",
+      "from": 1518,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Sâlihiye’de cami, zâviye ve türbeden oluşan külliye. Kaynaklar farklı başlangıçlar verir. Tamamlanmış yapı 1518’den itibaren görünür.",
+      "sources": [ "sam", "ibnarabi", "osm" ],
+      "yaw": -2.62,
+      "osm": "node/13458826117"
+    },
+    {
+      "id": "tekke",
+      "name": "Süleymaniye Tekkesi",
+      "point": [33.5123582, 36.291375],
+      "model": "damascus-takiyya",
+      "from": 1559,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Hac yolu üzerindeki ikiz minareli cami ve ilk konaklama yapıları. Daha geç medrese, arasta ve hankah bu görünümün dışında tutuldu.",
+      "sources": [ "suleyman", "tekke", "osm" ],
+      "yaw": -2.98,
+      "osm": "way/1094781900"
+    }
+  ],
+  "water": [],
+  "waterLabels": [],
+  "rivers": [
+    {
+      "name": "Beredâ • güncel ana yatak",
+      "points": [
+        [33.512495, 36.276949],
+        [33.512809, 36.278083],
+        [33.512946, 36.279823],
+        [33.513488, 36.2934],
+        [33.513365, 36.295535],
+        [33.513018, 36.297485],
+        [33.512775, 36.298196],
+        [33.51281, 36.301456],
+        [33.513137, 36.302394],
+        [33.513062, 36.303369],
+        [33.51355, 36.304876],
+        [33.513651, 36.306413],
+        [33.513973, 36.307039],
+        [33.514058, 36.307434],
+        [33.514014, 36.309156],
+        [33.51424, 36.309132],
+        [33.514351, 36.309207],
+        [33.514298, 36.310273],
+        [33.51469, 36.311306],
+        [33.514814, 36.312058],
+        [33.514767, 36.312501],
+        [33.515061, 36.313105],
+        [33.515102, 36.313854],
+        [33.515032, 36.314329],
+        [33.51481, 36.314764],
+        [33.514273, 36.315373],
+        [33.514096, 36.315703],
+        [33.513889, 36.316557],
+        [33.514116, 36.316948],
+        [33.514696, 36.317094],
+        [33.515294, 36.317496],
+        [33.515635, 36.318076],
+        [33.515404, 36.319287],
+        [33.515143, 36.319633],
+        [33.515404, 36.319287],
+        [33.514952, 36.320309],
+        [33.514803, 36.320409],
+        [33.51453, 36.320961],
+        [33.51443, 36.321605],
+        [33.513922, 36.322644],
+        [33.513707, 36.322995],
+        [33.512126, 36.323571],
+        [33.511882, 36.323862],
+        [33.511454, 36.324709],
+        [33.511093, 36.325838],
+        [33.511054, 36.326661],
+        [33.51145, 36.3279],
+        [33.511589, 36.328545],
+        [33.511576, 36.32896],
+        [33.51176, 36.329189],
+        [33.512426, 36.329544],
+        [33.512591, 36.330042],
+        [33.512569, 36.330609],
+        [33.512741, 36.331012],
+        [33.512519, 36.331613],
+        [33.512899, 36.332051],
+        [33.512799, 36.332944]
+      ],
+      "sources": [ "kale", "sam", "osm" ],
+      "from": 1280,
+      "to": null,
+      "width": 11,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Düz Cadde • iki kapı arası",
+      "points": [
+        [33.5083266, 36.3014879],
+        [33.50847, 36.30316],
+        [33.50872, 36.30519],
+        [33.50882, 36.30679],
+        [33.50903, 36.31045],
+        [33.50922, 36.31425],
+        [33.5094316, 36.3178521]
+      ],
+      "sources": [ "sam", "surlar", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Çarşı ve Emeviyye çevresi",
+      "points": [
+        [33.50882, 36.30679],
+        [33.50955, 36.30685],
+        [33.51026, 36.30662],
+        [33.51073, 36.30605],
+        [33.51093, 36.3056],
+        [33.51143, 36.30551],
+        [33.51214, 36.30529]
+      ],
+      "sources": [ "sam", "emevi", "hamam", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Şam • kuzey ve doğu",
+      "points": [
+        [33.51267, 36.30332],
+        [33.5130999, 36.3036713],
+        [33.5137784, 36.3067555],
+        [33.5141936, 36.3102285],
+        [33.5137255, 36.3151862],
+        [33.51227, 36.31704],
+        [33.5094316, 36.3178521]
+      ],
+      "sources": [ "surlar", "kale", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Şam • güney ve batı",
+      "points": [
+        [33.5094316, 36.3178521],
+        [33.50826, 36.31736],
+        [33.5065369, 36.3156571],
+        [33.50612, 36.31211],
+        [33.5063522, 36.3066771],
+        [33.50737, 36.30334],
+        [33.5083266, 36.3014879],
+        [33.51088, 36.30118]
+      ],
+      "sources": [ "surlar", "kale", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "asset": "hay",
+  "source_model_id": "01a2c5a3-80a3-7b68-b248-cbf6e24dbc94",
+  "export_id": "01a2c5a3-99b5-78b4-98d1-3a25ba383189",
+  "task_id": "01a2c5a3-99aa-79b3-8fdc-e013c5374178",
+  "bytes": 6208268,
+  "sha256": "ad9a346af290c3a053fa8050898b9287d2e1b6418e73262b0c9efa11bb5ff050",
+  "triangles": 11762,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

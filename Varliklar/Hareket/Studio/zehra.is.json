@@ -1,0 +1,27 @@
+{
+  "id": "zehra",
+  "source": "01a2c5f1-00b2-7c08-93e2-23a2fc102b0e",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6fa-eef0-7b8f-b5d8-ca40f6afa3ab"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6fa-ff7a-7cb3-a416-82c42ed91bfa"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6fb-0fa4-70b2-9be1-2e887a9e7b3f"
+    },
+    {
+      "name": "bow",
+      "task": "01a2c6fb-20ad-7d72-adc4-e1b0e61b039a"
+    }
+  ],
+  "model": "01a2c6fa-e5d5-71ad-8c33-b57cfefd141a",
+  "rig": "01a2c6fa-b4b9-7230-a3d8-6632e93b24b9",
+  "task": "01a2c6fb-3d29-7f15-a9f3-79bbffe944e1",
+  "export": "01a2c6fb-5da0-74e7-b528-8194711cea42",
+  "sha256": "6c450daed4963dfc4607e4ad55675d7b09b8c06de3bbb6f7515daa4c86273f5b"
+}

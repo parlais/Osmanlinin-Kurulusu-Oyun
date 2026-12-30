@@ -1,0 +1,15 @@
+{
+  "asset": "selma",
+  "source_model_id": "01a2c6f6-ec62-77ba-858e-c593ffa74fed",
+  "export_id": "01a2c6f7-7fab-7f17-9d0c-f5de5ba75b7c",
+  "task_id": "01a2c6f7-5b9c-75eb-83c1-a5f3bbeb3923",
+  "bytes": 2778436,
+  "sha256": "2777e2abd02c314f3e6a6b14e135b090a9c54a8db72a2ee3cf948bcd0b4df34e",
+  "triangles": 11758,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

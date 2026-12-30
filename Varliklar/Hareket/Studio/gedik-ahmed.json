@@ -1,0 +1,15 @@
+{
+  "asset": "gedik-ahmed",
+  "source_model_id": "01a2c70e-bbd7-7e0a-b954-9ee76043787f",
+  "export_id": "01a2c70f-396f-775b-9653-b9f0e6547f7c",
+  "task_id": "01a2c70f-1061-7c18-b404-9d07a35c3f4d",
+  "bytes": 2716956,
+  "sha256": "3278eacf11ee2dc757ccc8864b0d8799b8ec789a3623d49d71ac7a65cb69b6f5",
+  "triangles": 11356,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

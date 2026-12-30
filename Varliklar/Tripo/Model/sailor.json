@@ -1,0 +1,15 @@
+{
+  "asset": "sailor",
+  "source_model_id": "01a2c516-7e8e-7067-811b-783364262fb5",
+  "export_id": "01a2c516-8d80-7451-bbaf-e14cc49fa4cc",
+  "task_id": "01a2c516-8d75-7854-b35d-5edf53afe644",
+  "bytes": 5624372,
+  "sha256": "c731de2e9084b3a8de2e533762e15691b6c0dc2b171523942d5e51b5560e1010",
+  "triangles": 11804,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

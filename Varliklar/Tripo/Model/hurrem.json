@@ -1,0 +1,15 @@
+{
+  "asset": "hurrem",
+  "source_model_id": "01a2c5d4-55db-72c8-9e9d-928681cece94",
+  "export_id": "01a2c5d4-7b02-77f5-b8e5-151cd31ca6dd",
+  "task_id": "01a2c5d4-7af7-7438-b3a1-e0e0b16d81e3",
+  "bytes": 6294808,
+  "sha256": "5de3720a25c4167ddf97f7df0d20b8e0b95afd1df4a6b9feb9bff8fde01f5d94",
+  "triangles": 11774,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

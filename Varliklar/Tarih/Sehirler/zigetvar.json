@@ -1,0 +1,677 @@
+{
+  "id": "zigetvar",
+  "name": "Zigetvar",
+  "center": [46.04869, 17.79863],
+  "epochs": [
+    {
+      "year": 1566,
+      "label": "Kuşatmanın başlangıcı",
+      "focus": "kule",
+      "scene": "zigetvar"
+    },
+    {
+      "year": 1566.5,
+      "label": "İç kalede son direniş",
+      "focus": "kapi",
+      "scene": "zigetvar"
+    }
+  ],
+  "note": "1566 kuşatmasında kuzeyden güneye iç kale, dış kale, Eski Şehir ve Yeni Şehir. Dönemin baskılarında son iki birim kimi zaman bir arada çizilir. Bugünkü Vár utca 10 ve iç kale kazıları konum dayanaklarıdır. Göl, güneydeki yerleşme sınırları, geçitler ve simge yönleri yaklaşık. Su çizgisi iki evrede de kuşatma öncesindeki yatağı gösterir.",
+  "sources": [
+    {
+      "id": "gravur",
+      "title": "Royal Collection Trust • RCIN 721044, Zigetvar kuşatması",
+      "url": "https://militarymaps.rct.uk/ottoman-habsburg-wars-1521-1791/view-of-the-siege-of-sziget-1566-szigetvar-baranya-hungary-46deg0255n-17deg4819e-0",
+      "note": "Antoine Lafréry’nin 1566 Roma baskısında geç evre, kuzeydeki ordugâh ve toprak topçu yükseltisi. Kopya üzerinde 1602 yayımcı kaydı da vardır."
+    },
+    {
+      "id": "erken",
+      "title": "Royal Collection Trust • RCIN 721045, kuşatmanın başı",
+      "url": "https://militarymaps.rct.uk/ottoman-habsburg-wars-1521-1791/view-of-the-siege-of-sziget-1566-szigetvar-baranya-hungary-46deg0255n-17deg4819e",
+      "note": "Erken evreyi gösteren tasvir. Bataklık içinde sağlam tahkimat, farklı uzunluklarda ahşap geçitler ve güneyde iki ordugâh. Resim kuzeye dönük bir ölçüm planı değildir."
+    },
+    {
+      "id": "kazi",
+      "title": "E. Hancz • Zigetvar kazıları ve Osmanlı kaynakları",
+      "url": "https://real.mtak.hu/167891/1/13Hancz_Erika149-158.pdf",
+      "note": "S. 149–158. Şehirden kaleye çıkan kapı bugünkü Vár utca 10’dadır. Almás’ın oluşturduğu göl kalenin batısına 420–600 m, doğusuna 260–440 m uzanıyordu. Kováts kazıları yuvarlak kule temelini ortaya çıkardı."
+    },
+    {
+      "id": "arsiv",
+      "title": "Macar Millî Arşivi • Szigetvár, 1566",
+      "url": "https://mnl.gov.hu/mnl/ol/hirek/szigetvar_1566",
+      "note": "Dört ada, köprüler, Yeni Şehir’in savunucularca ateşe verilmesi, Eski Şehir’in kaybı ve son savunma hattı."
+    },
+    {
+      "id": "plan",
+      "title": "Macar Ulusal Kale Programı • Szigetvár",
+      "url": "https://nkvp.hu/helyszinek/szigetvar-var",
+      "note": "Zündt baskısından türetilen gravürle Osmanlı minyatürlerindeki farklı yapı sayıları. İç kesimlerde hendek, köprü ve kapı kuleleri."
+    },
+    {
+      "id": "muze",
+      "title": "Pazirik • Kale sergisi için dört mimari evre",
+      "url": "https://pazirik.hu/projekt/szigetvar",
+      "note": "Kale müzesinin dönem canlandırmaları. Dörtgen eski çekirdek ve tahminî 24 m kule, uzun köprüyle bağlanan iki palanka ve kuşatma sonrası değişiklikler."
+    },
+    {
+      "id": "yorum",
+      "title": "Kő kövön • 1566 Zigetvar mimari yorumu",
+      "url": "https://kokovon.blogspot.com/2017/10/szigetvar-vara-1566-rekonstrukcios.html",
+      "note": "Kováts’ın konut olarak yorumladığı dikdörtgen yapı, başka bir okumaya göre eski bir kapı savunması olabilir. Kule saati ve çanı ile kayıp kapı kulesi tartışılır."
+    },
+    {
+      "id": "kopru",
+      "title": "Kő kövön • 1566 öncesi kale ve köprüler",
+      "url": "https://kokovon.blogspot.com/2015/09/szigetvar-vara-az-1566-os-ostrom-elott.html",
+      "note": "Güneydeki kapıdan Eski Şehir’e uzanan ahşap köprü, ortasındaki olası ahşap gözetleme yapısı ve eski kalenin farklı inşa evreleri."
+    },
+    {
+      "id": "tabya",
+      "title": "Macar Eğitim Kurumu • 1566 kuşatması",
+      "url": "https://ofi.oh.gov.hu/sites/default/files/attachments/atlasz/at-2016-37.html",
+      "note": "Ağustos başındaki ilk saldırılar ve Yeni Şehir savunmasının kısa sürede düşmesi. Bataklıkların kuruması için ayrıca arşiv anlatısı kullanıldı."
+    },
+    {
+      "id": "hendek",
+      "title": "Macar Tarih Öğretmenleri Derneği • Zigetvar",
+      "url": "https://tte.hu/szigetvar-1566",
+      "note": "Almás suyunun boşaltılması, bataklık dolguları, 21 Ağustos Eski Şehir saldırısı ve eylülde son savunmaya çekilme."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "WGS84 konumları, kalıntılar ve akarsu izleri güncel haritadan alındı. Adlar, kullanım tarihleri ve eksik kesimler tarihî kaynaklara göre yorumlandı."
+    }
+  ],
+  "places": [
+    {
+      "id": "kule",
+      "name": "İç kale • saat ve çan kulesi",
+      "point": [46.051273, 17.795367],
+      "model": "sziget-tower",
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeybatı köşesindeki kazıda yuvarlak kulenin temeli bulundu. Yaklaşık 24 m yükseklik müze canlandırmasına dayanır. Dörtgen eski kale 1556’da ağır hasar görmüştü.",
+      "sources": [ "kazi", "muze", "yorum", "osm" ],
+      "yaw": 0.34,
+      "osm": "way/698254111"
+    },
+    {
+      "id": "konak",
+      "name": "Kaptan konağı olarak yorumlanan yapı",
+      "point": [46.051221, 17.795926],
+      "model": "sziget-manor",
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kalın duvarlı dikdörtgen yapı Kováts tarafından kale komutanının konutu olarak yorumlandı. Daha önce bir kapı savunması olabileceği de öne sürülür. İşlevi ve planı kesin değildir.",
+      "sources": [ "kazi", "yorum", "muze", "osm" ],
+      "yaw": 0.43
+    },
+    {
+      "id": "kapi",
+      "name": "İç kale kapısı ve kısa köprü",
+      "point": [46.050962, 17.79601],
+      "model": "sziget-gate",
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Hendek üzerindeki kısa ahşap köprüye geçit veren kule. Son çıkış bu kesimle ilişkilendirilir. Üst yapısı kaybolduğundan biçimi ve tam yeri yaklaşık.",
+      "sources": [ "plan", "yorum", "kazi", "osm" ],
+      "yaw": 1.09
+    },
+    {
+      "id": "uzun-kopru",
+      "name": "Eski Şehir’in uzun köprüsü",
+      "point": [46.049411, 17.798339],
+      "model": "sziget-bridge",
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Göl üzerinden dış kaleye ulaşan kazıklı köprü. İki yaklaşım arasında yaklaşık çizildi. Gözetleme kulesinin ve açılır bölümün yeri kesin bilinmiyor.",
+      "sources": [ "erken", "kopru", "kazi", "muze", "osm" ],
+      "yaw": 0.477
+    },
+    {
+      "id": "dis-kapi",
+      "name": "Dış kalenin güney kapısı",
+      "point": [46.050093, 17.797832],
+      "model": "sziget-south-gate",
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Eski Şehir’den gelen uzun geçidin kale tarafındaki ucu. Güney surunda, eski köprü doğrultusundan yaklaşık yerleştirildi.",
+      "sources": [ "kopru", "plan", "muze", "osm" ],
+      "yaw": 0.477
+    },
+    {
+      "id": "sehir-kapi",
+      "name": "Eski Şehir’in kaleye açılan kapısı",
+      "point": [46.04873, 17.798847],
+      "model": "sziget-town-gate",
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Hancz kapıyı bugünkü Vár utca 10 parseline yerleştirir. Adresteki güncel yapı, kayıp kapının yalnız konum dayanağıdır.",
+      "sources": [ "kazi", "erken", "osm" ],
+      "yaw": -2.65,
+      "osm": "way/698254078"
+    },
+    {
+      "id": "tabya",
+      "name": "Yeni Şehir’in güneydoğu tabyası",
+      "point": [46.044017, 17.80321],
+      "model": "sziget-palisade",
+      "from": 1566,
+      "to": 1566.5,
+      "accuracy": "temsili",
+      "note": "Palankayı güneydoğu ve güneybatıda birer toprak burç koruyordu. Şekil ve uzaklıklar dönem anlatısına göre temsilîdir.",
+      "sources": [ "kazi", "arsiv", "muze", "osm" ],
+      "yaw": 0.77
+    },
+    {
+      "id": "tabya-sonra",
+      "name": "Yeni Şehir • yanan palanka",
+      "point": [46.044017, 17.80321],
+      "model": "sziget-ashes",
+      "from": 1566.5,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kuşatmanın ilk günlerinde Zrínyi Yeni Şehir’i ateşe verdirip savunmayı geriye çekti. Yanan palanka ile çöken ahşap desteğin görünümü temsilîdir.",
+      "sources": [ "arsiv", "tabya", "kazi", "osm" ],
+      "yaw": 0.77
+    },
+    {
+      "id": "toprak",
+      "name": "Kuzeydeki kuşatma bataryası",
+      "point": [46.05341, 17.797715],
+      "model": "sziget-battery",
+      "from": 1566.5,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Geç evre gravüründeki yapay toprak yükselti ve Osmanlı topları. Kuzey cephesinin tam atış noktası ölçülemediği için simge yaklaşık bir mevziyi anlatır.",
+      "sources": [ "gravur", "arsiv", "hendek", "osm" ],
+      "yaw": -0.22
+    },
+    {
+      "id": "eski",
+      "name": "Eski Şehir • Óváros",
+      "point": [46.04741, 17.79936],
+      "model": null,
+      "from": 1566,
+      "to": 1566.5,
+      "accuracy": "temsili",
+      "note": "Toprak dolgulu ahşap savunma hattı içindeki yerleşim. Bugünkü Zrínyi Meydanı yöresi merkez olarak seçildi. Evlerin sayısı ve dağılımı baskılara göre değişir.",
+      "sources": [ "arsiv", "plan", "muze", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "eski-sonra",
+      "name": "Osmanlıların aldığı Eski Şehir",
+      "point": [46.04741, 17.79936],
+      "model": null,
+      "from": 1566.5,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Eski Şehir’in düşmesinden sonra savunma kaleye çekildi. Sağlam palanka hattı bu evrede gösterilmiyor.",
+      "sources": [ "arsiv", "hendek", "gravur", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "ordugah",
+      "name": "Güneybatıdaki piyade ordugâhı",
+      "point": [46.04436, 17.79462],
+      "model": "camp",
+      "from": 1566,
+      "to": 1566.5,
+      "accuracy": "temsili",
+      "note": "Erken kuşatma gravüründe güneybatıda gösterilen Osmanlı piyade kampı. Kesin çadır konumları saptanamadı.",
+      "sources": [ "erken", "arsiv", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "guneydogu",
+      "name": "Güneydoğudaki kumanda çadırları",
+      "point": [46.043953, 17.80584],
+      "model": "tent",
+      "from": 1566,
+      "to": 1566.5,
+      "accuracy": "temsili",
+      "note": "Erken görünüşteki subay çadırları. Gravürdeki yerleşim kesin bir hükümdar otağıyla özdeşleştirilmedi.",
+      "sources": [ "erken", "arsiv", "osm" ],
+      "yaw": 0
+    }
+  ],
+  "water": [
+    [
+      [46.04433, 17.79902],
+      [46.04396, 17.79875],
+      [46.04342, 17.79891],
+      [46.04339, 17.80044],
+      [46.04335, 17.80159],
+      [46.04347, 17.80354],
+      [46.04397, 17.80382],
+      [46.04489, 17.80379],
+      [46.04525, 17.803672],
+      [46.04525, 17.803276],
+      [46.0443, 17.80352],
+      [46.044285, 17.803521],
+      [46.043835, 17.803471],
+      [46.0438, 17.803422],
+      [46.04391, 17.802892],
+      [46.043916, 17.802877],
+      [46.044078, 17.802639],
+      [46.043839, 17.800205],
+      [46.0437, 17.799337],
+      [46.043715, 17.799298],
+      [46.044085, 17.799008],
+      [46.044139, 17.799012],
+      [46.044404, 17.799285],
+      [46.04525, 17.79911],
+      [46.04525, 17.79886],
+      [46.04433, 17.79902]
+    ],
+    [
+      [46.04635, 17.79776],
+      [46.04565, 17.79879],
+      [46.04525, 17.79886],
+      [46.04525, 17.79911],
+      [46.045492, 17.79906],
+      [46.045536, 17.799081],
+      [46.045816, 17.799621],
+      [46.04582, 17.799633],
+      [46.04596, 17.800403],
+      [46.045959, 17.800422],
+      [46.045663, 17.80143],
+      [46.045939, 17.802328],
+      [46.045936, 17.802359],
+      [46.045496, 17.803199],
+      [46.04547, 17.80322],
+      [46.04525, 17.803276],
+      [46.04525, 17.803672],
+      [46.04611, 17.80339],
+      [46.04676, 17.80337],
+      [46.04752, 17.803119],
+      [46.04752, 17.802516],
+      [46.046581, 17.803065],
+      [46.046528, 17.803055],
+      [46.046088, 17.802495],
+      [46.04608, 17.802478],
+      [46.04579, 17.801078],
+      [46.045792, 17.801056],
+      [46.046028, 17.800425],
+      [46.045959, 17.799724],
+      [46.045962, 17.799703],
+      [46.046482, 17.798523],
+      [46.046501, 17.798504],
+      [46.047331, 17.798064],
+      [46.047358, 17.79806],
+      [46.04752, 17.798093],
+      [46.04752, 17.796936],
+      [46.04635, 17.79776]
+    ],
+    [
+      [46.04949, 17.78938],
+      [46.04886, 17.79013],
+      [46.04833, 17.79232],
+      [46.04809, 17.79423],
+      [46.04777, 17.79676],
+      [46.04752, 17.796936],
+      [46.04752, 17.798093],
+      [46.048079, 17.798208],
+      [46.04856, 17.79809],
+      [46.048608, 17.798114],
+      [46.048868, 17.798714],
+      [46.04887, 17.798722],
+      [46.04907, 17.799712],
+      [46.049071, 17.79972],
+      [46.049081, 17.80137],
+      [46.049081, 17.801376],
+      [46.048921, 17.802526],
+      [46.048888, 17.80256],
+      [46.048348, 17.80267],
+      [46.048328, 17.802669],
+      [46.047625, 17.802454],
+      [46.04752, 17.802516],
+      [46.04752, 17.803119],
+      [46.04782, 17.80302],
+      [46.04877, 17.80316],
+      [46.05028, 17.8033],
+      [46.05047, 17.803153],
+      [46.05047, 17.798528],
+      [46.050288, 17.7987],
+      [46.050221, 17.798681],
+      [46.050111, 17.798291],
+      [46.050124, 17.798249],
+      [46.050219, 17.798169],
+      [46.050043, 17.797808],
+      [46.049623, 17.796968],
+      [46.049628, 17.796925],
+      [46.049798, 17.796705],
+      [46.049855, 17.796697],
+      [46.049942, 17.796763],
+      [46.05047, 17.796058],
+      [46.05047, 17.789484],
+      [46.04949, 17.78938]
+    ],
+    [
+      [46.05109, 17.78955],
+      [46.05047, 17.789484],
+      [46.05047, 17.796058],
+      [46.050637, 17.795835],
+      [46.05071, 17.79585],
+      [46.050807, 17.796218],
+      [46.051098, 17.796482],
+      [46.05117, 17.79645],
+      [46.05117, 17.796272],
+      [46.050886, 17.796063],
+      [46.050869, 17.796036],
+      [46.050789, 17.795526],
+      [46.05079, 17.795513],
+      [46.05085, 17.795143],
+      [46.050874, 17.795112],
+      [46.05117, 17.79499],
+      [46.05117, 17.789674],
+      [46.05109, 17.78955]
+    ],
+    [
+      [46.05108, 17.80268],
+      [46.05117, 17.802513],
+      [46.05117, 17.797867],
+      [46.05047, 17.798528],
+      [46.05047, 17.803153],
+      [46.05108, 17.80268]
+    ],
+    [
+      [46.05117, 17.789674],
+      [46.05117, 17.79499],
+      [46.051284, 17.794942],
+      [46.051336, 17.794961],
+      [46.051546, 17.795371],
+      [46.051544, 17.795413],
+      [46.051442, 17.795562],
+      [46.051471, 17.796178],
+      [46.051442, 17.796219],
+      [46.051222, 17.796289],
+      [46.051186, 17.796283],
+      [46.05117, 17.796272],
+      [46.05117, 17.79645],
+      [46.051484, 17.796312],
+      [46.05154, 17.796341],
+      [46.051709, 17.797119],
+      [46.051849, 17.797506],
+      [46.051831, 17.797555],
+      [46.051641, 17.797665],
+      [46.051586, 17.797653],
+      [46.051513, 17.797543],
+      [46.05117, 17.797867],
+      [46.05117, 17.802513],
+      [46.05189, 17.80118],
+      [46.05266, 17.79958],
+      [46.05355, 17.79733],
+      [46.05478, 17.7963],
+      [46.05523, 17.79493],
+      [46.05456, 17.7941],
+      [46.05381, 17.79386],
+      [46.0531, 17.79242],
+      [46.05226, 17.79136],
+      [46.05117, 17.789674]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Almás gölü",
+      "point": [46.05016, 17.79375]
+    },
+    {
+      "name": "Bataklık",
+      "point": [46.05124, 17.80022]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Almás deresi • göle giriş",
+      "points": [
+        [46.06288, 17.79535],
+        [46.06057, 17.79537],
+        [46.05921, 17.7962],
+        [46.0579, 17.79725],
+        [46.05678, 17.79657],
+        [46.05598, 17.7956],
+        [46.05483, 17.7953]
+      ],
+      "sources": [ "kazi", "hendek", "osm" ],
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Modern akarsu doğrultusundan eski göl yatağına yaklaşık bağlanan üst çığır.",
+      "width": 7
+    },
+    {
+      "name": "Güneydoğu tahliyesi",
+      "points": [
+        [46.04359, 17.80342],
+        [46.04323, 17.80388],
+        [46.0427, 17.80341],
+        [46.04197, 17.80331],
+        [46.04081, 17.80288]
+      ],
+      "sources": [ "kazi", "hendek", "osm" ],
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Göl çıkışının yönü yaklaşık. Hancz, su düzeyinin güneydoğudaki bir bentle denetlendiğini belirtir.",
+      "width": 6
+    }
+  ],
+  "roads": [
+    {
+      "name": "Uzun kazıklı köprü",
+      "points": [
+        [46.04873, 17.798847],
+        [46.049411, 17.798339],
+        [46.050093, 17.797832]
+      ],
+      "sources": [ "erken", "kopru", "kazi", "muze", "osm" ],
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Vár utca 10 ile güney kapısı doğrultusunda, su üzerindeki yaklaşık köprü ekseni.",
+      "kind": "bridge"
+    },
+    {
+      "name": "Dış kale avlusu ve kısa köprü",
+      "points": [
+        [46.050093, 17.797832],
+        [46.0504, 17.79745],
+        [46.05068, 17.79683],
+        [46.05083, 17.79635],
+        [46.050962, 17.79601]
+      ],
+      "sources": [ "plan", "kazi", "yorum", "osm" ],
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İç kale hendeğindeki kısa geçişin kesin ayak yerleri bilinmiyor.",
+      "kind": "bridge"
+    },
+    {
+      "name": "İç kale avlusu",
+      "points": [
+        [46.050962, 17.79601],
+        [46.05108, 17.79579],
+        [46.05118, 17.79552]
+      ],
+      "sources": [ "kazi", "muze", "yorum", "osm" ],
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Eski Şehir’in kapı yolu",
+      "points": [
+        [46.04873, 17.798847],
+        [46.04832, 17.79887],
+        [46.04792, 17.79904],
+        [46.04741, 17.79936],
+        [46.04702, 17.79973],
+        [46.04638, 17.80004],
+        [46.04608, 17.80039]
+      ],
+      "sources": [ "kazi", "plan", "muze", "osm" ],
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü Vár utca ve Zrínyi Meydanı doğrultusu. Arkeolojik kanıtın güçlü olduğu kesim kuzeydeki kapıdır."
+    },
+    {
+      "name": "İki palanka arasındaki geçiş",
+      "points": [
+        [46.04608, 17.80039],
+        [46.04587, 17.80053],
+        [46.04523, 17.80078],
+        [46.04468, 17.80113],
+        [46.04434, 17.80127]
+      ],
+      "sources": [ "arsiv", "muze", "plan", "osm" ],
+      "from": 1566,
+      "to": 1566.5,
+      "accuracy": "yaklaşık",
+      "note": "İki yerleşim arasında kısa bir köprü bulunuyordu. Sonraki Rákóczi yolu ile genel yönü karşılaştırıldı.",
+      "kind": "bridge"
+    }
+  ],
+  "walls": [
+    {
+      "name": "İç kalenin tahkimatı",
+      "points": [
+        [46.0513, 17.79498],
+        [46.05151, 17.79539],
+        [46.0514, 17.79555],
+        [46.05143, 17.79618],
+        [46.05121, 17.79625],
+        [46.05091, 17.79603],
+        [46.05083, 17.79552],
+        [46.05089, 17.79515],
+        [46.0513, 17.79498]
+      ],
+      "sources": [ "kazi", "muze", "plan", "yorum", "osm" ],
+      "from": 1566,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kazı bulgularıyla ilişkilendirilen kuzeybatı kesimi, günümüzdeki burç avlusu içinde yaklaşık çevrelendi."
+    },
+    {
+      "name": "Dış kale • toprak ve ahşap çevrim",
+      "points": [
+        [46.0515, 17.79635],
+        [46.05167, 17.79713],
+        [46.05181, 17.79752],
+        [46.05162, 17.79763],
+        [46.05152, 17.79748],
+        [46.05026, 17.79867],
+        [46.05015, 17.79828],
+        [46.05027, 17.79818],
+        [46.05008, 17.79779],
+        [46.04966, 17.79695],
+        [46.04983, 17.79673],
+        [46.04995, 17.79682],
+        [46.05067, 17.79586],
+        [46.05077, 17.79624],
+        [46.05109, 17.79653],
+        [46.0515, 17.79635]
+      ],
+      "sources": [ "muze", "kazi", "plan", "osm" ],
+      "from": 1566,
+      "to": 1566.5,
+      "accuracy": "yaklaşık",
+      "note": "Sonraki Osmanlı taş burçlarıyla karışmaması için ana savunma sınırı sadeleştirilerek izlenir."
+    },
+    {
+      "name": "Eski Şehir palankası",
+      "points": [
+        [46.04883, 17.79873],
+        [46.04903, 17.79972],
+        [46.04904, 17.80137],
+        [46.04888, 17.80252],
+        [46.04834, 17.80263],
+        [46.04762, 17.80241],
+        [46.04656, 17.80303],
+        [46.04612, 17.80247],
+        [46.04583, 17.80107],
+        [46.04607, 17.80043],
+        [46.046, 17.79972],
+        [46.04652, 17.79854],
+        [46.04735, 17.7981],
+        [46.04808, 17.79825],
+        [46.04857, 17.79813],
+        [46.04883, 17.79873]
+      ],
+      "sources": [ "muze", "plan", "erken", "osm" ],
+      "from": 1566,
+      "to": 1566.5,
+      "accuracy": "yaklaşık",
+      "note": "Kent kapısı konumuna göre yaklaşık dış çizgi. Zrínyi Meydanı ile doğudaki sokaklar yalnız coğrafi dayanak sağlar."
+    },
+    {
+      "name": "Yeni Şehir palankası",
+      "points": [
+        [46.04578, 17.79964],
+        [46.04592, 17.80041],
+        [46.04562, 17.80143],
+        [46.0459, 17.80234],
+        [46.04546, 17.80318],
+        [46.04429, 17.80348],
+        [46.04384, 17.80343],
+        [46.04395, 17.8029],
+        [46.04412, 17.80265],
+        [46.04388, 17.8002],
+        [46.04374, 17.79933],
+        [46.04411, 17.79904],
+        [46.04439, 17.79933],
+        [46.0455, 17.7991],
+        [46.04578, 17.79964]
+      ],
+      "sources": [ "arsiv", "muze", "kazi", "osm" ],
+      "from": 1566,
+      "to": 1566.5,
+      "accuracy": "yaklaşık",
+      "note": "İki güney tabyasını içeren temsilî hat. Güney mahallesinin kesin çevrimi belirlenemedi."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "kazi", "plan", "arsiv", "hendek", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Almás üzerinde bentle tutulan göl ve palankaların çevresindeki sular, Hancz’ın verdiği doğu ve batı genişliklerinden tahmin edildi. Su boşaltıldıkça bataklıklar kurudu. Dolgu ve çekilme miktarı bilinmediğinden iki evrede de eski yatak korunur."
+    },
+    {
+      "sources": [ "kazi", "plan", "arsiv", "hendek", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Dört savunma adasının çevresini tek kıyı hattıyla göstermek için bölünen göl ve hendekler. Parçalar arasında set yoktur."
+    },
+    {
+      "sources": [ "kazi", "plan", "arsiv", "hendek", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Dört savunma adasının çevresini tek kıyı hattıyla göstermek için bölünen göl ve hendekler. Parçalar arasında set yoktur."
+    },
+    {
+      "sources": [ "kazi", "plan", "arsiv", "hendek", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Dört savunma adasının çevresini tek kıyı hattıyla göstermek için bölünen göl ve hendekler. Parçalar arasında set yoktur."
+    },
+    {
+      "sources": [ "kazi", "plan", "arsiv", "hendek", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Dört savunma adasının çevresini tek kıyı hattıyla göstermek için bölünen göl ve hendekler. Parçalar arasında set yoktur."
+    },
+    {
+      "sources": [ "kazi", "plan", "arsiv", "hendek", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Dört savunma adasının çevresini tek kıyı hattıyla göstermek için bölünen göl ve hendekler. Parçalar arasında set yoktur."
+    }
+  ]
+}

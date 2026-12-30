@@ -1,0 +1,596 @@
+{
+  "id": "bursa",
+  "name": "Bursa",
+  "center": [40.1853, 29.0574],
+  "epochs": [
+    {
+      "year": 1325,
+      "label": "Kuşatma",
+      "focus": "hisar",
+      "scene": "bursa-abluka"
+    },
+    {
+      "year": 1326,
+      "label": "Teslim ve Hisar",
+      "focus": "gumus",
+      "scene": "bursa-teslim"
+    },
+    {
+      "year": 1340,
+      "label": "Orhan Gazi çarşısı",
+      "focus": "emir",
+      "scene": "bursa"
+    },
+    {
+      "year": 1366,
+      "label": "Çekirge’ye doğru",
+      "focus": "hudavendigar",
+      "scene": "bursa"
+    },
+    {
+      "year": 1373,
+      "label": "Bey Sarayı’nda Anadolu haberleri",
+      "focus": "bey",
+      "scene": "anadolu-haber"
+    },
+    {
+      "year": 1400,
+      "label": "Yıldırım devri",
+      "focus": "ulu",
+      "scene": "iki-merkez"
+    },
+    {
+      "year": 1413,
+      "label": "Şehrin onarımı",
+      "focus": "ulu",
+      "scene": "bursa-onarim"
+    },
+    {
+      "year": 1421,
+      "label": "Yeşil Külliye",
+      "focus": "turbe",
+      "scene": "bursa-imar"
+    },
+    {
+      "year": 1426,
+      "label": "Muradiye",
+      "focus": "muradiye",
+      "scene": "bursa-culus"
+    },
+    {
+      "year": 1491,
+      "label": "İpek ticareti",
+      "focus": "koza",
+      "scene": "bursa"
+    }
+  ],
+  "note": "Hisar’ın doğusundaki ticaret çekirdeği ile ovaya açılan külliyeler zaman içinde gelişti. Kaybolan sur parçaları ve iki dere arasındaki geçişler yaklaşık çizildi. Çarşı 1340’ta, Ulu Cami tamamlanma aralığının sonunda gösteriliyor.",
+  "sources": [
+    {
+      "id": "surlar",
+      "title": "Bursa Alan Başkanlığı • Bursa surları",
+      "url": "https://alanbaskanligi.bursa.bel.tr/bursa-surlari",
+      "note": "Beş kapı, güneyde çift duvar ve onarımlar."
+    },
+    {
+      "id": "top",
+      "title": "Bursa Alan Başkanlığı • Osmangazi Türbesi",
+      "url": "https://alanbaskanligi.bursa.bel.tr/osmangazi-turbesi",
+      "note": "Gümüşlü Kümbet ve 19. yüzyıldaki yeniden yapım."
+    },
+    {
+      "id": "bey",
+      "title": "Bursa Büyükşehir Belediyesi • Bursa Bey Sarayı",
+      "url": "https://www.bursamuze.com/upload/dosyalar/bursa-bey-saray-kitab_9b5b3e4acf7c73b029112023142456000000.pdf",
+      "note": "Hisar içindeki sarayın konumuna ilişkin araştırmalar."
+    },
+    {
+      "id": "saray",
+      "title": "Bursa’da Zaman • Kayıp bir hazine",
+      "url": "https://www.bursa.bel.tr/dosyalar/yayinlar/bursadazaman_10.pdf",
+      "note": "Tophane’deki saray alanı ve Orhan devri."
+    },
+    {
+      "id": "han",
+      "title": "TDV • Emir Hanı",
+      "url": "https://islamansiklopedisi.org.tr/emir-hani",
+      "note": "Orhan Gazi Külliyesi ve ilk çarşı çekirdeği."
+    },
+    {
+      "id": "orhan",
+      "title": "Bursa Alan Başkanlığı • Hanlar Bölgesi",
+      "url": "https://alanbaskanligi.bursa.bel.tr/wp-content/uploads/hanlar-bolgesi.pdf",
+      "note": "Envanter, yapı tarihleri ve vaziyet planı."
+    },
+    {
+      "id": "kulliye",
+      "title": "Bursa Alan Başkanlığı • Sultan külliyeleri",
+      "url": "https://alanbaskanligi.bursa.bel.tr/wp-content/uploads/sultan-kulliyeleri.pdf",
+      "note": "Batı ve doğu tepelerinde imar. Muradiye kitabesi."
+    },
+    {
+      "id": "yildirim",
+      "title": "TDV • Yıldırım Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/yildirim-kulliyesi",
+      "note": "1391–1395 yapım aralığı."
+    },
+    {
+      "id": "ulu",
+      "title": "Bursa Alan Başkanlığı • Ulu Cami",
+      "url": "https://alanbaskanligi.bursa.bel.tr/ulu-cami",
+      "note": "1396–1400 yapım aralığı. Plan 69 × 55 m."
+    },
+    {
+      "id": "bedesten",
+      "title": "TDV • Bedesten",
+      "url": "https://islamansiklopedisi.org.tr/bedesten",
+      "note": "XIV. yüzyıl sonunda ikinci ticari merkez."
+    },
+    {
+      "id": "yesil",
+      "title": "Bursa İl Kültür ve Turizm Müdürlüğü • Camiler",
+      "url": "https://bursa.ktb.gov.tr/TR-70236/camiler.html",
+      "note": "Yeşil Cami ve Ulu Cami."
+    },
+    {
+      "id": "turbe",
+      "title": "Bursa Turizm Portalı • Yeşil Türbe",
+      "url": "https://www.gotobursa.com.tr/en/mekan/yesil-the-green-tomb-42",
+      "note": "1421, caminin güneyindeki tepe."
+    },
+    {
+      "id": "koza",
+      "title": "TDV • Koza Hanı",
+      "url": "https://islamansiklopedisi.org.tr/koza-hani",
+      "note": "1490–1491, açılış ve vakfiye."
+    },
+    {
+      "id": "kentsel",
+      "title": "UNESCO • Bursa ve Cumalıkızık",
+      "url": "https://whc.unesco.org/en/list/1452",
+      "note": "Külliyelerin şehir gelişimiyle ilişkisi."
+    },
+    {
+      "id": "burc",
+      "title": "Kültür Portalı • Bursa surları",
+      "url": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/bursa-surlari",
+      "note": "Zindan Kapı’nın doğusuna 1418’de eklenen köşeli burç."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Hanlar yolunda Emir ve Koza hanlarının kuzeyindeki güncel Kapalı Çarşı ve Uzun Çarşı eksenleri yol gösterdi (26456016, 1058573543). Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "hisar",
+      "name": "Hisar Kapısı",
+      "point": [40.185522, 29.057782],
+      "model": "bursa-hisar",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kalenin doğu girişini çarşı yönüne bağlayan ana kapı. Saltanat Kapısı adıyla da bilinir.",
+      "sources": [ "surlar", "osm" ],
+      "yaw": 1.19,
+      "osm": "way/1271781053"
+    },
+    {
+      "id": "zindan-ilk",
+      "name": "Zindan Kapı",
+      "point": [40.18396, 29.04956],
+      "model": null,
+      "from": 1280,
+      "to": 1418,
+      "accuracy": "yaklaşık",
+      "note": "Cilimboz vadisine dayanan güneybatı savunma hattı. Çelebi Mehmed döneminde köşeli burç eklenecek.",
+      "sources": [ "surlar", "burc", "osm" ],
+      "yaw": -0.72,
+      "osm": "way/1009347302"
+    },
+    {
+      "id": "zindan",
+      "name": "Zindan Kapı ve köşeli burç",
+      "point": [40.18396, 29.04956],
+      "model": "bursa-zindan",
+      "from": 1418,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Daha eski kapının doğusuna Çelebi Mehmed’in 1418’de yaptırdığı köşeli burç eklendi.",
+      "sources": [ "surlar", "burc", "osm" ],
+      "yaw": -0.72,
+      "osm": "way/1009347302"
+    },
+    {
+      "id": "yer",
+      "name": "Yer Kapısı",
+      "point": [40.18243, 29.0563],
+      "model": "gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yerkapı çevresindeki güney savunma hattı çift duvarlıydı. Simge genel bir sur kapısıdır.",
+      "sources": [ "surlar", "osm" ],
+      "yaw": 0,
+      "osm": "way/253509247"
+    },
+    {
+      "id": "pinar",
+      "name": "Pınarbaşı Kapısı",
+      "point": [40.18268, 29.0577],
+      "model": "gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Su Kapısı olarak da anılan geçit Pınarbaşı yönüne açılır.",
+      "sources": [ "surlar", "osm" ],
+      "yaw": 0.52,
+      "osm": "node/2537963096"
+    },
+    {
+      "id": "saray-once",
+      "name": "İç kale ve tekfurun merkezi",
+      "point": [40.18718, 29.05555],
+      "model": "bursa-citadel",
+      "from": 1280,
+      "to": 1326,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeydeki hâkim tepe yönetim merkezine ayrılmıştı. Yapıların o günkü planı kesin olarak bilinmiyor.",
+      "sources": [ "bey", "saray" ],
+      "yaw": 0.21
+    },
+    {
+      "id": "bey",
+      "name": "Bey Sarayı",
+      "point": [40.18718, 29.05555],
+      "model": "bursa-palace",
+      "from": 1326,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Tophane’deki saray alanı Orhan Bey’in döneminde Osmanlı yönetim merkezi oldu. 1326 işlev değişimini gösterir. Bina planı ve bitiş yılı kesin değildir.",
+      "sources": [ "bey", "saray" ],
+      "yaw": 0.21
+    },
+    {
+      "id": "manastir",
+      "name": "Gümüşlü Kümbet",
+      "point": [40.18677, 29.05732],
+      "model": "bursa-gumus",
+      "from": 1280,
+      "to": 1326,
+      "accuracy": "konum",
+      "note": "Bizans dönemi manastırına bağlanan yapı alanı. İlk yapının dış görünüşü yorumlandı.",
+      "sources": [ "top", "osm" ],
+      "yaw": 0.2,
+      "osm": "way/325992025"
+    },
+    {
+      "id": "gumus",
+      "name": "Gümüşlü Kümbet ve Osman’ın kabri",
+      "point": [40.18677, 29.05732],
+      "model": "bursa-gumus",
+      "from": 1326,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Fetihten sonra Osman Gazi’nin kabrinin taşındığı yer. Bugünkü türbe 1855 depremi sonrasındaki yeniden yapımdır.",
+      "sources": [ "top", "osm" ],
+      "yaw": 0.2,
+      "osm": "way/325992025"
+    },
+    {
+      "id": "orhan",
+      "name": "Orhan Gazi Camii",
+      "point": [40.183933, 29.064113],
+      "model": "bursa-orhan",
+      "from": 1339,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1339 tarihli cami, Hisar dışında gelişen külliyenin bir parçasıydı. Çarşı onun batısında büyüdü.",
+      "sources": [ "orhan", "han", "osm" ],
+      "yaw": -2.68,
+      "osm": "way/255187109"
+    },
+    {
+      "id": "emir",
+      "name": "Emir Hanı",
+      "point": [40.184506, 29.062328],
+      "model": "bursa-emirhan",
+      "from": 1340,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bey Hanı olarak da anılan iki katlı avlulu han, 1339–1340 tarihli külliyenin ticaret odağı oldu.",
+      "sources": [ "han", "orhan", "osm" ],
+      "yaw": 0.07,
+      "osm": "relation/3392362"
+    },
+    {
+      "id": "hudavendigar",
+      "name": "Hüdavendigâr Külliyesi",
+      "point": [40.202366, 29.021103],
+      "model": "bursa-hudavendigar",
+      "from": 1366,
+      "to": null,
+      "accuracy": "konum",
+      "note": "I. Murad’ın Çekirge’de, ovaya bakan tepede kurdurduğu külliye. Cami ve medrese aynı yapının iki katında yer alır.",
+      "sources": [ "kulliye", "kentsel", "osm" ],
+      "yaw": -2.68,
+      "osm": "way/566744652"
+    },
+    {
+      "id": "yildirim",
+      "name": "Yıldırım Camii",
+      "point": [40.187475, 29.082431],
+      "model": "bursa-yildirim",
+      "from": 1395,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Şehrin doğusunda 1391–1395 arasında yapılan külliyeye medrese ve darüşşifa eşlik etti.",
+      "sources": [ "yildirim", "osm" ],
+      "yaw": -2.63,
+      "osm": "way/247424180"
+    },
+    {
+      "id": "bedesten",
+      "name": "Yıldırım Bedesteni",
+      "point": [40.18515, 29.062124],
+      "model": "bursa-bedesten",
+      "from": 1400,
+      "to": null,
+      "accuracy": "konum",
+      "note": "XIV. yüzyıl sonunda ticaret hattı boyunca uzanan kapalı çarşı. Başlangıç yılı yaklaşık verildi.",
+      "sources": [ "bedesten", "orhan", "osm" ],
+      "yaw": 0.1,
+      "osm": "way/1063228547"
+    },
+    {
+      "id": "ulu",
+      "name": "Ulu Cami",
+      "point": [40.183923, 29.061882],
+      "model": "bursa-ulucami",
+      "from": 1400,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Yıldırım Bayezid’in 1396–1400 arasında yaptırdığı, yirmi kubbeli cami. Büyük ibadet alanı hanların güneyinde yer alır.",
+      "sources": [ "ulu", "yesil", "osm" ],
+      "yaw": -2.76,
+      "osm": "way/26434413",
+      "span": 69
+    },
+    {
+      "id": "yesil",
+      "name": "Yeşil Cami",
+      "point": [40.18219, 29.074647],
+      "model": "green-imaret",
+      "from": 1419,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Çelebi Mehmed’in doğu yakasında 1419’da yaptırdığı cami. İç bezeme çalışmaları sonraki yıllarda da sürdü.",
+      "sources": [ "yesil", "kulliye", "osm" ],
+      "yaw": -2.68,
+      "osm": "way/337880066"
+    },
+    {
+      "id": "turbe",
+      "name": "Yeşil Türbe",
+      "point": [40.181412, 29.074883],
+      "model": "bursa-green-tomb",
+      "from": 1421,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Caminin güneyinde yer alan, çini kaplı sekizgen türbe. 1421’de Çelebi Mehmed için inşa edildi.",
+      "sources": [ "turbe", "osm" ],
+      "yaw": -2.7,
+      "osm": "way/254313386"
+    },
+    {
+      "id": "muradiye",
+      "name": "Muradiye Camii",
+      "point": [40.191015, 29.046501],
+      "model": "bursa-muradiye",
+      "from": 1426,
+      "to": null,
+      "accuracy": "konum",
+      "note": "II. Murad’ın külliyesinin merkezindeki cami 1425–1426 arasında tamamlandı. Sonradan gelişecek hazirenin yeridir.",
+      "sources": [ "kulliye", "osm" ],
+      "yaw": -2.58,
+      "osm": "way/397551853"
+    },
+    {
+      "id": "koza",
+      "name": "Koza Hanı",
+      "point": [40.184379, 29.063538],
+      "model": "bursa-kozahan",
+      "from": 1491,
+      "to": null,
+      "accuracy": "konum",
+      "note": "II. Bayezid devrinde, 29 Eylül 1491’de açılan han. İki katlı revaklar ve avlu ortasındaki mescit belirleyici öğeleridir.",
+      "sources": [ "koza", "osm" ],
+      "yaw": 0.12,
+      "osm": "relation/1018973"
+    }
+  ],
+  "water": [],
+  "waterLabels": [],
+  "rivers": [
+    {
+      "name": "Cilimboz",
+      "points": [
+        [40.163, 29.036],
+        [40.17761, 29.04671],
+        [40.1812, 29.04908],
+        [40.18242, 29.04944],
+        [40.18337, 29.04897],
+        [40.18435, 29.04914],
+        [40.1853, 29.04872],
+        [40.18588, 29.04783],
+        [40.18703, 29.04766],
+        [40.18932, 29.04986],
+        [40.192, 29.05025],
+        [40.195, 29.0496],
+        [40.2026, 29.0478],
+        [40.227, 29.0491]
+      ],
+      "sources": [ "surlar", "osm" ],
+      "from": 1280,
+      "to": null,
+      "width": 12,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Gökdere",
+      "points": [
+        [40.159, 29.0601],
+        [40.17386, 29.06198],
+        [40.17507, 29.06304],
+        [40.17604, 29.06244],
+        [40.17906, 29.06725],
+        [40.18125, 29.06987],
+        [40.18412, 29.07351],
+        [40.18703, 29.07734],
+        [40.19186, 29.08166],
+        [40.19909, 29.08601],
+        [40.21518, 29.08914],
+        [40.232, 29.097]
+      ],
+      "sources": [ "osm", "kentsel" ],
+      "from": 1280,
+      "to": null,
+      "width": 17,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Kale içi",
+      "points": [
+        [40.18396, 29.04956],
+        [40.18522, 29.0524],
+        [40.18554, 29.05474],
+        [40.185522, 29.057782]
+      ],
+      "sources": [ "surlar", "bey" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Saray yolu",
+      "points": [
+        [40.18243, 29.0563],
+        [40.18475, 29.05561],
+        [40.18554, 29.05474],
+        [40.18718, 29.05555]
+      ],
+      "sources": [ "surlar", "bey" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Hanlar yolu",
+      "points": [
+        [40.185522, 29.057782],
+        [40.18409, 29.05945],
+        [40.184855, 29.061434],
+        [40.184825, 29.062011],
+        [40.18479, 29.062673],
+        [40.184786, 29.063183],
+        [40.184797, 29.06393],
+        [40.184695, 29.064655],
+        [40.18444, 29.0661]
+      ],
+      "sources": [ "orhan", "han", "osm" ],
+      "from": 1340,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Çekirge yönü",
+      "points": [
+        [40.18718, 29.05555],
+        [40.18868, 29.05242],
+        [40.18933, 29.04714],
+        [40.19115, 29.04093],
+        [40.19426, 29.03353],
+        [40.19945, 29.02558],
+        [40.202366, 29.021103]
+      ],
+      "sources": [ "kentsel", "kulliye" ],
+      "from": 1366,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Yıldırım yönü",
+      "points": [
+        [40.18444, 29.0661],
+        [40.1847, 29.07005],
+        [40.18546, 29.07519],
+        [40.18686, 29.08078],
+        [40.187475, 29.082431]
+      ],
+      "sources": [ "kentsel", "yildirim" ],
+      "from": 1395,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Yeşil yönü",
+      "points": [
+        [40.1847, 29.07005],
+        [40.18279, 29.07212],
+        [40.18219, 29.074647]
+      ],
+      "sources": [ "kentsel", "turbe" ],
+      "from": 1419,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Hisar çevresi",
+      "points": [
+        [40.185522, 29.057782],
+        [40.18479, 29.05826],
+        [40.18439, 29.05839],
+        [40.18296, 29.05808],
+        [40.18268, 29.0577],
+        [40.18247, 29.0568],
+        [40.18243, 29.0563],
+        [40.18246, 29.0553],
+        [40.18271, 29.05457],
+        [40.18289, 29.0534],
+        [40.18391, 29.05028],
+        [40.18396, 29.04956],
+        [40.1851, 29.05003],
+        [40.1862, 29.0513],
+        [40.1876, 29.05167],
+        [40.18793, 29.05427],
+        [40.18809, 29.05629],
+        [40.18738, 29.05776],
+        [40.185522, 29.057782]
+      ],
+      "sources": [ "surlar", "osm", "bey" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Güney dış suru",
+      "points": [
+        [40.18257, 29.05771],
+        [40.18227, 29.05672],
+        [40.18224, 29.05547],
+        [40.18256, 29.05425],
+        [40.1837, 29.04967]
+      ],
+      "sources": [ "surlar", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ]
+}

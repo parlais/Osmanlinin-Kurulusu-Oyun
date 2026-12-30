@@ -1,0 +1,15 @@
+{
+  "asset": "horse",
+  "source_model_id": "01a2c306-321b-76a2-a7d9-dc892c01eafd",
+  "export_id": "01a2c307-93de-72b1-a497-947f9b91c33d",
+  "task_id": "01a2c307-93d2-7871-8235-16180e438b32",
+  "bytes": 5833548,
+  "sha256": "e57774b66ecb3d634ddfa2d2aac3fb73212c31f24f6b12b1a9bab21380d44b02",
+  "triangles": 11776,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

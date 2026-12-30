@@ -1,0 +1,214 @@
+{
+  "id": "bafeus",
+  "name": "Bafeus · Yalakova",
+  "center": [40.692, 29.502],
+  "epochs": [
+    {
+      "year": 1302,
+      "label": "Yalakdere ve Hersek",
+      "focus": "ova",
+      "scene": "bafeus"
+    }
+  ],
+  "note": "27 Temmuz 1302 karşılaşması için Halil İnalcık’ın Yalakova okumasını izledik. Kesin savaş alanı, kıyı ve çıkartma noktası tartışmalıdır. Çobankale’yi vadi üzerindeki konumuyla gösterdik. Ona doğrudan Koyunhisar adını vermedik.",
+  "sources": [
+    {
+      "id": "osman",
+      "title": "TDV • Osman I",
+      "url": "https://islamansiklopedisi.org.tr/osman-i",
+      "note": "Yalakovadaki ova ile İznik yolunun birleşimi."
+    },
+    {
+      "id": "belleten",
+      "title": "H. İnalcık • Osman Beg, Belleten 71",
+      "url": "https://belleten.gov.tr/tam-metin/2716/tur",
+      "note": "Hersek iskelesi ve Koyunhisar’ın Dimbos’tan ayrımı."
+    },
+    {
+      "id": "kazi",
+      "title": "İnanan ve Seçkin • Çobankale, s. 438, şekil 1–3",
+      "url": "https://dergipark.org.tr/tr/download/article-file/1849965#page=2",
+      "note": "Vadi içindeki tepe, Foss planı ve kuzey surunun fotoğrafı."
+    },
+    {
+      "id": "tay",
+      "title": "Türkiye Arkeolojik Yerleşmeleri • Çoban Kale",
+      "url": "http://www.tayproject.org/TAYBizansMar.fm$Retrieve?YerlesmeNo=20091&html=bizansdetailt.html&layout=web",
+      "note": "Karadere, dere kolları ve geçişle ilişkisi."
+    },
+    {
+      "id": "altinova",
+      "title": "Altınova Belediyesi • Çoban Kale",
+      "url": "https://altinova.bel.tr/public/tarihi-merkez/coban-kale/2",
+      "note": "Hersek ve İznik arasındaki yol."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "hisar",
+      "name": "Çobankale",
+      "point": [40.65218, 29.49508],
+      "model": "cobankale",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yalakdere’nin kıvrımları arasındaki tepe. Kazı yayınının yer bulduru görseli, köy yolu ve güncel yükselti birlikte kullanıldı. Surların üzeri ve iç avlu yorumdur.",
+      "sources": [ "kazi", "tay", "altinova", "osm" ],
+      "yaw": -0.35
+    },
+    {
+      "id": "gecit",
+      "name": "İznik yolu çıkışı",
+      "point": [40.6713, 29.5033],
+      "model": "pass",
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Ana yolun ovaya ulaştığı geçit işareti. Öncülerin çarpıştığı tepeye kesin bir nokta verilmedi.",
+      "sources": [ "osman", "belleten" ],
+      "yaw": 0.08
+    },
+    {
+      "id": "ova",
+      "name": "Yalakova karşılaşma alanı",
+      "point": [40.7016, 29.5071],
+      "model": "camp",
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Ova içindeki işaret 1302 savaşını temsil eder. Orduların dizilişi ve çatışmanın sınırları için güvenilir ölçüm yok.",
+      "sources": [ "osman", "belleten" ],
+      "yaw": -0.41
+    },
+    {
+      "id": "helen",
+      "name": "Helenopolis çevresi",
+      "point": [40.723177, 29.507412],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Hersek’teki tarihî yerleşim. Kentin eski dokusuna veya 1302’deki büyüklüğüne dair bir çevre çizgisi eklemedik.",
+      "sources": [ "tay", "altinova", "osm" ],
+      "yaw": 0,
+      "osm": "node/1943916849"
+    },
+    {
+      "id": "iskele",
+      "name": "Hersek Dili · iskele hattı",
+      "point": [40.7301, 29.51006],
+      "model": "dock",
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Körfez geçişi ve Bizans kuvvetlerinin karaya çıkışı için kıyı şeridi. Modern iskele ve köprü bu haritaya dahil edilmedi.",
+      "sources": [ "belleten", "altinova", "osm" ],
+      "yaw": 2.943
+    }
+  ],
+  "water": [
+    [
+      [40.743, 29.5147],
+      [40.7351, 29.5169],
+      [40.725, 29.519],
+      [40.7121, 29.5331],
+      [40.7024, 29.5439],
+      [40.69, 29.575],
+      [40.682, 29.61],
+      [40.676, 29.7],
+      [40.81, 29.7],
+      [40.81, 29.34],
+      [40.701, 29.34],
+      [40.701, 29.454],
+      [40.70896, 29.47287],
+      [40.714, 29.4837],
+      [40.7189, 29.49],
+      [40.7278, 29.5],
+      [40.7315, 29.5055],
+      [40.73675, 29.5111],
+      [40.743, 29.5147]
+    ],
+    [
+      [40.7143, 29.52693],
+      [40.71202, 29.51948],
+      [40.7123, 29.51618],
+      [40.718, 29.50618],
+      [40.7206, 29.51387],
+      [40.72471, 29.51554],
+      [40.72446, 29.51842],
+      [40.72113, 29.52011]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "point": [40.74365, 29.4899],
+      "name": "İzmit Körfezi"
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Yalakdere",
+      "points": [
+        [40.64, 29.50344],
+        [40.64404, 29.49748],
+        [40.6447, 29.49274],
+        [40.64816, 29.48996],
+        [40.65012, 29.49311],
+        [40.6483, 29.49625],
+        [40.64906, 29.49846],
+        [40.65419, 29.49696],
+        [40.65638, 29.49975],
+        [40.65507, 29.4926],
+        [40.65847, 29.49126],
+        [40.66047, 29.49455],
+        [40.65908, 29.49778],
+        [40.66628, 29.50185],
+        [40.66836, 29.50545],
+        [40.67817, 29.50648],
+        [40.68054, 29.50347],
+        [40.68392, 29.50333],
+        [40.68852, 29.50291],
+        [40.69576, 29.49921],
+        [40.70018, 29.50006],
+        [40.70299, 29.49697],
+        [40.7043, 29.48796],
+        [40.7089, 29.47287]
+      ],
+      "sources": [ "kazi", "osm" ],
+      "from": 1280,
+      "to": null,
+      "width": 14,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Vadi geçişi",
+      "points": [
+        [40.6289, 29.50972],
+        [40.6419, 29.5011],
+        [40.6494, 29.4999],
+        [40.65591, 29.50185],
+        [40.6617, 29.5012],
+        [40.6713, 29.5033],
+        [40.678, 29.5051],
+        [40.69, 29.50705],
+        [40.7016, 29.5071],
+        [40.712, 29.5032],
+        [40.723177, 29.507412],
+        [40.7301, 29.51006]
+      ],
+      "sources": [ "tay", "osman", "belleten" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": []
+}

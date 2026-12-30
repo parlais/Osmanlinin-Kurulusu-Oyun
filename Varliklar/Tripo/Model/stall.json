@@ -1,0 +1,15 @@
+{
+  "asset": "stall",
+  "source_model_id": "01a2c554-6f49-7d6c-b85c-369125cb7743",
+  "export_id": "01a2c554-8c18-7c87-84ca-7d7ddb09982e",
+  "task_id": "01a2c554-8c0d-7f17-8be2-95a269b2ec53",
+  "bytes": 5870724,
+  "sha256": "3db5aa039abf775d77ad1b360cd742e245406d1690ca0b0125159c24a5f3c471",
+  "triangles": 11182,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

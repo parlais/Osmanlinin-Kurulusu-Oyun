@@ -1,0 +1,15 @@
+{
+  "asset": "farmer",
+  "source_model_id": "01a2c517-d33d-7aa5-8405-e1df8c48bac0",
+  "export_id": "01a2c518-0f21-712d-86f8-5878cd558ebb",
+  "task_id": "01a2c518-0f16-7d02-9f26-b9ea6197cad6",
+  "bytes": 6212600,
+  "sha256": "4e94ef9d69a212ff11cd4381eebf93d0c0c52c38752d9d47520b202890723c77",
+  "triangles": 11454,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

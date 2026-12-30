@@ -1,0 +1,15 @@
+{
+  "asset": "student",
+  "source_model_id": "01a2c51a-0579-77c5-ac8b-6b707e683480",
+  "export_id": "01a2c51a-1c16-765d-91d2-5bdb985965df",
+  "task_id": "01a2c51a-1c0b-7331-9426-ad65890dc1fa",
+  "bytes": 5639940,
+  "sha256": "520bb941d32a497a75576c1bda943202613a92e7c67996d75e5bbcaaac6e7bfb",
+  "triangles": 11704,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

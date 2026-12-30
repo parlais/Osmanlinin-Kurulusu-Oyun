@@ -1,0 +1,250 @@
+{
+  "id": "bilecik",
+  "name": "Bilecik",
+  "center": [40.14342, 29.98874],
+  "epochs": [
+    {
+      "year": 1299,
+      "label": "Belekoma geçidi",
+      "focus": "kale",
+      "scene": "bilecik"
+    },
+    {
+      "year": 1331,
+      "label": "Zâviye ve Orhan Camii",
+      "focus": "orhan",
+      "scene": "bilecik"
+    },
+    {
+      "year": 1520,
+      "label": "Vadi mahalleleri",
+      "focus": "pazar",
+      "scene": "bilecik"
+    }
+  ],
+  "note": "Eski Bilecik iki dere arasındaki kayalık çıkıntıda gelişti. Kaleden az sayıda duvar kalır. Burçları ve vadiye inen güzergâhı temsilen kurduk. 1299 geleneksel tarihtir. Bugünkü şehir merkezi batıda kalır.",
+  "sources": [
+    {
+      "id": "il",
+      "title": "Bilecik İl Kültür ve Turizm Müdürlüğü • Tarihçe",
+      "url": "https://bilecik.ktb.gov.tr/tr-69066/tarihce.html",
+      "note": "Belekoma ve iki dere arasındaki kayalık."
+    },
+    {
+      "id": "vadi",
+      "title": "BŞEÜ Sosyal Bilimler Dergisi • Hamsu Vadisi, s. 33 ve 40",
+      "url": "https://dergipark.org.tr/tr/download/article-file/2147240",
+      "note": "Kale ve yol konumu, XVI. yüzyıl mahalleleri ile vadi kazıları. Çağdaş turizm projesi tarihî plana eklenmedi."
+    },
+    {
+      "id": "zaviye",
+      "title": "TDV • Edebâli Zâviyesi",
+      "url": "https://islamansiklopedisi.org.tr/edebali-zaviyesi",
+      "note": "Kabirler ve kuzeye açılan ahşap sofayla birbirine bağlanan yapılar."
+    },
+    {
+      "id": "orhan",
+      "title": "TDV • Orhan Gazi Camii ve İmareti",
+      "url": "https://islamansiklopedisi.org.tr/orhan-gazi-camii-ve-imareti",
+      "note": "1331 kabulü, diğer tarihleme, tabhâneli imaret ve daha geç minareler."
+    },
+    {
+      "id": "minare",
+      "title": "Bilecik İl Kültür ve Turizm Müdürlüğü • İnanç turizmi",
+      "url": "https://bilecik.ktb.gov.tr/TR-69129/inanc-turizmi.html",
+      "note": "Kayada ayrı minare ve sonraki onarımlar."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "kale",
+      "name": "Belekoma Kalesi",
+      "point": [40.144047, 29.990156],
+      "model": "belekoma",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Hamsu ile Tabakhane dereleri arasındaki kaya çıkıntısı. Kale alanı biliniyor. Az sayıda duvar izinden kule sayısını ve çatı biçimlerini saptamak mümkün değil.",
+      "sources": [ "il", "vadi", "osm" ],
+      "yaw": -0.13,
+      "osm": "way/191927817"
+    },
+    {
+      "id": "menzil",
+      "name": "Hamsu geçişi",
+      "point": [40.14245, 29.98818],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Bursa–Eskişehir hattındaki konaklama işlevini gösterir. Dere geçişinin tam noktası belirsizdir.",
+      "sources": [ "il", "vadi" ],
+      "yaw": 0
+    },
+    {
+      "id": "hisar",
+      "name": "Kale eteği",
+      "point": [40.143515, 29.989154],
+      "model": "house",
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Bizans yerleşiminin kale çevresindeki konut dokusu için oyun içinden örnek bir ev. Parsel yeri belgelenmiş değildir.",
+      "sources": [ "il", "vadi" ],
+      "yaw": -0.42
+    },
+    {
+      "id": "edebali",
+      "name": "Şeyh Edebâli Zâviyesi",
+      "point": [40.14371, 29.988339],
+      "model": "edebali",
+      "from": 1331,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1326’daki defin sonrasında Orhan devrinde oluşan zâviye için ilk gösterim yılı 1331 seçildi. Ahşap sofa kuzeye bakar. Günümüzdeki görünüm birçok onarımın sonucudur.",
+      "sources": [ "zaviye", "osm" ],
+      "yaw": 3.141592653589793,
+      "osm": "way/398375447"
+    },
+    {
+      "id": "orhan",
+      "name": "Orhan Gazi Camii",
+      "point": [40.143144, 29.987659],
+      "model": "bilecik-orhan",
+      "from": 1331,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Yaygın 1331 tarihlemesi kullanıldı. I. Murad devrine bağlayan kayıtlar da var. Kayadaki ayrı minare yorumlandı. XIX. yüzyılda eklenen çift minare erken görünümde bulunmaz.",
+      "sources": [ "orhan", "minare", "osm" ],
+      "yaw": -2.58,
+      "osm": "way/398373802"
+    },
+    {
+      "id": "imaret",
+      "name": "İmaretin bulunduğu yamaç",
+      "point": [40.14159, 29.98739],
+      "model": "imaret",
+      "from": 1331,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Caminin karşı yamacında, ayrı bir yapı. Yıkılan tabhânelerin düzeni belirsizdir. Genel imaret simgesi konum göstergesidir.",
+      "sources": [ "orhan", "vadi" ],
+      "yaw": 2.54
+    },
+    {
+      "id": "pazar",
+      "name": "Pazar Mahallesi",
+      "point": [40.14209, 29.98862],
+      "model": "market",
+      "from": 1501,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Pazar, Dere ve Hisar erken XVI. yüzyıl mahalleleri arasında sayılır. Buradaki işaret adı kaydedilmiş mahalleyi temsil eder.",
+      "sources": [ "vadi" ],
+      "yaw": -0.56
+    }
+  ],
+  "water": [],
+  "waterLabels": [],
+  "rivers": [
+    {
+      "name": "Vadi deresi",
+      "points": [
+        [40.14249, 29.98639],
+        [40.142455, 29.98769],
+        [40.14245, 29.98818],
+        [40.14241, 29.99154],
+        [40.14229, 29.99215]
+      ],
+      "sources": [ "vadi", "osm" ],
+      "from": 1280,
+      "to": null,
+      "width": 5,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kale çevresindeki ikinci kol",
+      "points": [
+        [40.1472, 29.98653],
+        [40.14611, 29.98789],
+        [40.14525, 29.98832],
+        [40.14475, 29.98936],
+        [40.14498, 29.99033],
+        [40.14493, 29.99122],
+        [40.14428, 29.99198],
+        [40.14229, 29.99215],
+        [40.1403, 29.99375]
+      ],
+      "sources": [ "il", "vadi" ],
+      "from": 1280,
+      "to": null,
+      "width": 4,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Kale eteği ve vadi",
+      "points": [
+        [40.144, 29.9892],
+        [40.143515, 29.989154],
+        [40.143228, 29.9887],
+        [40.14245, 29.98818],
+        [40.14222, 29.988],
+        [40.14159, 29.98739],
+        [40.14098, 29.98618]
+      ],
+      "sources": [ "il", "vadi" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Zâviye yolu",
+      "points": [
+        [40.143515, 29.989154],
+        [40.14371, 29.988339],
+        [40.14352, 29.987685],
+        [40.143144, 29.987659],
+        [40.14245, 29.98818]
+      ],
+      "sources": [ "orhan", "zaviye" ],
+      "from": 1331,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Kaya üzerindeki çevre izi",
+      "points": [
+        [40.1444044, 29.9911456],
+        [40.1439521, 29.9907957],
+        [40.1437333, 29.9901085],
+        [40.1435144, 29.9897904],
+        [40.1433588, 29.9894341],
+        [40.1433928, 29.9892941],
+        [40.1436603, 29.9893514],
+        [40.1439813, 29.9891668],
+        [40.1441661, 29.9892432],
+        [40.1441515, 29.9894404],
+        [40.1442995, 29.9895372],
+        [40.1443266, 29.989555],
+        [40.1446622, 29.9902167],
+        [40.1447352, 29.9906811],
+        [40.1446184, 29.9910947],
+        [40.1444044, 29.9911456]
+      ],
+      "sources": [ "il", "vadi", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "id": "aris",
+  "name": "Arîş • Sina",
+  "center": [31.1332, 33.804],
+  "epochs": [
+    {
+      "year": 1517,
+      "label": "11 Ocak • Sina’da su ikmali",
+      "focus": "kuyu",
+      "scene": "sina"
+    },
+    {
+      "year": 1560,
+      "label": "Kanûnî’nin sınır kalesi",
+      "focus": "kale",
+      "scene": "kanuni-mirasi"
+    }
+  ],
+  "note": "Sina’nın kuzey kıyısındaki Arîş, kurak vadinin batısındadır. Kıyı hattından modern liman çıkarıldı. Vadi mevsimseldir, bu nedenle yatak sürekli akarsu olarak çizilmedi. Kaynaklardaki mescit tarihi, seferin varış günü ve sonraki kale evresi ayrı gösterildi.",
+  "sources": [
+    {
+      "id": "aris",
+      "title": "TDV • Arîş",
+      "url": "https://islamansiklopedisi.org.tr/aris",
+      "note": "Vadinin batı yakası, 1516 tarihli mescit kaydı ve 1560 kalesi."
+    },
+    {
+      "id": "selim",
+      "title": "TDV • Selim I",
+      "url": "https://islamansiklopedisi.org.tr/selim-i",
+      "note": "Gazze’den çıkış 9 Ocak, Arîş’e varış 11 Ocak 1517. Su sıkıntısı ve Sâlihiye’ye yürüyüş."
+    },
+    {
+      "id": "sefer",
+      "title": "TDV • Ridâniye Savaşı",
+      "url": "https://islamansiklopedisi.org.tr/ridaniye-savasi",
+      "note": "Mısır seferi, Sina geçişi ve Gazze."
+    },
+    {
+      "id": "plan",
+      "title": "Sami Saleh Abd al-Malik • Arîş Kalesi",
+      "url": "https://www.abou-alhool.com/english1/details.php?id=28757",
+      "note": "110 × 78 m dikdörtgen plan, köşelerde sekizgen kuleler, kapı, kuyu ve avlu yapıları."
+    },
+    {
+      "id": "kale",
+      "title": "The Castle Map • Arish Castle",
+      "url": "https://thecastlemap.com/castles/arish-castle",
+      "note": "Wikidata Q20400305 konumu yaklaşık merkez olarak alındı. Çevre duvarının kesin köşeleri bilinmiyor."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "kuyu",
+      "name": "Menzil kuyusu ve su yükleri",
+      "point": [31.12461, 33.80139],
+      "model": "arish-well",
+      "from": 1517,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "11 Ocak 1517’de ordu Arîş’e ulaştığında su sıkıntısı çekti. Kuyu ve tulumlar bu ihtiyacı simgeler. Kazıyla belirlenmiş bir kuyu yeri değildir.",
+      "sources": [ "selim", "aris" ],
+      "yaw": 0.2
+    },
+    {
+      "id": "mescit",
+      "name": "Selim’in mescidi",
+      "point": [31.12372, 33.79807],
+      "model": "arish-mosque",
+      "from": 1516,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Arîş maddesi mescit için 1516’yı verir. Sefer anlatısı ordunun buraya Ocak 1517’de geldiğini kaydeder. O yapının bugünkü parseli ve biçimi kesinleşmedi.",
+      "sources": [ "aris", "selim" ],
+      "yaw": -2.76
+    },
+    {
+      "id": "kale",
+      "name": "Arîş Kalesi",
+      "point": [31.12186, 33.79822],
+      "model": "arish-castle",
+      "from": 1560,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kanûnî devrinde yapıldığı aktarılan kale, seferden 43 yıl sonra görünür. Plan tarifindeki sekizgen köşe kuleleri ve kapı kuleleri ayrı kuruldu.",
+      "sources": [ "aris", "plan", "kale" ],
+      "yaw": 0.12
+    },
+    {
+      "id": "sehir",
+      "name": "Vadi batısındaki yerleşim",
+      "point": [31.123641, 33.7983521],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü yerleşim merkezini coğrafi dayanak olarak kullanıyoruz. 16. yüzyıldaki yapı yoğunluğu ve sokaklar bilinmiyor.",
+      "sources": [ "aris", "osm" ],
+      "yaw": 0,
+      "osm": "node/11300927566"
+    },
+    {
+      "id": "vadi",
+      "name": "Vadi tabanı",
+      "point": [31.12251, 33.8113],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yağışla su taşıyan geniş yatağın batısında yerleşim, kuzeyinde kıyı vardır. Birliklerin kullandığı kesin geçiş noktası belirtilmiyor.",
+      "sources": [ "aris", "osm" ],
+      "yaw": 0,
+      "osm": "way/1110772412"
+    },
+    {
+      "id": "kiyi",
+      "name": "Kuzey Sina kıyısı",
+      "point": [31.14344, 33.7975],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Gazze ile Mısır arasındaki kıyı koridoru. Deniz kıyısı, modern dolgular sadeleştirilerek güncel veriden alındı.",
+      "sources": [ "aris", "selim", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "agiz",
+      "name": "Vadi ağzı",
+      "point": [31.14554, 33.80675],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Vadinin Akdeniz’e açıldığı kesim. Kum taşınımı ve taşkınlar nedeniyle ağız yüzyıllar içinde yer değiştirebilir.",
+      "sources": [ "aris", "osm" ],
+      "yaw": 0
+    }
+  ],
+  "water": [
+    [
+      [31.18, 33.743],
+      [31.127, 33.743],
+      [31.13431, 33.76402],
+      [31.13975, 33.78469],
+      [31.14389, 33.79826],
+      [31.14498, 33.80185],
+      [31.14642, 33.80536],
+      [31.15174, 33.82892],
+      [31.1546, 33.84422],
+      [31.15668, 33.85491],
+      [31.165, 33.88],
+      [31.18, 33.88]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Akdeniz",
+      "point": [31.1505, 33.7971]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Vadi batısında kısa yerleşim",
+      "points": [
+        [31.12336, 33.797778],
+        [31.12339, 33.798116],
+        [31.123474, 33.798512],
+        [31.123793, 33.798721],
+        [31.124053, 33.79902]
+      ],
+      "accuracy": "temsili",
+      "note": "Mescidin yanındaki yerleşimi anlatan temsili ara yol. 1517’de ordunun izlediği güzergâh ve kuyu konumu bilinmiyor.",
+      "sources": [ "aris", "selim", "osm" ],
+      "from": 1517
+    }
+  ],
+  "walls": []
+}

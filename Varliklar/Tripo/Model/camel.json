@@ -1,0 +1,15 @@
+{
+  "asset": "camel",
+  "source_model_id": "01a2c4fe-3662-78f0-8abd-e578628a0a65",
+  "export_id": "01a2c4fe-53f8-751b-836c-b58ebe1ea168",
+  "task_id": "01a2c4fe-53eb-7b1d-91da-1a8639d3d31c",
+  "bytes": 5776096,
+  "sha256": "6a45187b2a652027e86d5e3632ea6c0e5259fe4d20aa4af0e470cb346ca5a961",
+  "triangles": 11972,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

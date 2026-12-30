@@ -1,0 +1,406 @@
+{
+  "id": "kutahya",
+  "name": "Kütahya",
+  "center": [39.4186, 29.97625],
+  "epochs": [
+    {
+      "year": 1381,
+      "label": "Germiyan ile evlilik ve devir",
+      "focus": "saray",
+      "scene": "kutahya"
+    },
+    {
+      "year": 1414,
+      "label": "II. Yâkub Bey’in dönüşü",
+      "focus": "yakub",
+      "scene": "karaman-sinir"
+    },
+    {
+      "year": 1511,
+      "label": "Şahkulu kuşatması",
+      "focus": "kale",
+      "scene": "sahkulu"
+    },
+    {
+      "year": 1534,
+      "label": "Irakeyn seferi menzili",
+      "focus": "ulu",
+      "scene": "irakeyn"
+    }
+  ],
+  "note": "Germiyan’ın yönetim merkezi, batıda kale tepesiyle doğuda Kapan deresi çevresindeki mahalleler arasında gelişti. Şehir 1381’de çeyizle Osmanlılara geçti. Ankara Savaşı’ndan sonra yeniden Germiyan’a döndü. II. Yâkub Bey’in vasiyeti 1429’da uygulandı.",
+  "method": {
+    "note": "Yukarı Kale’nin güncel çevresi, kazı raporundaki iç kale ve kuzeydoğu kapısı tarifiyle birlikte okundu. Aşağı Kale’nin çizgisi kuzeydeki su yapısına göre yaklaşık verildi. Kapan deresi bugün yer altındadır. Sarayın iki ayrı yer önerisinden biri işaretlendi."
+  },
+  "sources": [
+    {
+      "id": "sehir",
+      "title": "TDV İslâm Ansiklopedisi · Kütahya",
+      "url": "https://islamansiklopedisi.org.tr/kutahya",
+      "note": "Germiyan ve Osmanlı dönemleri, çeyiz ve vasiyet, 1511 kuşatması, iki hisar, Kapan vadisi ve mahallelerin gelişimi. Mimari bölümünde yapı tarihleri."
+    },
+    {
+      "id": "kazi",
+      "title": "Sevinç Gök · Kütahya Kalesi 2020 ve 2021 Yılı Kazıları",
+      "url": "https://akmb.gov.tr/wp-content/uploads/2024/02/39-Sevinc-GOK-Kutahya-Kalesi-2020-Ve-2021-Yili-Kazilari.pdf",
+      "note": "Plan 1 genel kale, plan 3/1 kuzeydoğu girişi. İç kale üzerinde yapılan modern restoran ve otoparkın bozduğu tabakalar."
+    },
+    {
+      "id": "gelisim",
+      "title": "Arif Kolay · Cumhuriyet Dönemine Kadar Kütahya Şehrinin Gelişim Süreci, 2022",
+      "url": "https://dergipark.org.tr/en/download/article-file/2412710",
+      "note": "s. 173–179. Yukarı ve Aşağı Kale, kale dışı mahalleler, Kapan deresi, saray için birbiriyle yarışan iki yer önerisi ve vakıflar."
+    },
+    {
+      "id": "vacidiye",
+      "title": "Selda Kalfazade · Vâcidiye Medresesi, TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/vacidiye-medresesi",
+      "note": "1314 tarihli kitâbe, iki eyvanlı kapalı avlu, müderris ve 1434’teki defin."
+    },
+    {
+      "id": "muze",
+      "title": "Kültür Varlıkları ve Müzeler Genel Müdürlüğü · Kütahya Müze Müdürlüğü",
+      "url": "https://kvmgm.ktb.gov.tr/TR-44119/kutahya-muze-mudurlugu.html",
+      "note": "Vâcidiye’nin müze kullanımı ve Çini Müzesi. Eski arkeoloji müzesi işareti batısındaki Ulu Cami ile birlikte değerlendirildi."
+    },
+    {
+      "id": "kursunlu",
+      "title": "Yeni Veriler Işığında Kütahya Kurşunlu Camii",
+      "url": "https://dergipark.org.tr/en/download/article-file/4305449",
+      "note": "779 tarihli kitâbe ile bugünkü yapının farklı olabilecek inşa evreleri. Örtünün yıkımı için kesin bir yıl saptanamadı."
+    },
+    {
+      "id": "ulu",
+      "title": "Kütahya Çevre, Şehircilik ve İklim Değişikliği İl Müdürlüğü · İlimiz",
+      "url": "https://kutahya.csb.gov.tr/ilimiz-i-1528",
+      "note": "Ağaç direkli Ulu Cami, 1410’da bitiş ve XIX. yüzyıl değişiklikleri. Karagöz Ahmed Paşa’nın yarım kalan külliyesi, Kapan Hanı ve sefer menzili."
+    },
+    {
+      "id": "yakub",
+      "title": "Gülberk Bilecik · Yâkub Çelebi Külliyesi, TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/yakub-celebi-kulliyesi",
+      "note": "Taş vakfiye, 1411–12’de tamamlanan imaretin kısa süre içinde kapanması ve 1414’te yeniden hizmete girmesi."
+    },
+    {
+      "id": "cini",
+      "title": "Kütahya İl Kültür ve Turizm Müdürlüğü · Çini Müzesi",
+      "url": "https://kutahya.ktb.gov.tr/TR-69423/cini-muzesi.html",
+      "note": "II. Yâkub’un imareti ve türbesinin günümüzdeki müze ile eşleştirilmesi."
+    },
+    {
+      "id": "ishak",
+      "title": "Ara Altun · İshak Fakih Külliyesi, TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/ishak-fakih-kulliyesi",
+      "note": "Tabakhâne mahallesi ve 1422 tarihli vakfiye."
+    },
+    {
+      "id": "kapan",
+      "title": "Kütopya · Kapan Çayı, Kapan Hanı ve Kapan Köprüsü",
+      "url": "https://dumlupinargazetesi.com/kapan-cayi-kapan-hani-kapan-koprusu-kapanalti-isimleri-nereden-geliyor",
+      "note": "Mevlevîhâne önü, han ve dere arasındaki ilişkiyi anlatan yerel tarih yazısı. Kapan Çayı 1970’lerde yer altına alındı."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Overpass üzerinden alınan WGS84 koordinatları bugünkü yapı ve kalıntıların yerini gösterir. Yapı izlerinin orta noktaları ve baskın kenarları konum ve yön için dayanak alındı. Tarihî parsel sınırları ve giriş yönleri kesin değildir."
+    }
+  ],
+  "places": [
+    {
+      "id": "kale",
+      "name": "Yukarı Hisar • İç kale",
+      "point": [39.418913, 29.970099],
+      "model": "kutahya-kale",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yukarı Kale’nin batısında yönetim ve savunma çekirdeği. Kazı raporunun iç kale üzerinde tarif ettiği modern yapının yeri kullanıldı. Burçlar ve duvarlar farklı dönemlerin izlerini taşır.",
+      "sources": [ "kazi", "sehir", "osm" ],
+      "yaw": 1.57,
+      "osmRefs": [
+        "way/192214684"
+      ],
+      "osm": "node/3776547689"
+    },
+    {
+      "id": "kuzey",
+      "name": "Yukarı Hisar’ın kuzeydoğu girişi",
+      "point": [39.42028, 29.97191],
+      "model": "gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kazıların açığa çıkardığı giriş, bugün haritalanan kale çevresinin kuzeydoğu dönüşünde gösterildi. Taş sıraları ve yol kalıntıları geçişe tanıklık eder.",
+      "sources": [ "kazi", "osm" ],
+      "yaw": 2.32,
+      "osmRefs": [
+        "way/192214684"
+      ]
+    },
+    {
+      "id": "saray",
+      "name": "Germiyan Sarayı için yer önerisi",
+      "point": [39.41681, 29.98439],
+      "model": null,
+      "from": 1381,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Çeyizle devredilen şehirde bey sarayının yeri tartışmalıdır. Bir görüş Saray Mahallesi’ndeki eski hükümet konağı çevresini, diğeri İshak Fakih çevresini önerir. İşaret ilk öneriyi gösterir.",
+      "sources": [ "gelisim", "sehir", "osm" ],
+      "yaw": 0,
+      "osmRefs": [
+        "way/374297140"
+      ]
+    },
+    {
+      "id": "balikli",
+      "name": "Balıklı Camii",
+      "point": [39.419983, 29.979242],
+      "model": "kutahya-balikli",
+      "from": 1237,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1237 tarihli Selçuklu kitâbesi ile 1381’de Özbek Subaşı’nın yaptırdığı tamire ait kitâbe korunmuştur. 1799–1800’deki kapsamlı ihya öncesinin üst yapısı belirsizdir.",
+      "sources": [ "sehir", "gelisim", "osm" ],
+      "yaw": 2.996,
+      "osm": "way/1433732816"
+    },
+    {
+      "id": "vacidiye",
+      "name": "Umur Bey Medresesi • Vâcidiye",
+      "point": [39.416982, 29.976002],
+      "model": "kutahya-vacidiye",
+      "from": 1314,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Umur b. Savcı’nın iki eyvanlı, kapalı avlulu medresesi. Burada ders veren Molla Abdülvâcid 1434’te ana eyvana gömüldü. Rasathâne işlevi kesinleşmedi.",
+      "sources": [ "vacidiye", "muze", "sehir", "osm" ],
+      "yaw": 3.1,
+      "osmRefs": [
+        "node/3775135688"
+      ],
+      "osm": "way/1433986885"
+    },
+    {
+      "id": "kursunlu",
+      "name": "Kurşunlu Camii",
+      "point": [39.418088, 29.974457],
+      "model": "kutahya-kursunlu",
+      "from": 1378,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1377–78 kitâbeli erken ibadet yapısı. 1520 dolayındaki müdahale Kasım Paşa adıyla da anılmasına yol açtı. Kazı ve onarımlar, önceki duvarların yeniden kullanıldığını düşündürüyor.",
+      "sources": [ "sehir", "gelisim", "kursunlu", "osm" ],
+      "yaw": 3.056,
+      "osm": "way/1017297010"
+    },
+    {
+      "id": "ulu",
+      "name": "Yıldırım Bayezid Ulu Camii",
+      "point": [39.417151, 29.975733],
+      "model": "kutahya-ulu",
+      "from": 1410,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Yıldırım Bayezid’in başlattığı camiyi Mûsâ Çelebi 1410’da tamamladı. İlk yapı ahşap direkliydi. Bugünkü büyük kubbeler 1888–1893 yenilemesine aittir.",
+      "sources": [ "ulu", "sehir", "osm" ],
+      "yaw": -3.027,
+      "osm": "way/192214685"
+    },
+    {
+      "id": "yakub",
+      "name": "II. Yâkub Bey İmareti • Gök Şadırvan",
+      "point": [39.41743, 29.975124],
+      "model": "kutahya-yakub",
+      "from": 1414,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1411–12’de biten imaret beş ay sonra Karaman işgaliyle kapandı. 1414’te yeniden açıldı. Üç kubbeli revak ve şadırvanlı orta mekândan geçen öğrencilere ve yoksullara yemek verildi.",
+      "sources": [ "yakub", "cini", "osm" ],
+      "yaw": 3.14,
+      "osm": "way/192214686"
+    },
+    {
+      "id": "ishak",
+      "name": "İshak Fakih Mescidi",
+      "point": [39.41962, 29.974606],
+      "model": "mosque",
+      "from": 1422,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Germiyan ile Osmanlı idaresi arasında kadılık yapan İshak Fakih’in mahallesindeki külliyenin mescidi. 1422 tarihi vakfiyeye aittir. Medrese karşıdaydı.",
+      "sources": [ "ishak", "sehir", "gelisim", "osm" ],
+      "yaw": 3.098,
+      "osm": "way/1017297000"
+    },
+    {
+      "id": "asagi",
+      "name": "Aşağı Hisar • Ulupınar Mescidi",
+      "point": [39.4217, 29.970705],
+      "model": "mosque",
+      "from": 1481,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Fatih döneminde kuzeye doğru genişleyen hisarın ucunda bir su yapısı üzerindeki altıgen mescit. 1481, sur genişlemesi için kullanılan dönem sonudur. Mescidin ilk yapım yılı kesin değildir.",
+      "sources": [ "sehir", "gelisim", "osm" ],
+      "yaw": 2.414,
+      "osm": "way/1369397508"
+    },
+    {
+      "id": "kapan",
+      "name": "Kapan Hanı çevresi",
+      "point": [39.4174, 29.97748],
+      "model": "inn",
+      "from": 1506,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kitâbesi 1506 tarihli han, Mevlevîhâne’nin doğusunda tahıl pazarı ve tartı alanına yakındı. Tam avlu sınırları bilinmediğinden giriş çevresi gösterilir.",
+      "sources": [ "ulu", "sehir", "kapan", "osm" ],
+      "yaw": -1.57,
+      "osmRefs": [
+        "way/374250683",
+        "way/1089072306"
+      ]
+    },
+    {
+      "id": "karagoz-insa",
+      "name": "Karagöz Ahmed Paşa • Yarım kalan külliye",
+      "point": [39.418321, 29.980811],
+      "model": null,
+      "from": 1509,
+      "to": 1534,
+      "accuracy": "konum",
+      "note": "1509’da kurulan vakfın inşaatı sürerken Anadolu Beylerbeyi Karagöz Ahmed Paşa 1511’de Şahkulu ayaklanmasında öldürüldü. Nokta cami alanını gösterir.",
+      "sources": [ "ulu", "sehir", "osm" ],
+      "yaw": 3.14,
+      "osm": "way/302732649"
+    },
+    {
+      "id": "karagoz",
+      "name": "Karagöz Ahmed Paşa Camii",
+      "point": [39.418321, 29.980811],
+      "model": "mosque",
+      "from": 1534,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Paşanın eşi cami, medrese ve mektebi tamamladı. İmaret bitirilemedi. Tamamlanma tarihi belirsiz olduğundan yapı 1534 kesitine alındı.",
+      "sources": [ "ulu", "osm" ],
+      "yaw": 3.14,
+      "osm": "way/302732649"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Kale eteği ve medreseler",
+      "points": [
+        [39.42028, 29.97191],
+        [39.42049, 29.97296],
+        [39.42018, 29.97428],
+        [39.41947, 29.97489],
+        [39.41822, 29.97474],
+        [39.41767, 29.97501],
+        [39.41753, 29.97596],
+        [39.4173, 29.97656]
+      ],
+      "accuracy": "temsili",
+      "note": "Kuzeydoğu girişinden Paşam Sultan çevresine ve medreseye inen bağlantı. Mahalleler arasındaki geçişi gösterir.",
+      "sources": [ "kazi", "gelisim", "sehir", "osm" ]
+    },
+    {
+      "name": "Balıklı ve çarşı yaklaşımı",
+      "points": [
+        [39.4173, 29.97656],
+        [39.41775, 29.97715],
+        [39.41842, 29.97781],
+        [39.41948, 29.97867],
+        [39.41974, 29.97923],
+        [39.4203, 29.97998],
+        [39.4213, 29.9806]
+      ],
+      "accuracy": "temsili",
+      "note": "Dere kıyısından Balıklı çevresine uzanan eksen, vakıf ve çarşı alanlarının konumlarına göre yorumlandı.",
+      "sources": [ "gelisim", "sehir", "kapan", "osm" ]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Kapan deresi",
+      "points": [
+        [39.4161, 29.9667],
+        [39.41653, 29.97024],
+        [39.41631, 29.97347],
+        [39.41648, 29.97577],
+        [39.41678, 29.97636],
+        [39.41743, 29.97684],
+        [39.41864, 29.97711],
+        [39.41982, 29.97773],
+        [39.42153, 29.97812],
+        [39.42311, 29.97851]
+      ],
+      "accuracy": "temsili",
+      "note": "Bugün örtülü yatağın yalnız yönü verilir. Mevlevîhâne ve Kapan Köprüsü tarifleriyle Balıklı ve Paşam Sultan arasındaki vadi esas alındı.",
+      "sources": [ "sehir", "gelisim", "kapan", "osm" ],
+      "osmRefs": [
+        "way/374250683",
+        "way/1433732816",
+        "way/374297142"
+      ]
+    }
+  ],
+  "walls": [
+    {
+      "name": "Yukarı Hisar",
+      "points": [
+        [39.417599, 29.97146],
+        [39.41779, 29.971117],
+        [39.41811, 29.970955],
+        [39.4183, 29.970414],
+        [39.418321, 29.970026],
+        [39.418337, 29.969729],
+        [39.418695, 29.969134],
+        [39.418978, 29.9695],
+        [39.419447, 29.969711],
+        [39.420246, 29.970228],
+        [39.420279, 29.970829],
+        [39.420608, 29.97131],
+        [39.420599, 29.971514],
+        [39.420405, 29.971757],
+        [39.420283, 29.971911],
+        [39.419243, 29.972824],
+        [39.418974, 29.972981],
+        [39.418649, 29.972963],
+        [39.418384, 29.972788],
+        [39.418324, 29.972373],
+        [39.417989, 29.971815],
+        [39.41765, 29.971544],
+        [39.417599, 29.97146]
+      ],
+      "accuracy": "yaklaşık",
+      "note": "Günümüzde kaydedilen çevre çizgisi. Eski surun tamamı ve duvarların kesintisiz yüksekliği bu izden belirlenemez.",
+      "sources": [ "kazi", "sehir", "osm" ],
+      "osmRefs": [
+        "way/192214684"
+      ]
+    },
+    {
+      "name": "Fatih döneminde Aşağı Hisar",
+      "points": [
+        [39.420246, 29.970228],
+        [39.42084, 29.96997],
+        [39.42147, 29.97021],
+        [39.42178, 29.9707],
+        [39.42126, 29.97122],
+        [39.420608, 29.97131]
+      ],
+      "accuracy": "temsili",
+      "note": "Kuzeyde Ulupınar’a doğru genişlemenin genel yönü. Duvarın her dönüşünün kazıyla izlenebildiği bir hat değildir.",
+      "sources": [ "gelisim", "sehir", "kazi", "osm" ],
+      "from": 1481,
+      "osmRefs": [
+        "way/192214684",
+        "way/1369397508"
+      ]
+    }
+  ]
+}

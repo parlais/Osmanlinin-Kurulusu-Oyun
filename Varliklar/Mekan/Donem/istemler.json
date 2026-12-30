@@ -1,0 +1,119 @@
+{
+  "arac": "Codex görsel üretimi",
+  "ortakUslup": "Eşit gözlü üç sütun ve iki satır. Her gözde diğerlerinden ayrılmış tek bir mimari minyatür, sağ önden ve yukarıdan üç çeyrek görünüş, üst soldan gün ışığı, yazısız parşömen fon. Sıcak kalker, mat tuğla, ahşap, kiremit ve kurşun üstüne al kırmızı, petrol yeşili ile saman sarısı vurgular. Elde boyanmış doku etkisi.",
+  "not": "Özetler Türkçe üretim notlarıdır. D06–D09 için özgün istem metinleri de kayıtlıdır. Tarihsel ve geometrik düzeltmeler 3B model aşamasında yapıldı.",
+  "paftalar": [
+    {
+      "dosya": "Referanslar/D01.png",
+      "modeller": [
+        "hippodrome",
+        "hagia-fatih",
+        "hagia-kanuni",
+        "fatih-old",
+        "topkapi",
+        "galata-late"
+      ],
+      "ozet": "Fetih sonrasında İstanbul. Üç anıtlı Atmeydanı, iki farklı devirde Ayasofya ve minare sayısının değişmesi, ilk Fatih Camii, çift kuleli saray kapısı ile 1509 depremi sonrasındaki Galata Kulesi."
+    },
+    {
+      "dosya": "Referanslar/D02.png",
+      "modeller": [
+        "eyup-old",
+        "tekfur",
+        "yedikule",
+        "edirne-old",
+        "three-balconies",
+        "edirne-palace"
+      ],
+      "ozet": "İstanbul ve Edirne. Tek kubbeli ilk Eyüp camisi ve türbesi, desenli tuğla cepheli Tekfur Sarayı, yedi kuleli sur, dokuz kubbeli ibadet mekânı, birbirinden farklı dört minare ve alçak avlulu eski saray."
+    },
+    {
+      "dosya": "Referanslar/D03.png",
+      "modeller": [
+        "edirne-new",
+        "muradiye-edirne",
+        "edirne-tower",
+        "bursa-ulucami",
+        "bursa-emirhan",
+        "bursa-orhan"
+      ],
+      "ozet": "Edirne ve Bursa. Cihannümâ Kasrı yükselen merkez köşküyle ayırt edilsin. İki ana kubbeli Muradiye, antik silindirik sur burcu, yirmi kubbeli Ulu Cami, iki katlı avlulu Emir Hanı, erken Osmanlı Orhan Gazi Camii."
+    },
+    {
+      "dosya": "Referanslar/D04.png",
+      "modeller": [
+        "bursa-palace",
+        "bursa-hudavendigar",
+        "bursa-green-tomb",
+        "iznik-sophia",
+        "iznik-mosque",
+        "iznik-imaret"
+      ],
+      "ozet": "Bursa ve İznik. İç kalede beylik sarayı, iki katlı medrese ve cami, firuze çinili sekizgen türbe. Aynı bazilikanın minaresiz ve erken Osmanlı uyarlamalı iki evresi. Taş ile tuğlayı birlikte kullanan imaret."
+    },
+    {
+      "dosya": "Referanslar/D05.png",
+      "modeller": [
+        "iznik-theatre",
+        "iznik-kilns",
+        "izmit-orhan",
+        "izmit-wharf",
+        "sogut-well",
+        "eskihisar"
+      ],
+      "ozet": "İznik, İzmit, Söğüt ve Pelekanon çevresi. Devşirme taşları eksilmiş Roma tiyatrosu, çini fırınları, erken kale içi cami, yük vinçli ahşap iskele, kuyu ve küçük mescit, dikdörtgen burçlu kıyı kalesi."
+    },
+    {
+      "dosya": "Referanslar/D06.png",
+      "modeller": [
+        "trabzon-sophia",
+        "trabzon-panagia",
+        "trabzon-eugenios",
+        "trabzon-monastery",
+        "trabzon-palace",
+        "trabzon-bridge"
+      ],
+      "ozet": "1461 öncesi Trabzon. Kare çan kulesi ayrı duran Ayasofya, haç planlı iki başka kilise, teraslı manastır, iç kale sarayı ve kısmen ahşap vadi köprüsü. Osmanlı minaresi eklenmesin.",
+      "istem": "A wide 3:2 landscape production reference sheet of EXACTLY SIX original isometric strategy game architectural miniatures arranged in a perfectly even three-column two-row grid. Richly hand-painted historically grounded miniature diorama aesthetic. Closely fitting ochre oak carpentry, weathered warm limestone, smoky brick-red masonry, aged dark lead, clay tile, matte chestnut timber, chalk plaster, warm linen, selective accents of madder red, deep petrol teal, straw gold. Gentle warm overhead sunlight from the upper left with crisp contact occlusion. Each cell contains ONE separate complete isolated architectural miniature centered there with generous margins around. Consistent elevated front-right orthographic three-quarter view looking down 32 degrees. Uninterrupted warm pale parchment backdrop. No text anywhere, no dividers, labels, frames, watermarks, characters, people, animals, modern roofs, cables, scenery, bases or fantasy ornament. Each model must be entirely visible with space around it, NO overlaps, NO cropping. Beautifully detailed masonry, arches, carvings and windows readable at a small scale. The SIX modules must be distinct, as follows, three on each row. Southern Black Sea coastal Trebizond in the late Byzantine Empire in 1461, just before the Ottoman capture. Cool grey-brown ashlar, warm grey plaster, terracotta red roof tiles, patterned stone arcades. Christian Byzantine churches with crosses and NO MINARETS anywhere. TOP LEFT: 13th century Trabzon Hagia Sophia, a compact cross-in-square freestanding stone church. Elegant high central dodecagonal drum with narrow arched windows and low conical red tile cap, lower intersecting gabled terracotta roofs, three projecting polygonal apses, three open arcaded porch fronts with sculpted stone relief friezes. Include one separate detached square stone bell tower from 1443, standing near one side with tall open belfry and steep hipped tiled roof. TOP CENTER: the imperial Panagia Chrysokephalos cathedral of Trebizond (Ortahisar before conversion), long broad three-aisled stone basilica, projecting tall central cross-shaped nave under pitched red tile roofs with a central windowed dark stone drum capped by a shallow golden-ochre tiled dome, three tall rounded eastern apses and transverse two-storey narthex at the western end. No bell tower. TOP RIGHT: late Byzantine Hagios Eugenios church, a much simpler solemn compact three-aisled church of dark grey stone with triples of squat round arches, a white stone vertical trim at the corners, one very high circular windowed dome drum with a dark reddish low cone. Terracotta pitched roofs on the nave and low side aisles. Semicircular apses. No Ottoman porch. BOTTOM LEFT: Kızlar Manastırı (Panagia Theoskepastos), two little stone terraced courtyards on a sharply rising grey rocky cliff face. A small low rock-cut painted chapel recessed into the stone on the upper terrace, simple monastic rooms with timber balconies and red tile roofs, walled lower court and narrow switchback stone stairway. No nineteenth century freestanding bell tower. BOTTOM CENTER: Komnenos Palace of Trebizond in the upper citadel, a rectangular group of cream and dark grey masonry palace halls, two storeys with elegant triple arches and tiled pitched roofs on a high retaining wall, lofty square towers, a short curtain wall around an inner rectangular courtyard with a portico and cistern. NO mosque or lead domes. BOTTOM RIGHT: Late medieval Zağnos bridge across a deep ravine. Built of rough dark stone Roman foundations and massive piers with two short complete stone half-round arch spans at the approaches and an unmistakable timber plank-deck center span supported with oak timber struts and low irregular wooden handrails. A simple wooden crossing with stone piers, no later stone rebuild, no modern paving, no surrounding water or landscape."
+    },
+    {
+      "dosya": "Referanslar/D07.png",
+      "modeller": [
+        "cairo-citadel",
+        "cairo-azhar",
+        "cairo-zuweila",
+        "cairo-hasan",
+        "cairo-tulun",
+        "cairo-qalawun"
+      ],
+      "ozet": "1517 Kahiresi. İç kaledeki erken Memlük camisi, Ezher minareleri, Bâbüzüveyle üzerinde iki minare, yüksek ahşap kubbeli medrese, sarmal minareli Tolunoğlu ve Kalavun cephesi. Geç dönem ekleri çıkarılsın.",
+      "istem": "A wide 3:2 landscape production reference sheet of EXACTLY SIX original isometric strategy game architectural miniatures arranged in a perfectly even three-column two-row grid. Richly hand-painted historically grounded miniature diorama aesthetic. Closely fitting ochre oak carpentry, weathered warm limestone, smoky brick-red masonry, aged dark lead, clay tile, matte chestnut timber, chalk plaster, warm linen, selective accents of madder red, deep petrol teal, straw gold. Gentle warm overhead sunlight from the upper left with crisp contact occlusion. Each cell contains ONE separate complete isolated architectural miniature centered there with generous margins around. Consistent elevated front-right orthographic three-quarter view looking down 32 degrees. Uninterrupted warm pale parchment backdrop. No text anywhere, no dividers, labels, frames, watermarks, characters, people, animals, modern roofs, cables, scenery, bases or fantasy ornament. Each model must be entirely visible with space around it, NO overlaps, NO cropping. Beautifully detailed masonry, arches, carvings and windows readable at a small scale. The SIX modules must be distinct, as follows, three on each row. Cairo, Egypt in 1517 at the end of the Mamluk Sultanate, BEFORE later Ottoman additions. Dry beige limestone with characteristic red and cream ablaq stripes, exquisite honeycomb muqarnas, delicately carved geometric star and arabesque stone panels, bronze and cedar doors, some glazed green roofs, intricate slender polylobed Mamluk minarets in tiers, no pencil-shaped Ottoman roof caps. TOP LEFT: the Ayyubid Citadel of Saladin, an irregular ochre polygon of tall medieval walls with massive limestone round towers and a pointed arch gate. Behind them in the middle is al-Nasir Muhammad's 14th century mosque: arcaded rectangular court, single modest greenish dome and two slender medieval minarets with distinctive blue-green tiled bulbous finials. NO 19th-century Muhammad Ali mosque, no Ottoman domed monumental complex. TOP CENTER: al-Azhar mosque in 1517, broad rectangular whitewashed hypostyle complex surrounding a large open light stone courtyard with ornate repetitive arcades. One Qaitbay slender tiered octagonal minaret, and one extraordinary 1510 al-Ghuri DOUBLE FINIAL minaret, the upper storey dividing into twin small equal shafts and two adjacent pointed bulb finials like twins. Both prominent and readable. No later entrance gate, no 18th century additions. TOP RIGHT: Bab Zuweila, a massive Fatimid city gate with two stout semi-cylindrical warm tan stone towers framing a tall recessed round arch gateway, each massive tower directly supports a very tall slender multi-tier Mamluk minaret of the nearby al-Muayyad mosque with delicate balconies and tiny bulbous finials. BOTTOM LEFT: Sultan Hasan mosque-madrasa as in 1517. Huge monumental block-like cream stone high walls and great honeycomb cornice with repeated narrow very tall recessed vertical window bays, one dramatically tall carved recessed portal set at an angle on the left. One original surviving tall multilayer minaret and one older slimmer corner minaret beside a projecting mausoleum block with a distinctive VERY HIGH pointed bulbous wooden double-shell ribbed dome over a cylindrical stone drum. Recessed open court within. No later 17th century replacement dome. BOTTOM CENTER: ninth-century mosque of Ibn Tulun, wide square ochre brick enclosure with rhythmic tall decorative crenels, immense open square court ringed by airy repetitive pointed arches, a small freestanding stone domed fountain in the center, and a detached staircase winding around the OUTSIDE of a broad round brick helix minaret on a square plinth. A unique low spread horizontal silhouette with one spiral tower. BOTTOM RIGHT: Qalawun Complex, a long dense Mamluk mausoleum and madrasa complex: long ornate two-tone façade with recessed Gothic pointed arches around paired arched windows, stepped crenellations, imposing narrow central entry, one powerful square minaret with octagonal and circular upper tiers and a ribbed faceted finial. A tall mausoleum block crowned with a single fluted domed tomb facing the street. No adjacent modern buildings or paved road."
+    },
+    {
+      "dosya": "Referanslar/D08.png",
+      "modeller": [
+        "amasya-alcak",
+        "amasya-kunc",
+        "konya-ahmedek",
+        "konya-aksaray",
+        "iznik-first",
+        "trabzon-1467"
+      ],
+      "ozet": "Amasya köprülerini alçak dört kemer ve geniş üç kemerle ayır. Konya için altı burç ve kuru hendekli ahmedek, aslan kabartmalı şehir kapısı. Erken İznik medresesi ve 1467 sonrası taş Zağnos Köprüsü.",
+      "istem": "A wide 3:2 landscape production reference sheet of EXACTLY SIX original isometric strategy game architectural miniatures arranged in a perfectly even three-column two-row grid. Richly hand-painted historically grounded miniature diorama aesthetic. Closely fitting ochre oak carpentry, weathered warm limestone, smoky brick-red masonry, aged dark lead, clay tile, matte chestnut timber, chalk plaster, warm linen, selective accents of madder red, deep petrol teal, straw gold. Gentle warm overhead sunlight from the upper left with crisp contact occlusion. Each cell contains ONE separate complete isolated architectural miniature centered there with generous margins around. Consistent elevated front-right orthographic three-quarter view looking down 32 degrees. Uninterrupted warm pale parchment backdrop. No text anywhere, no dividers, labels, frames, watermarks, characters, people, animals, modern roofs, cables, scenery, bases or fantasy ornament. Each model must be entirely visible with space around it, NO overlaps, NO cropping. Beautifully detailed masonry, arches, carvings and windows readable at a small scale. The SIX modules must be distinct, as follows, three on each row. Central and northern Anatolia in the 14th–15th centuries. TOP LEFT: the low Roman bridge of Amasya called Alçak Köprü over the Yeşilırmak. A wide solid gently worn limestone paved deck on EXACTLY FOUR very low stone semicircular arches of equal small span under a straight road between the shores, short thick masonry piers and very low stone side curbs. No high upper storey, no 19th century rebuilding, no boats, no river water or banks. TOP MIDDLE: the Seljuk bridge at Amasya called Künç Köprü. A different longer, tall and elegant dark stone bridge with EXACTLY THREE broad open segmental arches, large taller central span, two wide smaller side arches, projecting triangular pointed cutwaters, slightly humped road crest, two low historic masonry parapets. No water or banks. TOP RIGHT: Seljuk Konya inner fortress Ahmedek, called Zindankale. A shaped regular HEXAGON of six massive grey-gold stone curtain walls with EXACTLY SIX defensive square towers, one at each corner, curtain wall crenellations, open inner court, a short hipped red tile armoury and one open gate at middle of the front wall, entered by a simple sturdy wooden drawbridge on oak legs over a narrow dry trench. NO round towers. BOTTOM LEFT: Konya Seljuk Aksaray Gate in the city walls. Rectangular blocky stone flanks, single tall open pointed stone arch with dark and pale alternating voussoirs, geometric carved stone frieze, two facing large stylized carved cream stone medieval guardian LION BAS-RELIEFS set on stone blocks to the left and right of the opening, crenellated stone parapet with small arch slits. BOTTOM MIDDLE: the extremely early İznik madrasa of Orhan Gazi c.1331, a modest reused Byzantine building, two low attached rough stone and plaster wings with terracotta tile roofs and a simple timber veranda looking into a tiny walled courtyard with a few wooden study desks and small benches and water jug. L-shaped single storey, not later grand domed complex, no minaret. BOTTOM RIGHT: the late medieval Zağnos bridge in Trabzon after the 1467 restoration, high over a ravine. Three complete warm grey stone arch spans with two shorter semicircular approach arches and a larger higher central stone arch, two square tall piers with widened bases, all stone deck and low stone parapets, no longer a wooden span, no modern railing, no water or landscape."
+    },
+    {
+      "dosya": "Referanslar/D09.png",
+      "modeller": [
+        "golden-gate",
+        "kastellion",
+        "halic-haul",
+        "suleymaniye-site",
+        "cinili",
+        "edirne-site"
+      ],
+      "ozet": "Altınkapı ve Galata kıyısındaki zincir tahkimatı. 1453 nakli için tek bir çektiriyi kızakla birlikte göster. Süleymaniye temel seviyesinde, Edirne Yeni Saray kısmen tek katlı iskeleli durumda olsun. Çinili Köşk erken cephe yorumuyla yer alsın.",
+      "istem": "A wide 3:2 landscape production reference sheet of EXACTLY SIX original isometric strategy game architectural miniatures arranged in a perfectly even three-column two-row grid. Richly hand-painted historically grounded miniature diorama aesthetic. Closely fitting ochre oak carpentry, weathered warm limestone, smoky brick-red masonry, aged dark lead, clay tile, matte chestnut timber, chalk plaster, warm linen, selective accents of madder red, deep petrol teal, straw gold. Gentle warm overhead sunlight from the upper left with crisp contact occlusion. Each cell contains ONE separate complete isolated architectural miniature centered there with generous margins around. Consistent elevated front-right orthographic three-quarter view looking down 32 degrees. Uninterrupted warm pale parchment backdrop. No text anywhere, no dividers, labels, frames, watermarks, characters, people, animals, modern roofs, cables, scenery, bases or fantasy ornament. Each model must be entirely visible with space around it, NO overlaps, NO cropping. Beautifully detailed masonry, arches, carvings and windows readable at a small scale. The SIX modules must be distinct, as follows, three on each row. Buildings and works of Constantinople / Istanbul at the fall of Byzantium and the first Ottoman century. TOP LEFT: the ancient Roman Golden Gate of Constantinople, Porta Aurea, as the defenders would see it in 1453, two exceptionally massive rectangular ashlar white marble towers framing a late Roman triumphal façade with three monumental semicircular stone arches, two side passages mostly filled in with reused rubble and a much smaller open central military door, no later Yedikule Ottoman towers or conical roofs or glistening gold, no statues. TOP MIDDLE: the isolated Byzantine Kastellion fort at the edge of Galata in 1453, one stout square stone watchtower with a low crenellated wall surrounding a raised vaulted masonry platform, a small roofed wooden chain winch over an open arch at the sea edge and a large visible thick dark iron harbor chain stretching from it to the edge, a fragment of old wood landing on pilings, no cylindrical Galata Tower, no mosque, no water. TOP RIGHT: the critical scene of moving a single 1453 Ottoman light oared galley overland into the Golden Horn. One slender long low curved clinker wooden ship with strongly curved high stern, fine pointed bow, continuous striped burgundy and golden rail, long empty oar benches ON LAND sitting on a WOODEN HAULING SLED cradling both sides of its keel. The sled sits on a series of thick round transverse oak log rollers over two parallel greased timber rails lying flat on dry ground. A low folded mast or a modest vertical mast with fully furled folded cream sail, rigging and two heavy taut hauling ropes leading to a wooden capstan on land, no battle, no humans, no water, no cannon or wheel carriage. BOTTOM LEFT: the Süleymaniye mosque construction site in Istanbul c.1550. Only a grid of recently laid stepped stone foundations and the four low square pier bases in an open rectangle, masonry piles, timber tripods and a tall wooden pulley crane lifting a single block, low scaffold and planks, no complete walls, no domes or minarets yet. BOTTOM MIDDLE: original 1472 Tiled Kiosk of Istanbul, Çinili Köşk under Mehmed II. A two-level square Persian-influenced stone pavilion, huge recessed central pointed iwan in deep royal blue and turquoise geometric ceramic tiles, symmetrical simple arcade front portico on pale marble columns, broad stone stairway. Low central lead dome or polygonal tiled pavilion roof and shallow overhanging roof eaves, ornate tile mosaic spandrels but no calligraphy or text. Not a mosque. BOTTOM RIGHT: construction site of the new Edirne palace in 1450. Pale stone foundation beds following the base of a rectangular courtyard, a partially built SINGLE ground floor wall on two sides with rough-toothed unfinished ends, early partly-built stone window openings, open brown oak scaffolds lashed with ropes, inclined planks, stacks of timber logs, brick and limestone awaiting placement. No roofs, no completed high tower, no domes. Very clearly incomplete early construction stage."
+    }
+  ]
+}

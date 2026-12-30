@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#113c39">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>Tripo model seçkisi · Beylikten Cihana</title>
+<style>
+:root{color-scheme:light;--paper:#faf8f1;--canvas:#f1ebde;--ink:#173831;--muted:#687168;--line:#d6d1c0;--warm:#934425;--gold:#dfb66d;--green:#164c44;--serif:Georgia,'Iowan Old Style','Palatino Linotype','Liberation Serif',serif;--head:72px;font:14px/1.4 system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box;scrollbar-width:thin;scrollbar-color:#b7b4a2 transparent}
+body,h1,h2,p,ul,ol,figure{margin:0;padding:0}
+body{min-width:280px;height:100vh;height:100dvh;overflow:hidden}
+button,input,select{font:inherit;color:inherit;border:none;background:transparent}
+button{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;gap:7px;padding:0;touch-action:manipulation}
+button:hover:not(:disabled){color:var(--warm)}
+button:disabled{opacity:.43;cursor:default}
+:focus-visible{outline:3px solid #bc792d;outline-offset:2px}
+input:focus-visible{outline:none}
+[hidden]{display:none!important}
+svg{display:block;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;fill:none;width:19px;height:19px;flex:none}
+.icon{border:1px solid var(--line);height:38px;width:38px;border-radius:50%;flex:none;background:var(--paper)}
+.icon:hover{border-color:#b29161;background:#fffaf0}
+.mast{height:var(--head);background:linear-gradient(103deg,#0c3534,#174941);display:flex;align-items:center;justify-content:space-between;padding:0 clamp(18px,2.5vw,52px);color:#fffbeb;border-bottom:2px solid #be9351;position:relative}
+.mast:after{content:'';border-bottom:1px solid #f2d69d47;position:absolute;bottom:4px;left:0;right:0}
+.brand,.stamp,.mast nav,.actions,.panelHead,.chooser,.meta,.angles,.pill,.footer,.filters,.metrics,.toprow,.dialogHead,.dial{display:flex;align-items:center}
+.brand{gap:14px}
+.brand>svg{width:41px;height:43px;color:#f2c17b;stroke-width:1.45}
+.brand h1{font:normal 27px/1 var(--serif);letter-spacing:-.03em}
+.brand span{padding-left:22px;border-left:1px solid #ffffff45;margin-left:8px;font-size:14px;color:#eed7aa;font-weight:500}
+.mast nav{gap:15px}
+.mast nav button{background:#ffffff0b;border:1px solid #ffffff36;padding:8px 12px;border-radius:7px;font-size:13px}
+.mast nav button:hover:not(:disabled){color:#f2c17b}
+.stamp{gap:9px;color:#efdebf;font-size:13px}
+.stamp svg{color:var(--gold)}
+.layout{display:grid;grid-template-columns:clamp(356px,35vw,610px) minmax(0,1fr);height:calc(100% - var(--head));max-width:2050px;margin:auto}
+.shelf{display:flex;flex-direction:column;min-height:0;border-right:1px solid var(--line);background:#f5f3ea;position:relative}
+.shelfHead{padding:24px clamp(16px,1.75vw,34px) 17px}
+.panelHead{justify-content:space-between;gap:12px;margin-bottom:15px}
+.panelHead h2{font:normal 26px/1 var(--serif);letter-spacing:-.025em}
+#matches{margin-left:auto;font-size:12px;color:#646e60}
+.search{display:flex;align-items:center;border:1px solid #cecbb9;border-radius:8px;background:#fffef9;gap:9px;height:43px;padding:0 11px;color:var(--muted)}
+.search:focus-within{border-color:var(--green);box-shadow:0 0 0 2px #164c4426}
+.search input{font-size:14px;min-width:0;flex:1;height:100%;padding:0;color:var(--ink)}
+.search input::placeholder{color:#787e72}
+kbd{font:12px system-ui;border:1px solid var(--line);border-radius:4px;padding:1px 6px;background:#f9f8f2;color:#646e60}
+.filters{margin-top:13px;gap:6px;flex-wrap:wrap}
+.filters button{font-size:13px;min-height:34px;padding:6px 12px;border:1px solid #d5d1c1;border-radius:17px;background:#fdfbf5;font-weight:520;gap:6px}
+.filters small{font-size:11px;font-weight:500;opacity:.78}
+.filters button[aria-pressed=true],.filters button[aria-pressed=true]:hover{color:white;background:var(--green);border-color:var(--green)}
+.grid{display:grid;align-content:start;grid-auto-rows:max-content;grid-template-columns:repeat(auto-fill,minmax(121px,1fr));gap:15px 12px;overflow:auto;overscroll-behavior:contain;padding:4px clamp(16px,1.75vw,34px) 27px;flex:1;scroll-padding:5px}
+.card{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;text-align:left;gap:0;min-width:0;border:1px solid #ded9cb;background:#fffcf5;border-radius:10px;overflow:hidden;position:relative}
+.card img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:var(--canvas)}
+.card .name{overflow-wrap:anywhere;padding:8px 9px 9px;font-size:13px;font-weight:600;line-height:1.25;text-wrap:balance}
+.card .code{position:absolute;top:6px;left:6px;background:#fffbf0e8;color:#635d51;border-radius:4px;padding:3px 5px;font:600 10px/1.15 system-ui;letter-spacing:.04em}
+.card:hover{border-color:#b9a171}
+.card[aria-pressed=true]{border-color:var(--green);box-shadow:0 0 0 1.5px var(--green);background:var(--green);color:#fff8e6}
+.card[aria-pressed=true]:hover{color:#fff8e6}
+.card[aria-pressed=true] .code{background:var(--green);color:#fff8e6}
+.blank{padding:20px;display:grid;place-items:center;gap:12px;color:var(--muted)}
+.blank button{text-decoration:underline;color:var(--green)}
+#mobile,#closeShelf{display:none}
+.viewer{min-height:0;min-width:0;display:grid;grid-template-rows:auto minmax(220px,1fr) auto auto;gap:15px;padding:clamp(14px,1.7vw,28px) clamp(19px,2.9vw,52px);overflow:auto}
+.toprow{justify-content:space-between;gap:18px}
+.kicker{display:flex;align-items:center;gap:8px;font:700 11.5px/1.2 system-ui;letter-spacing:.13em;text-transform:uppercase;color:var(--warm)}
+.kicker i{width:4px;height:4px;border-radius:50%;background:#b9844e}
+#name{font:normal clamp(27px,2.7vw,48px)/1.09 var(--serif);margin-top:5px;letter-spacing:-.03em;text-wrap:balance}
+.chooser{padding:3px;gap:3px;flex:none;border:1px solid var(--line);background:#eeece1;border-radius:9px}
+.chooser button{border-radius:6px;min-height:34px;padding:5px 11px;font-size:13px;color:#5a665e;font-weight:560}
+.chooser button[aria-pressed=true]{background:#fffef9;box-shadow:0 1px 4px #3b311927;color:var(--green)}
+.chooser svg{height:16px;width:16px}
+.stage{min-height:0;min-width:0;position:relative;border-radius:14px;isolation:isolate;background:var(--canvas);border:1px solid #d8ccb7;overflow:hidden}
+.art{position:absolute;inset:0;display:flex;min-width:0;align-items:stretch;cursor:zoom-in;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.frame{position:relative;min-width:0;flex:1;min-height:0}
+.frame img{width:100%;height:100%;display:block;object-fit:contain;pointer-events:none;-webkit-user-drag:none}
+#view{cursor:ew-resize}
+@supports (width:1cqh){
+ #view{container-type:size;display:grid;place-items:center}
+ #view img,.art.both #view img{width:min(100cqw,calc(100cqh - var(--reserve,0px)));height:auto;aspect-ratio:1;mask-image:linear-gradient(to left,transparent,black 6.7%);-webkit-mask-image:linear-gradient(to left,transparent,black 6.7%)}
+ .art.both #view{--reserve:31px}
+ .art.both #view img{margin-bottom:31px}
+}
+#ref{background:#f9f9f7}
+.art.both #ref{border-left:1px solid #cbbfab}
+.art.both .frame img{height:calc(100% - 31px)}
+.art.both figcaption{display:flex}
+figcaption{display:none;position:absolute;bottom:0;width:100%;height:31px;align-items:center;justify-content:center;gap:5px;font-size:12px;color:#6a604d;background:#fffbf3bb;border-top:1px solid #bca77d44}
+.stage>.actions{position:absolute;top:14px;right:14px;gap:6px}
+.stage .icon{background:#fffdf4ec;border-color:#d0c3ab;box-shadow:0 2px 5px #5e462211}
+.stage .icon:hover{background:white;color:var(--warm)}
+.angleName{position:absolute;top:15px;left:15px;padding:7px 10px;border-radius:7px;display:flex;align-items:center;gap:7px;color:#4c564d;font-size:12px;font-weight:600;letter-spacing:.005em;background:#fffdf1db;pointer-events:none}
+.angleName svg{width:18px;height:18px;color:#8b532e}
+.nav{position:absolute;top:50%;transform:translateY(-50%);height:43px;width:43px}
+#prev{left:15px}#next{right:15px}
+.turn{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.angles{gap:7px;flex:1;min-width:0;justify-content:center}
+.angles button{width:min(10%,61px);aspect-ratio:1;display:flex;position:relative;flex-direction:column;border:1px solid #d9d1c2;border-radius:7px;background:var(--canvas);overflow:hidden}
+.angles button img{width:100%;height:100%;object-fit:contain;display:block}
+.angles button:hover{border-color:#ae8c5a}
+.angles button[aria-pressed=true]{border-color:var(--green);box-shadow:0 0 0 2px var(--green)}
+.angles button[aria-pressed=true]:after{content:'';position:absolute;bottom:0;width:50%;height:3px;border-radius:3px 3px 0 0;background:var(--green)}
+.metrics{gap:clamp(15px,2vw,34px);padding:14px 0 1px;border-top:1px solid var(--line);justify-content:space-between}
+.metrics>div{min-width:0}
+.metrics small,.refDetails small{display:block;letter-spacing:.09em;font-size:10.5px;font-weight:650;text-transform:uppercase;color:#687267;margin-bottom:4px}
+.metrics b,.refDetails b{font-weight:580;font-size:14px;font-variant-numeric:tabular-nums}
+.sceneButton{min-height:43px;padding:10px 14px;background:#184e46;color:#fff9e8;gap:9px;border-radius:8px;font-weight:600;font-size:13px}
+.sceneButton:hover:not(:disabled){background:#0e3731;color:#fff9e8}
+.sceneButton svg{width:17px;height:17px}
+#scount{padding:1px 5px;min-width:23px;border-radius:5px;background:#ffffff23}
+.refDetails{display:flex;align-items:center;justify-content:space-between;gap:12px;color:#4f5d52;min-height:48px}
+.refDetails b{overflow-wrap:anywhere}
+.meta{gap:8px;min-width:0}
+.muted{color:var(--muted);font-size:12px}
+.dialog{max-width:min(520px,94vw);width:520px;max-height:85dvh;border:1px solid #d5c9b4;border-radius:16px;background:var(--paper);color:var(--ink);padding:0;box-shadow:0 20px 100px #0013103d}
+dialog::backdrop{background:#0b241fd1;backdrop-filter:blur(4px)}
+.dialogHead{padding:20px 21px 16px;justify-content:space-between;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--paper)}
+.dialogHead h2{font:normal 26px/1.12 var(--serif);letter-spacing:-.02em}
+#sceneList{margin:0 21px;list-style:none}
+#sceneList li{padding:14px 0;display:grid;grid-template-columns:48px minmax(0,1fr);align-items:start;gap:13px;border-bottom:1px solid var(--line)}
+.sceneCode{border:1px solid #ccc5ac;border-radius:6px;text-align:center;font-variant-numeric:tabular-nums;padding:4px 1px;color:var(--green);font-size:12px}
+#sceneList li:last-child{border-bottom:none}
+#sceneList small{display:block;font-size:12px;color:var(--muted);margin-top:4px}
+.help p{padding:15px 21px 0;line-height:1.55;color:#4c5b50}
+.help p:last-child{padding-bottom:22px}
+#viewMode{min-width:0}
+.viewer.large{position:fixed;inset:0;z-index:12;background:var(--paper);padding:15px 20px;grid-template-rows:auto minmax(120px,1fr) auto}
+.viewer.large .metrics{display:none}
+.viewer.large #name{font-size:24px}
+.viewer.large .kicker{display:none}
+.viewer.large .stage{border-radius:9px}
+@media(min-width:1600px){.grid{grid-template-columns:repeat(3,1fr)}.angles button{width:min(10%,72px)}}
+@media(max-width:1220px){.grid{grid-template-columns:repeat(auto-fill,minmax(105px,1fr))}.metrics{gap:12px}.chooser button{padding:5px 9px;font-size:12px}.chooser svg{display:none}.metrics b{font-size:13px}}
+@media(max-width:1050px){.filters button{padding:6px 9px}.grid{grid-template-columns:repeat(2,1fr)}.metrics>div:nth-child(3){display:none}.toprow{gap:9px}.chooser button{font-size:12px;padding-inline:8px}.viewer{padding-inline:18px}}
+@media(max-width:920px){.layout{grid-template-columns:316px minmax(0,1fr)}.toprow{align-items:flex-start;flex-direction:column}.chooser{width:100%}.chooser button{flex:1}.metrics{gap:10px}.sceneButton{padding-inline:10px}.metrics small{font-size:9.6px}.shelfHead{padding-inline:13px}.filters{gap:4px}.filters button{font-size:12px}.angles{gap:5px}.turn{gap:8px}.action-label{display:none}}
+@media(max-width:840px){
+ :root{--head:59px}
+ .layout{display:block}
+ .mast{padding-inline:15px}.brand{gap:9px}.brand>svg{width:32px;height:36px}.brand h1{font-size:22px}.brand span,.stamp{display:none}
+ .mast nav{gap:7px}.mast nav button{height:35px;padding:5px 9px}.mast nav #about{width:34px;padding:0}
+ #mobile,#closeShelf{display:inline-flex}
+ .shelf{display:none;position:fixed;inset:0;z-index:25;background:#f8f5ed;border:none}
+ .shelf.visible{display:flex}
+ .shelfHead{padding:14px 15px}.panelHead{margin-bottom:10px}
+ .search input{font-size:16px}
+ kbd{display:none}
+ .filters{gap:7px;flex-wrap:nowrap}
+ .filters button{font-size:13px;padding-inline:11px}
+ .grid{grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:13px;padding-inline:16px}
+ .viewer{height:100%;gap:12px;padding:17px clamp(12px,3.3vw,23px) max(15px,env(safe-area-inset-bottom))}
+ .viewer.large{padding:11px;grid-template-rows:auto minmax(120px,1fr) auto}
+ .toprow{gap:12px}
+ #name{font-size:29px}
+ .chooser button{font-size:13px;min-height:33px}
+ .chooser svg{display:block}
+ .metrics{padding:10px 0;flex-wrap:wrap;justify-content:space-between;gap:10px}
+ .metrics b{font-size:13px}
+ .angleName{font-size:11px;top:9px;left:9px;padding:5px 8px}
+ .stage>.actions{top:8px;right:8px}
+ .stage .icon{width:34px;height:34px}
+ .stage .nav{top:auto;bottom:9px;transform:none}
+ #prev{left:9px}#next{right:9px}
+ .art.both{flex-direction:column}.art.both #ref{border-left:none;border-top:1px solid #cbbfab}
+ .art.both figcaption{font-size:11px}
+ .angles{gap:4px}
+ .angles button{border-radius:5px}
+ .turn .icon{height:32px;width:32px}
+}
+@media(max-width:610px){
+ .angles{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));width:100%;gap:4px}
+ .angles button{width:100%}
+ .turn>.icon{display:none}
+ .metrics>div:nth-child(2){flex:1;text-align:center}
+ .metrics small{letter-spacing:.045em}
+ .sceneButton{font-size:12px;padding:9px 10px;min-height:40px;gap:5px}
+ .sceneButton svg{display:none}
+ .sceneButton #scount{font-size:12px}
+ .chooser button{min-width:0;white-space:nowrap;gap:6px}
+ .stage{border-radius:11px}
+ .refDetails b{font-size:12px}.refDetails .muted{font-size:11px}
+ .kicker{font-size:10px}
+}
+@media(max-width:395px){
+ .brand h1{font-size:19px}.brand>svg{width:28px}
+ .mast{padding-inline:10px}.mast nav #mobile{gap:5px;padding-inline:7px;font-size:12px}
+ .filters{gap:5px}.filters button{font-size:12px;padding-inline:7px}
+ .chooser svg{display:none}
+ .metrics{display:grid;grid-template-columns:auto 1fr;column-gap:12px;row-gap:9px;padding-bottom:2px}
+ .metrics>div:nth-child(2){text-align:right}.metrics>div:nth-child(3){display:initial}
+ #name{font-size:26px}
+ .viewer{gap:10px;padding-top:13px}.toprow{gap:8px}
+}
+@media(max-width:330px){.brand>svg{display:none}.mast nav #mobile{font-size:11px}.filters button{gap:4px}.viewer{gap:8px}.metrics b{font-size:12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-height:600px) and (max-width:539px){.viewer{grid-template-rows:auto minmax(194px,1fr) auto auto}.refDetails{min-height:36px}}
+@media(max-height:600px) and (min-width:540px){
+ :root{--head:45px}.brand>svg{width:26px;height:29px}.brand h1{font-size:20px}
+ .toprow{flex-direction:row;align-items:center}.chooser{width:auto}.chooser button{min-height:29px;font-size:12px;min-width:fit-content}.chooser svg{display:none}
+ .viewer,.viewer.large{height:100%;padding:7px 14px;gap:7px;grid-template-rows:auto minmax(118px,1fr) auto auto}
+ .viewer.large{grid-template-rows:auto minmax(138px,1fr) auto}
+ .viewer #name{font-size:22px}.viewer .kicker{display:none}.shelfHead{padding-block:8px}
+ .angles button{width:min(8%,37px)}.angles{display:flex;gap:6px}
+ .metrics{display:flex;padding:4px 0;gap:15px;flex-wrap:nowrap}.metrics>div{display:flex;align-items:center;gap:6px}
+ .metrics>div:nth-child(3){display:none}.metrics small{font-size:10px;margin:0}.metrics b{font-size:11px;white-space:nowrap}
+ .metrics>div:nth-child(2){flex:initial}.sceneButton{padding:4px 9px;min-height:30px}
+ .art.both{flex-direction:row}.art.both #ref{border-left:1px solid #cbbfab;border-top:0}
+ .turn>.icon{height:30px;width:30px}.refDetails{min-height:30px}
+}
+.fileActions{display:contents}
+.bundled .fileActions{display:flex;align-items:stretch;gap:8px}
+.download{display:inline-flex;align-items:center;justify-content:center;gap:7px;font-size:13px;font-weight:640;white-space:nowrap;text-decoration:none;border-radius:8px;background:#f2ede1;color:var(--green);border:1px solid #c8b995;padding:8px 13px;min-height:43px}
+.download:hover{background:#eae0ca;border-color:#9c7942}
+.download svg{height:17px;width:17px}
+#sceneList.linked li{display:block;padding:0}
+#sceneList a{display:grid;grid-template-columns:48px minmax(0,1fr) 22px;align-items:center;gap:13px;padding:14px 1px;color:var(--green);text-decoration:none;min-height:48px}
+#sceneList a:hover,#sceneList a:focus-visible{background:#eee9d8;color:var(--warm)}
+#sceneList a>svg{color:var(--warm);width:18px;height:18px}
+@media(max-width:1300px){.bundled .metrics>div:nth-child(3){display:none}}
+@media(max-width:1050px){.bundled .metrics{gap:9px}.bundled .fileActions{gap:6px}.bundled .sceneButton,.download{padding-inline:10px;gap:6px}}
+@media(max-width:610px) and (min-height:601px),(max-width:539px){
+ .bundled .metrics{display:grid;grid-template-columns:auto 1fr;gap:9px 12px;padding-bottom:2px}
+ .bundled .metrics>div:nth-child(2){text-align:right}
+ .bundled .fileActions{grid-column:1/-1;gap:9px}
+ .bundled .sceneButton,.download{flex:1;min-height:42px;font-size:13px;padding-inline:7px}
+ .bundled .sceneButton svg{display:block}
+}
+@media(max-height:600px) and (min-width:540px){
+ .bundled .metrics>div{display:block}
+ .bundled .metrics small{font-size:9px}
+ .download,.bundled .sceneButton{font-size:12px;min-height:32px;padding:4px 9px}
+}
+@media(max-width:380px){#sceneList{margin-inline:14px}#sceneList a{gap:8px}}
+</style>
+</head>
+<body>
+<header class="mast">
+ <div class="brand">
+  <svg viewBox="0 0 46 46" aria-hidden="true"><path d="M23 2 30 9H37V16L44 23 37 30V37H30L23 44 16 37H9V30L2 23 9 16V9H16Z"/><path d="m23 9 5 9 9 5-9 5-5 9-5-9-9-5 9-5Z"/><path d="M23 16 30 23 23 30 16 23Z" fill="currentColor"/></svg>
+  <h1>Beylikten Cihana</h1><span>Tripo model seçkisi</span>
+ </div>
+ <nav aria-label="Galeri">
+  <div class="stamp"><i data-i="box"></i><span id="overall"></span></div>
+  <button id="mobile" aria-controls="shelf" aria-expanded="false"><i data-i="grid"></i><span>Modeller</span></button>
+  <button id="about" aria-label="Kullanım ve kaynaklar" title="Kullanım ve kaynaklar"><i data-i="info"></i><span class="action-label">Bilgi</span></button>
+ </nav>
+</header>
+<main class="layout">
+ <aside class="shelf" id="shelf" aria-label="Model kataloğu">
+  <div class="shelfHead">
+   <div class="panelHead"><h2>Koleksiyon</h2><span id="matches" role="status"></span><button class="icon" id="closeShelf" aria-label="Koleksiyonu kapat"><i data-i="x"></i></button></div>
+   <label class="search"><i data-i="search"></i><input id="q" type="search" placeholder="Model, kod veya sahne ara" aria-label="Model, kod veya sahne ara" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+   <div class="filters" role="group" aria-label="Model grubu">
+    <button data-group="all">Tümü <small></small></button>
+    <button data-group="object">Nesneler <small></small></button>
+    <button data-group="person">Karakterler <small></small></button>
+   </div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <div class="blank" id="empty" hidden><b>Bu aramayla eşleşen model yok.</b><button id="reset">Tüm modelleri göster</button></div>
+ </aside>
+ <section class="viewer" id="viewer" aria-label="Seçili modeli incele">
+  <div class="toprow">
+   <div id="headline" aria-live="polite"><div class="kicker"><span id="code"></span><i></i><span id="kind"></span></div><h2 id="name"></h2></div>
+   <div class="chooser" role="group" aria-label="Görünüm">
+    <button data-mode="model"><i data-i="box"></i>Model</button>
+    <button data-mode="source"><i data-i="pen"></i>Çizim</button>
+    <button data-mode="compare"><i data-i="split"></i>Yan yana</button>
+   </div>
+  </div>
+  <div class="stage">
+   <div class="art" id="art">
+    <figure id="view" class="frame"><img id="picture" draggable="false" alt=""><figcaption>Tripo modeli</figcaption></figure>
+    <figure id="ref" class="frame" hidden><img id="drawing" draggable="false" alt=""><figcaption id="artLabel">Codex çizimi</figcaption></figure>
+   </div>
+   <div class="angleName"><i data-i="orbit"></i><span id="angle" aria-live="polite"></span></div>
+   <div class="actions"><button class="icon" id="expand" aria-label="Geniş görünüm" title="Geniş görünüm"><i data-i="expand"></i></button></div>
+   <button class="icon nav" id="prev" aria-label="Önceki model" title="Önceki model"><i data-i="left"></i></button>
+   <button class="icon nav" id="next" aria-label="Sonraki model" title="Sonraki model"><i data-i="right"></i></button>
+  </div>
+  <div class="turn" id="turn">
+   <button id="prevAngle" class="icon" aria-label="Önceki açı" title="Önceki açı"><i data-i="turnLeft"></i></button>
+   <div class="angles" id="angles" role="group" aria-label="Bakış açısı"></div>
+   <button id="nextAngle" class="icon" aria-label="Sonraki açı" title="Sonraki açı"><i data-i="turnRight"></i></button>
+  </div>
+  <div class="refDetails" id="refDetails" hidden><div><small>Çizim dosyası</small><b id="sourceFile"></b></div><p class="muted" id="refDesc"></p></div>
+  <div class="metrics">
+   <div><small>Üçgen sayısı</small><b id="triangles"></b></div>
+   <div><small>En × boy × yükseklik</small><b id="size"></b></div>
+   <div><small>Çizim</small><b id="file"></b></div>
+   <span class="fileActions">
+    <a class="download" id="download" hidden><i data-i="download"></i>GLB indir</a>
+    <button id="scenes" class="sceneButton"><i data-i="list"></i>Sahneler <span id="scount"></span></button>
+   </span>
+  </div>
+ </section>
+</main>
+<dialog class="dialog" id="sceneDialog" aria-labelledby="sceneTitle">
+ <div class="dialogHead"><h2 id="sceneTitle"></h2><button class="icon" data-close aria-label="Kapat"><i data-i="x"></i></button></div>
+ <ol id="sceneList"></ol>
+</dialog>
+<dialog class="dialog help" id="help" aria-labelledby="helpTitle">
+ <div class="dialogHead"><h2 id="helpTitle">Model seçkisi</h2><button class="icon" data-close aria-label="Kapat"><i data-i="x"></i></button></div>
+ <p id="intro"></p>
+ <p>Her modelin sekiz çevre açısını, üstünü ve altını inceleyebilirsin. Görüntüyü sağa veya sola sürükle ya da alttaki açılardan birini seç. Çift dokunarak geniş görünüme geç.</p>
+ <p><b>Çizim</b> özgün referansın sıkıştırılmış kopyasını açar. <b>Yan yana</b> ile aynı modelin çizimini ve üç boyutlu görünümünü karşılaştırabilirsin.</p>
+ <p>Üçgen sayısı ve ölçüler, oyuna hazırlanan GLB dosyasına aittir. Ölçüler oyun ölçeğinde, metre cinsindendir. Sahne adları yerleşim kataloğundan gelir.</p>
+ <p id="bundleNote" hidden></p>
+ <p id="archiveNote" hidden>Arşivdeki Ali Usta’nın tekil kaynak kodu bulunmadığından kayıtlı ortak kadro paftası gösterilir.</p>
+ <p><b>Klavye</b> · <kbd>←</kbd> <kbd>→</kbd> açı, <kbd>↑</kbd> <kbd>↓</kbd> model, <kbd>/</kbd> arama, <kbd>Esc</kbd> kapat.</p>
+ <p class="muted">Önizlemeler yerel Three.js ile oluşturuldu. Tek dosyada tüm açılar yer alır. İnternet bağlantısı gerekmez.</p>
+</dialog>
+<script id="catalog" type="application/json">__MODELS_DATA__</script>
+<script>
+
+'use strict';
+const $=k=>document.getElementById(k),nodes=s=>Array.from(document.querySelectorAll(s));
+const paths={
+ download:'M12 3V15M7 10 12 15 17 10M3 15V20H21V15',
+ open:'M10 5H4V20H19V14M20 4 9 15M12 4H20V12',
+ box:'M12 2 21 7 12 12 3 7Z M3 7V17L12 22 21 17V7M12 12V22',
+ search:'M18.5 10.8A7.6 7.6 0 1 1 3.3 10.8 7.6 7.6 0 1 1 18.5 10.8M16.4 16.4 21 21',
+ grid:'M3 3H10V10H3ZM14 3H21V10H14ZM3 14H10V21H3ZM14 14H21V21H14Z',
+ info:'M22 12A10 10 0 1 1 2 12 10 10 0 1 1 22 12M12 11V17M12 7V7.1',
+ x:'M6 6 18 18M6 18 18 6',left:'M15 5 8 12 15 19',right:'M9 5 16 12 9 19',
+ split:'M3 4H21V20H3ZM12 4V20M8 8 6 12 8 16M16 8 18 12 16 16',
+ pen:'M4 16 17 3 21 7 8 20 3 21ZM14 6 18 10M4 16 8 20',
+ expand:'M3 9V3H9M15 3H21V9M3 15V21H9M15 21H21V15',
+ shrink:'M9 3V9H3M21 9H15V3M9 21V15H3M21 15H15V21',
+ orbit:'M6 16C-3 11 4 7 12 7S27 14 15 17M15 17 18 13M15 17 19 19M12 3V13',
+ list:'M9 5H21M9 12H21M9 19H21M3 5H5M3 12H5M3 19H5',
+ turnLeft:'M4 10A8 8 0 1 1 6 17M4 4V10H10',
+ turnRight:'M20 10A8 8 0 1 0 18 17M20 4V10H14'
+};
+const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>';
+for(const n of nodes('[data-i]'))n.outerHTML=icon(n.dataset.i);
+const {models,places,bundle,outer}=JSON.parse($('catalog').textContent);
+for(const m of models){
+ if(!outer?.[m.id])continue;
+ m.core=m.scenes;
+ m.scenes=[...new Set([...m.core,...outer[m.id]])].sort((a,b)=>
+  places[a][0].localeCompare(places[b][0],'tr',{numeric:true}));
+}
+const project=bundle?.kind==='project';
+if(bundle){
+ document.body.classList.add('bundled');
+ $('bundleNote').hidden=false;
+ $('bundleNote').textContent='GLB indir ile modelin oyun için hazırlanmış üç boyutlu dosyasını alabilirsin. '+(project?'Sahneler listesinden bir satıra dokunarak modeli sahnede açabilirsin.':'Dosyalara erişmek için ZIP arşivini klasörleriyle birlikte çıkar.');
+ $('sceneList').classList.toggle('linked',project)
+}
+$('catalog').remove();
+const angles=['Ön · 0°','Çapraz · 45°','Yan · 90°','Çapraz · 135°','Arka · 180°','Çapraz · 225°','Yan · 270°','Çapraz · 315°','Üstten','Alttan'];
+const fmt=(v,d=0)=>v.toLocaleString('tr-TR',{maximumFractionDigits:d});
+const normalized=s=>s.toLocaleLowerCase('tr-TR').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ı','i').replace(/[’'·]/g,'');
+const image=s=>'data:image/webp;base64,'+s;
+const narrow=matchMedia('(max-width:840px)');
+const groupName=m=>m.person?'Karakter':'Nesne';
+const inGroup=(m,g)=>g==='all'||(m.person?'person':'object')===g;
+const findModel=code=>models.find(m=>m.id===code||m.code.toUpperCase()===code.toUpperCase());
+let group='all',current=findModel(location.hash.slice(1))||models[0],filtered=models,angle=1,mode='model',expanded=false;
+const cards=new Map(),lookup=new Map(),keywords=new Map();
+$('overall').textContent=models.length+' model · '+fmt(models.length*10)+' görünüm';
+$('intro').textContent=models.filter(m=>!m.person).length+' nesne ve '+models.filter(m=>m.person).length+' karakterin Tripo modellerini, oyundaki sahneleri ve referans çizimleriyle incele.';
+$('archiveNote').hidden=!models.some(m=>m.archive);
+function openShelf(open){
+ open=!!open&&narrow.matches;
+ $('shelf').classList.toggle('visible',open);$('mobile').setAttribute('aria-expanded',String(open));
+ $('viewer').inert=open;document.querySelector('.mast').inert=open;
+ if(open){
+  $('closeShelf').focus({preventScroll:true});cards.get(current.id)?.scrollIntoView({block:'nearest'});
+ }else if(narrow.matches)$('mobile').focus({preventScroll:true})
+}
+for(const m of models){
+ keywords.set(m.id,[m.name,m.id,m.code].map(normalized));
+ lookup.set(m.id,normalized([m.name,m.id,m.code,m.ref,groupName(m),...m.scenes.flatMap(id=>[id,...places[id]])].join(' ')));
+ const btn=document.createElement('button');btn.type='button';btn.className='card';btn.dataset.id=m.id;
+ const im=new Image();im.loading='lazy';im.decoding='async';im.alt='';im.src=image(m.images[1]);
+ const code=document.createElement('span');code.className='code';code.textContent=m.code;
+ const label=document.createElement('span');label.className='name';label.textContent=m.name;
+ btn.append(im,code,label);
+ btn.onclick=()=>{select(m);if(narrow.matches)openShelf(false)};
+ $('grid').append(btn);cards.set(m.id,btn)
+}
+for(const [idx,name] of angles.entries()){
+ const b=document.createElement('button');b.setAttribute('aria-label',name);b.title=name;b.dataset.angle=String(idx);
+ const im=new Image();im.alt='';b.append(im);b.onclick=()=>setAngle(idx);
+ $('angles').append(b)
+}
+function setAngle(value){
+ angle=(value+angles.length)%angles.length;
+ const label=angles[angle],title=current.name+' · '+label;
+ $('picture').alt=title;$('picture').src=image(current.images[angle]);
+ $('angle').textContent=mode==='source'?current.ref:label;
+ for(const b of $('angles').children)b.setAttribute('aria-pressed',String(+b.dataset.angle===angle))
+}
+function setMode(next){
+ mode=next;
+ for(const b of nodes('[data-mode]'))b.setAttribute('aria-pressed',String(b.dataset.mode===mode));
+ $('art').classList.toggle('both',mode==='compare');$('view').hidden=mode==='source';$('ref').hidden=mode==='model';
+ $('turn').hidden=mode==='source';$('refDetails').hidden=mode!=='source';
+ $('angle').textContent=mode==='source'?current.ref:angles[angle];
+ $('art').title=mode==='source'?'Geniş görünüm':'Açıyı değiştirmek için sürükle'
+}
+function select(m,scroll=false){
+ current=m;
+ for(const [id,b] of cards)b.setAttribute('aria-pressed',String(id===m.id));
+ if(scroll&&!narrow.matches)cards.get(m.id).scrollIntoView({block:'nearest'});
+ $('name').textContent=m.name;$('kind').textContent=groupName(m);$('code').textContent=m.code;
+ $('triangles').textContent=fmt(m.triangles);
+ $('size').textContent=[m.dimensions[0],m.dimensions[2],m.dimensions[1]].map(n=>fmt(n,2)).join(' × ')+' m';
+ $('size').title=m.glb;
+ if(bundle){
+  const link=$('download'),href=bundle.links[m.id];
+  link.href=href;link.download=decodeURIComponent(href.split('/').at(-1));
+  link.title=link.download;link.setAttribute('aria-label',m.name+' · GLB indir');link.hidden=false
+ }
+ $('file').textContent=m.ref;$('sourceFile').textContent=m.ref;
+ $('drawing').alt=m.name+' · '+(m.archive?'Kadro paftası':'Codex çizimi');
+ $('drawing').src=image(m.draw);
+ $('refDesc').textContent=m.archive?'Ortak kadro paftası':'Codex · Tekil referans';
+ $('artLabel').textContent=m.archive?'Ortak kadro paftası':'Codex çizimi';
+ $('scount').textContent=fmt(m.scenes.length);$('scenes').disabled=!m.scenes.length;
+ for(const b of $('angles').children)b.firstChild.src=image(m.images[+b.dataset.angle]);
+ setAngle(angle);setMode(mode);
+ document.title=m.name+' · Tripo model seçkisi';
+ try{history.replaceState(null,'','#'+m.id)}catch{}
+}
+function filter(reset=false){
+ const value=normalized($('q').value).trim(),terms=value.split(/\s+/);
+ const rank=m=>Math.min(...keywords.get(m.id).map(s=>s===value?0:s.startsWith(value)?1:s.includes(value)?2:3));
+ filtered=models.filter(m=>inGroup(m,group)&&terms.every(s=>lookup.get(m.id).includes(s)));
+ if(value)filtered.sort((a,b)=>rank(a)-rank(b));
+ if(reset)for(const m of filtered)$('grid').append(cards.get(m.id));
+ const matches=new Set(filtered.map(m=>m.id));
+ for(const [id,b] of cards)b.hidden=!matches.has(id);
+ for(const b of nodes('[data-group]'))b.setAttribute('aria-pressed',String(group===b.dataset.group));
+ $('empty').hidden=!!filtered.length;$('grid').hidden=!filtered.length;
+ $('matches').textContent=fmt(filtered.length)+' model';
+ $('prev').disabled=$('next').disabled=filtered.length<2;
+ if(reset)$('grid').scrollTop=0;
+ if(filtered.length&&(!matches.has(current.id)||(value&&rank(filtered[0])<rank(current))))select(filtered[0]);
+}
+function changeModel(n){
+ if(filtered.length>1)select(filtered[(filtered.indexOf(current)+n+filtered.length)%filtered.length],true)
+}
+function toggleLarge(force){
+ expanded=force??!expanded;
+ $('viewer').classList.toggle('large',expanded);$('shelf').inert=expanded;
+ document.querySelector('.mast').inert=expanded;
+ const label=expanded?'Geniş görünümü kapat':'Geniş görünüm';
+ $('expand').title=label;$('expand').setAttribute('aria-label',label);$('expand').innerHTML=icon(expanded?'shrink':'expand');
+ $('expand').focus({preventScroll:true})
+}
+for(const b of nodes('[data-group]')){
+ b.querySelector('small').textContent=models.filter(m=>inGroup(m,b.dataset.group)).length;
+ b.onclick=()=>{group=b.dataset.group;filter(true)}
+}
+for(const b of nodes('[data-mode]'))b.onclick=()=>setMode(b.dataset.mode);
+$('prev').onclick=()=>changeModel(-1);$('next').onclick=()=>changeModel(1);
+$('prevAngle').onclick=()=>setAngle(angle-1);$('nextAngle').onclick=()=>setAngle(angle+1);
+$('mobile').onclick=()=>openShelf(true);$('closeShelf').onclick=()=>openShelf(false);
+$('expand').onclick=()=>toggleLarge();
+$('reset').onclick=()=>{group='all';$('q').value='';filter(true)};
+$('q').oninput=()=>filter(true);
+$('about').onclick=()=>$('help').showModal();
+$('scenes').onclick=()=>{
+ $('sceneTitle').textContent=current.name+' · '+current.scenes.length+' sahne';
+ const list=$('sceneList');list.replaceChildren();
+ for(const id of current.scenes){
+  const [code,name,area]=places[id],li=document.createElement('li'),number=document.createElement('span');
+  number.className='sceneCode';number.textContent=code;
+  const text=document.createElement('div');text.textContent=name;
+  const sub=document.createElement('small');
+  const zone=outer?.[current.id]?.includes(id)?(current.core.includes(id)?' · Görev alanı ve çevre':' · Yalnızca çevrede'):'';
+  sub.textContent=area+zone;text.append(sub);
+  if(project){
+   const link=document.createElement('a');
+   link.href='../Sehirler.html#s='+encodeURIComponent(id)+'&target='+encodeURIComponent(current.id);
+   link.target='_blank';link.rel='noopener';
+   link.title=current.name+' · Sahnede aç';link.setAttribute('aria-label',code+' · '+name+' · '+area+' · Sahnede aç');
+   link.append(number,text);link.insertAdjacentHTML('beforeend',icon('open'));li.append(link)
+  }else li.append(number,text);
+  list.append(li)
+ }
+ $('sceneDialog').showModal();$('sceneDialog').scrollTop=0
+};
+for(const el of nodes('[data-close]'))el.onclick=()=>el.closest('dialog').close();
+for(const d of nodes('dialog'))d.addEventListener('click',e=>{
+ const r=d.getBoundingClientRect();
+ if(e.target===d&&(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))d.close()
+});
+let gesture=null,lastTap=-1000;
+$('art').onpointerdown=e=>{
+ if(!e.isPrimary||e.button!==0)return;
+ gesture={id:e.pointerId,x:e.clientX,y:e.clientY,start:angle,changed:false};
+ $('art').setPointerCapture(e.pointerId)
+};
+$('art').onpointermove=e=>{
+ if(!gesture||e.pointerId!==gesture.id||mode==='source')return;
+ const dx=e.clientX-gesture.x,dy=e.clientY-gesture.y;
+ if(Math.abs(dx)<14||Math.abs(dy)>Math.abs(dx))return;
+ const increment=Math.round(dx/Math.max(37,Math.min(85,$('art').clientWidth/8)));
+ const target=((gesture.start%8-increment)%8+8)%8;
+ if(target!==angle){setAngle(target);gesture.changed=true}
+};
+$('art').onpointerup=e=>{
+ const g=gesture;gesture=null;
+ if(!g||e.pointerId!==g.id||g.changed||Math.hypot(e.clientX-g.x,e.clientY-g.y)>10)return;
+ if(mode==='source'||e.timeStamp-lastTap<400){toggleLarge();lastTap=-1000}else lastTap=e.timeStamp;
+};
+$('art').onpointercancel=()=>gesture=null;
+document.addEventListener('keydown',e=>{
+ if(document.querySelector('dialog[open]')||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.target===$('q')){
+  if(e.key==='Enter'&&filtered.length){select(filtered[0],true);if(narrow.matches)openShelf(false);else $('q').blur()}
+  if(e.key==='Escape'){if($('q').value){$('q').value='';filter(true)}else if(narrow.matches)openShelf(false);else $('q').blur()}
+  return
+ }
+ if(e.key==='Escape'){if(expanded)toggleLarge(false);else if(narrow.matches)openShelf(false);return}
+ if(e.key==='/'){e.preventDefault();if(expanded)toggleLarge(false);if(narrow.matches)openShelf(true);$('q').focus();return}
+ if($('shelf').classList.contains('visible'))return;
+ if(e.key==='ArrowUp'||e.key==='ArrowDown'){e.preventDefault();changeModel(e.key==='ArrowUp'?-1:1)}
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();if(mode==='source')changeModel(e.key==='ArrowLeft'?-1:1);else setAngle(angle+(e.key==='ArrowLeft'?-1:1))}
+});
+narrow.addEventListener('change',()=>{if(!expanded)openShelf(false)});
+window.addEventListener('hashchange',()=>{
+ const m=findModel(location.hash.slice(1));
+ if(m){if(!filtered.includes(m))$('reset').click();select(m,true)}
+});
+filter();select(current,true)
+</script>
+</body>
+</html>

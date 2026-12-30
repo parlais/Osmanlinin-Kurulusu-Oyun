@@ -1,0 +1,557 @@
+{
+  "id": "konya",
+  "name": "Konya",
+  "center": [37.87224, 32.49604],
+  "epochs": [
+    {
+      "year": 1387,
+      "label": "Frenkyazısı seferinde şehir",
+      "focus": "alaeddin",
+      "scene": "karaman"
+    },
+    {
+      "year": 1397,
+      "label": "Konya seferi",
+      "focus": "kosk",
+      "scene": "konya"
+    },
+    {
+      "year": 1415,
+      "label": "Çelebi Mehmed’in kuşatması",
+      "focus": "aksaray",
+      "scene": "karaman-sinir"
+    },
+    {
+      "year": 1534,
+      "label": "Irakeyn yolunda",
+      "focus": "mevlana",
+      "scene": "irakeyn"
+    }
+  ],
+  "note": "Alâeddin tepesini iç kale, medreselerin bulunduğu mahalleleri daha geniş bir sur çevreler. Mevlânâ Türbesi doğuda, sur dışındadır. Matrakçı’nın minyatüründe dört ana kapı görünür. Dış surdaki on iki kapı için Alkan’ın planını sekiz yerle eşleştirdik. Kapıların konumu yaklaşıktır. Aksaray dışındaki geçitlerde Selçuklu burçları ile açılır köprüler iki farklı biçimde yorumlandı. Tek tek kapıların cepheleri bilinmiyor.",
+  "sources": [
+    {
+      "id": "tdv",
+      "title": "TDV · Konya",
+      "url": "https://islamansiklopedisi.org.tr/konya",
+      "note": "1397’deki geçiş, Alâeddin tepesi ve on iki kapılı Selçuklu suru."
+    },
+    {
+      "id": "kale",
+      "title": "Anadolu Selçuklu Mimarisi · Dış Kale",
+      "url": "https://www.anadoluselcuklumimarisi.com/360/veri-tabani/dis-kale",
+      "note": "Kapı tarifleri ve yerler arasındaki ilişkiler."
+    },
+    {
+      "id": "iz",
+      "title": "Kültür Envanteri · Konya surları",
+      "url": "https://kulturenvanteri.com/asset/konya-surlari",
+      "note": "Zindankale, İstanbul Caddesi ve güneydeki dış sur hattı."
+    },
+    {
+      "id": "menzil",
+      "title": "Matrakçı Nasuh’un Konya Kalesi tasviri üzerine araştırma",
+      "url": "https://dergipark.org.tr/tr/download/article-file/3628014",
+      "note": "Özkan ve Şimşir, Selçuklu Araştırmaları Dergisi 19, 2023. Sayfa 138’deki Alkan planı, ardından kapı adları ve s. 142’deki menzil minyatürü. Planın sekiz denetim noktasındaki uyum hatası yaklaşık 63 m. Bu değer tek bir kapının konum güvencesi değildir."
+    },
+    {
+      "id": "saray",
+      "title": "TDV · Alâeddin Köşkü",
+      "url": "https://islamansiklopedisi.org.tr/alaeddin-kosku",
+      "note": "İç kale burcu, saray ile cami ilişkisi."
+    },
+    {
+      "id": "medrese",
+      "title": "TDV · Karatay Medresesi",
+      "url": "https://islamansiklopedisi.org.tr/karatay-medresesi",
+      "note": "Avluyu örten kubbe ve 1251 tarihli kitâbe."
+    },
+    {
+      "id": "ince",
+      "title": "TDV · İnce Minareli Medrese",
+      "url": "https://islamansiklopedisi.org.tr/ince-minareli-medrese",
+      "note": "1901’den önceki ikinci şerefe ve bitişik mescit."
+    },
+    {
+      "id": "sir",
+      "title": "TDV · Sırçalı Medrese",
+      "url": "https://islamansiklopedisi.org.tr/sircali-medrese",
+      "note": "1243 tarihli taçkapı ve çini bezeme."
+    },
+    {
+      "id": "turbe",
+      "title": "TDV · Mevlânâ Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/mevlana-kulliyesi",
+      "note": "Karamanoğulları dönemindeki dilimli gövde ve külliyenin gelişimi."
+    },
+    {
+      "id": "murad",
+      "title": "TDV • I. Murad",
+      "url": "https://islamansiklopedisi.org.tr/murad-i",
+      "note": "Karamanoğulları ile Konya önlerindeki mücadele ve Frenkyazısı. Sefer 1386 veya 1387’ye tarihlenir. Meydanın kesin konumu işaretlenmedi."
+    },
+    {
+      "id": "mehmed",
+      "title": "TDV • I. Mehmed",
+      "url": "https://islamansiklopedisi.org.tr/mehmed-i",
+      "note": "Mart 1415’te şehrin kuşatılması. Doğu kapısı odak olarak seçildi. Ordunun kampı bilinmiyor."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "alaeddin",
+      "name": "Alâeddin Camii",
+      "point": [37.873357, 32.492744],
+      "model": "konya-alaeddin",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Tepenin kuzeyinde cami, sultan türbeleri ve saray aynı iç kaleyi paylaşır. Düz damlı geniş kütle Selçuklu yapı evrelerini birlikte temsil eder.",
+      "sources": [ "tdv", "saray", "osm" ],
+      "yaw": 3.05,
+      "osm": "way/128082061"
+    },
+    {
+      "id": "kosk",
+      "name": "Alâeddin Köşkü",
+      "point": [37.874094, 32.492802],
+      "model": "konya-palace",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İç kalenin kuzeye bakan burcu üzerindeki seyir köşkü. Sarayın diğer bölümlerinin kesin yerleri bilinmediğinden yalnız köşkü gösteriyoruz.",
+      "sources": [ "saray", "osm" ],
+      "yaw": -3.13,
+      "osm": "way/670663826"
+    },
+    {
+      "id": "karatay",
+      "name": "Karatay Medresesi",
+      "point": [37.874983, 32.492936],
+      "model": "konya-karatay",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1251 tarihli medresenin kapalı avlusunu çinili bir kubbe örter. Köşkün karşısında, iç kalenin dışındadır.",
+      "sources": [ "medrese", "saray", "osm" ],
+      "yaw": -0.38,
+      "osm": "way/366443606"
+    },
+    {
+      "id": "ince",
+      "name": "İnce Minareli Medrese",
+      "point": [37.872888, 32.490008],
+      "model": "konya-ince",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Tepenin batısındaki medreseye bitişik mescit ve çift şerefeli minare birlikte gösteriliyor. 1901’deki yıldırım üst kısmı yıktı.",
+      "sources": [ "ince", "osm" ],
+      "yaw": 1.45,
+      "osm": "way/264740887"
+    },
+    {
+      "id": "sircali",
+      "name": "Sırçalı Medrese",
+      "point": [37.870008, 32.493993],
+      "model": "konya-sircali",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1243 tarihli açık avlulu medresede iki katlı revaklar, kemerler ve sırlı tuğlalar öne çıkar. Tepeyi güneydeki kapıya bağlayan hat üzerindedir.",
+      "sources": [ "sir", "osm" ],
+      "yaw": 1.57,
+      "osm": "relation/5813421"
+    },
+    {
+      "id": "mevlana-ilk",
+      "name": "Mevlânâ Türbesi’nin yeri",
+      "point": [37.870698, 32.504985],
+      "model": null,
+      "from": 1280,
+      "to": 1397,
+      "accuracy": "konum",
+      "note": "İlk türbe XIII. yüzyılda yapıldı. Karamanoğulları dönemine bağlanan dilimli üst örtünün tarihini kesinleştirmeden önce bu görünümde yalnız konumunu belirttik.",
+      "sources": [ "turbe", "menzil", "osm" ],
+      "yaw": -1.45,
+      "osm": "way/491583514"
+    },
+    {
+      "id": "mevlana",
+      "name": "Mevlânâ Türbesi",
+      "point": [37.870698, 32.504985],
+      "model": "konya-mevlana",
+      "from": 1397,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kubbe-i Hadrâ’yı Karamanoğlu Alâeddin Bey devrine bağlanan on altı dilimli gövdeyle yorumladık. İşaret türbe çekirdeğini gösterir. Sonraki asırlarda genişleyen külliyenin sınırlarını kapsamaz.",
+      "sources": [ "turbe", "menzil", "osm" ],
+      "yaw": -1.45,
+      "osm": "way/491583514"
+    },
+    {
+      "id": "pazar",
+      "name": "Surların önünde menzil",
+      "point": [37.86961, 32.50238],
+      "model": "camp",
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Irakeyn seferinde Konya çevresinde konaklayan orduyu temsil eder. Tek bir otağın kesin yeri bilinmiyor.",
+      "sources": [ "menzil" ],
+      "yaw": 0.45
+    },
+    {
+      "id": "zindan",
+      "name": "Ahmedek · Zindankale",
+      "point": [37.87345, 32.48716],
+      "model": "konya-ahmedek",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Dış kalenin batısına içten bitişen savunma yapısı. Hazine, hapishane ve silâh depolarının yer aldığı bu kesimi yalın bir kale simgesiyle gösterdik.",
+      "sources": [ "menzil", "iz", "osm" ],
+      "yaw": 1.47,
+      "osm": "way/264755291"
+    },
+    {
+      "id": "larende",
+      "name": "Larende Kapısı",
+      "point": [37.868761, 32.495448],
+      "model": "konya-carsi-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Sahip Ata yapılarının bulunduğu güneyde, Larende’ye uzanan çıkış. Konum, tarihî şehri canlandıran Alkan planındaki 1 numaralı kapıdan aktarıldı.",
+      "sources": [ "menzil", "kale", "tdv" ],
+      "yaw": 0
+    },
+    {
+      "id": "at",
+      "name": "At Pazarı Kapısı",
+      "point": [37.867873, 32.498391],
+      "model": "konya-carsi-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Güneydoğuda pazar çevresindeki geçit. Sonraki Kapı Camii bu çevrenin konum dayanaklarından biridir. Konum, tarihî şehri canlandıran Alkan planındaki 2 numaralı kapıdan aktarıldı.",
+      "sources": [ "menzil", "kale", "tdv" ],
+      "yaw": 0.25
+    },
+    {
+      "id": "telli",
+      "name": "Telli Kapısı",
+      "point": [37.870035, 32.499932],
+      "model": "konya-yol-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğu surunda At Pazarı ile Aksaray çıkışları arasındadır. Konum, tarihî şehri canlandıran Alkan planındaki 3 numaralı kapıdan aktarıldı.",
+      "sources": [ "menzil", "kale", "tdv" ],
+      "yaw": 1.19
+    },
+    {
+      "id": "aksaray",
+      "name": "Aksaray Kapısı",
+      "point": [37.871383, 32.50136],
+      "model": "konya-aksaray",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğudaki Aksaray yolunun ağzında yer alır. Şehri Mevlânâ Dergâhı yönüne bağlar. Konum, tarihî şehri canlandıran Alkan planındaki 4 numaralı kapıdan aktarıldı.",
+      "sources": [ "menzil", "kale", "tdv" ],
+      "yaw": 1.4
+    },
+    {
+      "id": "debbag",
+      "name": "Debbağlar Kapısı",
+      "point": [37.87298, 32.501794],
+      "model": "konya-carsi-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğuda Aksaray Kapısı’nın kuzeyindeki geçit. Konum, tarihî şehri canlandıran Alkan planındaki 5 numaralı kapıdan aktarıldı.",
+      "sources": [ "menzil", "kale", "tdv" ],
+      "yaw": 1.58
+    },
+    {
+      "id": "ertas",
+      "name": "Ertaş Kapısı",
+      "point": [37.875168, 32.500258],
+      "model": "konya-carsi-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeydoğu yönünde, surun batıya döndüğü kesime açılır. Konum, tarihî şehri canlandıran Alkan planındaki 6 numaralı kapıdan aktarıldı.",
+      "sources": [ "menzil", "kale", "tdv" ],
+      "yaw": 2.5
+    },
+    {
+      "id": "halka",
+      "name": "Halkabeguş Kapısı",
+      "point": [37.87695, 32.494524],
+      "model": "konya-yol-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzey surunda Ertaş ile Ayas kapıları arasındadır. Konum, tarihî şehri canlandıran Alkan planındaki 7 numaralı kapıdan aktarıldı.",
+      "sources": [ "menzil", "kale", "tdv" ],
+      "yaw": 2.87
+    },
+    {
+      "id": "ayas",
+      "name": "Ayas Kapısı",
+      "point": [37.877257, 32.49168],
+      "model": "konya-yol-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzey hattının Alâeddin tepesine bakan kesiminde. Konum, tarihî şehri canlandıran Alkan planındaki 8 numaralı kapıdan aktarıldı.",
+      "sources": [ "menzil", "kale", "tdv" ],
+      "yaw": -2.96
+    },
+    {
+      "id": "sille",
+      "name": "Sille Kapısı",
+      "point": [37.876035, 32.48837],
+      "model": "konya-yol-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeybatıdaki Sille yoluna açılan geçit. Konum, tarihî şehri canlandıran Alkan planındaki 9 numaralı kapıdan aktarıldı.",
+      "sources": [ "menzil", "kale", "tdv" ],
+      "yaw": -2.29
+    },
+    {
+      "id": "meram",
+      "name": "Antalya · Meram Kapısı",
+      "point": [37.871344, 32.485368],
+      "model": "konya-carsi-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Batı surunda, Zindankale’nin güneyinde. Konum, tarihî şehri canlandıran Alkan planındaki 10 numaralı kapıdan aktarıldı.",
+      "sources": [ "menzil", "kale", "tdv" ],
+      "yaw": -1.57
+    },
+    {
+      "id": "cesme",
+      "name": "Çeşme Kapısı",
+      "point": [37.869214, 32.486516],
+      "model": "konya-yol-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Batıdaki hattın güneye kıvrıldığı kesimde. Konum, tarihî şehri canlandıran Alkan planındaki 11 numaralı kapıdan aktarıldı.",
+      "sources": [ "menzil", "kale", "tdv" ],
+      "yaw": -0.7
+    },
+    {
+      "id": "yeni",
+      "name": "Yeni · Demir Kapısı",
+      "point": [37.867591, 32.490621],
+      "model": "konya-yol-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Güney hattında, Çeşme ve Larende kapıları arasında. Konum, tarihî şehri canlandıran Alkan planındaki 12 numaralı kapıdan aktarıldı.",
+      "sources": [ "menzil", "kale", "tdv" ],
+      "yaw": -0.14
+    }
+  ],
+  "water": [],
+  "waterLabels": [],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Tepeden türbeye",
+      "points": [
+        [37.87215, 32.49359],
+        [37.87191, 32.49675],
+        [37.8715, 32.4993],
+        [37.871383, 32.50136],
+        [37.87072, 32.50364],
+        [37.870698, 32.504985]
+      ],
+      "sources": [ "tdv", "kale", "menzil" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Larende yolu",
+      "points": [
+        [37.87498, 32.49294],
+        [37.87412, 32.49361],
+        [37.87215, 32.49359],
+        [37.87001, 32.49443],
+        [37.868761, 32.495448],
+        [37.86767, 32.49424],
+        [37.8644, 32.49524]
+      ],
+      "sources": [ "iz", "kale", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kalenin batısı",
+      "points": [
+        [37.87001, 32.49443],
+        [37.87093, 32.49088],
+        [37.872888, 32.49037],
+        [37.8744, 32.49119],
+        [37.87498, 32.49294]
+      ],
+      "sources": [ "tdv", "iz" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Pazar yolu",
+      "points": [
+        [37.8715, 32.4993],
+        [37.870035, 32.499932],
+        [37.86885, 32.4987],
+        [37.867873, 32.498391],
+        [37.86659, 32.49892]
+      ],
+      "sources": [ "iz", "kale" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Selçuklu dış suru",
+      "points": [
+        [37.868761, 32.495448],
+        [37.868207, 32.497082],
+        [37.867873, 32.498391],
+        [37.868179, 32.499212],
+        [37.870035, 32.499932],
+        [37.870843, 32.501097],
+        [37.871383, 32.50136],
+        [37.872719, 32.501764],
+        [37.87298, 32.501794],
+        [37.874202, 32.501438],
+        [37.875168, 32.500258],
+        [37.875922, 32.497351],
+        [37.87695, 32.494524],
+        [37.877251, 32.493475],
+        [37.877257, 32.49168],
+        [37.876926, 32.489759],
+        [37.876035, 32.48837],
+        [37.875205, 32.487284],
+        [37.873698, 32.486253],
+        [37.87238, 32.485592],
+        [37.871344, 32.485368],
+        [37.870479, 32.485541],
+        [37.869214, 32.486516],
+        [37.86831, 32.487999],
+        [37.867591, 32.490621],
+        [37.867877, 32.491982],
+        [37.868704, 32.493607],
+        [37.868883, 32.494361],
+        [37.868761, 32.495448]
+      ],
+      "sources": [ "tdv", "menzil", "iz", "kale", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "İç kale",
+      "points": [
+        [37.87409, 32.4928],
+        [37.87392, 32.49348],
+        [37.87331, 32.49402],
+        [37.87221, 32.4939],
+        [37.87126, 32.4931],
+        [37.87103, 32.4914],
+        [37.87181, 32.49081],
+        [37.87314, 32.49105],
+        [37.87393, 32.49188],
+        [37.87409, 32.4928]
+      ],
+      "sources": [ "tdv", "saray", "menzil" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "registration": {
+    "source": "menzil",
+    "page": 138,
+    "figure": 11,
+    "method": "affine",
+    "meters": [111000, 88000],
+    "unit": "px",
+    "frame": "2800 px uzun kenar, sol üst (440,295) başlangıçlı bölüm",
+    "anchors": [
+      {
+        "name": "Zindankale",
+        "pixel": [190, 409],
+        "point": [37.87345, 32.48716]
+      },
+      {
+        "name": "Karatay",
+        "pixel": [430, 278],
+        "point": [37.874983, 32.492936]
+      },
+      {
+        "name": "İnce Minare",
+        "pixel": [324, 357],
+        "point": [37.872888, 32.490008]
+      },
+      {
+        "name": "Alâeddin",
+        "pixel": [442, 399],
+        "point": [37.873357, 32.492744]
+      },
+      {
+        "name": "Şerafeddin",
+        "pixel": [685, 422],
+        "point": [37.872414, 32.498602]
+      },
+      {
+        "name": "Kapı",
+        "pixel": [688, 539],
+        "point": [37.86988, 32.49928]
+      },
+      {
+        "name": "Sultan Selim",
+        "pixel": [838, 514],
+        "point": [37.870414, 32.504122]
+      },
+      {
+        "name": "Mevlânâ",
+        "pixel": [880, 471],
+        "point": [37.870698, 32.504985]
+      }
+    ],
+    "rms": 62.9,
+    "points": {
+      "larende": [518, 640],
+      "at": [630, 682],
+      "telli": [697, 544],
+      "aksaray": [757, 456],
+      "debbag": [779, 357],
+      "ertas": [726, 230],
+      "halka": [508, 145],
+      "ayas": [398, 138],
+      "sille": [265, 226],
+      "meram": [133, 524],
+      "cesme": [171, 649],
+      "yeni": [326, 731]
+    }
+  }
+}

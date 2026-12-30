@@ -1,4 +1,5 @@
 import * as T from 'three';
+import {createBuilding,buildingSizes,useArchitectureAtlas} from '../../Varliklar/Mekan/modeller.mjs';
 window.createBeylikScene=function(api){
 const {el,view,controls,land,plots,home,muster,fort,pass,siege}=api;
 const context=el.getContext('webgl2',{alpha:false,antialias:true,preserveDrawingBuffer:true,powerPreference:'high-performance'});
@@ -16,11 +17,18 @@ const sun=new T.DirectionalLight(0xffe9c5,2.50);sun.position.set(-75,76,25);sun.
 const sc=sun.shadow.camera;sc.left=-80;sc.right=80;sc.top=80;sc.bottom=-80;sc.near=2;sc.far=233;sc.updateProjectionMatrix();
 const shadowSize=small?2048:3072;sun.shadow.mapSize.set(shadowSize,shadowSize);sun.shadow.normalBias=.04;sun.shadow.bias=-.00021;sun.shadow.radius=2.1;world.add(sun);
 const bounce=new T.DirectionalLight(0xfff5d4,.45);bounce.position.set(23,37,-55);world.add(bounce);
-const pi=Math.PI,tau=Math.PI*2,ang=.696,sine=Math.sin(ang),cosine=Math.cos(ang);
+const pi=Math.PI,tau=Math.PI*2,ang=.696,sine=Math.sin(ang);
 const V=(x=0,y=0,z=0)=>new T.Vector3(x,y,z),X=x=>(x-450)/10,Z=y=>(y-375)/(10*sine);
 let seed=91814;const rnd=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296},rndf=(a,b)=>a+(b-a)*rnd(),choose=a=>a[Math.floor(rnd()*a.length)],lim=(x,a,b)=>Math.max(a,Math.min(x,b)),sm=(a,b,x)=>{let k=lim((x-a)/(b-a),0,1);return k*k*(3-2*k)};
 const col=(hex,m=1)=>new T.Color(hex).multiplyScalar(m);
 const feat=new Map(),base=new Map(),mats={},textures={};
+const houseMaterials=document.getElementById('cityAtlas');
+if(houseMaterials?.naturalWidth){
+ const texture=new T.Texture(houseMaterials);
+ texture.colorSpace=T.SRGBColorSpace;texture.anisotropy=4;texture.needsUpdate=true;
+ texture.name='Anadolu mimari dokuları';texture.userData.mimeType='image/jpeg';
+ textures.building=texture;useArchitectureAtlas(texture)
+}
 const tex=(name,sx,sy,fn,repeat=true)=>{
  const c=document.createElement('canvas');c.width=sx;c.height=sy;
  const p=c.getContext('2d');fn(p,sx,sy);
@@ -146,6 +154,7 @@ class Batch{
 }
 function clear(g,dispose=true){if(dispose)g.traverse(o=>{
  o.geometry?.dispose();
+ if(o.material?.userData?.parsel)o.material.dispose();
  if(o.material?.userData?.study){o.material.map?.dispose();o.material.dispose()}
 });g.clear()}
 const shadowTex=tex('shade',128,128,(p,w,h)=>{let q=p.createRadialGradient(64,64,4,64,64,64);q.addColorStop(0,'rgba(33,23,12,.56)');q.addColorStop(.52,'rgba(40,29,11,.31)');q.addColorStop(1,'rgba(50,45,20,0)');fill(p,q,w,h)},false);

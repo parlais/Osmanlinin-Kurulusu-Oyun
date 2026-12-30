@@ -1,0 +1,27 @@
+{
+  "id": "barbaros",
+  "source": "01a2c5d2-b79c-77fd-949f-36129171e1e5",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c712-ea5b-7a92-834f-aabfc659c954"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c713-0777-7585-8c71-e50f9edf5eb5"
+    },
+    {
+      "name": "run",
+      "task": "01a2c713-214c-7edf-82a7-cb023c64a324"
+    },
+    {
+      "name": "agree",
+      "task": "01a2c713-3e07-7dbc-8fdd-5abb2d83e99e"
+    }
+  ],
+  "model": "01a2c712-e627-7b4a-abf7-45ce1e488d9b",
+  "rig": "01a2c712-c24b-76fe-a8d1-17fd022cb62a",
+  "task": "01a2c713-5f37-7275-8504-4dab72515491",
+  "export": "01a2c713-bbc6-7987-81d9-55cbd96a0b9e",
+  "sha256": "84009e33528a74472ab807948922550f750a88a02db728f69d5dfd2c54b5fefc"
+}

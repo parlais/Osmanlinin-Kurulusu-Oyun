@@ -1,0 +1,15 @@
+{
+  "asset": "rubble",
+  "source_model_id": "01a2c5de-2635-77b8-b82d-110de1e313a9",
+  "export_id": "01a2c5de-77bc-723c-95ba-209ee3fc2665",
+  "task_id": "01a2c5de-77b2-7d37-905e-d43908370f25",
+  "bytes": 5778156,
+  "sha256": "2343fd840a089f3afb789a24a963a253e30fc1a01961491be21dfd85c683fdf2",
+  "triangles": 11564,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

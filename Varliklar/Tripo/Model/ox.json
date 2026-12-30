@@ -1,0 +1,15 @@
+{
+  "asset": "ox",
+  "source_model_id": "01a2c4ff-ab6d-7c30-b14e-36a215c1ea9f",
+  "export_id": "01a2c4ff-cc23-718a-9d63-6a1b8d837192",
+  "task_id": "01a2c4ff-cc17-739f-937b-1d4a5249d5fb",
+  "bytes": 5029048,
+  "sha256": "09b7663461edc63dea7c58deb28bb6dd45554e7c34175586a526c93c5058f11d",
+  "triangles": 11970,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

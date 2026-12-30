@@ -1,0 +1,516 @@
+{
+  "id": "mohac",
+  "name": "Mohaç Ovası",
+  "center": [45.963, 18.644],
+  "epochs": [
+    {
+      "year": 1526,
+      "label": "Majs ve Sátorhely arasında",
+      "focus": "majs",
+      "scene": "mohac"
+    }
+  ],
+  "note": "29 Ağustos 1526’daki savaşın kesin sınırları tartışmalıdır. Janus Pannonius Müzesi, Majs’ın doğusundaki buluntulara dikkat çeker. Başka araştırmacılar Földvár’ı Borza’nın doğusunda, Sátorhely çevresinde arar. Ovada köyler, dere yatakları ve taşkın düzlükleri birlikte okunmalıdır.",
+  "sources": [
+    {
+      "id": "kazi",
+      "title": "Gábor Bertók • Mohács500, 2009–2026, şekil 7",
+      "url": "https://arpad.abtk.hu/images/kiadvanyok/mohacs_1_01_bertok.pdf",
+      "note": "Janus Pannonius Müzesi araştırmaları. 7/A–C Nagymajsa, kilise ve buluntu alanı, 7/E–F toplu mezarlar ve önerilen Macar ordugâhı. DOI 10.55722/Arpad.Kiad.2026.17_01."
+    },
+    {
+      "id": "foldvar",
+      "title": "N. Pap ve arkadaşları • Sátorhely vagy Majs?, 2019",
+      "url": "http://mohacsvita.hu/images/publikaciok/TSZ_2019_2_Pap_Kitanics_Gyenizse_Szalai_Polgr.pdf",
+      "note": "Ortaçağ mülk kayıtları ve eski haritalara göre Földvár için Sátorhely çevresini öneren yorum. Sonuç bölümü s. 245–246."
+    },
+    {
+      "id": "kilise",
+      "title": "G. Bertók ve B. Nagy • Kora újkori sírcsoport Majsról",
+      "url": "https://womm.hu/letoltes/adatok/02_bertok_gabor-nagy_balazs.pdf",
+      "note": "S. 16–17, şekil 2. Borromei Szent Károly Kilisesi altında radar incelemesi ve önceki yapıyla ilgili yazılı kayıtlar."
+    },
+    {
+      "id": "yerlesim",
+      "title": "Mohaç Ovası’nda Ortaçağ kiliselerinin topografyası",
+      "url": "https://arpad.abtk.hu/en/articles/magyar-ostorteneti-temacsoport/a-mohacsi-sik-kozepkori-egyhazi-topografiaja-the-medieval-ecclesiastical-topography-of-the-mohacs-plain",
+      "note": "Kilise yerlerinin incelenmesi. Lak ve Földvár adlarının belirli kazı alanlarıyla eşleştirilmesi tartışmalıdır."
+    },
+    {
+      "id": "savas",
+      "title": "TDV • Mohaç Muharebesi",
+      "url": "https://islamansiklopedisi.org.tr/mohac-muharebesi",
+      "note": "Ordugâh, yağmur ve bataklıkların etkisi, Borza civarındaki çarpışma ve Csele anlatısı."
+    },
+    {
+      "id": "su",
+      "title": "Viczián, Szeberényi ve Sipos • 1526’da Mohaç’ın suları",
+      "url": "https://arpad.abtk.hu/en/articles/magyar-ostorteneti-temacsoport/a-mohacsi-csata-tajanak-vizrajzi-es-kornyezeti-viszonyai-1526-ban-hydrographic-and-environmental-conditions-of-the-mohacs-battlefield-landscape-in-1526",
+      "note": "Borza ve Lajmér vadileri ile alüvyon yelpazelerinin önünde uzanan eski bataklık yatakları."
+    },
+    {
+      "id": "borza",
+      "title": "Majs yakınındaki Borza’nın savaş alanındaki rolü",
+      "url": "https://arpad.abtk.hu/en/articles/magyar-ostorteneti-temacsoport/a-majsi-borza-patak-szerepe-a-mohacsi-csata-foldrajzi-rekonstrukciojaban",
+      "note": "Majs ve Nagynyárád kolları, eski yatağın sulak çukurları ve arazi geçişleri."
+    },
+    {
+      "id": "yol",
+      "title": "XVI. yüzyılda Mohaç Ovası’nın yerleşimleri ve yolları",
+      "url": "https://arpad.abtk.hu/en/articles/magyar-ostorteneti-temacsoport/a-mohacsi-sik-termeszetfoldrajzi-adottsagai-telepules-es-uthalozata-a-16-szazadban",
+      "note": "Su basan alanlardan kaçınan yolların tarihî ve coğrafi verilerle yeniden yorumlanması."
+    },
+    {
+      "id": "tuna",
+      "title": "1526’da Mohaç’ın Tuna kolu için yer işaretleri",
+      "url": "https://arpad.abtk.hu/en/articles/magyar-ostorteneti-temacsoport/tampontok-a-mohacsi-duna-medrenek-1526-os-rekonstrukciojahoz",
+      "note": "Nehir yatağında aşınma ve birikme nedeniyle görülen değişiklikler. Özellikle kuzeyde bugünkü kıyı ile dönem kıyısı farklıdır."
+    },
+    {
+      "id": "csele",
+      "title": "Pap ve arkadaşları • II. Lajos’un ölüm yeri, 2020",
+      "url": "http://mohacs.btk.mta.hu/images/TSZ_2020_1_Pap_Gyenizse_Kitanics_Szalai.pdf",
+      "note": "Csele deresi anlatısını Tuna’nın taşkın düzlüğündeki yan kol görüşüyle karşılaştırır."
+    },
+    {
+      "id": "mezar",
+      "title": "Sátorhely • III. toplu mezarda arkeolojik buluntular",
+      "url": "https://arpad.abtk.hu/en/articles/magyar-ostorteneti-temacsoport/a-iii-tomegsir-regeszeti-leletanyaga-the-archaeological-remains-of-mass-grave-iii",
+      "note": "Beş toplu mezar içinde 2020’de yeniden açılan III numaralı mezar ve arkeolojik malzemenin incelenmesi."
+    },
+    {
+      "id": "vizslak",
+      "title": "Who Lies in the Five Mass Graves of the 1526 Battle of Mohács?",
+      "url": "https://link.springer.com/article/10.1007/s10761-025-00808-3",
+      "note": "Sátorhely çevresindeki mezarların yorumuna ilişkin tartışma, Vizslak çayırı ile bataklık ve ana yol ilişkisi."
+    },
+    {
+      "id": "tepe",
+      "title": "Hünkâr Tepesi • Osmanlı anma yerinin tarihî coğrafyası",
+      "url": "https://www.brill.com/display/book/9789004707498/BP000021.xml?rskey=yaEcCx",
+      "note": "Eszek–Budin yolu ile Vizslak arasında bir yükselti. Sonradan anlatılan otağ rivayeti ve geç dönem anma yapısı ayrılır."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yapı, yer adı ve su çizgileri coğrafi dayanak sağlar. Ortaçağ konumlarının belirsizliği her kayıtta ayrıca belirtilir."
+    }
+  ],
+  "places": [
+    {
+      "id": "kent",
+      "name": "Mohaç • Tuna kıyısındaki yerleşim",
+      "point": [45.9933836, 18.6821079],
+      "model": "town",
+      "from": 1526,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Ordugâh ve savaş alanı tariflerinde anılan Mohaç. Bugünkü kent merkezi dayanak olarak kullanıldı. XVI. yüzyıldaki kasaba sınırları ve kıyı farklıydı.",
+      "sources": [ "savas", "kazi", "yol", "tuna", "osm" ],
+      "yaw": -0.38,
+      "osm": "node/416984891"
+    },
+    {
+      "id": "csele",
+      "name": "Csele deresi ve Tuna düzlüğü",
+      "point": [46.0291, 18.68455],
+      "model": null,
+      "from": 1526,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kral Lajos’un Csele’de boğulduğu aktarılır. Başka bir yoruma göre olay Tuna’nın taşkın düzlüğündeki bir yan kolda geçti. İşaret iki suyun buluştuğu çevreyi gösterir.",
+      "sources": [ "savas", "csele", "tuna", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "kamp",
+      "name": "Macar ordugâhı için önerilen kesim",
+      "point": [45.954, 18.662],
+      "model": "camp",
+      "from": 1526,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Bertók’un anlatımında kralın ordusu Mohaç’ın yaklaşık dört ya da beş kilometre güneyinde konaklar. Çadırlar bu uzaklıktaki düzlüğü temsil eder.",
+      "sources": [ "kazi", "savas", "osm" ],
+      "yaw": 0.26
+    },
+    {
+      "id": "mezar",
+      "name": "Sátorhely • Beş toplu mezar",
+      "point": [45.9412296, 18.6473139],
+      "model": null,
+      "from": 1526,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kazılarla belgelenen beş toplu mezarın bulunduğu alan. Ölenlerin hangi olaylarda hayatlarını kaybettiği tartışmalıdır. Buluntular savaşın ana cephesini tek başına belirlemez.",
+      "sources": [ "mezar", "kazi", "vizslak", "osm" ],
+      "yaw": 0,
+      "osm": "node/10033057278"
+    },
+    {
+      "id": "foldvar",
+      "name": "Földvár için Sátorhely önerisi",
+      "point": [45.9414674, 18.6317763],
+      "model": null,
+      "from": 1526,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Pap ve arkadaşları Brodarics’in andığı köyü Borza’nın doğusunda arar. İşaret bugünkü Sátorhely merkezidir. Tarihî köyün tam yeri ve kilisesinin hangi yapıyla eşleştiği tartışmalıdır.",
+      "sources": [ "foldvar", "yerlesim", "kazi", "osm" ],
+      "yaw": 0,
+      "osm": "node/353819776"
+    },
+    {
+      "id": "sazlik",
+      "name": "Vizslak çayırı • Sazlık alan",
+      "point": [45.9351842, 18.6744618],
+      "model": "balkan-reeds",
+      "from": 1526,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Tuna’nın taşkın düzlüğüne bakan alçak kesim. Bugünkü Vizslak-rét yer adı coğrafi dayanaktır. 1526’daki bataklıkların tamamının sınırı bilinmiyor.",
+      "sources": [ "vizslak", "su", "foldvar", "osm" ],
+      "yaw": 0.1,
+      "osm": "node/10033194303"
+    },
+    {
+      "id": "tepe",
+      "name": "Hünkâr Tepesi • Törökdomb çevresi",
+      "point": [45.9258228, 18.6609703],
+      "model": null,
+      "from": 1526,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Törökdomb adını taşıyan yöre, Osmanlı devrindeki anma geleneğiyle ilişkilendirilir. Padişahın otağının burada kurulduğu kesinleşmedi. Sonraki anma yapısı gösterilmedi.",
+      "sources": [ "tepe", "vizslak", "osm" ],
+      "yaw": 0,
+      "osm": "node/10033229344"
+    },
+    {
+      "id": "borza",
+      "name": "Borza ve Majs kolu",
+      "point": [45.91483, 18.63338],
+      "model": null,
+      "from": 1526,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Majs yönünden gelen suyun Borza’ya katıldığı bugünkü kesim. Savaş sırasında dere, bataklık çukurları ve eski yataklar geçişleri zorlaştırmıştı.",
+      "sources": [ "borza", "su", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "majs",
+      "name": "Majs’ın doğusu • Buluntu alanı",
+      "point": [45.915, 18.618],
+      "model": "flag",
+      "from": 1526,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kurşun mermiler, sikkeler ve koşum parçalarının yoğunlaştığı kesim. Müze ekibi ana çarpışmanın burada yaşandığını önerir. İşaret tek bir buluntunun koordinatı değildir.",
+      "sources": [ "kazi", "borza", "foldvar", "osm" ],
+      "yaw": -0.37
+    },
+    {
+      "id": "kilise",
+      "name": "Nagymajsa Kilisesi • Majs",
+      "point": [45.9094054, 18.6037558],
+      "model": "mohac-church",
+      "from": 1526,
+      "to": null,
+      "accuracy": "konum",
+      "note": "2025–2026 araştırmaları bugünkü Katolik kilisesinin yerinde gotik bir kilisenin kalıntılarını belirledi. Konum güncel kiliseye dayanır. Ortaçağ yapısının dış görünüşü belirsizdir.",
+      "sources": [ "kazi", "kilise", "yerlesim", "osm" ],
+      "yaw": -1.57,
+      "osm": "way/373702425"
+    }
+  ],
+  "water": [
+    [
+      [46.05913, 18.74024],
+      [46.05241, 18.73302],
+      [46.05161, 18.73176],
+      [46.05241, 18.73065],
+      [46.04437, 18.71703],
+      [46.04145, 18.71529],
+      [46.03752, 18.70234],
+      [46.0311, 18.68783],
+      [46.02892, 18.68599],
+      [46.02898, 18.68485],
+      [46.01811, 18.68023],
+      [46.01335, 18.6803],
+      [46.00628, 18.68336],
+      [46.0037, 18.68483],
+      [46.00275, 18.68548],
+      [46.0004, 18.68751],
+      [45.99808, 18.68951],
+      [45.99029, 18.69703],
+      [45.98578, 18.70092],
+      [45.97885, 18.70588],
+      [45.97874, 18.706],
+      [45.96984, 18.7241],
+      [45.96767, 18.73367],
+      [45.96469, 18.73955],
+      [45.963, 18.74554],
+      [45.95863, 18.75389],
+      [45.95564, 18.75762],
+      [45.9536, 18.75964],
+      [45.94395, 18.76536],
+      [45.93377, 18.77346],
+      [45.93218, 18.77329],
+      [45.92955, 18.77661],
+      [45.92622, 18.77832],
+      [45.9243, 18.78054],
+      [45.92208, 18.78822],
+      [45.92032, 18.79101],
+      [45.92424, 18.79509],
+      [45.92679, 18.78922],
+      [45.93406, 18.77764],
+      [45.94107, 18.77298],
+      [45.94731, 18.77157],
+      [45.94837, 18.77117],
+      [45.94858, 18.76983],
+      [45.95336, 18.76836],
+      [45.96002, 18.76017],
+      [45.96627, 18.74764],
+      [45.96938, 18.73839],
+      [45.98188, 18.7225],
+      [45.98507, 18.71708],
+      [45.98571, 18.71571],
+      [45.99112, 18.70479],
+      [45.99282, 18.70152],
+      [45.99464, 18.69889],
+      [45.99592, 18.69744],
+      [46.00307, 18.69018],
+      [46.00449, 18.68913],
+      [46.00493, 18.68876],
+      [46.00769, 18.68696],
+      [46.01387, 18.6882],
+      [46.01942, 18.68945],
+      [46.02336, 18.69257],
+      [46.02379, 18.6921],
+      [46.0291, 18.70297],
+      [46.03353, 18.70812],
+      [46.03376, 18.70845],
+      [46.03722, 18.71375],
+      [46.03946, 18.72172],
+      [46.04147, 18.73036],
+      [46.04413, 18.73559],
+      [46.0525, 18.7456],
+      [46.0532, 18.74772],
+      [46.05352, 18.74764],
+      [46.05768, 18.75267]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Tuna",
+      "point": [45.974, 18.723]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Borza deresi",
+      "points": [
+        [45.95784, 18.57476],
+        [45.95652, 18.57825],
+        [45.95654, 18.57929],
+        [45.95778, 18.57956],
+        [45.95715, 18.58365],
+        [45.95565, 18.58626],
+        [45.95614, 18.58871],
+        [45.95692, 18.58979],
+        [45.95487, 18.6197],
+        [45.9457, 18.62183],
+        [45.92808, 18.62594],
+        [45.92693, 18.628],
+        [45.92046, 18.6333],
+        [45.91483, 18.63338],
+        [45.90993, 18.63381],
+        [45.90874, 18.63518],
+        [45.90674, 18.6409],
+        [45.90134, 18.64403],
+        [45.89096, 18.6438],
+        [45.88887, 18.64083],
+        [45.88465, 18.64172]
+      ],
+      "sources": [ "borza", "su", "osm" ],
+      "from": 1526,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Güncel yatak ile iki kolun birleşme yerleri sadeleştirildi. Düzleştirilmiş kesimler tarihî yatak için yalnız bir yöndür.",
+      "width": 13
+    },
+    {
+      "name": "Majs kolu",
+      "points": [
+        [45.91473, 18.57267],
+        [45.91432, 18.57447],
+        [45.91097, 18.57722],
+        [45.91089, 18.5773],
+        [45.90798, 18.58123],
+        [45.9051, 18.58398],
+        [45.90241, 18.58574],
+        [45.90231, 18.58592],
+        [45.90117, 18.58844],
+        [45.90145, 18.59123],
+        [45.90351, 18.59323],
+        [45.90407, 18.59512],
+        [45.90293, 18.59844],
+        [45.90308, 18.60003],
+        [45.90608, 18.60288],
+        [45.90677, 18.60453],
+        [45.90806, 18.60446],
+        [45.909, 18.60534],
+        [45.91184, 18.60607],
+        [45.91483, 18.63338]
+      ],
+      "sources": [ "borza", "su", "osm" ],
+      "from": 1526,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Tepelerden ovaya doğru inen suyun güncel izi. Bugünkü kanalların biçimi geçmişteki taşkın alanını vermez.",
+      "width": 8
+    },
+    {
+      "name": "Nagynyárád kolu",
+      "points": [
+        [45.9479, 18.5757],
+        [45.94686, 18.58131],
+        [45.94925, 18.59503],
+        [45.9457, 18.62183]
+      ],
+      "sources": [ "borza", "su", "osm" ],
+      "from": 1526,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Batıdan gelen ikinci kolun Borza’ya katıldığı yer bugünkü çizgiye dayanır.",
+      "width": 8
+    },
+    {
+      "name": "Csele deresi",
+      "points": [
+        [46.05151, 18.66157],
+        [46.04722, 18.669],
+        [46.04603, 18.67203],
+        [46.04457, 18.67782],
+        [46.0409, 18.67927],
+        [46.03844, 18.68209],
+        [46.03693, 18.68476],
+        [46.03336, 18.68347],
+        [46.03114, 18.6815],
+        [46.02966, 18.68472],
+        [46.029, 18.6849]
+      ],
+      "sources": [ "tuna", "csele", "savas", "osm" ],
+      "from": 1526,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Mohaç’ın kuzeyindeki bugünkü yatak. Tuna’ya kavuştuğu noktanın yüzyıllar içinde değiştiği düşünülüyor.",
+      "width": 10
+    }
+  ],
+  "roads": [
+    {
+      "name": "Eszek–Budin yolu • Mohaç yaklaşımı",
+      "points": [
+        [45.894, 18.6621],
+        [45.911, 18.6609],
+        [45.9258, 18.6574],
+        [45.9421, 18.6596],
+        [45.9542, 18.664],
+        [45.973, 18.6756],
+        [45.9933836, 18.6821079],
+        [46.0075, 18.679],
+        [46.0222, 18.676],
+        [46.0326, 18.6774]
+      ],
+      "sources": [ "yol", "tepe", "tuna", "osm" ],
+      "from": 1526,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Ana yolun genel doğrultusu Vizslak sulak alanının batısından geçirildi. Bugünkü karayoluyla özdeş olduğu varsayılmadı."
+    },
+    {
+      "name": "Majs vadisinden ovaya",
+      "points": [
+        [45.9094054, 18.6037558],
+        [45.9126, 18.6044],
+        [45.9143, 18.6092],
+        [45.9153, 18.6159],
+        [45.9182, 18.6223],
+        [45.9217, 18.625]
+      ],
+      "sources": [ "yol", "kazi", "borza", "osm" ],
+      "from": 1526,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Tepenin önündeki yerleşim alanıyla ova arasındaki ilişkiyi gösterir. Askerlerin hareketi ya da dere geçişi için kesin güzergâh bilinmiyor."
+    }
+  ],
+  "walls": [],
+  "method": {
+    "note": "Bertók’un 2026 tarihli çalışmasındaki 7. şeklin yer tarifleri ile Pap ve arkadaşlarının tarihî coğrafya yorumu ayrı gösterildi. Modern köy adları ve akarsular konum dayanağıdır. Beş toplu mezar ile Nagymajsa Kilisesi sahada belgelenmiştir. Mezar alanı oyun içinde yalnız bir arkeolojik işarettir. Anıtlar ve varsayılan savaş hatları çizilmedi.",
+    "sources": [
+      "kazi",
+      "foldvar",
+      "kilise",
+      "yerlesim",
+      "savas",
+      "su",
+      "borza",
+      "yol",
+      "tuna",
+      "csele",
+      "mezar",
+      "vizslak",
+      "tepe",
+      "osm"
+    ],
+    "controls": [
+      "node/353819782",
+      "way/479477721",
+      "way/1377891623",
+      "way/1353106559",
+      "way/1353106558",
+      "way/479477719",
+      "way/479477716",
+      "way/491397341",
+      "way/479372325",
+      "way/479371896",
+      "way/479371881",
+      "way/478550811",
+      "way/479955691",
+      "way/479958582",
+      "way/479955710",
+      "way/479955715",
+      "way/479955714",
+      "way/479955730",
+      "way/1036427555",
+      "way/479955725",
+      "way/1202908944",
+      "way/1202908945",
+      "way/96372276",
+      "way/326331933",
+      "way/1373489530",
+      "way/1373489531",
+      "way/687771690",
+      "way/687863129",
+      "way/687863130",
+      "way/720034231",
+      "node/416984891",
+      "node/10033057278",
+      "node/353819776",
+      "node/10033194303",
+      "node/10033229344",
+      "way/373702425"
+    ]
+  },
+  "waterNotes": [
+    {
+      "accuracy": "yaklaşık",
+      "note": "Güncel Mohaç kolunun kıyıları sadeleştirildi. Kuzeydeki yatak aşınma nedeniyle yer değiştirmiştir. Adaların ve yan kolların 1526’daki biçimini belirleyemediğimiz kesimler açık bırakıldı.",
+      "sources": [ "tuna", "csele", "su", "osm" ]
+    }
+  ]
+}

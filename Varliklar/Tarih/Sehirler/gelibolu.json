@@ -1,0 +1,332 @@
+{
+  "id": "gelibolu",
+  "name": "Gelibolu",
+  "center": [40.4076, 26.67235],
+  "epochs": [
+    {
+      "year": 1354,
+      "label": "Mart depremi",
+      "focus": "gedik",
+      "scene": "gelibolu"
+    },
+    {
+      "year": 1356,
+      "label": "Hisarın onarımı",
+      "focus": "ic",
+      "scene": "gelibolu"
+    },
+    {
+      "year": 1362,
+      "label": "İki yaka arasında birlikler",
+      "focus": "ic",
+      "scene": "iki-yaka"
+    },
+    {
+      "year": 1390,
+      "label": "Saruca Paşa’nın limanı",
+      "focus": "zincir",
+      "scene": "gelibolu"
+    },
+    {
+      "year": 1416,
+      "label": "Venedik filosu açıkta",
+      "focus": "zincir",
+      "scene": "gelibolu-deniz"
+    },
+    {
+      "year": 1422,
+      "label": "Buondelmonti’nin Gelibolu’su",
+      "focus": "cekek",
+      "scene": "bogaz-trafigi"
+    }
+  ],
+  "note": "Kale tepesiyle liman arasındaki ilişkiyi 1422 tasviri, seyahat anlatıları ve güncel kalıntılar üzerinden kurduk. Tasvir ölçekli bir plan olmadığı için burçlar ve çekekler yaklaşık yerlerde. Dış surun büyük bölümü 1390 sonrasında kalkar.",
+  "sources": [
+    {
+      "id": "sehir",
+      "title": "TDV • Gelibolu",
+      "url": "https://islamansiklopedisi.org.tr/gelibolu",
+      "note": "2 Mart 1354 depremi, Osmanlı yerleşimi ve değişen egemenlik."
+    },
+    {
+      "id": "duvar",
+      "title": "Çanakkale İl Kültür ve Turizm Müdürlüğü • Kaleler",
+      "url": "https://canakkale.ktb.gov.tr/TR-70518/kaleler.html",
+      "note": "Namık Kemal okulunun avlusunda kalan duvar, iç kale ve liman."
+    },
+    {
+      "id": "onarma",
+      "title": "TDV • Saruca Paşa",
+      "url": "https://islamansiklopedisi.org.tr/saruca-pasa",
+      "note": "1390 tahkimatı ve üç kat zincirli liman girişi."
+    },
+    {
+      "id": "tersane",
+      "title": "TDV • Tersâne-i Âmire",
+      "url": "https://islamansiklopedisi.org.tr/tersane-i-amire",
+      "note": "Bizans’tan kalan tesislerde 1390’da kurulan teşekküllü tersane."
+    },
+    {
+      "id": "gravur",
+      "title": "A. Sekili • Gelibolu Kalesi, s. 471–472, resim 1.1",
+      "url": "https://dergipark.org.tr/tr/download/article-file/5454528#page=16",
+      "note": "Surların seyri, kıyı yapıları ve savunma düzeni için karşılaştırma. Gravürün kaynakta verilen tarihlemesi tartışmaya açık."
+    },
+    {
+      "id": "buond",
+      "title": "Buondelmonti • Gelibolu tasviri, 1422, s. 475",
+      "url": "https://dergipark.org.tr/tr/download/article-file/5454528#page=19",
+      "note": "Kale, liman, burçlar ve iki kıyı arasındaki ilişki."
+    },
+    {
+      "id": "ulu",
+      "title": "Çanakkale İl Kültür ve Turizm Müdürlüğü • Büyük Cami",
+      "url": "https://canakkale.ktb.gov.tr/TR-70495/inanc-turizmi.html",
+      "note": "Gazi Süleyman Paşa adıyla da anılan cami ve geç onarımlar."
+    },
+    {
+      "id": "namaz",
+      "title": "TDV • Azebler Namazgâhı",
+      "url": "https://islamansiklopedisi.org.tr/azebler-namazgahi",
+      "note": "Haziran 1407 tarihli asıl kitâbe ile sonradan getirilen kitâbenin ayrımı."
+    },
+    {
+      "id": "deniz",
+      "title": "Mehmed Çelebi saltanatında Gelibolu Savaşı",
+      "url": "https://dergipark.org.tr/tr/download/article-file/3900591",
+      "note": "29 Mayıs 1416’da liman açıklarında iki donanma karşılaştı. Gemilerin muharebe sırasındaki tam konumu bilinmiyor."
+    },
+    {
+      "id": "sofa",
+      "title": "Museum With No Frontiers • Azebler Namazgâhı",
+      "url": "https://islamicart.museumwnf.org/database_item.php?id=monument%3BISL%3Btr%3BMon01%3B21%3Btr",
+      "note": "Mermer sofa, mihrap ve iki farklı minber."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "gedik",
+      "name": "Surlardaki deprem gediği",
+      "point": [40.40805, 26.67228],
+      "model": "gelibolu-breach",
+      "from": 1354,
+      "to": 1356,
+      "accuracy": "temsili",
+      "note": "Depremde çöken sur parçaları ve yerleşimin uğradığı ağır hasar belgeli. Belirli bir gediğin yeri bilinmiyor.",
+      "sources": [ "sehir", "duvar" ],
+      "yaw": 2.71
+    },
+    {
+      "id": "kalinti",
+      "name": "Hisar duvarı çevresi",
+      "point": [40.407657, 26.671787],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İl müdürlüğünün okul avlusunda tarif ettiği iz için okul yerini dayanak aldık. Duvarın bugünkü tam uzanışı gösterilmez.",
+      "sources": [ "duvar", "osm" ],
+      "yaw": 0,
+      "osm": "node/7856472218"
+    },
+    {
+      "id": "ic-once",
+      "name": "İç kale tepesi",
+      "point": [40.40726, 26.67167],
+      "model": null,
+      "from": 1280,
+      "to": 1356,
+      "accuracy": "yaklaşık",
+      "note": "Limanın gerisindeki savunma çekirdeği. Deprem anında bütün kuleleri ayakta gösteren simge kullanılmadı.",
+      "sources": [ "duvar", "sehir" ],
+      "yaw": 0
+    },
+    {
+      "id": "ic",
+      "name": "Gelibolu İç Kalesi",
+      "point": [40.40726, 26.67167],
+      "model": "gelibolu-castle",
+      "from": 1356,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Gelibolu’nun alınışını izleyen tamirlerden sonraki kale. 1366’da el değiştirdi. Osmanlı egemenliği 1377’de yeniden kuruldu ve 1390’da tahkimat yenilendi.",
+      "sources": [ "sehir", "duvar", "onarma", "gravur", "buond" ],
+      "yaw": -0.44
+    },
+    {
+      "id": "iskele",
+      "name": "Eski liman iskelesi",
+      "point": [40.40599, 26.67066],
+      "model": "dock",
+      "from": 1280,
+      "to": 1390,
+      "accuracy": "temsili",
+      "note": "Bizans döneminden kalan havuzların kara tarafındaki yük ve geçiş noktasını temsil eder.",
+      "sources": [ "duvar", "tersane", "osm" ],
+      "yaw": 0.08
+    },
+    {
+      "id": "zincir",
+      "name": "Liman ağzındaki kuleler",
+      "point": [40.405884, 26.671442],
+      "model": "saruca-port",
+      "from": 1390,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugün Pîrî Reis Müzesi olarak kullanılan kule liman ağzı için dayanak alındı. İkinci kulenin yeri yoruma dayalıdır. Üç kat zincir anlatımı Saruca Paşa maddesinden gelir.",
+      "sources": [ "onarma", "duvar", "buond", "osm" ],
+      "yaw": 0.923,
+      "osm": "way/1078489558"
+    },
+    {
+      "id": "cekek",
+      "name": "Gelibolu Tersanesi",
+      "point": [40.40561, 26.66961],
+      "model": "gelibolu-yard",
+      "from": 1390,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1390’da kurulan tersanenin kıyıdaki yeri yaklaşık gösterildi. Üç göz, farklı yapım evrelerini göstermek için seçildi. Gerçek çekek sayısını belirtmez.",
+      "sources": [ "tersane", "gravur", "sehir" ],
+      "yaw": 0.045
+    },
+    {
+      "id": "buyuk",
+      "name": "Gazi Süleyman Paşa Camii",
+      "point": [40.408749, 26.671926],
+      "model": "gelibolu-mosque",
+      "from": 1358,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İl müdürlüğü ilk yapı için 1358’i verir. Camiyi ilk kez 1390 kesitinde görüyoruz. Sonraki yüzyıllarda defalarca onarılmış dikdörtgen yapı erken biçime uyarlanarak çizildi.",
+      "sources": [ "ulu", "osm" ],
+      "yaw": -3.086,
+      "osm": "way/934987522"
+    },
+    {
+      "id": "azeb",
+      "name": "Azebler Namazgâhı",
+      "point": [40.409026, 26.680981],
+      "model": "gelibolu-azeb",
+      "from": 1407,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Seferden önce dua edilen açık hava ibadet alanı. Özgün kitâbesi Haziran 1407 tarihini verir. Mermer sofa ve iki minber gösterildi. Kıble yönü konumdan hesaplanan yaklaşık doğrultudur.",
+      "sources": [ "sofa", "namaz", "osm" ],
+      "yaw": -2.542,
+      "osm": "way/1079445983"
+    }
+  ],
+  "water": [
+    [
+      [40.4072, 26.637],
+      [40.4062, 26.658],
+      [40.40617, 26.666],
+      [40.40608, 26.66838],
+      [40.40548, 26.6696],
+      [40.40504, 26.66934],
+      [40.40486, 26.66962],
+      [40.40541, 26.67031],
+      [40.40588, 26.67072],
+      [40.40571, 26.67125],
+      [40.40539, 26.67168],
+      [40.4051, 26.67128],
+      [40.40524, 26.6707],
+      [40.40503, 26.67056],
+      [40.40373, 26.67346],
+      [40.40365, 26.67516],
+      [40.40444, 26.67659],
+      [40.40621, 26.6789],
+      [40.40757, 26.68018],
+      [40.40829, 26.68111],
+      [40.40976, 26.68267],
+      [40.4109, 26.68],
+      [40.41487, 26.67939],
+      [40.41813, 26.68264],
+      [40.42177, 26.68983],
+      [40.444, 26.705],
+      [40.383, 26.715],
+      [40.38, 26.637]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Çanakkale Boğazı",
+      "point": [40.40232, 26.67309]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Liman yokuşu",
+      "points": [
+        [40.40599, 26.67066],
+        [40.40673, 26.67144],
+        [40.40726, 26.67167],
+        [40.407657, 26.671787],
+        [40.408749, 26.671926],
+        [40.4127, 26.67161]
+      ],
+      "sources": [ "duvar", "sehir" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kıyı yolu",
+      "points": [
+        [40.40561, 26.66961],
+        [40.40599, 26.67066],
+        [40.405884, 26.671442],
+        [40.40608, 26.67227],
+        [40.40718, 26.67613],
+        [40.409026, 26.680981]
+      ],
+      "sources": [ "buond", "tersane", "namaz" ],
+      "from": 1390,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Dış kale • yorum",
+      "points": [
+        [40.40599, 26.66951],
+        [40.40732, 26.66845],
+        [40.40917, 26.66966],
+        [40.40921, 26.67394],
+        [40.40765, 26.67563],
+        [40.40514, 26.67442],
+        [40.40577, 26.67256],
+        [40.40598, 26.67155]
+      ],
+      "sources": [ "gravur", "duvar", "onarma" ],
+      "from": 1280,
+      "to": 1390,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "İç kale çevresi",
+      "points": [
+        [40.40679, 26.67091],
+        [40.40753, 26.67082],
+        [40.40786, 26.67155],
+        [40.40769, 26.67218],
+        [40.40712, 26.67273],
+        [40.40668, 26.67184],
+        [40.40679, 26.67091]
+      ],
+      "sources": [ "duvar", "gravur", "onarma" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ]
+}

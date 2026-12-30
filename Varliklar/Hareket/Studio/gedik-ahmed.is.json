@@ -1,0 +1,27 @@
+{
+  "id": "gedik-ahmed",
+  "source": "01a2c5b6-5837-7a32-9cff-948e78ee0a7c",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c70e-c048-75e0-a989-bc7f83f2a243"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c70e-de68-73fc-8ef8-8e98cfe09864"
+    },
+    {
+      "name": "run",
+      "task": "01a2c70e-eefe-7283-8863-47bb1a5a65ac"
+    },
+    {
+      "name": "wait",
+      "task": "01a2c70e-ff7f-74b1-bdaf-30565d3d2d04"
+    }
+  ],
+  "model": "01a2c70e-bbd7-7e0a-b954-9ee76043787f",
+  "rig": "01a2c70e-96cd-707a-8fc0-b8692f51f884",
+  "task": "01a2c70f-1061-7c18-b404-9d07a35c3f4d",
+  "export": "01a2c70f-396f-775b-9653-b9f0e6547f7c",
+  "sha256": "3278eacf11ee2dc757ccc8864b0d8799b8ec789a3623d49d71ac7a65cb69b6f5"
+}

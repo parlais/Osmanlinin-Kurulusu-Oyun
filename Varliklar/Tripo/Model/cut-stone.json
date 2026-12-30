@@ -1,0 +1,15 @@
+{
+  "asset": "cut-stone",
+  "source_model_id": "01a2c5d7-39a9-7178-ab4d-5deee09f8915",
+  "export_id": "01a2c5d7-4147-7bbd-9846-9980170bfcf7",
+  "task_id": "01a2c5d7-413d-7471-9311-5fa7c4285e10",
+  "bytes": 5788864,
+  "sha256": "1e2a71ea15e4cedac4b80cdeab80cf3c429c21fc5fd0807ad95b285409faf992",
+  "triangles": 11644,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

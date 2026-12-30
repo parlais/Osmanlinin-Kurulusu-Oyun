@@ -1,0 +1,181 @@
+{
+  "id": "kizilkaya",
+  "name": "Kızılkaya ve Teke",
+  "center": [37.2951, 30.5144],
+  "epochs": [
+    {
+      "year": 1511,
+      "label": "Teke’de hareketin başlangıcı",
+      "focus": "kizilkaya",
+      "scene": "sahkulu"
+    }
+  ],
+  "note": "Şahkulu hareketi 1511’de Teke’de başladı. Kızılkaya çevresinde küçük savunma alanları araştırılıyor. Doğudaki Antalya–Eğirdir kervan yolunun hanları ayrı bir ulaşım ve ticaret tarihi anlatır.",
+  "method": {
+    "note": "Kızılkaya ve üç köy, güncel merkezleri üzerinden işaretlendi. Bunlar kazı koordinatı değildir. Yalınlıköy’deki mağara ve tekke kesin konumlandırılamadı. Şahkulu’nun hangi hanlardan geçtiği bilinmediği için isyan rotası çizilmedi."
+  },
+  "sources": [
+    {
+      "id": "sahkulu",
+      "title": "TDV İslâm Ansiklopedisi · Şahkulu Baba Tekeli",
+      "url": "https://islamansiklopedisi.org.tr/sahkulu-baba-tekeli",
+      "note": "Yalınlıköy, Hasan Halife, mağara anlatıları ve 1511’de başlayan hareket."
+    },
+    {
+      "id": "arazi",
+      "title": "Journal of Conflict Archaeology · The battlefield landscape of the Şahkulu Rebellion, 21/3",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/15740773.2026.2650707",
+      "note": "Araştırmanın açık özeti Avdancık, Gündoğdu ve Karapınar’daki küçük savunma birimleriyle Kızılkaya arasında ilişki kurar. Kalıntıların ayrıntılı konumları alınmadı."
+    },
+    {
+      "id": "avdancik",
+      "title": "Bucak · Avdancık yerleşim kaydı",
+      "url": "https://tr.wikipedia.org/wiki/Avdanc%C4%B1k,_Bucak",
+      "note": "Yalnız güncel köyün koordinatı."
+    },
+    {
+      "id": "gundogdu",
+      "title": "Bucak · Gündoğdu köyü",
+      "url": "https://koyumuz.com.tr/koy/burdur/gundogdu-bucak",
+      "note": "Yalnız güncel köyün koordinatı."
+    },
+    {
+      "id": "karapinar",
+      "title": "Bucak · Karapınar köyü",
+      "url": "https://koyumuz.com.tr/koy/burdur/karapinar-bucak",
+      "note": "Yalnız güncel köyün koordinatı."
+    },
+    {
+      "id": "yol",
+      "title": "Yeni Bulgular Işığında İncir Hanı",
+      "url": "https://dergipark.org.tr/tr/download/article-file/976633",
+      "note": "Antalya’dan Eğirdir’e Evdir, Kırkgöz, Susuz ve İncir sırası. S. 609, şekil 2’deki E. Daş restitüsyonunda kuzey oku, ölçek ve iki kanat düzeni."
+    },
+    {
+      "id": "kirkgoz",
+      "title": "Kültür Envanteri · Kırkgöz Hanı",
+      "url": "https://kulturenvanteri.com/yer/kirkgoz-hani",
+      "note": "Döşemealtı’ndaki hanın konumu."
+    },
+    {
+      "id": "incir",
+      "title": "TDV İslâm Ansiklopedisi · İncir Hanı",
+      "url": "http://islamansiklopedisi.org.tr/incir-hani",
+      "note": "1238–39 tarihli yapı, 30 × 42 m kışlık ve öndeki geniş avlu."
+    },
+    {
+      "id": "incir-yer",
+      "title": "The Seljuk Han in Anatolia · İncir Han",
+      "url": "http://www.turkishhan.org/incir.htm",
+      "note": "İncirönü mevkiindeki kışlığın harita konumu."
+    },
+    {
+      "id": "susuz",
+      "title": "TDV İslâm Ansiklopedisi · Susuz Han",
+      "url": "https://islamansiklopedisi.org.tr/susuz-han",
+      "note": "1246 dolaylarına verilen inşa tarihi, 28 × 30 m kapalı bölüm ve taçkapı."
+    },
+    {
+      "id": "susuz-yer",
+      "title": "Kültür Envanteri · Susuz Han",
+      "url": "https://www.kulturenvanteri.com/en/asset/susuz-hani",
+      "note": "Susuz köyünde ayakta kalan kısmın konumu."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yerleşim merkezlerinin WGS84 koordinatları Overpass yer kayıtlarından alındı. Tarihî yerleşim sınırları ve yapıları bu noktalardan çıkarılamaz."
+    }
+  ],
+  "places": [
+    {
+      "id": "kizilkaya",
+      "name": "Kızılkaya bölgesi",
+      "point": [37.303102, 30.446516],
+      "model": null,
+      "from": 1511,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kızılkaya, hareketin ilk örgütlenme çevrelerinden biriydi. Güncel belde işareti, Hasan Halife’ye bağlanan mağaranın veya Şahkulu’nun doğduğu evin yeri değildir.",
+      "sources": [ "sahkulu", "arazi", "osm" ],
+      "yaw": 0,
+      "osm": "node/197016097"
+    },
+    {
+      "id": "avdancik",
+      "name": "Avdancık çevresi",
+      "point": [37.35333, 30.54889],
+      "model": null,
+      "from": 1511,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Arazi çalışmasında savunma kalıntılarıyla anılan üç yöreden biri. İşaret köyün yerini verir. Kazı yapılmış bir yapının planı çıkarılmadı.",
+      "sources": [ "arazi", "avdancik" ],
+      "yaw": 0
+    },
+    {
+      "id": "gundogdu",
+      "name": "Gündoğdu çevresi",
+      "point": [37.3258, 30.5567],
+      "model": null,
+      "from": 1511,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yüksek arazinin savunmaya katkısını inceleyen çalışmada adı geçer. Köyün tamamı tek bir mevzi gibi okunmamalıdır.",
+      "sources": [ "arazi", "gundogdu" ],
+      "yaw": 0
+    },
+    {
+      "id": "karapinar",
+      "name": "Karapınar çevresi",
+      "point": [37.3586, 30.5339],
+      "model": null,
+      "from": 1511,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kızılkaya’nın kuzeydoğusundaki araştırma alanı. Savunma biriminin ölçüsü ve biçimi için yeterli veri olmadığından yalnız konum işareti kullanıldı.",
+      "sources": [ "arazi", "karapinar" ],
+      "yaw": 0
+    },
+    {
+      "id": "kirkgoz",
+      "name": "Kırkgöz Hanı",
+      "point": [37.111284, 30.585704],
+      "model": "inn",
+      "from": 1246,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Antalya’dan kuzeye doğru Evdir’den sonraki Selçuklu menzili. Burada yalnız ortak han simgesi kullanıldı.",
+      "sources": [ "yol", "kirkgoz", "incir" ],
+      "yaw": 0.18
+    },
+    {
+      "id": "susuz",
+      "name": "Susuz Han",
+      "point": [37.378432, 30.540437],
+      "model": "kizilkaya-susuz",
+      "from": 1246,
+      "to": null,
+      "accuracy": "konum",
+      "note": "II. Gıyâseddin Keyhusrev devrinin sonuna tarihlenen kervansaray. Payandalı kışlık ve taş taçkapı korunur. Avlu duvarları bilinmediği için tamamlanmadı.",
+      "sources": [ "susuz-yer", "susuz", "yol" ],
+      "yaw": 0.03
+    },
+    {
+      "id": "incir",
+      "name": "İncir Hanı",
+      "point": [37.478583, 30.533444],
+      "model": "kizilkaya-incir",
+      "from": 1239,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1238–39 tarihli kervansarayın gösterişli taçkapısı tonozlu kışlığa açılır. Avlunun eksik üst yapıları ve çatı biçimi kazı izlerine göre yorumlandı.",
+      "sources": [ "incir-yer", "incir", "yol" ],
+      "yaw": 0.38
+    }
+  ],
+  "roads": [],
+  "rivers": [],
+  "walls": []
+}

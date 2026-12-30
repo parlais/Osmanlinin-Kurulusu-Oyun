@@ -1,0 +1,15 @@
+{
+  "asset": "palm",
+  "source_model_id": "01a2c5e2-96f4-7824-96f8-7078b4b0b18d",
+  "export_id": "01a2c5e3-0d0d-73fc-a3c2-18dfe72c83a4",
+  "task_id": "01a2c5e3-0d04-74e1-9d1b-49fdb268a88a",
+  "bytes": 7861584,
+  "sha256": "d5ce9702cedb03032cc7e4701a5cf6fb5b7b81384114fc77455f32440d4c2b9d",
+  "triangles": 11440,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

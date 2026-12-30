@@ -1,0 +1,15 @@
+{
+  "asset": "haystack",
+  "source_model_id": "01a2c5a5-3866-7da9-aa7c-d899a6b5c82a",
+  "export_id": "01a2c5a5-553d-7ddf-8ed3-b0185c47d08a",
+  "task_id": "01a2c5a5-5533-7907-8f23-e64cf2e4a979",
+  "bytes": 7425136,
+  "sha256": "a23180340b66a1bc44976352129b2dfb41d476596d415f06d2c4b38f276b5432",
+  "triangles": 11716,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

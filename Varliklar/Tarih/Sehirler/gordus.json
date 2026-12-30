@@ -1,0 +1,222 @@
+{
+  "id": "gordus",
+  "name": "Gördüs",
+  "center": [37.89108, 22.8733],
+  "epochs": [
+    {
+      "year": 1458,
+      "label": "1458 • Akrokorint’in batı geçitleri",
+      "focus": "ikinci",
+      "scene": "mora"
+    }
+  ],
+  "note": "Gördüs adı eski Korint’i ve kalesini kapsar. 1458 seferi için odak, modern kıyı kentinin güneybatısında Akrokorint tepesindeki tahkimattır. Batıdan üç kapı art arda aşılır. Burç ve geçitler Osmanlı ile Venedik onarımlarında değişmiştir. Deniz kıyısı ve Hexamilion bu kale kesitinin dışında kalır.",
+  "sources": [
+    {
+      "id": "kent",
+      "title": "Machiel Kiel • Gördüs",
+      "url": "https://islamansiklopedisi.org.tr/gordus",
+      "note": "Akrokorinth ve ovadaki tarihî şehir, Mora girişindeki askerî önem."
+    },
+    {
+      "id": "sefer",
+      "title": "TDV İslâm Ansiklopedisi • Mora",
+      "url": "https://islamansiklopedisi.org.tr/mora",
+      "note": "Korint ve kuzey Mora’nın 1458’de Osmanlı yönetimine girmesi."
+    },
+    {
+      "id": "plan",
+      "title": "Tesalya Üniversitesi • Akrokorint’in tahkimatı",
+      "url": "http://ottomancorinthia.ha.uth.gr/architecture/acrocorinth-mountain-castle/the-fortifications-of-acrocorinth",
+      "note": "Batı kesimde üç savunma hattı, güneydoğudaki Bizans suru ve güneybatı zirvesinde Ortaçağ kulesi."
+    },
+    {
+      "id": "muz",
+      "title": "Yunanistan Kültür Bakanlığı • Akrokorint",
+      "url": "https://castleroute.culture.gov.gr/en/acrocorinth",
+      "note": "Kale ve surların el değiştirmesi. Sonraki müdahalelerden önceki tarihî çekirdek."
+    },
+    {
+      "id": "kapi",
+      "title": "Korint Belediyesi • Akrokorint",
+      "url": "https://korinthos.gr/en/acrocorinth",
+      "note": "Üç batı kapısının sırası, ikinci kapının Bizans dönemi çekirdeği, tepe ve Yukarı Peirene kaynağı."
+    },
+    {
+      "id": "kazi",
+      "title": "Corinth III.2 • Akrokorint kazıları",
+      "url": "https://www.ascsa.edu.gr/uploads/media/oa_ebooks/oa_corinth/Corinth_III_2.pdf",
+      "note": "American School of Classical Studies. Kale, giriş sistemi, su kaynakları ve askerî tarih."
+    },
+    {
+      "id": "peirene",
+      "title": "ASCSA • Corinth III.1, Upper Peirene, The Interior ve Levha V",
+      "url": "https://www.ascsa.edu.gr/uploads/media/oa_ebooks/oa_corinth/Corinth_III_1.pdf",
+      "note": "Güneye bakan giriş, 6 × 2,60 m dış hazne, kuzeye inen 25 basamak ve 18. basamaktaki alınlıklı ara taşıyıcı."
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap katkıcıları • ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "146863144 numaralı kale çevresi ve 146863149–150 numaralı batı duvarlarının kırıkları. Kapılar 1600877616, 1600877815 ve 1600877961 numaralı noktalardır."
+    }
+  ],
+  "places": [
+    {
+      "id": "birinci",
+      "name": "Batı • birinci kapı",
+      "point": [37.8902991, 22.869084],
+      "model": "gate",
+      "from": 1458,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Batı yamacında dış giriş. XV. yüzyıl başındaki yeni savunma hattı kapı dizisini tamamladı. Önündeki geç tarihli ekler gösterilmez.",
+      "sources": [ "kapi", "plan", "muz", "osm" ],
+      "yaw": -1.306,
+      "osm": "node/1600877616"
+    },
+    {
+      "id": "ikinci",
+      "name": "Batı • ikinci kapı",
+      "point": [37.8906693, 22.8697287],
+      "model": "acrocorinth-gate",
+      "from": 1458,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Daha eski Bizans kapısını kullanan iki katlı geçit. Üst kat ve iki yan kule dönem mimarisine göre tamamlandı. Venedik aslanı eklenmedi.",
+      "sources": [ "kapi", "plan", "osm" ],
+      "yaw": -0.969,
+      "osm": "node/1600877815"
+    },
+    {
+      "id": "ucuncu",
+      "name": "Batı • iç kapı",
+      "point": [37.8910944, 22.8705363],
+      "model": "gate",
+      "from": 1458,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İç yerleşme alanına geçiş. Osmanlı idaresinde evler daha sonra ikinci ile üçüncü hat arasına yayıldı.",
+      "sources": [ "plan", "kapi", "osm" ],
+      "yaw": -0.983,
+      "osm": "node/1600877961"
+    },
+    {
+      "id": "frank",
+      "name": "Güneybatı kulesi",
+      "point": [37.8894697, 22.8712429],
+      "model": "acrocorinth-tower",
+      "from": 1458,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Güneybatıdaki kayalık zirveyi koruyan Ortaçağ kulesi. Çevredeki kısa sur ve ahşap merdiven temsili.",
+      "sources": [ "plan", "kapi", "osm" ],
+      "yaw": 3.057,
+      "osm": "way/296310679"
+    },
+    {
+      "id": "kaynak",
+      "name": "Yukarı Peirene kaynağı",
+      "point": [37.8893599, 22.8758863],
+      "model": "acrocorinth-peirene",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Güneydeki sahanlıktan 25 basamakla kuzeydeki su haznesine inilir. Kemer ve ara destek içeriği okunabilsin diye üst örtünün bir bölümü kaldırıldı. Ovadaki Aşağı Peirene ayrı bir yapıdır.",
+      "sources": [ "peirene", "kapi", "kazi", "osm" ],
+      "yaw": 0.108,
+      "osm": "way/146857061"
+    },
+    {
+      "id": "zirve",
+      "name": "Eski Afrodit tapınağının tepesi",
+      "point": [37.8917795, 22.8755401],
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Akrokorint’in yüksek noktasındaki eski kutsal alan. Tapınak 1458’de ayakta bir ibadet yapısı olarak gösterilmez.",
+      "sources": [ "kapi", "kazi", "muz", "osm" ],
+      "yaw": 0,
+      "osm": "way/146857051"
+    }
+  ],
+  "water": [],
+  "waterLabels": [],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Üç kapılı çıkış",
+      "points": [
+        [37.8902991, 22.869084],
+        [37.8906693, 22.8697287],
+        [37.8910944, 22.8705363]
+      ],
+      "sources": [ "kapi", "plan", "osm" ],
+      "from": 1458,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kapıların belgelenen sırası. Kısa bağlantılar geçiş doğrultusunu gösterir, taş yolun birebir izi kesin değildir."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Akrokorint • kaya çevresi",
+      "points": [
+        [37.890906, 22.868622],
+        [37.890294, 22.868299],
+        [37.890006, 22.868512],
+        [37.889592, 22.868905],
+        [37.889554, 22.869543],
+        [37.88926, 22.869952],
+        [37.889153, 22.870645],
+        [37.889141, 22.871566],
+        [37.888812, 22.873027],
+        [37.888971, 22.873932],
+        [37.889133, 22.8744],
+        [37.888756, 22.875719],
+        [37.889052, 22.876817],
+        [37.889578, 22.877107],
+        [37.890006, 22.877011],
+        [37.89089, 22.877612],
+        [37.891359, 22.877931],
+        [37.892249, 22.878264],
+        [37.893525, 22.877693],
+        [37.893813, 22.876825],
+        [37.893343, 22.875975],
+        [37.893216, 22.875209],
+        [37.892316, 22.873992],
+        [37.89237, 22.872894],
+        [37.892793, 22.871813],
+        [37.893444, 22.871294],
+        [37.893504, 22.870596],
+        [37.892846, 22.869669],
+        [37.892114, 22.869592],
+        [37.891241, 22.86909],
+        [37.890906, 22.868622]
+      ],
+      "sources": [ "plan", "muz", "osm" ],
+      "from": 1458,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kalenin güncel dış sınırı ve doğal kayalık. Ortaçağdan sonra onarılan dış hatların yeri yaklaşık."
+    },
+    {
+      "name": "Batı kapısı • korunmuş duvar",
+      "points": [
+        [37.890832, 22.868793],
+        [37.890745, 22.868767],
+        [37.890581, 22.868946],
+        [37.890435, 22.869094],
+        [37.890299, 22.869084],
+        [37.890221, 22.869022],
+        [37.889992, 22.869056]
+      ],
+      "sources": [ "kapi", "plan", "osm" ],
+      "from": 1458,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İlk girişin yan duvarlarının bugünkü hattı. Her taş örgünün evresi ayırt edilemez."
+    }
+  ],
+  "waterNotes": []
+}

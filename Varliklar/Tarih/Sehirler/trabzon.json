@@ -1,0 +1,420 @@
+{
+  "id": "trabzon",
+  "name": "Trabzon",
+  "center": [41.00428, 39.71661],
+  "epochs": [
+    {
+      "year": 1461,
+      "label": "Teslim öncesi",
+      "focus": "panagia",
+      "scene": "trabzon"
+    },
+    {
+      "year": 1461.5,
+      "label": "Teslim sonrası",
+      "focus": "fatih",
+      "scene": "trabzon"
+    },
+    {
+      "year": 1480,
+      "label": "Osmanlı idaresi",
+      "focus": "fatih",
+      "scene": "trabzon"
+    }
+  ],
+  "note": "İki derin vadi bir sırtı kuşatır. Yukarıhisar’dan Ortahisar’a ve deniz surlarına doğru inilir. Ayasofya batıda, tüccarların iskeleleri doğudadır. Bugünkü kıyı dolgularını çıkararak eski liman ve sur çizgisine yaklaşan bir kıyı tasarladık.",
+  "sources": [
+    {
+      "id": "sehir",
+      "title": "TDV · Trabzon",
+      "url": "https://islamansiklopedisi.org.tr/trabzon",
+      "note": "Kiliseler, mahalleler ve Osmanlı döneminde değişen kullanımlar."
+    },
+    {
+      "id": "iz",
+      "title": "Trabzon’da Fetih ve Şehir",
+      "url": "https://kurumsal.trabzon.bel.tr/Upload/BaglantiFotolar/ae509cb3-0908-4e89-a49a-d3f7bed3934c/20220907090612RUokC.pdf",
+      "note": "Zağnos ve Tabakhane vadileri, deniz surları, liman ve ticaret çevresi."
+    },
+    {
+      "id": "yukari",
+      "title": "Trabzon İç Kale’de saray üzerine araştırma",
+      "url": "https://dergipark.org.tr/en/download/article-file/3595105",
+      "note": "Yukarıhisar’daki idare merkezi ve fetih sonrası düzenlemeler."
+    },
+    {
+      "id": "aya",
+      "title": "TDV · Trabzon Ayasofyası",
+      "url": "https://islamansiklopedisi.org.tr/ayasofya-camii--trabzon",
+      "note": "Komnenos devri ve çan kulesinin tarihine ilişkin kayıt."
+    },
+    {
+      "id": "orta",
+      "title": "TDV · Ortahisar Camii",
+      "url": "https://islamansiklopedisi.org.tr/ortahisar-camii",
+      "note": "Eski katedralin mimarisi ve fetih sonrasında camiye çevrilmesi."
+    },
+    {
+      "id": "kiz",
+      "title": "Trabzon Kültür ve Turizm Müdürlüğü · Kızlar Manastırı",
+      "url": "https://trabzon.ktb.gov.tr/TR-57650/kizlar-panagia-theokephastros-manastiri.html",
+      "note": "Boztepe’de iki teras üzerindeki manastır."
+    },
+    {
+      "id": "kopru",
+      "title": "KTÜ · Zağnos Köprüsü",
+      "url": "https://sanalkent.ktu.edu.tr/index.php?id=61.13.61.26",
+      "note": "Roma temelleri, Komnenos ahşap kısımları ve 1467 onarımı."
+    },
+    {
+      "id": "liman",
+      "title": "KTÜ · Liman ve çevresine ilişkin tarihî kayıtlar",
+      "url": "https://sanalkent.ktu.edu.tr/index.php?by=list&id=61.13.46.2",
+      "note": "Liman çevresinde İtalyan ticaret yerleşimleri ve kuleler."
+    },
+    {
+      "id": "gemi",
+      "title": "Seyyahların Trabzon anlatıları",
+      "url": "https://www.pontosworld.com/index.php/history/sam-topalidis/941-traveller-observations-of-historic-trabzon",
+      "note": "Batıdan yaklaşım, Orta Şehir ve doğu banliyösündeki liman."
+    },
+    {
+      "id": "ortahisar",
+      "title": "KTÜ • Fatih Büyük Camii",
+      "url": "https://sanalkent.ktu.edu.tr/index.php?by=list&id=61.13.61.33",
+      "note": "Katedral ve caminin paylaştığı yapı kütlesi ve ölçüler."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "ayasofya",
+      "name": "Trabzon Ayasofyası",
+      "point": [41.00309, 39.69611],
+      "model": "trabzon-sophia",
+      "from": 1443,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Komnenosların sur dışındaki kilisesi. 13. yüzyıl yapısının batısında, 1443 tarihli ayrı çan kulesi yükselir.",
+      "sources": [ "aya", "iz", "osm" ],
+      "yaw": -1.45,
+      "osm": "way/220046416"
+    },
+    {
+      "id": "panagia",
+      "name": "Panagia Chrysokephalos",
+      "point": [41.004547, 39.719512],
+      "model": "trabzon-panagia",
+      "from": 1280,
+      "to": 1461.5,
+      "accuracy": "konum",
+      "note": "Ortahisar’da taç giyme törenlerinin yapıldığı katedral. 1461 kesitinde teslim öncesi kullanımını gösteriyoruz.",
+      "sources": [ "orta", "sehir", "osm" ],
+      "yaw": -1.61,
+      "osm": "way/132930872"
+    },
+    {
+      "id": "fatih",
+      "name": "Câmi-i Atîk · Ortahisar",
+      "point": [41.004547, 39.719512],
+      "model": "trabzon-atik",
+      "from": 1461.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Fetih sonrası camiye çevrilen katedralin ana kütlesi, üç apsisi ve iki katlı giriş bölümü korundu. Daha sonra eklenen minare ilk görünümde yer almıyor.",
+      "sources": [ "ortahisar", "orta", "sehir", "osm" ],
+      "yaw": -1.61,
+      "osm": "way/132930872"
+    },
+    {
+      "id": "eugenios",
+      "name": "Aziz Eugenios Kilisesi",
+      "point": [41.001038, 39.722141],
+      "model": "trabzon-eugenios",
+      "from": 1320,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Tabakhane vadisinin karşı yamacındaki kilise. Osmanlı döneminde daha sonra Yeni Cuma adıyla cami oldu.",
+      "sources": [ "sehir", "osm" ],
+      "yaw": -1.48,
+      "osm": "way/391989871"
+    },
+    {
+      "id": "kizlar",
+      "name": "Kızlar Manastırı",
+      "point": [40.998542, 39.728963],
+      "model": "trabzon-monastery",
+      "from": 1390,
+      "to": null,
+      "accuracy": "konum",
+      "note": "III. Aleksios döneminde Boztepe’nin yamacında kurulan manastır iki teras üzerinde, koruma duvarı içindedir.",
+      "sources": [ "kiz", "osm" ],
+      "yaw": 3.06,
+      "osm": "node/2534963775"
+    },
+    {
+      "id": "saray",
+      "name": "Yukarıhisar Sarayı",
+      "point": [41.00176, 39.71951],
+      "model": "trabzon-palace",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İki vadinin yakınlaştığı yüksek bölüm idare merkeziydi. İşaret Komnenos sarayının bulunduğu çevreyi gösterir. Avlu ve kütleler yorumdur.",
+      "sources": [ "yukari", "iz", "osm" ],
+      "yaw": -3.04
+    },
+    {
+      "id": "gecit",
+      "name": "Zağnos vadisi geçidi",
+      "point": [41.004424, 39.718146],
+      "model": "trabzon-bridge",
+      "from": 1280,
+      "to": 1467,
+      "accuracy": "konum",
+      "note": "Roma dönemine inen temeller üzerinde ahşap destekleri de bulunan köprü Ortahisar’ın batı girişine ulaşır. Sonraki adı Zağnos Köprüsü’dür.",
+      "sources": [ "kopru", "osm" ],
+      "yaw": 1.57,
+      "osm": "way/392004073"
+    },
+    {
+      "id": "zagnos",
+      "name": "Zağnos Köprüsü",
+      "point": [41.004424, 39.718146],
+      "model": "trabzon-1467",
+      "from": 1467,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Zağnos Paşa’nın 1467’deki onarımı taş köprünün sonraki görünüşünü belirledi. Erken ahşap üst yapıyı bu kesitten çıkardık.",
+      "sources": [ "kopru", "osm" ],
+      "yaw": 1.57,
+      "osm": "way/392004073"
+    },
+    {
+      "id": "hisar",
+      "name": "Frenkhisarı",
+      "point": [41.007758, 39.734673],
+      "model": "tower",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğudaki limanın batı ucunda Ceneviz ticaret kolonisinin hisarı bulunuyordu. Bugünkü Güzelhisar çevresi konum dayanağıdır.",
+      "sources": [ "liman", "iz", "osm" ],
+      "yaw": 0.55,
+      "osm": "node/6935729997"
+    },
+    {
+      "id": "iskele",
+      "name": "Doğu limanı",
+      "point": [41.00689, 39.73673],
+      "model": "dock",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğu mahallesini deniz ticaretine bağlayan Daphnous limanı ve çevresindeki iskeleler. Dolgular ve onarımlar eski kıyıyı değiştirdi.",
+      "sources": [ "iz", "liman", "gemi" ],
+      "yaw": 3.08
+    }
+  ],
+  "water": [
+    [
+      [41.049, 39.608],
+      [41.00965, 39.612],
+      [41.0052, 39.6533],
+      [41.00405, 39.6683],
+      [41.00441, 39.6835],
+      [41.00427, 39.69228],
+      [41.00395, 39.6961],
+      [41.00417, 39.69998],
+      [41.00665, 39.7051],
+      [41.00731, 39.70921],
+      [41.00847, 39.71235],
+      [41.0089, 39.71541],
+      [41.00924, 39.71846],
+      [41.00867, 39.7215],
+      [41.00809, 39.7244],
+      [41.00842, 39.72912],
+      [41.00908, 39.73334],
+      [41.00813, 39.73544],
+      [41.00715, 39.73609],
+      [41.00697, 39.7378],
+      [41.00677, 39.73954],
+      [41.00428, 39.7469],
+      [41.00322, 39.7551],
+      [40.99817, 39.761],
+      [40.991, 39.824],
+      [41.049, 39.824]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Karadeniz",
+      "point": [41.01136, 39.70796]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Zağnos deresi",
+      "points": [
+        [40.9875, 39.7107],
+        [40.9973, 39.71515],
+        [40.9996, 39.71569],
+        [41.00121, 39.71737],
+        [41.00358, 39.7181],
+        [41.004424, 39.718146],
+        [41.0054, 39.71832],
+        [41.00693, 39.71763],
+        [41.00895, 39.71695]
+      ],
+      "sources": [ "iz", "kopru", "osm" ],
+      "from": 1280,
+      "to": null,
+      "width": 12,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Tabakhane deresi",
+      "points": [
+        [40.9881, 39.7163],
+        [40.99597, 39.7188],
+        [41.00041, 39.72017],
+        [41.00244, 39.72111],
+        [41.00461, 39.72176],
+        [41.00626, 39.72147],
+        [41.00865, 39.72189]
+      ],
+      "sources": [ "iz", "osm" ],
+      "from": 1280,
+      "to": null,
+      "width": 11,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Batıdan Ortahisar’a",
+      "points": [
+        [41.00309, 39.69611],
+        [41.00302, 39.70241],
+        [41.00395, 39.70892],
+        [41.00447, 39.71412],
+        [41.004424, 39.718146],
+        [41.004547, 39.719512]
+      ],
+      "sources": [ "aya", "kopru", "gemi" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Liman yolu",
+      "points": [
+        [41.004547, 39.719512],
+        [41.00475, 39.7216],
+        [41.00512, 39.72641],
+        [41.00485, 39.73071],
+        [41.00523, 39.7335],
+        [41.00689, 39.73673]
+      ],
+      "sources": [ "iz", "gemi" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Saray ekseni",
+      "points": [
+        [41.00176, 39.71951],
+        [41.00318, 39.71986],
+        [41.004547, 39.719512],
+        [41.00585, 39.71997],
+        [41.00748, 39.71955],
+        [41.00856, 39.71922]
+      ],
+      "sources": [ "yukari", "iz" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Hisarların çevresi",
+      "points": [
+        [41.00872, 39.71877],
+        [41.00866, 39.71865],
+        [41.00893, 39.71818],
+        [41.00878, 39.7179],
+        [41.00883, 39.71753],
+        [41.0088, 39.71732],
+        [41.00715, 39.71674],
+        [41.00514, 39.71699],
+        [41.00451, 39.71678],
+        [41.00459, 39.71696],
+        [41.00442, 39.71869],
+        [41.00432, 39.71859],
+        [41.00388, 39.71911],
+        [41.00315, 39.71873],
+        [41.0029, 39.71869],
+        [41.00232, 39.71889],
+        [41.00128, 39.71851],
+        [41.00068, 39.71875],
+        [41.0007, 39.71901],
+        [41.00054, 39.71917],
+        [41.00061, 39.71961],
+        [41.00116, 39.71966],
+        [41.00228, 39.72063],
+        [41.00269, 39.72065],
+        [41.00298, 39.72064],
+        [41.00418, 39.72068],
+        [41.0046, 39.72117],
+        [41.00492, 39.72137],
+        [41.00593, 39.72096],
+        [41.00583, 39.72021],
+        [41.00637, 39.72112],
+        [41.00749, 39.72089],
+        [41.00754, 39.72107],
+        [41.00769, 39.721],
+        [41.00823, 39.72039],
+        [41.00872, 39.71877]
+      ],
+      "sources": [ "iz", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Orta sur",
+      "points": [
+        [41.00442, 39.71869],
+        [41.00507, 39.71864],
+        [41.00544, 39.71912],
+        [41.0061, 39.71914],
+        [41.00609, 39.71945],
+        [41.00583, 39.71992],
+        [41.00583, 39.72021]
+      ],
+      "sources": [ "iz", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "İç kale",
+      "points": [
+        [41.0029, 39.71869],
+        [41.00284, 39.71955],
+        [41.00269, 39.72065]
+      ],
+      "sources": [ "yukari", "iz", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ]
+}

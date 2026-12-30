@@ -1,0 +1,15 @@
+{
+  "asset": "timurtas",
+  "source_model_id": "01a2c706-e20e-7c65-95a5-30272d87cb32",
+  "export_id": "01a2c707-6e83-7517-a9b6-87b5a3e0128b",
+  "task_id": "01a2c707-489e-7b07-a57d-3b83cd8330e1",
+  "bytes": 3448168,
+  "sha256": "3b1eeb41163917c7da1d198b3751f8f1692eb0bdfd5228bea22f925926294423",
+  "triangles": 11540,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

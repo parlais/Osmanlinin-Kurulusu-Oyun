@@ -1,0 +1,27 @@
+{
+  "id": "candarli-halil",
+  "source": "01a2c5b2-8537-7283-9da2-fb91c2c7134e",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c70b-0be5-783c-9da9-886706ee899c"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c70b-1c6d-7e03-9bc4-7469460828bb"
+    },
+    {
+      "name": "run",
+      "task": "01a2c70c-8dff-75cd-988b-0aa3adc087f8"
+    },
+    {
+      "name": "agree",
+      "task": "01a2c70c-aa27-7c01-a3bc-75fc30bf0068"
+    }
+  ],
+  "model": "01a2c70a-fbce-7143-a89c-61246849bebd",
+  "rig": "01a2c70a-cfda-7f0b-ac59-d8ecfcaa6dfe",
+  "task": "01a2c70c-bb91-7826-9743-e3df43bf627e",
+  "export": "01a2c70c-d9de-7584-8939-3aa31c5ce97c",
+  "sha256": "5ef6d491b7e988aa16e514d7188ece4766f8d3dc1620b9bcdcbceb512940e98f"
+}

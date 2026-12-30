@@ -1,0 +1,302 @@
+{
+  "id": "beysehir",
+  "name": "Beyşehir",
+  "center": [37.68191, 31.72095],
+  "epochs": [
+    {
+      "year": 1302,
+      "label": "Eşrefoğlu Süleyman Bey’in külliyesi",
+      "focus": "esref",
+      "scene": "hamid"
+    },
+    {
+      "year": 1382,
+      "label": "Hamîdoğlu Hüseyin Bey’den satın alınan şehir",
+      "focus": "kapi",
+      "scene": "hamid"
+    },
+    {
+      "year": 1551,
+      "label": "Osmanlı döneminde altı kubbeli bedesten",
+      "focus": "bedesten",
+      "scene": "hamid"
+    }
+  ],
+  "note": "Gölün çıkışındaki dere, sur içindeki Eşrefoğlu Külliyesi ile Hacı Armağanşah çevresini ayırır. I. Murad’ın 1381–82’de satın aldığı kent uzun süre el değiştirdi. Kalıcı Osmanlı hâkimiyeti 1466’da başladı.",
+  "method": {
+    "note": "Ayakta duran cami, hamam, kapı ve medrese için kültür envanteri noktaları kullanıldı. Kümbetin yeri caminin doğu duvarına göre yorumlandı. Kuzey kapısındaki kısa sur parçası ile göl kıyısı şematiktir. Bugünkü regülatör ve taş köprü bu döneme taşınmadı."
+  },
+  "sources": [
+    {
+      "id": "sehir",
+      "title": "TDV İslâm Ansiklopedisi · Beyşehir",
+      "url": "https://islamansiklopedisi.org.tr/beysehir",
+      "note": "İçerişehir ve Dışarışehir, çay, iki cami ve 1466’ya dek süren hâkimiyet değişiklikleri."
+    },
+    {
+      "id": "satis",
+      "title": "TDV İslâm Ansiklopedisi · Hamîdoğulları",
+      "url": "https://islamansiklopedisi.org.tr/hamidogullari",
+      "note": "Hicrî 783 tarihli satışa Beyşehir de dahildi. 80.000 altın bütün beldeler için verilen toplam tutardır."
+    },
+    {
+      "id": "cami",
+      "title": "TDV İslâm Ansiklopedisi · Eşrefoğlu Camii",
+      "url": "https://islamansiklopedisi.org.tr/esrefoglu-camii",
+      "note": "1296–1300 tarihli kitâbeler, ana yola uyan verev cephe, çifte hamam ve 1301–02 tarihli bitişik türbe."
+    },
+    {
+      "id": "cami-yer",
+      "title": "Kültür Envanteri · Eşrefoğlu Camii",
+      "url": "https://kulturenvanteri.com/en/asset/esrefoglu-camii",
+      "note": "Günümüzdeki ahşap direkli caminin ve göle yakın kıyı kesiminin dayanağı."
+    },
+    {
+      "id": "kapi-yer",
+      "title": "Kültür Envanteri · Beyşehir Kale Kapısı",
+      "url": "https://kulturenvanteri.com/asset/beysehir-kale-kapisi",
+      "note": "İçerişehir’in kuzeyindeki kalıntılar."
+    },
+    {
+      "id": "kapi",
+      "title": "Beyşehir Belediyesi · Kale Kapısı",
+      "url": "http://www.beysehir.bel.tr/gezilecek-yerler/52",
+      "note": "1288–90 tarih önerisi, iki burç, 2,80 m açıklıklı ve 11 taşlı kemer."
+    },
+    {
+      "id": "hamam",
+      "title": "Kültür Envanteri · Eşrefoğlu Hamamı",
+      "url": "https://kulturenvanteri.com/en/asset/esrefoglu-hamami",
+      "note": "Çifte hamamın bugünkü yeri."
+    },
+    {
+      "id": "medrese",
+      "title": "Kültür Envanteri · İsmail Ağa Medresesi",
+      "url": "https://kulturenvanteri.com/en/asset/ismail-aga-medresesi-beysehir",
+      "note": "Caminin batısındaki Taş Medrese’nin taçkapısı ve yeri."
+    },
+    {
+      "id": "arastirma",
+      "title": "Beyşehir Belediyesi · İsmail Ağa Medresesi ve külliye",
+      "url": "https://www.beysehir.bel.tr/yayinlar/164026827796630941561.pdf",
+      "note": "Tek katlı avlu şeması ve 771 tarihli yeniden yapım."
+    },
+    {
+      "id": "bedesten",
+      "title": "TDV İslâm Ansiklopedisi · Bedesten",
+      "url": "https://islamansiklopedisi.org.tr/bedesten",
+      "note": "İki pâyeli ve altı kubbeli yapının eski bir çarşı yerinde 1548’de inşa edilmiş olabileceği görüşü."
+    },
+    {
+      "id": "onarim",
+      "title": "Eşrefoğlu eserleri · Süleyman Bey Bedesteni",
+      "url": "https://rrpubs.com/index.php/timad/article/download/1860/1452/8095",
+      "note": "İlk ticaret yapısı ve altı kubbeli bedestenin 1551’deki kapsamlı onarımına dair değerlendirme."
+    },
+    {
+      "id": "bedesten-yer",
+      "title": "İçerişehir · Bedesten yer kaydı",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJ3f9nBf612hQRgNWxmzgkl6Q",
+      "note": "Mevcut yapının konumu. Vakfiyedeki ticaret yapısının sınırları kesin değildir."
+    },
+    {
+      "id": "armagan",
+      "title": "Kültür Envanteri · Hacı Armağan Camii",
+      "url": "https://kulturenvanteri.com/asset/haci-armagan-camii",
+      "note": "1239–40 tarihi ve Dışarışehir’deki yapı yeri."
+    },
+    {
+      "id": "cay",
+      "title": "Beyşehir · Çayın çıkışındaki güncel köprü",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJTbR6GwG22hQRIfYQwSjbOgQ",
+      "note": "Yalnızca gölün çıkışını ve çayın iki yakasını ayıran kesimi konumlandırır."
+    },
+    {
+      "id": "boyut",
+      "title": "İsmail Efe · Eşrefoğlu Camii ve Külliyesi",
+      "url": "https://www.beysehir.bel.tr/yayinlar/164025678352521032804.pdf",
+      "note": "Bedestenin 28,30 m uzun kenarının kuzey–güney doğrultusu ve dükkânlar."
+    }
+  ],
+  "places": [
+    {
+      "id": "esref",
+      "name": "Eşrefoğlu Camii",
+      "point": [37.683536, 31.718608],
+      "model": "beysehir-esref",
+      "from": 1300,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İki kitâbe inşaatın 1296–1300 arasına yayıldığını gösterir. Ahşap direkli caminin kuzeydoğu köşesi ana yola uymak üzere 45 derece kesildi.",
+      "sources": [ "cami", "cami-yer" ],
+      "yaw": -2.8
+    },
+    {
+      "id": "kumbet",
+      "name": "Süleyman Bey Kümbeti",
+      "point": [37.68356, 31.71884],
+      "model": "beysehir-kumbet",
+      "from": 1302,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1301–02 tarihli kümbet doğu duvarına bitişiktir. Altında çinili iç kubbe, üstünde konik külâh bulunur. Konum caminin envanter noktasına göre doğuya alınmıştır.",
+      "sources": [ "cami", "cami-yer" ],
+      "yaw": -2.8
+    },
+    {
+      "id": "hamam",
+      "name": "Eşrefoğlu Çifte Hamamı",
+      "point": [37.684203, 31.717909],
+      "model": "beysehir-hamam",
+      "from": 1300,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Çifte hamam Eşrefoğlu vakfiyesinde han ile birlikte geçer. İki bölüm yan yana, bedestenin batısındadır.",
+      "sources": [ "hamam", "cami" ],
+      "yaw": 0.6
+    },
+    {
+      "id": "kapi",
+      "name": "Kuzey kale kapısı",
+      "point": [37.685268, 31.718773],
+      "model": "beysehir-kapi",
+      "from": 1290,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Süleyman Bey’in 1288–90 sıralarında tahkim ettirdiği kalenin kuzey kapısı. İki yan burcun yalnız izleri korunmuştur. Sur üstü ve burçların yüksekliği yorumdur.",
+      "sources": [ "kapi", "kapi-yer", "sehir", "satis" ],
+      "yaw": 3.14
+    },
+    {
+      "id": "medrese",
+      "name": "İsmail Ağa Taş Medresesi",
+      "point": [37.683468, 31.718195],
+      "model": "beysehir-medrese",
+      "from": 1369,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Caminin batısındaki açık avlulu yapıyı kitâbesinde belgelenen 1369 evresinden itibaren görüyoruz. Daha erken bir medresenin burada bulunması mümkündür.",
+      "sources": [ "medrese", "arastirma" ],
+      "yaw": 1.25
+    },
+    {
+      "id": "carsi",
+      "name": "Eşrefoğlu çarşısı",
+      "point": [37.683984, 31.718345],
+      "model": "market",
+      "from": 1300,
+      "to": 1551,
+      "accuracy": "yaklaşık",
+      "note": "Cami vakfına gelir sağlayan ticaret alanı. Dükkân dizisini ve erken yapının planını bilmediğimiz için mevcut bedesten yerinde küçük bir pazar simgesi kullanıldı.",
+      "sources": [ "cami", "bedesten", "bedesten-yer" ],
+      "yaw": 0.5
+    },
+    {
+      "id": "bedesten",
+      "name": "Altı kubbeli bedesten",
+      "point": [37.683984, 31.718345],
+      "model": "beysehir-bedesten",
+      "from": 1551,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İki pâyeli altı kubbeli kütle için 1548’de yeni inşa ve 1551’de kapsamlı onarım görüşleri var. Günümüzdeki planı yalnız geç kesitte gösteriyoruz.",
+      "sources": [ "bedesten-yer", "bedesten", "onarim", "boyut" ],
+      "yaw": 1.57
+    },
+    {
+      "id": "armagan",
+      "name": "Hacı Armağanşah Camii",
+      "point": [37.678446, 31.723869],
+      "model": null,
+      "from": 1240,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Dışarışehir bu Selçuklu camisinin çevresinde gelişti. Bugünkü minare 1956’da eklendiği için yapının yerini işaretle gösteriyoruz.",
+      "sources": [ "armagan", "sehir" ],
+      "yaw": 0
+    }
+  ],
+  "roads": [
+    {
+      "name": "Cami önündeki ana yol",
+      "points": [
+        [37.684095, 31.718183],
+        [37.683807, 31.718533],
+        [37.683628, 31.718894],
+        [37.683463, 31.719024]
+      ],
+      "accuracy": "temsili",
+      "note": "Ön cephenin verevliğini açıklayan yolun külliye içindeki yönü. Dönemin sokak genişliğini ve güzergâhını vermiyor.",
+      "sources": [ "cami", "cami-yer", "bedesten-yer", "hamam" ],
+      "from": 1300
+    },
+    {
+      "name": "Kuzey kapısından çarşıya",
+      "points": [
+        [37.68519, 31.718768],
+        [37.684885, 31.71867],
+        [37.684607, 31.71877],
+        [37.684332, 31.718651],
+        [37.684097, 31.718594],
+        [37.683807, 31.718533]
+      ],
+      "accuracy": "temsili",
+      "note": "Kapının güneyinde, çarşı ile Eşrefoğlu Camii arasındaki boşluğa açılan temsili bağlantı. Surların eksik bölümlerini tamamlamaz.",
+      "sources": [ "sehir", "kapi-yer", "kapi", "cami", "cami-yer", "bedesten-yer" ],
+      "from": 1300
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Beyşehir Çayı",
+      "points": [
+        [37.68026, 31.721694],
+        [37.680576, 31.722792],
+        [37.68083, 31.724317],
+        [37.68072, 31.725615]
+      ],
+      "accuracy": "yaklaşık",
+      "note": "Göl ağzında İçerişehir ve Dışarışehir’i ayıran çay. Bugünkü köprü noktasıyla yönlendirilen kısa çizgi eski yatağın ölçümü değildir.",
+      "sources": [ "sehir", "cay" ]
+    }
+  ],
+  "walls": [
+    {
+      "name": "Kuzey kapısı ve iki burcun arası",
+      "points": [
+        [37.68527, 31.718655],
+        [37.685268, 31.718773],
+        [37.685261, 31.718891]
+      ],
+      "accuracy": "temsili",
+      "note": "Yalnız kapının iki yanındaki kalıntılar şematik olarak gösterildi. Kalenin bütünü için bir hat önerilmiyor.",
+      "sources": [ "kapi", "kapi-yer" ],
+      "from": 1290
+    }
+  ],
+  "water": [
+    [
+      [37.6854, 31.7121],
+      [37.6854, 31.7144],
+      [37.68354, 31.71715],
+      [37.682443, 31.718434],
+      [37.68026, 31.721694],
+      [37.67785, 31.719892],
+      [37.67785, 31.7121]
+    ]
+  ],
+  "waterNotes": [
+    {
+      "name": "Beyşehir Gölü",
+      "accuracy": "temsili",
+      "note": "Gölün güneydoğu ucu ve çay çıkışı. Kıyı gerilemesi veya tarihî su seviyesi ölçülmedi.",
+      "sources": [ "sehir", "cami-yer", "cay" ]
+    }
+  ],
+  "waterLabels": [
+    {
+      "name": "Beyşehir Gölü",
+      "point": [37.68008, 31.71773]
+    }
+  ]
+}

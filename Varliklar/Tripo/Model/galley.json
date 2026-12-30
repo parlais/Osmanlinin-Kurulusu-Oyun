@@ -1,0 +1,15 @@
+{
+  "asset": "galley",
+  "source_model_id": "01a2c5a6-8cb2-7ed0-bee2-fa19389c6011",
+  "export_id": "01a2c5a6-a2a1-7973-8158-2b60e1fbe68a",
+  "task_id": "01a2c5a6-a297-7c29-be77-098caaf4f2cf",
+  "bytes": 5844680,
+  "sha256": "9ce6bb4b94af8a65c85a7ebdf27facf1cab41b168e5587b452300ac37ffa7d1a",
+  "triangles": 11412,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

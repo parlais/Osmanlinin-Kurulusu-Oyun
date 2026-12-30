@@ -1,0 +1,15 @@
+{
+  "asset": "gangway",
+  "source_model_id": "01a2c5ac-ad1e-7a5f-b43e-295644eb2713",
+  "export_id": "01a2c5ac-d9d4-7a9a-a15f-e28bde88d6cc",
+  "task_id": "01a2c5ac-d9c8-7cf6-a0ec-4f66ab9e8bac",
+  "bytes": 5702312,
+  "sha256": "3940701f941ead6ad1436c913dd9a610ebea34cb6a5d1dae0700258b12c73edc",
+  "triangles": 11368,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

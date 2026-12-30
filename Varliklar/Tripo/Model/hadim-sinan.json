@@ -1,0 +1,15 @@
+{
+  "asset": "hadim-sinan",
+  "source_model_id": "01a2c5cf-b6b2-7332-af89-f9c6d0f4b61e",
+  "export_id": "01a2c5cf-e147-760b-b21f-cb28c0142a45",
+  "task_id": "01a2c5cf-e13e-7ba8-972a-e1e36f61ce8e",
+  "bytes": 6773072,
+  "sha256": "497416798e5d9f5e9a9ce1ab57cc0c169f1392057186bb7c922148c8d6a551a1",
+  "triangles": 11616,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

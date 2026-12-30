@@ -1,0 +1,15 @@
+{
+  "asset": "trough",
+  "source_model_id": "01a2c5df-e9c3-7a3c-a032-feb791f9351e",
+  "export_id": "01a2c5e1-86e8-7612-92fa-64ebad3311a0",
+  "task_id": "01a2c5e1-86df-7123-8251-edeec99e81e7",
+  "bytes": 6198476,
+  "sha256": "3f0f5118cc23203f7a7a03b595f71ae21849f601c8e4d179f12c890bc426ca29",
+  "triangles": 11552,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

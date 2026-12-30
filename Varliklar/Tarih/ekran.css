@@ -1,0 +1,148 @@
+#historicalMap,#pins{position:absolute;inset:0;pointer-events:none}
+#historicalMap :is(a,button,select){pointer-events:auto}
+#mapKey,#yearBox,#layers,#mapKey .credits,#pins>*{position:absolute}
+#yearBox{pointer-events:auto;top:var(--pad);right:calc(var(--pad) + 147px);height:46px;padding:4px;min-width:221px;max-width:36%;gap:3px}
+#yearBox select{max-width:245px;min-width:0;flex:1;padding:6px 2px;font-size:14px;font-weight:620;white-space:nowrap;text-overflow:ellipsis;color:#fff3d8}
+#yearBox option{color:#193e36;background:#fbf3d9}
+#yearBox button{width:28px;color:var(--gold)}
+#yearBox button:disabled{cursor:default;opacity:.35}
+#layers{right:var(--pad);bottom:calc(var(--pad) + 222px);padding:4px;flex-direction:column;gap:2px}
+#layers button{width:36px;font:700 17px var(--serif)}
+#mapKey{left:calc(var(--pad) + 108px);bottom:var(--pad);display:flex;align-items:center;gap:7px;border-radius:9px;padding:5px 11px 12px 3px;background:#faf0d4e0;box-shadow:0 0 0 1px #6f532f60;color:var(--deep)}
+#north{flex-shrink:0;width:45px;height:54px}
+#north svg{margin:auto;overflow:visible;transform-origin:50% 54%}
+#mapKey .credits{bottom:4px;white-space:nowrap;font-size:9px;left:51px;color:#4b513b}
+#measure{padding-right:5px;min-width:121px}
+#scaleBar{height:6px;background:linear-gradient(to right,var(--deep) 25%,transparent 25% 50%,var(--deep) 50% 75%,transparent 75%);border:1px solid var(--deep)}
+#scaleText{display:block;line-height:1.3;font-size:11px;margin-bottom:2px}
+#pins{isolation:isolate}
+#outlineKey{position:absolute;left:0;bottom:calc(100% + 6px);background:#ffedbded;font-size:11px;color:#124458;border:1px solid #93795588;border-radius:5px;padding:4px 7px;white-space:nowrap}
+#outlineKey:before{content:"";display:inline-block;width:14px;height:8px;border:1.8px solid #124458;background:#35839066;margin-right:5px}
+#survey{position:absolute;left:0;top:0;border-top:3px dashed #98341a;transform-origin:left center;box-shadow:0 0 0 1px #ffefc5c7}
+#survey:before,#survey:after{content:"";position:absolute;width:9px;height:9px;top:-8px;border-radius:50%;background:#933a1d;border:2px solid #ffe3a9}
+#survey:before{left:-6px}#survey:after{right:-6px}
+#reading{position:absolute;background:#672810f7;border:1px solid #ffedc7;color:#fff6df;box-shadow:0 2px 6px #40281652;font-size:13px;font-weight:700;padding:4px 8px;border-radius:6px;white-space:nowrap;transform:translate(-50%,-50%)}
+#contents .reading{padding:10px;border-radius:7px;background:#f5e4c0;margin:7px 0;font-size:12.5px;line-height:1.5}
+#contents .reading strong{display:block;font-size:17px;color:#80381a}
+#contents .reading button{text-decoration:underline;color:#20574a;font:inherit;margin-top:3px}
+#contents .reading select{display:block;width:100%;margin:6px 0;border:1px solid #cab88c;border-radius:5px;padding:6px;background:#fff9e9;color:#15312e}
+#pins .leader{inset:0 auto auto 0;transform-origin:left center;height:1px;background:#493515ba;box-shadow:0 1px 1px #ffefcb80;z-index:-1}
+#pins .label span:last-child{max-width:min(31vw,189px);overflow:hidden;text-overflow:ellipsis}
+.keyRow .trace{width:19px;flex-shrink:0;border-top:3px dashed #a82d1b}
+.keyRow .trace.chain{border-top:4px dotted #273c3b;box-shadow:0 -2px 0 #395555 inset}
+#pins .label{visibility:hidden;background:#fffae8f7;color:var(--deep);box-shadow:0 1px 4px #4736205c;border-radius:5px;padding:4px 7px 4px 5px;gap:5px;line-height:1.15;font-size:12px;white-space:nowrap;font-weight:660;border:1px solid #82602a77}
+#pins .label.on{visibility:visible}
+#pins .label[aria-current=true],#pins .label:hover{background:var(--deep);color:#fff4df;z-index:3;border-color:#f8ce83}
+#pins .label[aria-current=true] .seal{border:1px solid #f8dd9d}
+.seal{background:#286b59;color:#fff;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:18px;height:18px;border-radius:50%;font:700 10px system-ui}
+.seal.approx{background:#c48027;color:#fffdf5}
+.seal.iconic{background:#95482e}
+#pins .label.dot{padding:1px;border:none;background:none;border-radius:50%;box-shadow:0 0 0 1px #fff8dc,0 1px 4px #1a3f3377}
+#pins .label.dot span:last-child{display:none}
+#pins .waterName{color:#e6f5e2;font:italic 18px var(--serif);letter-spacing:.095em;white-space:nowrap;text-shadow:0 1px 4px #063c42,0 1px 7px #163c39;opacity:.95}
+#pins.hiddenLabels>*{display:none}
+body[data-mode=h] #picker{max-width:min(360px,36%)}
+body[data-mode=h] #detail{top:calc(var(--pad) + 60px)}
+body[data-mode=h].details #layers{right:calc(var(--pad) + 309px)}
+body[data-mode=h] #contents .step[aria-current=true]{border-color:#bf8f49;background:#f4e2bb}
+.mapMeta{margin:5px 0;color:#905333;font-weight:650;font-size:11px}
+#contents .placeName{margin-top:14px;font-size:23px}
+#contents .coords{display:block;font-size:11.5px;line-height:1.6;font-variant-numeric:tabular-nums;color:#426252}
+#contents a.source{display:block;text-decoration:underline;text-underline-offset:3px;font-size:12px;color:#245b55;margin:8px 0;line-height:1.55}
+#contents details{border-top:1px solid #e1d4b9;padding:9px 0}
+#contents summary{cursor:pointer;font-weight:630;font-size:13px}
+#contents .readingNotes summary{color:#236153}
+#contents summary{line-height:1.48}
+#contents .step small{font-size:10.5px;color:#705738}
+#contents ul{margin:4px 0 11px;padding-left:19px;font-size:12px;line-height:1.45}
+#contents .keyRow{display:flex;gap:8px;align-items:center;margin:8px 0;color:#614f39;font-size:12px}
+#contents .return{font-size:12px;margin:3px 0 7px;color:var(--teal);font-weight:700}
+#contents .return:hover{text-decoration:underline}
+#contents .citation{font-size:11px;margin:6px 0 10px}
+@media(max-width:1110px){
+ #tabs button{padding:0 9px}header{gap:13px}.brand{font-size:18px;gap:7px}
+ #yearBox{right:calc(var(--pad) + 122px);max-width:37%}
+}
+@media(max-width:970px){
+ .headtools #game span{display:none}
+}
+@media(max-width:830px){
+ #yearBox{right:calc(var(--pad) + 54px);max-width:44%;min-width:171px}
+ #yearBox select{font-size:13px}
+ body[data-mode=h] #detail{top:auto;max-height:calc(100% - var(--rail) - 98px)}
+ body[data-mode=h].details #layers{display:none}
+ body[data-mode=h] #picker{max-width:41%}
+ #mapKey{left:calc(var(--pad) + 98px)}
+ #pins .label{font-size:11px}
+}
+@media(max-width:660px){
+ body[data-mode=h] #picker{max-width:calc(100% - 72px)}
+ #yearBox{top:calc(var(--pad) + 70px);left:var(--pad);right:auto;height:40px;max-width:calc(100% - 2*var(--pad))}
+ #yearBox select{max-width:232px}
+ #layers{bottom:calc(var(--pad) + 202px)}
+ #layers button{width:33px;height:33px}
+ body[data-mode=h] #detail{max-height:min(54dvh,calc(100% - var(--rail) - 143px))}
+ #mapKey{left:var(--pad);bottom:calc(var(--pad) + 50px);transform-origin:bottom left;transform:scale(.88)}
+ #pins .waterName{font-size:15px}
+}
+@media(max-width:460px){
+ header{gap:4px}.headtools{gap:1px}#tabs button{padding:0 4px;min-width:0}
+}
+@media(max-width:376px){
+ .brand{display:none}#tabs button{padding:0 3px;font-size:10px}
+}
+@media(max-height:525px){
+ #yearBox{height:37px;top:var(--pad);right:calc(var(--pad) + 54px);left:auto;max-width:42%}
+ body[data-mode=h] #picker{max-width:41%}
+ #layers{flex-direction:row;bottom:61px}
+ #mapKey{left:calc(var(--pad) + 99px);bottom:var(--pad);transform:scale(.76)}
+ body[data-mode=h] #detail{max-height:calc(100% - var(--rail) - 68px)}
+}
+
+
+#contents .mapParts{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0 13px}
+#contents .mapParts button{font:600 12px/1.35 system-ui,sans-serif;background:#fff9e9;border:1px solid #bdb090;color:#194a42;border-radius:7px;padding:7px 8px;min-height:33px;text-align:left}
+#contents .mapParts button:hover{border-color:#27665c}
+#contents .mapParts button[aria-pressed=true]{background:#194a42;color:#fff4db;border-color:#194a42}
+
+
+/* Gezi etkin olduğunda şehir şeridi kadar yer kaplar. */
+#walk{position:absolute;bottom:0;width:100%;height:var(--rail);z-index:4;background:#102f2d;border-top:1px solid #b1a07655;display:flex;align-items:center;justify-content:center;gap:12px;padding:7px var(--pad);color:var(--cream)}
+body.clean #walk{display:none}
+#walk button{display:flex;align-items:center;justify-content:center;gap:7px;border-radius:9px;min-height:44px}
+#walk button:hover:not(:disabled){background-color:#f3e2ac1c}
+#walk .walkMove{width:44px;flex-shrink:0;color:var(--deep);background:var(--gold);border:1px solid var(--gold)}
+#walk .walkMove:hover:not(:disabled){background:#ffdfa6}
+#walk .walkMove .ico{width:24px;height:24px}
+.walkAbout{width:min(39%,480px);margin-right:auto;line-height:1.3}
+.walkAbout strong{display:block;font:20px var(--serif);color:#ffdf9a}
+.walkAbout span{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;color:#e1e6d8;font-size:12px;margin-top:4px}
+#walk #walkPlace{flex-direction:column;gap:2px;min-width:0;width:clamp(220px,28vw,390px);height:min(68px,100%);font:18px var(--serif);padding:4px 8px 7px;position:relative;background:#1c403a}
+#walkPlace:after{position:absolute;bottom:3px;content:'';height:3px;left:7%;width:86%;border-radius:4px;background:linear-gradient(to right,#efcb8b var(--progress),#dde1d242 var(--progress))}
+#walkPlace strong{max-width:100%;font-weight:500;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+#walkIndex{font:650 10px/1.2 system-ui,sans-serif;letter-spacing:.1em;color:#f5cd89;text-transform:uppercase}
+#walkClose{margin-left:auto;border:1px solid #e3dfbc4d;padding:0 15px;font-size:13px}
+#contents .tourMenu{margin:12px 0;padding:9px 11px;border-radius:10px;background:#efe1c5;border-left:3px solid #a04728}
+#contents .tourMenu b{display:block;color:#893714;font-size:10px;text-transform:uppercase;letter-spacing:.12em}
+#contents .tourStart{display:flex;width:100%;align-items:center;justify-content:space-between;text-align:left;gap:5px;border-radius:6px;min-height:39px;font:600 15px/1.15 var(--serif);color:#173c36}
+#contents .tourStart:hover{background:#fff7e2}
+#contents .tourStart small{flex-shrink:0;font:600 11px/1.2 system-ui,sans-serif}
+#contents .tourMenu details{background:none;border:0;border-top:1px solid #a78a5a55;margin:0;padding:5px 0 0}
+#contents .tourMenu summary{font-size:12px;padding:3px 0}
+#contents .tourStops summary{color:#175249}
+@media(max-width:930px){#walkClose span{display:none}#walkClose{padding:0;width:44px;flex-shrink:0}}
+@media(max-width:735px){
+ .walkAbout{display:none}
+ #walk{gap:6px}
+ #walk #walkPlace{flex:1;font-size:16px}
+}
+@media(max-width:415px){
+ #walk{gap:4px}
+ #walk #walkPlace{font-size:14px;padding:1px 5px 6px}
+ #walkPlace strong{white-space:normal;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.09}
+ #walk .walkMove,#walkClose{width:38px}
+}
+@media(max-height:525px){
+ .walkAbout span{display:none}
+ #walk #walkPlace{font-size:15px}
+}

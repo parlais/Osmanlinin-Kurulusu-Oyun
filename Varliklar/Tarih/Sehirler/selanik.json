@@ -1,0 +1,833 @@
+{
+  "id": "selanik",
+  "name": "Selanik",
+  "center": [40.63606, 22.94776],
+  "epochs": [
+    {
+      "year": 1430,
+      "label": "Selânik kuşatması",
+      "focus": "akropol",
+      "scene": "selanik"
+    },
+    {
+      "year": 1430.5,
+      "label": "Fetih sonrası",
+      "focus": "eskicuma",
+      "scene": "selanik"
+    }
+  ],
+  "note": "1430 kuşatması ve II. Murad’ın fethinden hemen sonraki kent. Kuzeydeki akropol ve kara surları ayakta kalan kesimlere, güneybatıdaki liman ile deniz surları tarihî tariflere dayanır. Geç Bizans yollarının genişliği ve simgelerin yönü yaklaşıktır. 1280 daha eski yerlerin oyun başlangıcıdır.",
+  "sources": [
+    {
+      "id": "plan",
+      "title": "Ch. Bakirtzis • Geç Bizans’ta Selânik",
+      "url": "https://www.lpth.gr/img/1407b4f3069e51ca7d6beb86270b88beBakirtzis%20Eng.pdf",
+      "note": "Kent planı bölümünde Aziz Dimitrios hizasındaki sokak, üst ve alt kent ayrımı, liman ve Venediklilerin 1430’da ayrıldığı mendirek anlatılır."
+    },
+    {
+      "id": "harita",
+      "title": "Selânik Belediyesi • Anıtlar haritası",
+      "url": "https://thessaloniki.gr/wp-content/uploads/2019/11/Thessaloniki-Monuments-Map-ENG-Web.pdf",
+      "note": "Konum anahtarı ve yapı evreleri. Haritada 7 numara Yedikule, 8 akropol ve Anna Kapısı, 15 Ayasofya."
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO • Selânik’in Erken Hıristiyan ve Bizans anıtları",
+      "url": "https://whc.unesco.org/en/list/456",
+      "note": "Erken kiliseleri, Paleologos dönemi yapılarını ve surları içeren dünya mirası topluluğu."
+    },
+    {
+      "id": "sur",
+      "title": "Yunanistan Kültür Bakanlığı • Selânik ve Egnatia",
+      "url": "https://culturalegnatia.culture.gov.gr/en/route-stops/thessaloniki",
+      "note": "Akropolün dönemleri, dört ana kapı, Mese, deniz suru, Konstantin limanı ve yukarı mahalleler."
+    },
+    {
+      "id": "kapilar",
+      "title": "Selânik Belediyesi • Kentin tarihî kapıları",
+      "url": "https://thessaloniki.gr/wp-content/uploads/2017/06/Thessalonikigr_eng.pdf",
+      "note": "S. 24, eski kapıların ana caddelerle ilişkisi. Roma Kapısı yakınındaki önceki kule ve onun yerini alan Beyaz Kule birbirinden ayrılır."
+    },
+    {
+      "id": "anna",
+      "title": "Neapoli-Sykies • Anna Paleologina’nın kapı kitabesi",
+      "url": "https://www.info-neapolis-sykeon.gr/project/gates-inscription-of-anna-paleologina",
+      "note": "Kemer, kitabe ve Hamaetos yönetiminde 1355–1356 tarihlerindeki inşa evresi."
+    },
+    {
+      "id": "kiyi",
+      "title": "Balkan Studies • The Byzantine Sea Walls of Thessaloniki",
+      "url": "https://ojs.lib.uom.gr/index.php/BalkanStudies/en/article/download/857/865",
+      "note": "Deniz surunun doğu ucundan Aziz Minas’ın güneyine, oradan Frangon hattına ve batıda Tophane yönüne uzanan güzergâhı. XIX. yüzyıldaki yıkım öncesinin tarifi."
+    },
+    {
+      "id": "liman",
+      "title": "M. Leivadioti • Harbours of Byzantium, bölüm 5",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/GreeceContinental/Thessaloniki-Leivadioti2024.pdf",
+      "note": "Selânik’in tarihî limanları. Şekil 5.13 kıyı kulelerini, şekil 5.16 Proxenou Koromila yakınındaki kalıntıları gösterir."
+    },
+    {
+      "id": "anlatim",
+      "title": "Selânik ve Yanya’da Osmanlı egemenliğinin kurulması",
+      "url": "https://dergipark.org.tr/tr/download/article-file/1913064",
+      "note": "1430’daki fetihten hemen sonra el konulan dinî yapılar ile kentte izlenen siyasetin kaynaklardan değerlendirilmesi."
+    },
+    {
+      "id": "eskicuma",
+      "title": "TDV İslâm Ansiklopedisi • Eskicuma Camii",
+      "url": "https://islamansiklopedisi.org.tr/eskicuma-camii",
+      "note": "Ana caddenin kuzeyindeki Acheiropoietos’un 1430’daki dönüşümü. Daha geç yazıldığı düşünülen fetih kitabesi ayrıca tartışılır."
+    },
+    {
+      "id": "ayasofya",
+      "title": "TDV İslâm Ansiklopedisi • Selânik Ayasofyası",
+      "url": "https://islamansiklopedisi.org.tr/ayasofya-camii--selanik",
+      "note": "Fethin hemen ardından çevrilen kilisenin Acheiropoietos olduğu, Ayasofya’nın ise çok daha sonra camiye çevrildiği açıklanır."
+    },
+    {
+      "id": "dimitrios",
+      "title": "TDV İslâm Ansiklopedisi • Kāsımiye Camii",
+      "url": "https://islamansiklopedisi.org.tr/kasimiye-camii",
+      "note": "Aziz Dimitrios’un camiye dönüşümüne ilişkin kitabe tarihlerindeki farklılıklar. Tarihler 1430’dan çok sonradır."
+    },
+    {
+      "id": "kilise",
+      "title": "Yunanistan Turizm Kurumu • Bizans dönemi Selânik’i",
+      "url": "https://www.visitgreece.gr/en/experiences/religious-tourism/monuments-of-religious-significance/paleochristian-and-byzantine-thessaloniki",
+      "note": "Dimitrios bazilikası, Bakırcılar, On İki Havari, Latomou ve Aziz Nikolaos Orfanos kiliseleri."
+    },
+    {
+      "id": "donem",
+      "title": "Greek News Agenda • Selânik’in Bizans anıtları",
+      "url": "https://www.greeknewsagenda.gr/byzantine-monuments-thessaloniki",
+      "note": "Geç Bizans manastırları ve günümüze ulaşan hamamın tarihî bağlamı."
+    },
+    {
+      "id": "rotunda",
+      "title": "Galerius Sarayı • Rotunda",
+      "url": "https://galeriuspalace.culture.gr/en/monuments/rotonta",
+      "note": "Kemerle bağlantılı tören yolu ve yapının doğu tarafına eklenen kutsal mekânla kiliseye çevrilmesi."
+    },
+    {
+      "id": "kemer",
+      "title": "Galerius Sarayı • Kamara",
+      "url": "https://galeriuspalace.culture.gr/en/monuments/kamara",
+      "note": "Yaklaşık 298–305 arasında yapılan zafer kemerinin Mese ile Rotunda’ya uzanan yolun kavşağındaki yeri."
+    },
+    {
+      "id": "basilika",
+      "title": "Database of Religious History • Acheiropoietos",
+      "url": "https://religiondatabase.org/browse/1460",
+      "note": "Bazilikanın ölçüleri, nefler ve ahşap örtü."
+    },
+    {
+      "id": "chalkeon",
+      "title": "Exploring Byzantium • Panagia Chalkeon",
+      "url": "http://www.exploringbyzantium.gr/EKBMM/Page?id=51&lang=en&name=monument&sub=664&sub2=337",
+      "note": "Tuğla örgü ve üç kubbeli kilise."
+    },
+    {
+      "id": "orfanos-plan",
+      "title": "Database of Religious History • Hagios Nikolaos Orphanos",
+      "url": "https://religiondatabase.org/browse/2218",
+      "note": "Ahşap örtü ve alçak çevre koridoru."
+    },
+    {
+      "id": "vlatadon-plan",
+      "title": "The Byzantine Legacy • Vlatadon Manastırı",
+      "url": "https://www.thebyzantinelegacy.com/blatadon-thessaloniki",
+      "note": "Ana kilisenin çekirdeği ve sonraki onarımlar."
+    },
+    {
+      "id": "hamam-plan",
+      "title": "Yunanistan Kültür Bakanlığı • Bizans hamamı",
+      "url": "http://odysseus.culture.gr/h/2/eh251.jsp?obj_id=28384",
+      "note": "Hamamın ölçüleri ve yapının bölümleri."
+    },
+    {
+      "id": "cam-plani",
+      "title": "Betül Özcan Balkır • Selanik’te tarihî eserlerin dağılımı",
+      "url": "https://dergipark.org.tr/tr/download/article-file/5027971#page=22",
+      "note": "ANKARAD 6/11 (2025), s. 36, Harita 5. Nusret Çam, Yunanistan’daki Türk Eserleri (2000), s. 290’dan aktarılan güncel sokak ve tarihî eser planı. Yalnız konum denetimi için kullanıldı."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "WGS84 konumları, kalıntılar ve akarsu izleri güncel haritadan alındı. Adlar, kullanım tarihleri ve eksik kesimler tarihî kaynaklara göre yorumlandı."
+    }
+  ],
+  "places": [
+    {
+      "id": "akropol",
+      "name": "Yedikule • Heptapyrgion",
+      "point": [40.644218, 22.962037],
+      "model": "heptapyrgion",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Akropolün en yüksek köşesindeki çokgen iç kale. Çavuş Bey’in fetihten sonraki onarım kitabesi ile XIX. yüzyıl hapishane ekleri bu görünümde yer almaz.",
+      "sources": [ "harita", "sur", "unesco", "osm" ],
+      "yaw": -1.06,
+      "osm": "way/978511541"
+    },
+    {
+      "id": "rotunda",
+      "name": "Rotunda Kilisesi",
+      "point": [40.633312, 22.952915],
+      "model": "thess-rotunda",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Galerius döneminin dairesel yapısı Bizans döneminde doğuya bir kutsal mekân eklenerek kiliseye dönüştürüldü. 1430’da minaresizdi.",
+      "sources": [ "rotunda", "sur", "unesco", "osm" ],
+      "yaw": -0.58,
+      "osm": "way/59559434"
+    },
+    {
+      "id": "kemer",
+      "name": "Galerius Kemeri • Kamara",
+      "point": [40.6322, 22.951805],
+      "model": "galerius-arch",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Roma zafer kemeri, doğu-batı ana caddesi ile Rotunda’ya çıkan eski tören yolunun kavşağındaydı. İşaret günümüze kalan ayaklardadır.",
+      "sources": [ "kemer", "sur", "osm" ],
+      "yaw": 0.93,
+      "osm": "way/135678907"
+    },
+    {
+      "id": "ayasofya",
+      "name": "Selânik Ayasofyası",
+      "point": [40.632803, 22.946991],
+      "model": "thess-sophia",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "VII. yüzyıl sonu ya da VIII. yüzyıl başında yapılan kubbeli kilise. 1430 fethini izleyen ilk günlerde kilise olarak kaldı.",
+      "sources": [ "harita", "ayasofya", "unesco", "osm" ],
+      "yaw": -2.16,
+      "osm": "way/27715355"
+    },
+    {
+      "id": "dimitrios",
+      "name": "Aziz Dimitrios Bazilikası",
+      "point": [40.638776, 22.947828],
+      "model": "hagios-demetrios",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Şehrin koruyucu azizine adanmış beş nefli bazilika. Kāsımiye Camii adıyla kullanımına dair kayıtlar XV. yüzyılın sonlarına aittir.",
+      "sources": [ "kilise", "dimitrios", "plan", "osm" ],
+      "yaw": -2.13,
+      "osm": "way/27406327"
+    },
+    {
+      "id": "havariler",
+      "name": "On İki Havari Kilisesi",
+      "point": [40.642792, 22.937499],
+      "model": "thess-apostles",
+      "from": 1310,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Batı surunun hemen içinde, yaklaşık 1310 tarihli beş kubbeli manastır kilisesi. Yapı bugün bilinen adıyla gösterilir.",
+      "sources": [ "kilise", "donem", "unesco", "osm" ],
+      "yaw": -2,
+      "osm": "way/135978038"
+    },
+    {
+      "id": "acheiro",
+      "name": "Acheiropoietos Kilisesi",
+      "point": [40.634994, 22.947922],
+      "model": "thess-acheiro",
+      "from": 1280,
+      "to": 1430.5,
+      "accuracy": "konum",
+      "note": "V. yüzyıl bazilikası Mese’nin kuzeyinde yer alır. II. Murad’ın fethinden hemen önceki kilise.",
+      "sources": [ "basilika", "kilise", "eskicuma", "ayasofya", "osm" ],
+      "yaw": -2.18,
+      "osm": "way/32624145"
+    },
+    {
+      "id": "eskicuma",
+      "name": "Eskicuma Camii",
+      "point": [40.634994, 22.947922],
+      "model": "thess-eskicuma",
+      "from": 1430.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Fetihten hemen sonra cami yapılan Acheiropoietos Bazilikası. Eskicuma, Osmanlı döneminde yapıya verilen addır. Aynı kütle, sonraki eklerden önceki haliyle gösterildi.",
+      "sources": [ "basilika", "anlatim", "eskicuma", "ayasofya", "osm" ],
+      "yaw": -2.18,
+      "osm": "way/32624145"
+    },
+    {
+      "id": "bakircilar",
+      "name": "Bakırcılar Kilisesi • Panagia Chalkeon",
+      "point": [40.636805, 22.943692],
+      "model": "thess-chalkeon",
+      "from": 1280,
+      "to": 1430.5,
+      "accuracy": "konum",
+      "note": "1028 tarihli tuğla kilise antik çarşı bölgesinde, Mese’nin kuzeyindeydi. Ana kubbenin yanında iki katlı batı narteksinin iki küçük kubbesi görülür.",
+      "sources": [ "chalkeon", "kilise", "harita", "osm" ],
+      "yaw": -2.22,
+      "osm": "way/50445383"
+    },
+    {
+      "id": "bakircilar-sonra",
+      "name": "Bakırcılar mahallesindeki eski kilise",
+      "point": [40.636805, 22.943692],
+      "model": "thess-chalkeon",
+      "from": 1430.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Fetih öncesinin Panagia Chalkeon yapısı. İşlev değişikliğinin kesin günü bilinmediğinden üç kubbeli tuğla gövdeyi iki görünümde de aynı biçimde gösterdik.",
+      "sources": [ "chalkeon", "kilise", "harita", "anlatim", "osm" ],
+      "yaw": -2.22,
+      "osm": "way/50445383"
+    },
+    {
+      "id": "orfanos",
+      "name": "Aziz Nikolaos Orfanos Kilisesi",
+      "point": [40.637674, 22.956208],
+      "model": "thess-orphanos",
+      "from": 1300,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Yukarı kentin doğu surlarına yakın Paleologos dönemi kilisesi. Başlangıç yılı XIV. yüzyılı temsil eder.",
+      "sources": [ "orfanos-plan", "kilise", "donem", "harita", "osm" ],
+      "yaw": -2.5,
+      "osm": "way/161736682"
+    },
+    {
+      "id": "vlatadon",
+      "name": "Vlatadon Manastırı",
+      "point": [40.641851, 22.954475],
+      "model": "thess-vlatadon",
+      "from": 1400,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Akropolün güney eteğindeki geç Bizans manastırının ana kilisesi.",
+      "sources": [ "vlatadon-plan", "donem", "harita", "plan", "osm" ],
+      "yaw": -2,
+      "osm": "way/161672219"
+    },
+    {
+      "id": "hamam",
+      "name": "Yukarı kent hamamı",
+      "point": [40.639638, 22.952771],
+      "model": "thess-bath",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bugünkü Theotokopoulou Sokağı çevresinde, XII. yüzyıl sonu veya XIII. yüzyıl başına tarihlenen Bizans hamamı.",
+      "sources": [ "hamam-plan", "sur", "donem", "harita", "osm" ],
+      "yaw": -2.03,
+      "osm": "way/420484163"
+    },
+    {
+      "id": "anna",
+      "name": "Anna Paleologina Kapısı",
+      "point": [40.641284, 22.959489],
+      "model": "thess-anna-gate",
+      "from": 1356,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1355–1356 tarihli kitabeli geçit, yukarı kent ile akropol arasındaki sur hattının doğusundadır.",
+      "sources": [ "anna", "kapilar", "harita", "osm" ],
+      "yaw": 2.75,
+      "osm": "node/1737019277"
+    },
+    {
+      "id": "altin",
+      "name": "Altın Kapı • Vardar Kapısı",
+      "point": [40.6402, 22.93497],
+      "model": "thess-golden-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Mese’nin batı başındaki anıtsal kapı. Konum, eski sur izi ile bugünkü Dimokratias Meydanı’nın birleşimine göre yaklaşık belirlendi.",
+      "sources": [ "sur", "kapilar", "plan", "osm" ],
+      "yaw": -2.19
+    },
+    {
+      "id": "kalamaria",
+      "name": "Kalamaria • Kassandria Kapısı",
+      "point": [40.63132, 22.95321],
+      "model": "thess-east-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Galerius yapı grubunun doğusunda Mese’nin ulaştığı kapı. Surlar ile bugünkü Egnatia Caddesi’nin kesişimine yakındı. Yan burçların düzeni yaklaşık gösterildi.",
+      "sources": [ "sur", "kapilar", "kemer", "osm" ],
+      "yaw": 0.94
+    },
+    {
+      "id": "lytaia",
+      "name": "Lytaia Kapısı",
+      "point": [40.64371, 22.9373],
+      "model": "thess-upper-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Aziz Dimitrios’un önünden geçen üst caddenin batı surundaki çıkışı. Yeri iki hattın kesişiminden çıkarıldı. Kayıp kapının görünümü temsilîdir.",
+      "sources": [ "kapilar", "plan", "osm" ],
+      "yaw": -2.19
+    },
+    {
+      "id": "yeni-altin",
+      "name": "Yeni Altın Kapı",
+      "point": [40.63482, 22.95538],
+      "model": "thess-upper-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yukarı kentin eteklerinden gelen doğu-batı yolunun sur dışına çıktığı yer. Kayıp kapı için Lytaia’dakiyle aynı örnek geçit kullanıldı.",
+      "sources": [ "kapilar", "sur", "plan", "osm" ],
+      "yaw": 0.94
+    },
+    {
+      "id": "kiyi",
+      "name": "Deniz surunun doğu kulesi",
+      "point": [40.62639, 22.94839],
+      "model": "thess-sea-tower",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğu ve güney surlarının birleşimindeki Ortaçağ kulesi. 1430 öncesi kulenin kare planı ve yüksekliği yaklaşık yorumlandı. Bugünkü Beyaz Kule sonraki döneme aittir.",
+      "sources": [ "kiyi", "liman", "kapilar", "osm" ],
+      "yaw": -0.48
+    },
+    {
+      "id": "mendirek",
+      "name": "Tseremboulon • liman mendireği",
+      "point": [40.63532, 22.93624],
+      "model": "thess-mole-port",
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Güneybatı limanının koruyucu mendireği. 1430’da Venediklileri taşıyan gemiler buraya yanaşmıştı. Dolgu öncesindeki iz ve ahşap yanaşma bölümü temsili bir kesitle gösterildi.",
+      "sources": [ "plan", "liman", "kapilar", "osm" ],
+      "yaw": 0.92
+    }
+  ],
+  "water": [
+    [
+      [40.6545, 22.883],
+      [40.646, 22.8988],
+      [40.6424, 22.9118],
+      [40.6404, 22.9231],
+      [40.63948, 22.9281],
+      [40.63868, 22.93142],
+      [40.63836, 22.93296],
+      [40.63742, 22.934],
+      [40.63642, 22.93506],
+      [40.63537, 22.93598],
+      [40.63485, 22.93674],
+      [40.63452, 22.93757],
+      [40.63463, 22.93783],
+      [40.63523, 22.93721],
+      [40.63614, 22.9363],
+      [40.63721, 22.93514],
+      [40.63785, 22.93484],
+      [40.63783, 22.93537],
+      [40.63723, 22.93666],
+      [40.63659, 22.93844],
+      [40.63612, 22.93925],
+      [40.63562, 22.93899],
+      [40.63467, 22.93871],
+      [40.63369, 22.93723],
+      [40.63169, 22.94043],
+      [40.62962, 22.94321],
+      [40.62775, 22.9462],
+      [40.62639, 22.94797],
+      [40.62611, 22.94838],
+      [40.62457, 22.95004],
+      [40.6212, 22.9519],
+      [40.617, 22.9516],
+      [40.6126, 22.9506],
+      [40.6087, 22.95056],
+      [40.60128, 22.94939],
+      [40.585, 22.9512],
+      [40.575, 22.9568],
+      [40.575, 22.883],
+      [40.6545, 22.883]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Selânik Körfezi",
+      "point": [40.6273, 22.93818]
+    },
+    {
+      "name": "Eski liman",
+      "point": [40.63653, 22.93723]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Mese • Leophoros",
+      "points": [
+        [40.6402, 22.93497],
+        [40.63945, 22.93731],
+        [40.63757, 22.94088],
+        [40.63649, 22.94298],
+        [40.63577, 22.94438],
+        [40.63443, 22.946934],
+        [40.63329, 22.94986],
+        [40.6322, 22.951805],
+        [40.63132, 22.95321]
+      ],
+      "sources": [ "sur", "kemer", "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü Egnatia doğrultusu. Bizans iç kent caddesi Mese adını taşır. Kent dışındaki Roma yolu Via Egnatia ile özdeşleştirilmedi."
+    },
+    {
+      "name": "Aziz Dimitrios caddesi",
+      "points": [
+        [40.64371, 22.9373],
+        [40.64275, 22.93913],
+        [40.64196, 22.94072],
+        [40.64071, 22.9432],
+        [40.64009, 22.94443],
+        [40.638282, 22.948006],
+        [40.637492, 22.949663],
+        [40.63639, 22.95201],
+        [40.63535, 22.95422],
+        [40.63482, 22.95538]
+      ],
+      "sources": [ "plan", "kapilar", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kentin daha düz alt kesimiyle kuzeydeki eğimli mahallelerini ayıran eski yol."
+    },
+    {
+      "name": "Kemer ile Rotunda arasındaki tören yolu",
+      "points": [
+        [40.6322, 22.951805],
+        [40.63255, 22.95191],
+        [40.63284, 22.95251],
+        [40.63309, 22.95271]
+      ],
+      "sources": [ "kemer", "rotunda", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Ayasofya ve yukarı mahalle bağlantısı",
+      "points": [
+        [40.63109, 22.9436],
+        [40.63252, 22.94514],
+        [40.63333, 22.94605],
+        [40.63443, 22.946934],
+        [40.63537, 22.94777],
+        [40.637492, 22.949663],
+        [40.63832, 22.95041],
+        [40.63964, 22.95164]
+      ],
+      "sources": [ "harita", "plan", "ayasofya", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü Agias Sofias doğrultusuyla yaklaşık eşleştirilen güzergâh."
+    },
+    {
+      "name": "Aziz Dimitrios’a çıkış",
+      "points": [
+        [40.638282, 22.948006],
+        [40.6386, 22.94772]
+      ],
+      "sources": [ "plan", "dimitrios", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Yukarı kentten Anna Kapısı’na",
+      "points": [
+        [40.63964, 22.95164],
+        [40.6399, 22.95244],
+        [40.64029, 22.95364],
+        [40.64102, 22.95438],
+        [40.64121, 22.95578],
+        [40.64132, 22.95764],
+        [40.64168, 22.9582],
+        [40.641284, 22.959489]
+      ],
+      "sources": [ "harita", "anna", "plan", "osm" ],
+      "from": 1356,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Günümüze ulaşan hamam ve manastırları izleyen yaklaşık bağlantı. Geç Bizans döneminde yamaç sokakları düzenli bir ızgara oluşturmuyordu."
+    },
+    {
+      "name": "Akropol içi yaklaşım",
+      "points": [
+        [40.641284, 22.959489],
+        [40.64341, 22.95972],
+        [40.64378, 22.96073],
+        [40.64399, 22.96163]
+      ],
+      "sources": [ "anna", "harita", "sur", "osm" ],
+      "from": 1356,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kale kapısına yaklaşımın kesin sokak çizgisi bilinmiyor."
+    },
+    {
+      "name": "Liman mahallesi ve Altın Kapı",
+      "points": [
+        [40.63857, 22.93367],
+        [40.63903, 22.93457],
+        [40.63945, 22.93499],
+        [40.6402, 22.93497]
+      ],
+      "sources": [ "kapilar", "kiyi", "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kara suru boyunca batıdaki liman mahallesi. Tam sokak ekseni yaklaşık."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Batı kara suru",
+      "points": [
+        [40.63857, 22.93367],
+        [40.63905, 22.93418],
+        [40.6402, 22.93497],
+        [40.64082, 22.93546],
+        [40.64166, 22.93605],
+        [40.64194, 22.93619],
+        [40.64371, 22.9373]
+      ],
+      "sources": [ "harita", "kapilar", "sur", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Yukarı kentin kuzey suru",
+      "points": [
+        [40.64371, 22.9373],
+        [40.64433, 22.93793],
+        [40.64473, 22.93921],
+        [40.64443, 22.9399],
+        [40.64359, 22.94148],
+        [40.64354, 22.94232],
+        [40.64385, 22.94317],
+        [40.64426, 22.94356],
+        [40.64494, 22.94514],
+        [40.6448, 22.94568],
+        [40.6444, 22.9469],
+        [40.64389, 22.94793],
+        [40.64359, 22.94917],
+        [40.64405, 22.95017],
+        [40.64459, 22.95085],
+        [40.64499, 22.95144],
+        [40.64455, 22.95229],
+        [40.64357, 22.95269],
+        [40.64314, 22.9535],
+        [40.642481, 22.954565]
+      ],
+      "sources": [ "harita", "sur", "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Akropol dış suru",
+      "points": [
+        [40.642481, 22.954565],
+        [40.64278, 22.95459],
+        [40.64324, 22.95505],
+        [40.64418, 22.95592],
+        [40.64432, 22.95948],
+        [40.64468, 22.96118],
+        [40.64466, 22.96212],
+        [40.64425, 22.96272],
+        [40.6429, 22.96302],
+        [40.64222, 22.96085],
+        [40.64136, 22.95946],
+        [40.64072, 22.96021],
+        [40.64064, 22.960019]
+      ],
+      "sources": [ "harita", "sur", "anna", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Akropolü ayıran iç sur",
+      "points": [
+        [40.642481, 22.954565],
+        [40.64201, 22.9561],
+        [40.64168, 22.9582],
+        [40.641284, 22.959489],
+        [40.64064, 22.960019]
+      ],
+      "sources": [ "harita", "anna", "sur", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Doğu kara suru",
+      "points": [
+        [40.64064, 22.960019],
+        [40.64044, 22.95977],
+        [40.63997, 22.95936],
+        [40.63804, 22.95769],
+        [40.63662, 22.95647],
+        [40.63534, 22.95544],
+        [40.63482, 22.95538],
+        [40.63307, 22.95455],
+        [40.63214, 22.95368],
+        [40.63132, 22.95321],
+        [40.62872, 22.95069],
+        [40.62787, 22.94981],
+        [40.62639, 22.94839]
+      ],
+      "sources": [ "harita", "kapilar", "sur", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Deniz suru ve liman çevresi",
+      "points": [
+        [40.62639, 22.94839],
+        [40.62798, 22.94635],
+        [40.62993, 22.94345],
+        [40.63185, 22.94065],
+        [40.63387, 22.93772],
+        [40.63509, 22.9395],
+        [40.63621, 22.93991],
+        [40.63692, 22.93859],
+        [40.63763, 22.93655],
+        [40.63826, 22.9351],
+        [40.63857, 22.93367]
+      ],
+      "sources": [ "kiyi", "liman", "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Aziz Minas’ın güneyinden Frangon doğrultusuna yönelen liman duvarı ve doğudaki kuleye kadar uzanan kıyı tahkimatı. Yıkılan kesimler yaklaşık."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "kiyi", "liman", "plan", "sur", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Korunaklı limanın güneybatıdaki yeri bilinir. Dolmuş havzanın genişliği ve mendirek şekli yaklaşık çizildi. Bugünkü rıhtımlar ve XIX. yüzyıldan itibaren genişleyen sahil bulvarı çıkarıldı."
+    }
+  ],
+  "method": {
+    "note": "1430’da yollar ve liman, Geç Bizans anlatıları ile sur kalıntılarına göre yorumlandı. Konum denetiminde kullanılan Çam haritası bugünkü sokakları da içerir. Beyaz Kule ve Paşa Hamamı yalnız bu geç haritanın dayanaklarıdır. Güneydoğu kıyısı ve kayıp kapılarda hata büyüdüğü için bu çizimden konum taşınmadı."
+  },
+  "registration": {
+    "source": "cam-plani",
+    "page": 36,
+    "figure": 5,
+    "pdfPage": 22,
+    "method": "affine",
+    "meters": [111047, 84596],
+    "unit": "px",
+    "frame": "1290 × 1390 px. PDF sayfası 430 dpi, sol üst (773,1160) başlangıçlı Harita 5 kesiti.",
+    "anchors": [
+      {
+        "name": "Yedikule • Heptapyrgion",
+        "pixel": [1057, 68],
+        "point": [40.644218, 22.962037],
+        "osm": "way/978511541"
+      },
+      {
+        "name": "Rotunda Kilisesi",
+        "pixel": [1042, 887],
+        "point": [40.633312, 22.952915],
+        "osm": "way/59559434"
+      },
+      {
+        "name": "Selânik Ayasofyası",
+        "pixel": [816, 1062],
+        "point": [40.632803, 22.946991],
+        "osm": "way/27715355"
+      },
+      {
+        "name": "Aziz Dimitrios Bazilikası",
+        "pixel": [645, 722],
+        "point": [40.638776, 22.947828],
+        "osm": "way/27406327"
+      },
+      {
+        "name": "Acheiropoietos Kilisesi",
+        "pixel": [781, 925],
+        "point": [40.634994, 22.947922],
+        "osm": "way/32624145"
+      },
+      {
+        "name": "On İki Havari Kilisesi",
+        "pixel": [90, 775],
+        "point": [40.642792, 22.937499],
+        "osm": "way/135978038"
+      },
+      {
+        "name": "Beyaz Kule",
+        "pixel": [1131, 1348],
+        "point": [40.626327, 22.94838],
+        "osm": "way/730026417"
+      },
+      {
+        "name": "Zincirli Kule",
+        "pixel": [1086, 307],
+        "point": [40.640678, 22.960134],
+        "osm": "way/19804199"
+      },
+      {
+        "name": "Bakırcılar Kilisesi • Panagia Chalkeon",
+        "pixel": [544, 935],
+        "point": [40.636805, 22.943692],
+        "osm": "way/50445383"
+      },
+      {
+        "name": "Vlatadon Manastırı",
+        "pixel": [820, 388],
+        "point": [40.641851, 22.954475],
+        "osm": "way/161672219"
+      },
+      {
+        "name": "Azize Katerina Kilisesi",
+        "pixel": [357, 580],
+        "point": [40.643177, 22.944317],
+        "osm": "way/158751906"
+      },
+      {
+        "name": "İlyas Kilisesi",
+        "pixel": [609, 590],
+        "point": [40.640937, 22.948561],
+        "osm": "way/135421336"
+      },
+      {
+        "name": "Latomou Manastırı",
+        "pixel": [731, 451],
+        "point": [40.641763, 22.952243],
+        "osm": "way/161682834"
+      },
+      {
+        "name": "Paşa Hamamı",
+        "pixel": [104, 840],
+        "point": [40.641741, 22.937158],
+        "osm": "way/556445767"
+      }
+    ],
+    "rms": 17,
+    "points": {}
+  }
+}

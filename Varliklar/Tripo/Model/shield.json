@@ -1,0 +1,15 @@
+{
+  "asset": "shield",
+  "source_model_id": "01a2c58a-18b3-7b25-a7a8-718e79ca917d",
+  "export_id": "01a2c58a-24dc-7ce8-bbb4-8b43e4c38805",
+  "task_id": "01a2c58a-24d1-79a9-9bb9-c67deed8f953",
+  "bytes": 6473376,
+  "sha256": "4d929e9e3868d6e66d246ee6a768e18947bedfe12b33999ea08d44bfe108599e",
+  "triangles": 11882,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

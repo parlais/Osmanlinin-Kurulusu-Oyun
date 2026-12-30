@@ -5,6 +5,7 @@ function river(x){
  t=lim((x-a)/(u-a),0,1),s=(v-k[1])/(u-k[0])*(u-a),r=(j[1]-b)/(j[0]-a)*(u-a);
  return (2*t*t*t-3*t*t+1)*b+(t*t*t-2*t*t+t)*s+(-2*t*t*t+3*t*t)*v+(t*t*t-t*t)*r+1.25*Math.sin(x*.11)+.62*Math.sin(x*.214)
 }
+const cargoStop=[345,514];
 const riverW=x=>31+Math.sin(x*.018)*3+5*Math.cos(x*.038);
 const roadSets=[
  [[-180,675],[15,666],[87,612],[154,591],[244,569],[311,570],[378,582],[489,625],[583,658],[689,674],[783,609],[869,630],[1000,699]],
@@ -27,7 +28,7 @@ function roofland(x,y){
  const dist=Math.abs(y-river(x)),w=riverW(x);
  const crest=sm(82,-75,y)*(6.4+3*Math.sin(x*.044)+3.5*Math.cos(x*.018));
  let h=edge*(5+2*wave)+crest+rolling;
- let f=1;for(let [u,v] of [...plots,home,fort,pass,siege,[244,189],[418,159],[734,550]]){
+ let f=1;for(let [u,v] of [...plots,home,fort,pass,siege,cargoStop,[244,189],[418,159],[734,550]]){
  const q=((x-u)/105)**2+((y-v)/76)**2;f=Math.min(f,sm(.53,1.5,q))
  }
  h=h*f;return h*sm(w,w+27,dist)-1.53*(1-sm(.38*w,w,dist))

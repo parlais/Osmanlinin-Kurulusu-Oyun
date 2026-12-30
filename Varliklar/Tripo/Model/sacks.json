@@ -1,0 +1,15 @@
+{
+  "asset": "sacks",
+  "source_model_id": "01a2c561-1d23-7182-947e-726b49655d75",
+  "export_id": "01a2c561-4360-7a6e-9e59-f489e97319d0",
+  "task_id": "01a2c561-4355-7b7f-b9e8-13ea35da6510",
+  "bytes": 8532840,
+  "sha256": "bbcbb03269af39f948e01a601f2ef70eb9e53f2e776b5de96177b3ff06569de8",
+  "triangles": 11674,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

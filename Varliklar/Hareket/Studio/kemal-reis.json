@@ -1,0 +1,15 @@
+{
+  "asset": "kemal-reis",
+  "source_model_id": "01a2c70f-95f8-7a70-9535-277141af2b8b",
+  "export_id": "01a2c710-27f4-7cce-81d1-9fd048b6bcbb",
+  "task_id": "01a2c710-0b05-7abb-8dd8-8e7d084ac174",
+  "bytes": 2483188,
+  "sha256": "7db65257a52f4d9c048e9bc154585b28847b7d0558d05ce53709c540ce45df4c",
+  "triangles": 11774,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

@@ -1,0 +1,523 @@
+{
+  "id": "otranto",
+  "name": "Otranto",
+  "center": [40.1435, 18.4921],
+  "epochs": [
+    {
+      "year": 1480,
+      "label": "Ağustos 1480 • doğu surunda gedik",
+      "focus": "gedik",
+      "scene": "otranto"
+    },
+    {
+      "year": 1480.5,
+      "label": "Osmanlı garnizonu ve liman",
+      "focus": "cami",
+      "scene": "otranto"
+    },
+    {
+      "year": 1481,
+      "label": "Eylül 1481 sonrası • Aragon onarımları",
+      "focus": "katedral-onarim",
+      "scene": "otranto"
+    }
+  ],
+  "note": "Otranto’da Idro ağzı, liman ve Ortaçağ kentinin kapıları. İlk görünüm Ağustos 1480’deki son hücumu, ikincisi Osmanlı idaresini, üçüncüsü 1481 sonundaki onarımları gösterir. Bugünkü topçu kuleleri, beşgen burç ve katedralin büyük gül penceresi daha geçtir. Çoğu sur bölümü sonradan yeniden örüldüğünden eski güzergâh yaklaşıktır. 1280, erken yapılar için oyunun başlangıcıdır.",
+  "sources": [
+    {
+      "id": "plan",
+      "title": "G. Rossi ve I. Barbieri • Otranto’nun deniz suru",
+      "url": "https://riunet.upv.es/server/api/core/bitstreams/3a697208-badc-48b7-856f-4e2514c0f51d/content",
+      "note": "FORTMED 2025, s. 1545 vd. Kale ile Torre Matta arasındaki perde duvarın sayısal ölçümü. Ortaçağ duvarının sonraki eğimli etekten ve ileri burçtan ayrılması."
+    },
+    {
+      "id": "kapi",
+      "title": "V. Castagnolo ve çalışma arkadaşları • Porta Alfonsina",
+      "url": "https://riunet.upv.es/server/api/core/bitstreams/30fa05ae-6007-48fb-bdd1-f8a035d199cd/content",
+      "note": "FORTMED 2025, s. 1475 vd. Geçidin iç yüzlerinde daha eski yapının izleri ve kapı kesitleri. İkiz dairesel kuleler sonraki evreye aittir."
+    },
+    {
+      "id": "sur",
+      "title": "Regione Puglia • Otranto surları ve Porta Alfonsina",
+      "url": "https://www.cartapulia.it/esplora-la-carta/-/rcp/ricercaCartapulia_INSTANCE_1yi8w0oVRO9u/dettaglio/6440",
+      "note": "Ortaçağ izleri kısmen ayaktadır. 1480’den önceki çevrimin tam sınırı belirlenemiyor."
+    },
+    {
+      "id": "kent",
+      "title": "Regione Puglia • Ortaçağ Otranto’su",
+      "url": "https://www.cartapulia.it/esplora-la-carta/-/rcp/ricercaCartapulia_INSTANCE_1yi8w0oVRO9u/dettaglio/28054",
+      "note": "Norman kalesi ve savunmasının gelişimi, ticaret ve hac limanı, Ağustos 1480 ile Eylül 1481 arasındaki yönetim değişikliği."
+    },
+    {
+      "id": "kale",
+      "title": "Regione Puglia • Otranto Kalesi",
+      "url": "https://www.cartapulia.it/esplora-la-carta/-/rcp/ricercaCartapulia_INSTANCE_1yi8w0oVRO9u/dettaglio/6388",
+      "note": "Mevcut Aragon kalesinin ilk ana inşası yaklaşık 1485–1489. Sonraki kuleler ve top burçları ayrı evrelere aittir."
+    },
+    {
+      "id": "kusatma",
+      "title": "V. Scarpello • Otranto Savaşı’nın askerî tarihi",
+      "url": "https://culturasalentina.wordpress.com/wp-content/uploads/2010/09/aspettidistoriamilitarenellaguerradotranto.pdf",
+      "note": "Özellikle s. 40–48. Idro vadisindeki birlikler, limanın yukarısındaki toplar ve denizle doğu duvarı arasındaki dar şeritte açılan gedik."
+    },
+    {
+      "id": "katedral",
+      "title": "Otranto Başpiskoposluğu • Santa Maria Annunziata",
+      "url": "https://www.diocesiotranto.it/cattedrale_02",
+      "note": "1480’de cami olarak kullanım. 1481’de batı cephesinin yeniden yapılması ve 1482’deki apsis değişikliği."
+    },
+    {
+      "id": "mimari",
+      "title": "İtalya Kültür Bakanlığı • Otranto Katedrali",
+      "url": "https://catalogo.beniculturali.it/approfondimento/elenco-degli-edifizi-monumentali-italia-del-1902/puglia-provincia-lecce/chiesa-cattedrale-otranto",
+      "note": "Üç nefli bazilika, 1088’de kutsanması, 1480 sonrasındaki gül pencere ve 1674 tarihli ana kapı."
+    },
+    {
+      "id": "pietro",
+      "title": "İtalya Kültür Bakanlığı • San Pietro",
+      "url": "https://catalogo.beniculturali.it/approfondimento/puglia-provincia-lecce/chiesa-san-pietro-otranto",
+      "note": "IX–X. yüzyıl, Yunan haçı planı, dört açıklıklı merkezî kubbe ve üç dairesel apsis."
+    },
+    {
+      "id": "bellek",
+      "title": "B. Esirgen • Otranto Katedrali ve 1480 seferi",
+      "url": "https://dergipark.org.tr/en/download/article-file/5009249",
+      "note": "Motif Akademi Halkbilimi Dergisi 19/54, 2026. Minerva Tepesi ve katedraldeki hafıza katmanları, Eylül 1481 teslimi."
+    },
+    {
+      "id": "idro",
+      "title": "Otranto Belediyesi • Idro vadisi ve liman",
+      "url": "https://comune.otranto.le.it/vivere-il-comune/luoghi/comune-di-otranto",
+      "note": "Idro’nun Monte Cavallo yakınından geçerek bugünkü kent bahçeleri kıyısında denize ulaşması."
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap katkıcıları • ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel WGS84 yapı merkezleri ve kıyılar Overpass üzerinden alındı. Dönem adları ve işlevler tarihî kaynaklarla denetlendi."
+    }
+  ],
+  "places": [
+    {
+      "id": "katedral",
+      "name": "Santa Maria Annunziata • katedral",
+      "point": [40.1458803, 18.4910547],
+      "model": "otranto-cathedral",
+      "from": 1280,
+      "to": 1480.5,
+      "accuracy": "konum",
+      "note": "1088’de kutsanan bazilikanın zemini XII. yüzyılda Pantaleone’nin mozaikleriyle kaplandı. Bugünkü gül pencere ve barok giriş henüz yoktu.",
+      "sources": [ "kent", "mimari", "katedral", "osm" ],
+      "yaw": -0.966,
+      "osm": "way/425021540",
+      "level": 1
+    },
+    {
+      "id": "cami",
+      "name": "Katedral yapısında cami",
+      "point": [40.1458803, 18.4910547],
+      "model": "otranto-cathedral",
+      "from": 1480.5,
+      "to": 1481,
+      "accuracy": "konum",
+      "note": "Başpiskoposluk tarihine göre yapı Osmanlı garnizonu döneminde cami olarak kullanıldı. Bir minare inşa edildiğini gösteren kanıt bulunmadığı için dış hacim korundu.",
+      "sources": [ "katedral", "bellek", "osm" ],
+      "yaw": -0.966,
+      "osm": "way/425021540",
+      "level": 2
+    },
+    {
+      "id": "katedral-onarim",
+      "name": "Santa Maria Annunziata • batı cephesi",
+      "point": [40.1458803, 18.4910547],
+      "model": "otranto-cathedral",
+      "from": 1481,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1481’de yeniden kilise olarak kullanılan yapının batı tarafı onarıldı. 1482’deki genişletme ve daha geç tarihli bezemeler henüz gösterilmez.",
+      "sources": [ "mimari", "katedral", "bellek", "osm" ],
+      "yaw": -0.966,
+      "osm": "way/425021540",
+      "level": 3
+    },
+    {
+      "id": "pietro",
+      "name": "San Pietro Kilisesi",
+      "point": [40.1456409, 18.4925456],
+      "model": "otranto-pietro",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kent içinde Bizans döneminden kalan küçük haç planlı kilise. Üç yarım daire apsisi ve merkezî kubbesi var. Kuşatma sırasındaki işlevi bilinmiyor.",
+      "sources": [ "pietro", "osm" ],
+      "yaw": -1.05,
+      "osm": "way/425021539"
+    },
+    {
+      "id": "kale",
+      "name": "Limanın üzerindeki eski kale",
+      "point": [40.14466, 18.49235],
+      "model": "otranto-castle",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Norman döneminde yenilenen savunmanın yaklaşık yeri. Eski kale alanı bugünkü Aragon kalesinin kuzey kesimiyle ilişkilendirildi. Kuşatmaların ardından kalan duvarların tam yüksekliği bilinmiyor.",
+      "sources": [ "plan", "kent", "kale", "osm" ],
+      "yaw": 2.85,
+      "osm": "relation/4850925"
+    },
+    {
+      "id": "kara",
+      "name": "Eski kara kapısı",
+      "point": [40.1464459, 18.4906631],
+      "model": "otranto-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Sonraki Porta Alfonsina içinde korunan kemer izleri önceki kapının yerini düşündürür. Dıştaki bugünkü Porta Terra ve Aragon yuvarlak kuleleri daha geçtir.",
+      "sources": [ "kapi", "sur", "osm" ],
+      "yaw": -1.52,
+      "osm": "way/425021545"
+    },
+    {
+      "id": "liman",
+      "name": "Otranto • doğu limanı",
+      "point": [40.145235, 18.493405],
+      "model": "otranto-quay",
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Adriyatik geçişindeki eski yük ve yolcu limanı. Yaklaşım, doğu kıyısında temsili bir iskeleyle gösterildi. Rıhtımın XV. yüzyıldaki kesin yeri bilinmiyor.",
+      "sources": [ "kent", "plan", "idro", "osm" ],
+      "yaw": 1.99
+    },
+    {
+      "id": "gedik",
+      "name": "Doğu surunda gedik",
+      "point": [40.14599, 18.49287],
+      "model": "otranto-breach",
+      "from": 1480,
+      "to": 1480.5,
+      "accuracy": "temsili",
+      "note": "Scarpello’nun son hücum anlatısında dar sahil şeridine bakan duvar top ateşiyle açılır. Gedik için bu yönde bir kesim seçildi. Tam yeri bilinmiyor.",
+      "sources": [ "kusatma", "plan", "sur", "osm" ],
+      "yaw": 1.165
+    },
+    {
+      "id": "vadi",
+      "name": "Idro vadisinde kuşatma hattı",
+      "point": [40.14576, 18.48457],
+      "model": "camp",
+      "from": 1480,
+      "to": 1480.5,
+      "accuracy": "temsili",
+      "note": "Batıdan ulaşımı kesen birlikler vadiye yayıldı. Tek kamp, mevzilerin bulunduğu genel alanı işaretler.",
+      "sources": [ "kusatma", "idro", "osm" ],
+      "yaw": 1.3
+    },
+    {
+      "id": "minerva",
+      "name": "Minerva Tepesi",
+      "point": [40.1400287, 18.4939132],
+      "from": 1280,
+      "to": 1480.5,
+      "accuracy": "yaklaşık",
+      "note": "Kentin güneyinde, bugünkü Santa Maria dei Martiri çevresindeki yükselti. Sonraki anma kilisesi bu görünümde yer almaz.",
+      "sources": [ "bellek", "osm" ],
+      "yaw": 3.08,
+      "osm": "way/434740403"
+    },
+    {
+      "id": "minerva-sonra",
+      "name": "Minerva Tepesi • 1480’in anısı",
+      "point": [40.1400287, 18.4939132],
+      "from": 1480.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Fetihten sonra esir alınan Otrantoluların öldürüldüğü yer olarak anılır. İşaret tepeyi gösterir. Sonraki anma yapıları bu tarihe taşınmadı.",
+      "sources": [ "bellek", "katedral", "osm" ],
+      "yaw": 3.08,
+      "osm": "way/434740403"
+    }
+  ],
+  "water": [
+    [
+      [40.127052, 18.506922],
+      [40.127592, 18.507064],
+      [40.128205, 18.506526],
+      [40.128598, 18.506754],
+      [40.128803, 18.507016],
+      [40.128692, 18.507674],
+      [40.128934, 18.507594],
+      [40.129018, 18.507966],
+      [40.129504, 18.507941],
+      [40.129619, 18.508482],
+      [40.129784, 18.508189],
+      [40.129844, 18.508394],
+      [40.130371, 18.508418],
+      [40.130913, 18.509472],
+      [40.131312, 18.509572],
+      [40.131022, 18.511088],
+      [40.133128, 18.513263],
+      [40.132771, 18.514853],
+      [40.136073, 18.514991],
+      [40.137287, 18.514449],
+      [40.138154, 18.514435],
+      [40.138452, 18.514214],
+      [40.138337, 18.513103],
+      [40.138811, 18.510462],
+      [40.138635, 18.509572],
+      [40.138827, 18.509402],
+      [40.138821, 18.50879],
+      [40.139128, 18.507968],
+      [40.139276, 18.507841],
+      [40.13971, 18.508179],
+      [40.139996, 18.507982],
+      [40.140692, 18.50824],
+      [40.141856, 18.508206],
+      [40.142048, 18.507907],
+      [40.142359, 18.508025],
+      [40.14244, 18.507314],
+      [40.143536, 18.50691],
+      [40.144594, 18.506092],
+      [40.145248, 18.50519],
+      [40.146166, 18.504493],
+      [40.146441, 18.504017],
+      [40.146323, 18.503693],
+      [40.146766, 18.50365],
+      [40.146973, 18.503254],
+      [40.14718, 18.502448],
+      [40.146785, 18.50184],
+      [40.14671, 18.50022],
+      [40.146988, 18.49882],
+      [40.14705, 18.49784],
+      [40.146116, 18.49697],
+      [40.14551, 18.49588],
+      [40.1452, 18.49502],
+      [40.14513, 18.49404],
+      [40.145274, 18.493504],
+      [40.14558, 18.493243],
+      [40.146177, 18.492923],
+      [40.146718, 18.49257],
+      [40.146685, 18.4921],
+      [40.14677, 18.49147],
+      [40.147068, 18.49055],
+      [40.147029, 18.489814],
+      [40.146955, 18.48911],
+      [40.147411, 18.488181],
+      [40.147914, 18.487677],
+      [40.148835, 18.487302],
+      [40.150504, 18.487876],
+      [40.150794, 18.488894],
+      [40.151891, 18.490328],
+      [40.152071, 18.490983],
+      [40.152829, 18.4912],
+      [40.152838, 18.491603],
+      [40.153318, 18.492074],
+      [40.153274, 18.491584],
+      [40.153968, 18.491564],
+      [40.15408, 18.491307],
+      [40.154328, 18.491637],
+      [40.154822, 18.491446],
+      [40.154875, 18.491079],
+      [40.1542, 18.49112],
+      [40.154285, 18.490393],
+      [40.154731, 18.49],
+      [40.155021, 18.490548],
+      [40.155793, 18.490997],
+      [40.15569, 18.489825],
+      [40.155243, 18.490078],
+      [40.154675, 18.489853],
+      [40.154634, 18.489302],
+      [40.155081, 18.4892],
+      [40.154868, 18.488701],
+      [40.155006, 18.488044],
+      [40.155455, 18.487893],
+      [40.155633, 18.488362],
+      [40.156252, 18.488644],
+      [40.157076, 18.488269],
+      [40.157906, 18.487112],
+      [40.157868, 18.48794],
+      [40.158073, 18.488022],
+      [40.158164, 18.487518],
+      [40.158932, 18.487244],
+      [40.159132, 18.485421],
+      [40.159333, 18.48561],
+      [40.15939, 18.486866],
+      [40.159752, 18.487108],
+      [40.160017, 18.486826],
+      [40.160126, 18.486275],
+      [40.160304, 18.486757],
+      [40.160845, 18.486941],
+      [40.161035, 18.48659],
+      [40.161425, 18.486429],
+      [40.161602, 18.486969],
+      [40.162141, 18.486681],
+      [40.161875, 18.485753],
+      [40.162413, 18.486358],
+      [40.162829, 18.484623],
+      [40.162399, 18.484511],
+      [40.162343, 18.48393],
+      [40.162532, 18.483754],
+      [40.19, 18.48],
+      [40.19, 18.57],
+      [40.113, 18.57],
+      [40.117, 18.511]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Otranto Limanı",
+      "point": [40.14646, 18.49557]
+    },
+    {
+      "name": "Adriyatik Denizi",
+      "point": [40.1517, 18.49945]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Idro",
+      "points": [
+        [40.146507, 18.469774],
+        [40.145881, 18.469211],
+        [40.143958, 18.471401],
+        [40.143779, 18.473191],
+        [40.14305, 18.475223],
+        [40.142876, 18.47797],
+        [40.142472, 18.479595],
+        [40.142862, 18.480762],
+        [40.144161, 18.482071],
+        [40.14482, 18.483238],
+        [40.146262, 18.48489],
+        [40.146429, 18.485525],
+        [40.146483, 18.488295],
+        [40.146955, 18.48911]
+      ],
+      "sources": [ "idro", "kusatma", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Güncel dere yatağı, vadi ve ağız için dayanak olarak alındı. Tarihî kıvrımlar ve genişlik yaklaşık gösterildi."
+    }
+  ],
+  "roads": [
+    {
+      "name": "Kara kapısından kaleye",
+      "points": [
+        [40.1464459, 18.4906631],
+        [40.146467, 18.490774],
+        [40.146352, 18.491221],
+        [40.146222, 18.491595],
+        [40.146043, 18.491833],
+        [40.14588, 18.491941],
+        [40.145674, 18.492021],
+        [40.145446, 18.492119],
+        [40.145313, 18.492185],
+        [40.145219, 18.492169],
+        [40.145058, 18.491927],
+        [40.14489, 18.491633],
+        [40.144698, 18.491989]
+      ],
+      "sources": [ "kapi", "kent", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Günümüzdeki Corso Garibaldi ve Via Castello eksenleri. Bağlantı Ortaçağ parsellerine ilişkin bir yorumdur."
+    },
+    {
+      "name": "Katedral meydanı",
+      "points": [
+        [40.146352, 18.491221],
+        [40.146152, 18.491079],
+        [40.146039, 18.490974],
+        [40.145868, 18.490668],
+        [40.1457, 18.490687]
+      ],
+      "sources": [ "mimari", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Günümüzde Via Basilica’nın izlediği yaklaşım."
+    },
+    {
+      "name": "San Pietro ve deniz tarafı",
+      "points": [
+        [40.145446, 18.492119],
+        [40.145496, 18.492464],
+        [40.145543, 18.492547],
+        [40.145616, 18.492661],
+        [40.14569, 18.492856],
+        [40.145501, 18.493153],
+        [40.1450456, 18.493138],
+        [40.145235, 18.493405]
+      ],
+      "sources": [ "pietro", "plan", "kent", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kilise sokağı ve deniz kapısı yönü. Son kesimin XV. yüzyıldaki çizgisi belirsizdir."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Kara ve kale cephesi",
+      "points": [
+        [40.1464459, 18.4906631],
+        [40.146337, 18.49044],
+        [40.146017, 18.490472],
+        [40.14537, 18.490162],
+        [40.145167, 18.490223],
+        [40.144905, 18.490621],
+        [40.144555, 18.491658],
+        [40.14463, 18.491974],
+        [40.14476, 18.49265],
+        [40.1450456, 18.493138],
+        [40.145465, 18.493152],
+        [40.145846, 18.492956]
+      ],
+      "sources": [ "kapi", "plan", "sur", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yeni yapılar içindeki eski duvar izleri ile çizildi. Bugünkü kazamatlar ve ileri topçu burçları çıkarıldı."
+    },
+    {
+      "name": "Kuzey ve deniz cephesi",
+      "points": [
+        [40.146134, 18.492779],
+        [40.14655, 18.492494],
+        [40.146549, 18.49218],
+        [40.146556, 18.491807],
+        [40.146833, 18.491002],
+        [40.146881, 18.490636],
+        [40.1464459, 18.4906631]
+      ],
+      "sources": [ "sur", "plan", "kapi", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yüksek ve dik kıyı duvarının yaklaşık ekseni. Yıkılan doğu kesimi ayrı tutuldu."
+    },
+    {
+      "name": "Gedik kapatılan bölüm",
+      "points": [
+        [40.145846, 18.492956],
+        [40.14599, 18.49287],
+        [40.146134, 18.492779]
+      ],
+      "sources": [ "kusatma", "sur", "kent", "osm" ],
+      "from": 1480.5,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Garnizon dönemindeki tahkimi belirten şematik bağlantı. Onarımın biçimi ve tam evresi bilinmiyor."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "plan", "idro", "kusatma", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Modern marina, dış mendirek ve rıhtım dolguları çıkarıldı. Kayalık yarımada ve Idro ağzı kıyı için dayanak alındı. Doğu suru ile su arasındaki dar şerit yaklaşık gösterilir."
+    }
+  ]
+}

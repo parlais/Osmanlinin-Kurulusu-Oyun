@@ -1,0 +1,15 @@
+{
+  "asset": "flag",
+  "source_model_id": "01a2c582-ec97-7490-99e5-922f8dcdfc35",
+  "export_id": "01a2c583-49b9-7519-b89a-cdb574eeea5b",
+  "task_id": "01a2c583-49ae-705e-be56-1910d4cd4e9a",
+  "bytes": 5880248,
+  "sha256": "12590dfdf1084daf238833409288150e2983a84e2933a9c96a6a51f09559dfea",
+  "triangles": 11664,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "id": "kili",
+  "name": "Kili",
+  "center": [45.433557, 29.268248],
+  "epochs": [
+    {
+      "year": 1484,
+      "label": "Temmuz 1484 • Tuna’nın kuzey kolu",
+      "focus": "ic",
+      "scene": "kili-akkirman"
+    }
+  ],
+  "note": "Yeni Kili, Tuna’nın sol kıyısında denizden gelen gemilerin yolunu kontrol ediyordu. Boğdan’ın 1479’da güçlendirdiği kale Temmuz 1484’te Osmanlıların eline geçti. Sonraki tahkimat ve yıkımlar sebebiyle avluların sınırları ve yolların yeri belirsiz. Yalnız bir su kapısına yaklaşım temsilen gösterildi.",
+  "sources": [
+    {
+      "id": "plan",
+      "title": "Mariana Șlapac • Cetatea lui Ștefan cel Mare a Chiliei, s. 79–84",
+      "url": "https://ibn.idsi.md/sites/default/files/imag_file/p-79-84_0.pdf",
+      "note": "1479 tahkimi ve 1484 kuşatması. Dört avlu, kıyıya bakan üç kapı, Tuna suyu verilen kara hendeği ve nehir tarafındaki savunma."
+    },
+    {
+      "id": "inceleme",
+      "title": "Mapping Eastern Europe • Kiliia Fortress",
+      "url": "https://mappingeasterneurope.princeton.edu/item/kiliia-fortress.html",
+      "note": "Kuzey kıyısındaki Yeni Kili, Tursun Bey’in su dolu hendek anlatısı, Matrakçı’nın görünümü ve 1794’teki kapsamlı yenilemeler."
+    },
+    {
+      "id": "katalog",
+      "title": "Fortificațiile Țării Moldovei din secolele XIV–XVII • Chilia",
+      "url": "https://bibliotecacernauti.com/images/carte_pdf/Carti_si_reviste_SB/Fortificaiile-rii-Moldovei-din-secolele-XIV-XVII-2005.pdf",
+      "note": "Dört kare köşe kuleli, yaklaşık 30 × 30 m ölçülerinde taş merkez kale. Eski ve Yeni Kili ayrımı."
+    },
+    {
+      "id": "seyyah",
+      "title": "Лукомор’я • Evliya Çelebi’nin Kili anlatısı ve yorumları",
+      "url": "https://www.lukomor.mosk.mksat.net/index.php/lukomor/article/download/21/16",
+      "note": "Küçük dörtgen hisarı ana kalenin doğusunda, nehir dirseği yanında gösteren daha geç bir tanıklık."
+    },
+    {
+      "id": "ticaret",
+      "title": "Stratum plus • Chilia and the Lower Danube River under Stephan the Great",
+      "url": "https://www.e-anthropology.com/English/Catalog/History/STM_DWL_BJxg_9867kXyiOjql.aspx",
+      "note": "Boğdan’dan Karadeniz limanlarına tahıl, bal, balmumu ve dokuma aktarımı. Sol kıyıdaki yeni tahkimat."
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap katkıcıları • ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "15456544 sayılı kale bölgesi ile 15456547 ve 15456548 sayılı sulu hendek kalıntıları konum dayanaklarıdır. Geç tarihli dış çevre 1484 suru olarak alınmadı."
+    }
+  ],
+  "places": [
+    {
+      "id": "ic",
+      "name": "Kili İç Kalesi",
+      "point": [45.43264, 29.26951],
+      "model": "chilia-citadel",
+      "from": 1479,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Garnizon alanı içinde ayrı avlusu olan küçük taş kale. Doğudaki nehir dirseğine yakın yerleşim, Evliya Çelebi’nin daha geç anlatısına dayanır. Kesin oturum kayıp.",
+      "sources": [ "plan", "inceleme", "katalog", "seyyah", "osm" ],
+      "yaw": -1.23
+    },
+    {
+      "id": "su",
+      "name": "Tuna’ya açılan su kapısı",
+      "point": [45.43317, 29.26661],
+      "model": "chilia-watergate",
+      "from": 1479,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Şehir yolları nehir kıyısındaki üç kapıya ulaşıyordu. Bunlardan biri nehir cephesinde gösterilir. Adı ve eşiğinin yeri bilinmiyor.",
+      "sources": [ "plan", "osm" ],
+      "yaw": -1.038
+    },
+    {
+      "id": "iskele",
+      "name": "Kili yükleme iskelesi",
+      "point": [45.434545, 29.26515],
+      "model": "chilia-landing",
+      "from": 1479,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Tuna ile Karadeniz arasındaki ikmal ve ticaret durağı. Bal, balmumu ve tahıl sevkiyatı yapılan iskelelerin biçimi ve yeri yorumdur.",
+      "sources": [ "ticaret", "inceleme", "osm" ],
+      "yaw": -0.95
+    },
+    {
+      "id": "avlu",
+      "name": "Şehir halkının sığınağı",
+      "point": [45.43425, 29.2672],
+      "from": 1479,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Dış avlu, kuşatma sırasında kent halkının sığındığı alandı. İçerideki orta avlunun ve garnizonun sınırları kaybolduğundan konum temsili.",
+      "sources": [ "plan", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "kuzey",
+      "name": "Kuzey hendeği",
+      "point": [45.435078, 29.26747],
+      "from": 1479,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kara yaklaşımındaki hendeğe Tuna’dan su veriliyordu. Kuzey kesimindeki su kalıntısı bugünkü konum dayanağıdır. 1484’teki genişlik belirsiz.",
+      "sources": [ "plan", "inceleme", "osm" ],
+      "yaw": 0,
+      "osm": "relation/15456547"
+    },
+    {
+      "id": "dogu",
+      "name": "Doğu hendeği",
+      "point": [45.43384, 29.27084],
+      "from": 1479,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kara savunmasının doğu ucunda kalan su izi. Sonraki yüzyıllarda tabyaların ve hendeklerin şekli değişti.",
+      "sources": [ "plan", "inceleme", "osm" ],
+      "yaw": 0,
+      "osm": "relation/15456548"
+    }
+  ],
+  "water": [
+    [
+      [45.437131, 29.259282],
+      [45.43687, 29.26044],
+      [45.436978, 29.261922],
+      [45.437085, 29.262035],
+      [45.436591, 29.262551],
+      [45.435788, 29.263529],
+      [45.435511, 29.263817],
+      [45.435076, 29.264425],
+      [45.433702, 29.265883],
+      [45.432743, 29.266686],
+      [45.43237, 29.266543],
+      [45.432112, 29.266672],
+      [45.431814, 29.267228],
+      [45.431651, 29.267247],
+      [45.431486, 29.267558],
+      [45.43157, 29.267655],
+      [45.431243, 29.268295],
+      [45.431218, 29.268872],
+      [45.430405, 29.270855],
+      [45.429927, 29.272002],
+      [45.428452, 29.279385],
+      [45.428124, 29.284016],
+      [45.425108, 29.282751],
+      [45.426722, 29.271142],
+      [45.42733, 29.270824],
+      [45.42903, 29.260494],
+      [45.429051, 29.259977],
+      [45.428178, 29.259291]
+    ],
+    [
+      [45.435255, 29.265746],
+      [45.435332, 29.266503],
+      [45.435269, 29.266912],
+      [45.435094, 29.26748],
+      [45.435185, 29.268776],
+      [45.435297, 29.269393],
+      [45.435472, 29.269642],
+      [45.43564, 29.269652],
+      [45.435731, 29.269493],
+      [45.435591, 29.269015],
+      [45.435493, 29.268327],
+      [45.435458, 29.2674],
+      [45.435465, 29.266085],
+      [45.435381, 29.265786]
+    ],
+    [
+      [45.432989, 29.271621],
+      [45.433197, 29.271398],
+      [45.433374, 29.271107],
+      [45.433846, 29.270873],
+      [45.434146, 29.270856],
+      [45.434418, 29.270885],
+      [45.434635, 29.270936],
+      [45.434739, 29.271056],
+      [45.434398, 29.271187],
+      [45.433886, 29.271267]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Tuna • Kili kolu",
+      "point": [45.43114, 29.264957]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Kili’de su kapısına iniş",
+      "points": [
+        [45.43425, 29.2672],
+        [45.43317, 29.26661]
+      ],
+      "sources": [ "plan", "inceleme", "osm" ],
+      "from": 1484,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kaynaklar şehirden Tuna’ya açılan üç kapıyı anlatır. Tek çizgi, dış avlu ile bir su kapısının temsilî konumlarını bağlar. Hangi kapıya hangi sokağın indiği ve konutların dağılımı bilinmiyor."
+    }
+  ],
+  "walls": [],
+  "waterNotes": [
+    {
+      "sources": [ "plan", "inceleme", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Kili kolunun iki yakası 1141586608, 1141586601, 1141586603, 1141586602, 1141586606, 1141586605, 841175601 ve 839837044 numaralı kıyılardan sadeleştirildi. Kuzey kıyısındaki çağdaş iskele çıkmaları ayıklandı."
+    },
+    {
+      "sources": [ "plan", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Kuzey hendeğinin bugünkü su izi 15456547 sayılı ilişkiden alındı. 1484’teki tam hendek hattı belirlenemiyor."
+    },
+    {
+      "sources": [ "plan", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Doğu hendeğinin bugünkü su izi 15456548 sayılı ilişkiden alındı. İki kalıntı arasında ölçülmemiş su yolu eklenmedi."
+    }
+  ]
+}

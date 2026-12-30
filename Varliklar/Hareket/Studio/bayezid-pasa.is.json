@@ -1,0 +1,27 @@
+{
+  "id": "bayezid-pasa",
+  "source": "01a2c594-d221-72f5-88e9-db3800fa85ad",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c708-7c5f-7056-847f-c17af3108d67"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c708-997e-79e3-92f3-bddc0887a01d"
+    },
+    {
+      "name": "run",
+      "task": "01a2c708-aa9c-727a-8ace-98ab0d24b52f"
+    },
+    {
+      "name": "agree",
+      "task": "01a2c708-bccb-7340-923a-4932a713c9cc"
+    }
+  ],
+  "model": "01a2c708-7719-7e0d-8bd4-5a533ecb3c83",
+  "rig": "01a2c708-39fb-7afc-bdbf-8cd84e013328",
+  "task": "01a2c708-cd62-71f0-8038-c1aee468e835",
+  "export": "01a2c708-f1a7-7235-a3b8-f6dbf9813169",
+  "sha256": "387a54f8257a0dbcdc1dbc84f52f1a56afa7315be417bc08c859f76c4cdeddd4"
+}

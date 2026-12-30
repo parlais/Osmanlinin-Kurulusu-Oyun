@@ -1,0 +1,15 @@
+{
+  "asset": "boat",
+  "source_model_id": "01a2c57f-0a8e-743d-b78e-66f4aeac0d8f",
+  "export_id": "01a2c57f-1238-73b4-8e6d-db5333bfd390",
+  "task_id": "01a2c57f-122d-788d-828c-3d649a87577f",
+  "bytes": 5188912,
+  "sha256": "f2a43c16981c37221fb0a89e21920e89cca76c8748cf138e7ca905c2bd17d307",
+  "triangles": 11670,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

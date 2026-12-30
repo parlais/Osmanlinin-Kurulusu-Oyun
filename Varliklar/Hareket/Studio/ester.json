@@ -1,0 +1,15 @@
+{
+  "asset": "ester",
+  "source_model_id": "01a2c6fb-b26c-7608-9352-fc76538a1e76",
+  "export_id": "01a2c6fc-24d8-7cbf-a984-11f85e81d0d5",
+  "task_id": "01a2c6fc-06ae-7e10-aeaf-1d0def9b9a23",
+  "bytes": 3081264,
+  "sha256": "2865cccb2478898d2a0c51c9e337a24a909a2e9371d9e1267ea6030c5094616a",
+  "triangles": 11320,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

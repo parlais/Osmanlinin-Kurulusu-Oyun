@@ -1,0 +1,313 @@
+{
+  "id": "akkirman",
+  "name": "Akkirman",
+  "center": [46.200539, 30.34951],
+  "epochs": [
+    {
+      "year": 1484,
+      "label": "Ağustos 1484 • Dinyester ağzındaki kuşatma",
+      "focus": "buyuk",
+      "scene": "kili-akkirman"
+    }
+  ],
+  "note": "Boğdan’ın Cetatea Albă adını verdiği kale, Dinyester limanına hâkimdi. Osmanlı ordusu Kili’nin ardından Ağustos 1484’te burayı aldı. Görünüm, kuşatma öncesindeki iç kaleyi, garnizonu ve sivil avluyu ayırır.",
+  "sources": [
+    {
+      "id": "evre",
+      "title": "Mapping Eastern Europe • Bilhorod Dnistrovskyi Akkerman Fortress",
+      "url": "https://mappingeasterneurope.princeton.edu/item/bilhorod-dnistrovskyi-akkerman-fortress.html",
+      "note": "Erken iç kale, 1440 ara duvarı, 1455 sonrası sivil avlu, şapel, 1476 giriş onarımı ve 1484 sonrası Osmanlı evreleri."
+    },
+    {
+      "id": "plan",
+      "title": "University of Toronto • Akkerman, Architectural Appraisal, I",
+      "url": "https://akkermanfortress.utoronto.ca/architecture_page1.html",
+      "note": "İç kaleden güneye doğru büyüyen garnizon ve sivil avlunun ilişkisi. Batıdaki liman avlusu eklentilerinin tarihleri tartışmalı."
+    },
+    {
+      "id": "gecit",
+      "title": "University of Toronto • The Garrison Yard, Tower 24, şek. 32–36",
+      "url": "https://akkermanfortress.utoronto.ca/architecture_page3.html",
+      "note": "24 numaralı kulenin içindeki özgün Orta Kapı, çift kemer ve kilit kirişi. 22 numaralı kulede suya erişim ve 25 numaralı kulede batı duvarı."
+    },
+    {
+      "id": "ad",
+      "title": "Bilhorod-Dnistrovskyi Bölge İdaresi • Аккерманська фортеця",
+      "url": "https://bd-rda.od.gov.ua/akkermanska-forteczya",
+      "note": "Kili Kapısı sivil avluya açılan ana girişin diğer adıdır. Kale eski Tyras yerleşimi üzerindedir."
+    },
+    {
+      "id": "tyras",
+      "title": "University of Toronto • The Fortress and its Location",
+      "url": "https://akkermanfortress.utoronto.ca/thefortress.html",
+      "note": "Dinyester kıyısındaki antik Tyras ve doğu kapısı önündeki kazı alanı."
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap katkıcıları • ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "5793785 duvar topluluğu, bitişik çokgen ilişkileri, 7547747 iç kale, 18386559 ve 7175876 kapı kuleleri ve Dinyester kıyısı. Modern liman inşaatları ayıklandı. Temsili bağlantıda yararlanılan güncel yol izleri 361294864 ve 488671842."
+    }
+  ],
+  "places": [
+    {
+      "id": "ic",
+      "name": "Akkirman İç Kalesi",
+      "point": [46.2017173, 30.3500405],
+      "model": "akkerman-citadel",
+      "from": 1440,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kuzey çıkıntısındaki dört yuvarlak kuleli hisar, savunmanın en eski çekirdeğiydi. Güney kulelerinin Osmanlı dönemindeki topçu katları gösterilmedi.",
+      "sources": [ "evre", "plan", "osm" ],
+      "yaw": 0.071,
+      "osm": "relation/7547747"
+    },
+    {
+      "id": "buyuk",
+      "name": "Büyük Kapı • Kili Kapısı",
+      "point": [46.2005024, 30.3507047],
+      "model": "akkerman-gate",
+      "from": 1476,
+      "to": null,
+      "accuracy": "konum",
+      "note": "6 numaralı kulede sivil avluya giriş. Ştefan’ın 1476’da yan duvarları güçlendirip ikinci katı yenilettiği kapıya daha sonra Osmanlılar bir kat ekledi.",
+      "sources": [ "evre", "ad", "osm" ],
+      "yaw": 1.344,
+      "osm": "relation/18386559"
+    },
+    {
+      "id": "orta",
+      "name": "Eski Orta Kapı",
+      "point": [46.2010779, 30.3486402],
+      "model": "akkerman-middle",
+      "from": 1484,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Garnizonun güneybatı ucundaki 24 numaralı kule. Çift kemerli geçit ahşap kapı ve sürgü kirişiyle kapanırdı. Doğudaki bugünkü geniş açıklık çok daha geç açıldı.",
+      "sources": [ "plan", "gecit", "osm" ],
+      "yaw": 0.721,
+      "osm": "relation/7175876"
+    },
+    {
+      "id": "su",
+      "name": "Su Kapısı çevresi",
+      "point": [46.2008728, 30.3482383],
+      "from": 1484,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "22 numaralı kule tarafındaki geçit, Orta Kapı yakınından kıyıya ulaşıyordu. Liman avlusunun sonraki dış duvarı bu kesite taşınmadı.",
+      "sources": [ "plan", "gecit", "osm" ],
+      "yaw": -2.31,
+      "osm": "relation/8057782"
+    },
+    {
+      "id": "bati",
+      "name": "Garnizonun batı kulesi",
+      "point": [46.2016414, 30.349312],
+      "from": 1484,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "25 numaralı kulenin bulunduğu kesim iç kalenin kuzeybatı köşesine bağlanırdı. Kıyıya bakan üst geçişler sonraki onarımlarla değişti.",
+      "sources": [ "plan", "gecit", "osm" ],
+      "yaw": 0,
+      "osm": "relation/7175874"
+    },
+    {
+      "id": "sapel",
+      "name": "Sivil avlu şapeli",
+      "point": [46.200368, 30.3498621],
+      "from": 1484,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1450’lerin ikinci yarısında kuzey kesimde mezarlık ve küçük bir kilisenin yer aldığı düşünülür. Yeri, daha sonra burada yapılan Bayezid Camii’nin minaresiyle yaklaşık olarak belirlenir.",
+      "sources": [ "evre", "osm" ],
+      "yaw": -1.47,
+      "osm": "way/161678000"
+    },
+    {
+      "id": "sivil",
+      "name": "Sivil avlu",
+      "point": [46.199834, 30.349077],
+      "from": 1484,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Konutların bulunduğu güney avlusu, 1454’teki kuşatmadan sonra yürütülen tahkimatla genişledi. Evlerin parselleri bilinmiyor.",
+      "sources": [ "evre", "ad", "plan", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "garnizon",
+      "name": "Garnizon avlusu",
+      "point": [46.201202, 30.34989],
+      "from": 1440,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İç kalenin güneyine eklenen muhafız alanı. Güney duvarı, dış avludan gelenleri batıdaki Orta Kapı’ya yönlendiriyordu.",
+      "sources": [ "evre", "plan", "gecit", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "tyras",
+      "name": "Tyras kalıntıları",
+      "point": [46.2008022, 30.3516944],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğu kapısının dışında eski liman kenti Tyras’ın kalıntıları gömülüydü. Bugünkü kazı alanı modern bir konum dayanağıdır.",
+      "sources": [ "tyras", "ad", "osm" ],
+      "yaw": 0,
+      "osm": "relation/5417229"
+    }
+  ],
+  "water": [
+    [
+      [46.199692, 30.355511],
+      [46.200217, 30.354771],
+      [46.200939, 30.354376],
+      [46.201183, 30.354078],
+      [46.201218, 30.353606],
+      [46.201343, 30.353475],
+      [46.201557, 30.353064],
+      [46.201987, 30.352657],
+      [46.20215, 30.352548],
+      [46.20234, 30.35161],
+      [46.202115, 30.350902],
+      [46.202056, 30.349835],
+      [46.201552, 30.348102],
+      [46.201309, 30.347848],
+      [46.20125, 30.34751],
+      [46.201015, 30.347166],
+      [46.200614, 30.347057],
+      [46.200339, 30.346171],
+      [46.199557, 30.345223],
+      [46.199566, 30.34488],
+      [46.199269, 30.344517],
+      [46.199096, 30.344019],
+      [46.202, 30.339],
+      [46.21, 30.339],
+      [46.21, 30.361],
+      [46.2, 30.361]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Dinyester limanı",
+      "point": [46.20248, 30.348683]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Kili Kapısı ve sivil avlu",
+      "points": [
+        [46.2005024, 30.3507047],
+        [46.2003651, 30.3503131],
+        [46.200207, 30.3498995],
+        [46.2000683, 30.3496644],
+        [46.1999086, 30.3494632],
+        [46.1998139, 30.3489643],
+        [46.2000386, 30.3482965]
+      ],
+      "sources": [ "evre", "plan", "ad", "osm" ],
+      "from": 1484,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Büyük Kapı’dan şapelin güneyine, oradan konutların bulunduğu avluya geçiş. Yön için bugünkü avlu patikaları kullanıldı. 1484 sokaklarını veya garnizona açılan eski geçitleri bu çizgiden çıkarmak mümkün değil."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Sivil avlu • güney ve doğu",
+      "points": [
+        [46.200171, 30.347256],
+        [46.199468, 30.347665],
+        [46.199101, 30.350472],
+        [46.199437, 30.350654],
+        [46.199657, 30.35078],
+        [46.199711, 30.350809],
+        [46.200027, 30.350904],
+        [46.200204, 30.350896],
+        [46.200293, 30.350921],
+        [46.20048, 30.350771],
+        [46.200575, 30.350689],
+        [46.20068, 30.350544]
+      ],
+      "sources": [ "evre", "plan", "osm" ],
+      "from": 1484,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "8058985, 8058983, 18386556 ve 18386558 duvarlarının doğrultusu. Osmanlıların dışa eklediği çokgen burçlar ayrı gösterilmedi."
+    },
+    {
+      "name": "Sivil avlu • batı",
+      "points": [
+        [46.2003, 30.347358],
+        [46.200851, 30.348213],
+        [46.200891, 30.348274],
+        [46.20103, 30.348483]
+      ],
+      "sources": [ "evre", "gecit", "osm" ],
+      "from": 1484,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "7547744 sayılı batı hattı. Geçitlerin yakınında duvar kalınlığı ve yapı evreleri değişir."
+    },
+    {
+      "name": "Garnizonun güney duvarı",
+      "points": [
+        [46.201065, 30.348678],
+        [46.200961, 30.348857],
+        [46.200767, 30.349344],
+        [46.200642, 30.349847],
+        [46.200692, 30.35051]
+      ],
+      "sources": [ "evre", "gecit", "osm" ],
+      "from": 1440,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "7547737 sayılı ara duvarın genel izi. Geç dönemin orta açıklığını göstermeden 24 numaralı kuleye bağlanır."
+    },
+    {
+      "name": "Garnizonun batı duvarı",
+      "points": [
+        [46.201845, 30.349828],
+        [46.201664, 30.349436],
+        [46.201382, 30.349035],
+        [46.201199, 30.348829],
+        [46.201105, 30.348663]
+      ],
+      "sources": [ "plan", "gecit", "osm" ],
+      "from": 1440,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "7547745 sayılı duvarın 24 ve 25 numaralı kuleler üzerinden kuzeybatıya uzanan, kısmen yenilenmiş hattı."
+    },
+    {
+      "name": "Garnizonun doğu duvarı",
+      "points": [
+        [46.20068, 30.350544],
+        [46.200903, 30.35055],
+        [46.200984, 30.350532],
+        [46.201149, 30.350548],
+        [46.201389, 30.350664],
+        [46.201445, 30.350679],
+        [46.201689, 30.350818],
+        [46.201787, 30.350596],
+        [46.201862, 30.350292]
+      ],
+      "sources": [ "plan", "evre", "osm" ],
+      "from": 1484,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "7547736, 7547740 ve 7547743 numaralı surlar üzerinden doğu yüzünden iç kaleye dönüş."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "plan", "tyras", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Dinyester halicinin güneybatı kıyısı 4530153, 488554543, 488554553, 488554560 ve 488554561 hatlarından sadeleştirildi. Dolgular öncesindeki kıyı ile rıhtımın ayrıntısı bilinmiyor."
+    }
+  ]
+}

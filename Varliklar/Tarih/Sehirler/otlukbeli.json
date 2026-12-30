@@ -1,0 +1,215 @@
+{
+  "id": "otlukbeli",
+  "name": "Otlukbeli",
+  "center": [39.9962, 39.9996],
+  "epochs": [
+    {
+      "year": 1473,
+      "label": "11 Ağustos · Üçağızlı ve geçitler",
+      "focus": "ordugah",
+      "scene": "otlukbeli"
+    }
+  ],
+  "note": "11 Ağustos 1473’te Üçağızlı’da konaklayan Osmanlı ordusu, Fırat ve Çoruh havzalarını ayıran tepelerde Akkoyunlularla karşılaştı. Küçükotlukbeli çevresinde savaşla ilişkilendirilen buluntular var.",
+  "method": {
+    "note": "Çadır simgesi Küçükotlukbeli’ne bağlandı. Yer envanterinin daha güneydeki savaş alanı işareti ayrıca gösterildi. İkisi de kesin mevzi vermez. Göl ve dere çizgileri Çelik ve arkadaşlarının modern topoğrafya haritasının derece ızgarasından yaklaşık okundu."
+  },
+  "sources": [
+    {
+      "id": "savas",
+      "title": "TDV İslâm Ansiklopedisi · Otlukbeli Savaşı",
+      "url": "https://islamansiklopedisi.org.tr/otlukbeli-savasi",
+      "note": "Üçağızlı ordugâhı ve su bölümü tepelerinde karşılaşma."
+    },
+    {
+      "id": "arazi",
+      "title": "Üngör ve Özgül · Otlukbeli’nde Tarihî ve Arkeolojik Araştırmalar (2016)",
+      "url": "https://www.kafkas.edu.tr/dosyalar/sobedergi/file/17/14.pdf",
+      "note": "Küçükotlukbeli ile gölün yakınlığı, Ortaçağ buluntuları ve Tercan–Bayburt yolu."
+    },
+    {
+      "id": "ilce",
+      "title": "Erzincan İl Kültür ve Turizm Müdürlüğü · Otlukbeli",
+      "url": "https://erzincan.ktb.gov.tr/TR-57387/otlukbeli.html",
+      "note": "Karakulak adı, 1973’teki ad değişikliği ve ilçe merkezinin kuzeybatısındaki göl."
+    },
+    {
+      "id": "jeoloji",
+      "title": "Çelik ve diğerleri · Otlukbeli Travertenleri, Türkiye Jeoloji Bülteni 69 (2026)",
+      "url": "https://dergipark.org.tr/en/download/article-file/5314779",
+      "note": "S. 162, şekil 1’deki koordinatlı arazi modeli, göl ve iki dere. S. 179–180, şekil 11–12’de mezar taşlarıyla 2008 anıtı ayrı incelenir."
+    },
+    {
+      "id": "alan",
+      "title": "Kültür Envanteri · Otlukbeli Muharebesi savaş alanı",
+      "url": "https://kulturenvanteri.com/en/asset/otlukbeli-muharebesi-savas-alani",
+      "note": "Envanterin verdiği ihtiyatla okunması gereken alternatif bölge işareti."
+    },
+    {
+      "id": "anit",
+      "title": "Küçükotlukbeli · Şehitler Anıtı bugünkü konumu",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJSa_cfYjwb0ARNs3OpZ4gbZI",
+      "note": "Gölün kuzeyindeki anma yerinin güncel konumu."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yerleşim merkezlerinin WGS84 koordinatları Overpass yer kayıtlarından alındı. Tarihî yerleşim sınırları ve yapıları bu noktalardan çıkarılamaz."
+    }
+  ],
+  "places": [
+    {
+      "id": "ordugah",
+      "name": "Üçağızlı · Ordugâh anlatısı",
+      "point": [40.020278, 39.985202],
+      "model": "otlukbeli-ordugah",
+      "from": 1473,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Sarp bir yerde konaklama hazırlığı anlatılır. Alan araştırması Küçükotlukbeli’ne işaret ettiği için çadırlar bugün aynı adı taşıyan yerleşim noktasıyla gösterildi. Kampın tam konumu saptanmadı.",
+      "sources": [ "savas", "arazi", "osm" ],
+      "yaw": 0.65,
+      "osm": "node/9125587659"
+    },
+    {
+      "id": "alan",
+      "name": "Otlukbeli · Envanter işareti",
+      "point": [39.974756, 39.99632],
+      "model": null,
+      "from": 1473,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Başkent Muharebesi adıyla da anılan savaş için envanter daha güneyde bir işaret verir. İki yer arasındaki mesafe orduların aralığı olarak yorumlanamaz.",
+      "sources": [ "savas", "alan", "arazi" ],
+      "yaw": 0
+    },
+    {
+      "id": "karakulak",
+      "name": "Karakulak çevresi",
+      "point": [39.971948, 40.021676],
+      "model": null,
+      "from": null,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü ilçe merkezi Karakulak adını 1973’te Otlukbeli olarak değiştirdi. Nokta geçitlerin güneyinde güncel bir coğrafya dayanağıdır.",
+      "sources": [ "ilce", "osm" ],
+      "yaw": 0,
+      "osm": "node/303269074"
+    },
+    {
+      "id": "traverten",
+      "name": "Traverten seti",
+      "point": [40.0165283, 39.9800793],
+      "model": null,
+      "from": null,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü set gölünün doğusundaki traverten konileri. Su kaynakları ve kaya oluşumları bu dağlık alanı tanımayı sağlar. 1473’teki su düzeyi bilinmiyor.",
+      "sources": [ "jeoloji", "ilce" ],
+      "yaw": 0
+    },
+    {
+      "id": "anma",
+      "name": "Gölün kuzeyindeki anma alanı",
+      "point": [40.019049, 39.978851],
+      "model": null,
+      "from": 1473,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "İki ordunun ölenleri anısına 2008’de yapılan anıtın bulunduğu çevre. Anıtın kendisi gösterilmedi. Yakındaki traverten mezar taşlarından bazıları savaşla ilişkilendiriliyor.",
+      "sources": [ "anit", "arazi", "jeoloji" ],
+      "yaw": 0
+    }
+  ],
+  "roads": [],
+  "rivers": [
+    {
+      "name": "Mollaoğlu Dere",
+      "points": [
+        [40.017371, 39.9744643],
+        [40.0172514, 39.9746406],
+        [40.0171681, 39.9749864],
+        [40.0171525, 39.9753594],
+        [40.0172045, 39.9755832],
+        [40.0172826, 39.9755696],
+        [40.0173554, 39.9758206],
+        [40.0173762, 39.9760172],
+        [40.0174802, 39.976085],
+        [40.0175375, 39.9762817],
+        [40.0175218, 39.9764444],
+        [40.0174646, 39.9765936],
+        [40.0174594, 39.9767564],
+        [40.0173606, 39.9768649],
+        [40.017293, 39.977109],
+        [40.0173294, 39.9772921]
+      ],
+      "accuracy": "yaklaşık",
+      "note": "Günümüzde gölün batısındaki kısa dere kesimi. 1473 yatağı bilinmiyor.",
+      "sources": [ "jeoloji" ]
+    },
+    {
+      "name": "Sazlar Deresi",
+      "points": [
+        [40.0162734, 39.9793672],
+        [40.0160965, 39.979469],
+        [40.0160133, 39.9796046],
+        [40.0158521, 39.9798555],
+        [40.015774, 39.9802217],
+        [40.0159925, 39.9805201],
+        [40.0160081, 39.9808252],
+        [40.0159717, 39.9809541],
+        [40.0158, 39.9811575],
+        [40.0158313, 39.9813949],
+        [40.0158261, 39.9816661],
+        [40.0158, 39.981951],
+        [40.0155295, 39.9821137]
+      ],
+      "accuracy": "yaklaşık",
+      "note": "Gölün doğusundaki güncel vadi tabanı. Geçmiş akış hızını veya debiyi belirtmez.",
+      "sources": [ "jeoloji" ]
+    }
+  ],
+  "walls": [],
+  "water": [
+    [
+      [40.0175687, 39.9773328],
+      [40.0176207, 39.9777533],
+      [40.0175323, 39.9780584],
+      [40.017423, 39.978228],
+      [40.0172878, 39.9785263],
+      [40.0171993, 39.9786281],
+      [40.0171109, 39.9788654],
+      [40.0171473, 39.9790553],
+      [40.0171109, 39.9793808],
+      [40.0170433, 39.9795029],
+      [40.0168352, 39.9796995],
+      [40.0167728, 39.9795639],
+      [40.0166219, 39.9794147],
+      [40.0164087, 39.9792926],
+      [40.0162006, 39.979157],
+      [40.0164815, 39.9787501],
+      [40.0166635, 39.9785603],
+      [40.016856, 39.9780788],
+      [40.0168716, 39.9778957],
+      [40.0169861, 39.9776854],
+      [40.0171161, 39.9773057],
+      [40.0172826, 39.9772718],
+      [40.017423, 39.9773735]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Otlukbeli Gölü",
+      "point": [40.0170485, 39.9784178]
+    }
+  ],
+  "waterNotes": [
+    {
+      "name": "Otlukbeli Gölü",
+      "accuracy": "yaklaşık",
+      "note": "Günümüzdeki traverten set gölü derece ızgarasından sadeleştirildi. Tarihî su seviyesi ve kıyı hareketleri belirsizdir.",
+      "sources": [ "jeoloji", "ilce" ]
+    }
+  ]
+}

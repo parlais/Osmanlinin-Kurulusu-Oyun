@@ -1,0 +1,27 @@
+{
+  "id": "konur",
+  "source": "01a2c55c-c646-7731-beec-ce4eb5efd13f",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c701-2af2-7644-bcbe-db45bc5300d9"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c701-3b61-731d-9fb3-48dab8a9856d"
+    },
+    {
+      "name": "run",
+      "task": "01a2c701-4bdd-7045-bbea-16e37c429de9"
+    },
+    {
+      "name": "standing_relax",
+      "task": "01a2c701-8adf-7693-99e1-fe259207a275"
+    }
+  ],
+  "model": "01a2c701-18fb-77b7-ae92-154615bf7e9c",
+  "rig": "01a2c700-d976-72a8-b25f-d202fc1f5fd8",
+  "task": "01a2c701-a811-7f1e-8430-b4489710a4fa",
+  "export": "01a2c701-d32d-7eec-bdc8-e07bfcc5e5bd",
+  "sha256": "845915396aca3c32f44284984bb5219cd0e2344d71a8289894900bbfbf31653d"
+}

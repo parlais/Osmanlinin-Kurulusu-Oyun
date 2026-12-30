@@ -1,16 +1,40 @@
 # Beylikten Cihana
 
-[Yeni sohbet ve CLI için devam notu](DEVAM.md) · [Oyun](Kaynak/oyun3d/Sogut-ve-Bursa.html) · [Plan](Kaynak/plan/Beylikten-Cihana.html) · [Hanedanın Yılları](Kaynak/oyun3d/Hanedanin-Yillari.html)
+[Başlangıç sayfası](index.html) · [Ana sefer](Kaynak/oyun3d/Sogut-ve-Bursa.html) · [Tarihî atlas](index.html#sehirler) · [Model ve pafta indir](index.html#dosyalar) · [Plan](Kaynak/plan/Beylikten-Cihana.html) · [Devir notu](DEVAM.md)
 
-İzometrik bir strateji oyununda Söğüt’teki ilk yapıları kur, bir kervana yol aç, Dimbos geçidini tut ve beyliğin yönetimini Orhan Gazi’ye devret. Bursa 1326’da teslim olduğunda kurduğun şehirde oynamaya devam edebilirsin.
+Söğüt’te ilk yapıları kur, bir kervana yol aç, Dimbos geçidini tut ve beyliği Orhan Gazi’ye devret. Bursa’nın tesliminden sonra çarşıyı canlandır, Pelekanon’da iki hattı yönet ve İznik üzerinden İzmit’e ulaş. **Oynanabilir sefer 2.06’da, 1337’de ilk yükün indirilmesiyle tamamlanır.** Şehir yatırımları ve yan oyunlar açık kalır.
 
-Bu çalışma iki ayrı deneme içerir. İlkinde Osman ve Orhan dönemlerinin kısa bir bölümünü oynarsın. İkinci dosyada Kanuni Sultan Süleyman’a uzanan 10 ana seviyenin, Fetret aralığı dâhil 120 alt seviyenin ve 480 görev başlığının planını inceleyebilirsin. Görevler taslak hâlindedir. Çalışma kitabının Görevler sayfasında portreye göre de filtre uygulayabilirsin. Rekabet hesabı yereldir. Henüz bir Android paketi veya canlı sunucu yoktur.
+[Doğrudan Bursa’dan başla](Kaynak/oyun3d/Sogut-ve-Bursa.html#orhan) seçeneği ayrı bir deneme kaydı kullanır. Ana seferde yaptığın yatırımlar kendi kaydında kalır. Şehirleri veya çizimleri gezerken sefer duraklar.
 
-[Tasarım ve yol haritası](Belgeler/Oyun-Tasarimi-ve-Yol-Haritasi.docx) ile [üretim ve maliyet planı](Belgeler/Uretim-Plani.xlsx) **Belgeler** klasöründedir. Bu çalışma alanında oyun, dönem planı ve karşılaştırma ekranı hazır. Başka bir klasöre yalnızca kaynakları aldıysan aşağıdaki komutları çalıştır.
+Osman Gazi’den Kanuni’ye on hükümdar ve Fetret aralığı için [120 sahne ve 480 görev](Varliklar/Plan/Yerlesim.html) tasarlandı. Sonraki bölümler plan ve sahne olarak incelenebilir. Rekabet hesabı yereldir. Henüz Android paketi veya canlı sunucu yoktur.
+
+Ana seferde **Sahnede gör** satırından bir kişi veya eşya seç. Örneğin Söğüt’te Ali Usta’ya, Bursa’da dokuma tezgâhına ve İzmit’te Yusuf Reis’e doğrudan yaklaşabilirsin. Çarpı düğmesiyle seferine dön. Şehir sahneleri için oyunun yanındaki `Varliklar` klasörü gereklidir.
+
+## Şehirleri gez
+
+[Şehirler](index.html#sehirler) sayfasında yer, yıl veya yapı ara. Her şehir kartındaki dönem seçimi üç görünümü birlikte değiştirir.
+
+- **Harita** yapıların konumlarını, tarih aralıklarını, yol ve sur izlerini gösterir. Bir yeri seçip konum dayanağını oku veya iki yerin kuş uçuşu uzaklığını ölç.
+- **Maket** aynı coğrafyayı kabartma arazide, ölçeğe göre küçültülmüş yapılarla açar. Bir anıta yaklaşarak ölçü kaynağını incele. Eklenebilen mahalle evleri temsilîdir.
+- **3B sahne** görev hedeflerini, halkı ve eşyaları oyun için düzenlenmiş dar bir alanda toplar. Gündüz ile geceyi karşılaştır. Üst çubuktan sahneyi GLB olarak indir.
+
+[İstanbul 1453](Varliklar/Sehirler.html#h=istanbul&y=1453), [Bursa Ulu Cami 1421](Varliklar/Sehirler.html#h=bursa&y=1421&maket=1&spot=ulu&gaze=1), [İznik surları 1392](Varliklar/Sehirler.html#h=iznik&y=1392&maket=1&semt=1) ve [Kanuni’nin sefer durakları](Varliklar/Sehirler.html#h=seferler&y=1520) başlangıç için iyi örneklerdir.
+
+71 şehir ve bölgede 188 tarih kesiti var. Ankara ve Vidin’in yakın görünümleriyle 190 farklı maket açılabilir. [Coğrafya notları](Varliklar/Tarih/README.md) dönem belgelerini, ölçüleri ve yerlerin ne kadar kesin bilindiğini açıklar. 11 sefer haritası bütün bölümleri kapsar. Atıflar için [veri kaynaklarına](Varliklar/Tarih/ATIF.txt) bak.
+
+[Tasarım ve yol haritası](Belgeler/Oyun-Tasarimi-ve-Yol-Haritasi.docx) ile [üretim ve maliyet planı](Belgeler/Uretim-Plani.xlsx) **Belgeler** klasöründedir.
+
+## Yeni sohbet veya farklı bir bilgisayarda devam etme
+
+[Kurulum ve hesap değişimi](BASLA.md) · [Yeni sohbete verilecek metin](DEVAM.md#yeni-sohbete-yapıştır) · [Teslim dosyalarını açma](Aktarim/README.md)
+
+Git LFS ile klonla. Depo kökünde `python3 devam.py --hazirla` oyun kaynaklarını ve bağımlılıkları denetler. `python3 aktar.py` ek paketlerin kapsamını ve açılmış boyutlarını gösterir. `python3 aktar.py --kur --grup kadro` 42 kişinin HD karşılaştırmasını getirir. [HD üretim dosyaları](Varliklar/Kadro-HD/README.md), [Ayşe Hatun](Varliklar/Ayse-Hatun/README.md) ve [şehir rehberi](Varliklar/Kadro-HD/Uretim/Salon/Gezi/README.md) için ayrıntılı kılavuzlar var.
 
 ## Tek komutla başlama
 
-Depo kökünde `python3 derle.py` çalıştır. İlk çalıştırmada npm paketleri kurulur. Oyun, karşılaştırma ekranı ve dönem planı oluşturulur. Hazır dosyaları yeniden derlemeden denetlemek için `python3 derle.py --kontrol` yeterli. [DEVAM.md](DEVAM.md) içinde yerel sunucu ve diğer CLI araçları için adımları bulabilirsin.
+Hazır sürümde `index.html` dosyasını aç. Klasörleri birlikte tut. Tarayıcın yerel dosyalar arası geçişleri kısıtlıyorsa depo kökünde `python3 -m http.server 8765 --bind 127.0.0.1` çalıştırıp [başlangıç sayfasını](http://127.0.0.1:8765/) aç.
+
+Kaynaklardan üretim için Node.js 22 veya 24, npm ve Python 3.10+ ile depo kökünde `python3 derle.py` çalıştır. İlk kurulum npm paketlerini indirir. Yeni veya değişmiş PNG’leri WebP paketine dönüştürmek için FFmpeg ve libwebp gerekir. Mevcut şehir paketindeki eşleşen dokular yeniden kullanılır. Yalnız denetim için `python3 derle.py --kontrol` yeterli.
 
 ## Oyunu oluşturma
 
@@ -42,8 +66,30 @@ python3 dogrula.py
 1. Artı işaretli bir arsada pazar, başka bir arsada talim alanı aç. Ayşe Hatun’u görevlendir ve Kervan yolunu tamamla. Kazandığın malları pazara veya kervansaraya teslim et.
 2. Demirhane kurup Ali Usta’ya iş ver. Demirci ocağında üç vuruştan ikisini isabet ettir. Birliklerini güçlendirmek için talim alanına, erzak üretimini artırmak için ambara teslimat yap.
 3. 38 ordu gücü ve 15 erzakla geçide ilerle. Abluka kur. 40 erzak yolla. Otağda yönetimi devret. 55 güç ve 30 erzakla Bursa’nın teslimini görüş. Yan öyküler isteğe bağlıdır.
+4. Bursa’da iaşeyi düzenle ve ikinci görev yuvasına sefer mirasını seç. Çarşının altı günlük fiyat döngüsünü, dokuma işini ve kervan gelirini izle. Pelekanon’da birliklerini tepe ile kıyı arasında paylaştır. İznik’in teslimi ve eğitim adımlarından sonra İzmit limanına ilk yükü indir.
+5. **Sefer defteri** bölümünde 21 yeni kararın sonucunu incele. Şehir düğmelerinden tarihî haritaya ve bölümün 3B sahnesine geç.
 
-## 3B üretim
+## Yeni çizimler ve modeller
+
+[Üretim arşivi](Varliklar/README.md) 246 özgün Codex paftası ve 584 farklı 3B model içerir. Kademe, dönem ve farklı üretim yöntemleri aynı varlığın altında listelenir. [Katalogda](index.html#dosyalar) ad, model kimliği, tür, dosya veya şehirle arama yapabilirsin.
+
+[Tripo galerisinde](Varliklar/Tripo/Secim.html) 68 nesne ve 42 karakteri on açıdan görebilir, çizimiyle yan yana karşılaştırabilir ve sahnelerini bulabilirsin. Galeri tek dosyadır ve çevrimdışı çalışır.
+
+[Hareket atölyesinde](Varliklar/Hareketler.html) 42 karakterin her birini beklerken, yürürken, koşarken ve kendisine atanmış bir jesti yaparken incele. **Yüz** ile yaklaş, **İskelet** ile kemikleri aç. **GLB indir** düğmesi proje klasöründe tam dokulu modeli dört klibiyle verir. [Hareket kılavuzu](Varliklar/Hareket/README.md) ham Studio dosyalarıyla oyuna uyarlanan sürümleri açıklar.
+
+Söğüt ve Bursa seferinde yedi görevliyle beş çevre karakterinin hareketleri gömülüdür. Şehirlerde yakındaki kişilerin hareketleri gerektiğinde açılır. Düzenlenebilir sahne GLB’leri durağan yerleşimi korur. Hareketli kişileri ayrıca indirebilirsin.
+
+[Tripo nesneleri](index.html#tripo-esya) ve [Tripo karakterleri](index.html#tripo-kadro) ayrı süzülebilir. Bir kaydın **3B incele** düğmesi modeli açar. Altındaki bağlantılardan oyun ölçeğindeki GLB’yi ve kaynak çizimleri indir. [Ayşe Hatun](Varliklar/Sehirler.html#a=ayse) ve [dokuma tezgâhı](Varliklar/Sehirler.html#a=loom-frame) iki örnektir. [Ali Usta](Varliklar/Sehirler.html#a=ali&variant=tripo) arşivdeki önceki Studio modelini kullanır. Görevli ekranında yedi karakteri ayrı ayrı inceleyebilirsin.
+
+Oynanabilir haritada sağdaki **kervan** düğmesiyle durağa yaklaş. Alt sıradan at, deve, öküz, araba veya koyunu seç. **Diğer** menüsünden hamal, çiftçi ve on eşyaya ulaşabilirsin. Tekil görünümde modeli sürükleyerek çevir, çizimini aç veya GLB dosyasını al. **Oyuna dön** ile geri gel. Kervan düğmesi seni genel haritaya götürür.
+
+[Hükümdar çizimlerinin](Varliklar/Hanedan/README.md) 32 yaş evresi önden ve profilden karşılaştırılabilir. Bu çizimler için 3B onayı bekleniyor. Oyundaki mevcut hükümdar modelleri önceki sürümden korundu.
+
+Bütün modeller için [toplu ZIP aracını](Varliklar/Tripo/README.md#toplu-glb-ve-studio-yedeği) da kullanabilirsin. İndirilmiş dosyalarla çalışır ve Tripo kredisi kullanmaz.
+
+[Düzenlenebilir sahneler](Varliklar/README.md#sahne-dosyalarını-almak) Blender'da karakter, eşya ve yapıları yerleşim adlarıyla seçmeni sağlar. [Sahne dokuları](Varliklar/Tripo/Sahne-Dokulari.html) sayfasına Sahneler.zip ile Tripo-Modeller.zip dosyalarını göster. İstediğin bölümün Tripo dokularını 2K çözünürlükte ekleyip tek GLB olarak indirebilirsin.
+
+## Önceki sürümün 3B atölyesi
 
 [Çizimden 3B modele](Belgeler/Cizimden-Oyuna.html) sayfasını tarayıcıda aç. On dört örnekte aynı çizimin oyuna nasıl yansıdığını yan yana inceleyebilirsin.
 
@@ -57,16 +103,17 @@ python3 dogrula.py
 
 **3B atölye → Hanedan** bölümünde on padişahtan birini seç. Yıllar arasında geçiş yaparken modelin açısı korunur. **Tam boy** ile kaftanı, **Çizimi gör** ile ön ve profil referanslarını incele. **GLB indir** seçili yıla ait modeli verir. WebGL 2 desteklenmiyorsa **Hanedan** üzerinden yine bütün dönem çizimlerine ulaşabilirsin. Tarih seçimi şehirdeki yönetimi veya ilerlemeyi değiştirmez.
 
-Örnek sefer Bursa’nın 1326’da teslimiyle biter. Sonraki yılların görünümleri ön izlemedir. Uzun oyun için hazırlanan sefer defterinde, bir portreye dokunarak o görünümün kullanıldığı ilk alt seviyeyi açabilirsin. Fatih’in 1444 portresi seni ilk saltanatın anlatıldığı 6.08’e götürür.
+Orhan Gazi’nin 1337 evresi İzmit bölümünde açılır. Daha sonraki yılların görünümleri ön izlemedir. Uzun oyun için hazırlanan sefer defterinde, bir portreye dokunarak o görünümün kullanıldığı ilk alt seviyeyi açabilirsin. Fatih’in 1444 portresi seni ilk saltanatın anlatıldığı 6.08’e götürür.
 
 Atölyede on padişah, yedi görevli, beş yapının üçer gelişim aşaması, otağ, geçit, abluka, surlar ve erzak arabası yer alır. 32 padişah görünümü de dâhil olmak üzere 59 modeli inceleyebilir ve GLB biçiminde dışa aktarabilirsin. Karakterler statik inceleme modelleridir. Haritadaki hareketi oyun kodu yönetir.
 
-[Referanslar](Referanslar.md) 25 özgün çizimin kullanım alanını ve ileride eklenecek modeller için izlenecek yöntemi gösterir. Hükümdarların yüz ve kıyafetleri oyun için tasarlanmıştır. Ali Usta’nın Tripo’daki ayrı denemesi burada yer almıyor.
+[Referanslar](Referanslar.md) yeni çizimleri, tarih kaynaklarını ve önceki atölyenin 25 WebP referansını listeler. Hükümdarların yüz ve kıyafetleri oyun için tasarlanmıştır. Bu eski atölye ile yeni şehir gezgini farklı model seçkileri sunar.
 
 ## Kaynak dosyaları
 
 | Yol | İçerik |
 | --- | --- |
+| [Varlıklar](Varliklar/README.md) | Şehirler, tarihî haritalar, model ve çizim arşivi |
 | [Kaynak/oyun.html](Kaynak/oyun.html) | 2B harita, oyun kuralları, kayıt ve kullanıcı arayüzü |
 | [Kaynak/oyun3d](Kaynak/oyun3d) | Three.js sahnesi, karakterler, 3B atölye ve dosya üretimi |
 | [Gorsel-Referanslar](Gorsel-Referanslar) | 25 WebP görseli, karakter ve malzeme çalışmaları |

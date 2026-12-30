@@ -1,0 +1,15 @@
+{
+  "asset": "wagon",
+  "source_model_id": "01a2c501-bdd6-7815-ae3b-7b57dd377408",
+  "export_id": "01a2c501-e037-788b-af32-85d94436ba1b",
+  "task_id": "01a2c501-e02a-7d6d-a836-ab3f7943c8fc",
+  "bytes": 5431352,
+  "sha256": "85434341030aa1b2979a0156a3ac474d9693162fd1e5fdccf170ea6f3f2c33d1",
+  "triangles": 11590,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

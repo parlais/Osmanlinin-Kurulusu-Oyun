@@ -1,0 +1,15 @@
+{
+  "asset": "barrel",
+  "source_model_id": "01a2c55f-578f-78b2-8476-7aa4a1171a20",
+  "export_id": "01a2c55f-6509-70df-a493-f0d0eef25a8b",
+  "task_id": "01a2c55f-6500-7401-9cb3-27108b32db05",
+  "bytes": 8048276,
+  "sha256": "beece8303506af5ed7b06bb53290a42cfcdc3d71d67d558a013b10a382455a8b",
+  "triangles": 11120,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

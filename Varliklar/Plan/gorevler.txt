@@ -1,0 +1,121 @@
+# Alt seviye | sahne ya da taslak | yer | dört görevin sırasıyla görsel odağı | ek varlıklar
+1.01|sogut|Söğüt|town tent farmer sacks|selma barn wheat well
+1.02|yayla|Yaylak yolu|pass tent guard sheep|pine haystack hay farmer
+1.03|kale|Karacahisar|gate archer sacks house|tower wall watchtower guard
+1.04|sogut|Söğüt pazarı|market ayse sinan archer|basket wagon inn mihal
+1.05|yol|Uç köprüsü|mihal scroll bridge chest|horse guard oak
+1.06|kale|Bilecik|bush town gate wagon|tower pine guard
+1.07|meydan|Yenişehir|house barn archer town|ayse selma ali market forge
+1.08|kiyi|İznik Gölü|reed watchtower horse boat|archer oak
+1.09|ova|Bafeus|mihal horse shield flag|guard archer watchtower
+1.10|dimbos|Dimbos|watchtower akca pass konur|camp archer sacks
+1.11|kale|Sakarya|town akca bridge horse|guard tower
+1.12|bursa|Bursa önleri|tower sacks wall gate|guard flag bursa-citadel
+2.01|bursa|Bursa|gate sacks guard bakery|nilufer imaret bursa-citadel
+2.02|bursa|Bursa çarşısı|eleni bazaar cart loom|cloth loom-frame stall porter bursa-citadel
+2.03|pelekanon|Pelekanon|watchtower archer horse guard|camp boat flag
+2.04|iznik|İznik|boat sacks iznik-gate fountain|house-iznik porter
+2.05|iznik|İznik Medresesi|school stall davud imaret|student books iznik-gate
+2.06|izmit|İzmit|watchtower wagon gate dock|suleyman-pasa sailor boat warehouse yusuf izmit-castle
+2.07|kiyi|Karesi kıyıları|town dock yusuf cog|sailor rope olive
+2.08|kiyi|Çanakkale Boğazı|scroll seal boat guard|rope flag
+2.09|kiyi|Karşı kıyı|horse boat suleyman-pasa sacks|yusuf gangway raft
+2.10|kale|Çimpe|watchtower tower horse wheat|camp guard tower
+2.11|liman|Gelibolu|rubble tent wall dock|suleyman-pasa crane cut-stone boat
+2.12|yol|Trakya|inn house cart flag|horse farmer
+3.01|divan|Anadolu ve Rumeli|guard lala-sahin horse ledger|map chest flag
+3.02|nehir|Edirne|reed market edirne-bridge barn|marko raft oak
+3.03|ova|Filibe|wheat camp wagon farmer|horse hay haystack
+3.04|yol|Rumeli|evrenos pass guard horse|watchtower bush pine
+3.05|nehir|Çirmen|map reed timurtas stretcher|archer camp boat
+3.06|divan|Anadolu|scroll seal guard chest|desk horse
+3.07|divan|Kütahya|horse chest ledger map|rug desk seal
+3.08|yol|Hamid yöresi|pass chest wagon guard|oak cart watchtower
+3.09|yayla|Sofya yolu|pine hay pass guard|snow-pine horse tent
+3.10|ova|Karaman|scroll timurtas horse seal|shield flag
+3.11|divan|Balkan yolu|candarli-ali map evrenos wagon|desk flag sacks
+3.12|ova|Kosova|archer shield horse flag|guard spear camp
+4.01|divan|Kosova ordugâhı|evrenos flag guard horse|timurtas camp map
+4.02|kale|Batı Anadolu|map archer gate flag|tower fort
+4.03|kiyi|İstanbul Boğazı|watchtower warehouse boat chest|guard wall
+4.04|nehir|Tuna|dock archer gate fort|boat tower
+4.05|kale|Niğbolu|scroll camp horse fort|tower guard flag
+4.06|ova|Konya|horse hay camp ledger|guard wheat
+4.07|yol|Sivas ve Amasya|pass scroll cart guard|inn horse
+4.08|divan|Doğu menzili|scroll tent horse guard|seal map
+4.09|ova|Çubuk|well horse camp flag|waterskin hay
+4.10|ova|Ankara|archer guard pass zehra|ledger chest horse
+F.01|yol|Amasya yolu|barn flag horse tent|bayezid-pasa cart
+F.02|divan|Bursa ve Edirne|horse ledger scroll sacks|haci-ivaz zehra
+F.03|ova|Çamurlu|flag watchtower bayezid-pasa camp|guard horse
+5.01|divan|Ortak idare|zehra ledger seal desk|bayezid-pasa library
+5.02|insaat|Bursa|rubble haci-ivaz bazaar chest|house-bursa scaffold cut-stone cart
+5.03|yol|Karaman sınırı|pass scroll cart guard|inn horse
+5.04|liman|Ege|dock sacks cog chest|boat sailor barrel
+5.05|deniz|Gelibolu|sailor galley boat tower|anchor rope
+5.06|meydan|Rumeli|ledger guard farmer wagon|market house
+5.07|insaat|Bursa|map chest scaffold green-imaret|haci-ivaz house-bursa wheat
+5.08|divan|Edirne yolu|guard scroll horse seal|desk flag
+6.01|divan|Bursa|horse candarli-halil seal chest|desk rug green-imaret
+6.02|kiyi|Boğaz|ledger boat guard flag|scroll seal
+6.03|kusatma|İstanbul|camp wall horse flag|archer guard ladder theodosian-gate hagia-sophia
+6.04|divan|Anadolu|map guard ester horse|scroll desk
+6.05|liman|Selanik|dock gate wall sacks|boat guard camp
+6.06|nehir|Tuna|boat guard barn ledger|fort dock
+6.07|yayla|Balkan geçitleri|pass cart snow-pine scroll|turahan tent camp
+6.08|divan|Edirne|scroll desk seal candarli-halil|ledger rug
+6.09|kiyi|Varna|map camp archer horse|turahan flag boat
+6.10|divan|Edirne|guard chest flag ledger|candarli-halil
+6.11|ova|Kosova|turahan horse shield watchtower|camp archer
+6.12|divan|Edirne ve Manisa|guard chest scroll seal|candarli-halil
+7.01|divan|Edirne|desk gate candarli-halil map|zaganos
+7.02|insaat|Rumeli Hisarı|cut-stone scaffold tower wall|crane timber zaganos rumeli-fort
+7.03|kusatma|İstanbul yolu|foundry ox bridge bombard|timber wagon cannonballs
+7.04|liman|Haliç|chain map slipway galley|niko timber rope galata
+7.05|kusatma|İstanbul|zaganos tower ladder guard|bombard cannonballs mantlet siege-tower wall theodosian-gate hagia-sophia
+7.06|liman|İstanbul|bakery dock fountain imaret|warehouse sacks galata
+7.07|kusatma|Belgrad|watchtower cannon shield horse|mantlet camp flag
+7.08|kiyi|Mora|fort pass horse dock|olive tower
+7.09|liman|Trabzon|pine galley gate market|cog sailor warehouse
+7.10|yol|Bosna|bridge ester wagon seal|guard pine
+7.11|nehir|Eğriboz|map raft guard sacks|boat gangway rope
+7.12|ova|Otlukbeli|horse pass guard watchtower|cannon shield ali-kuscu
+7.13|liman|Kefe|gedik-ahmed map dock scroll|galley cog barrel
+7.14|divan|İstanbul|ledger seal chest map|library books
+7.15|liman|Otranto|watchtower gedik-ahmed sacks scroll|galley guard
+8.01|yol|Yenişehir|map horse camp guard|house-bursa cart
+8.02|divan|Rodos|scroll chest desk seal|map ledger
+8.03|nehir|Kili ve Akkirman|cog dock fort map|guard wagon
+8.04|yayla|Çukurova|pass wagon guard scroll|pine horse
+8.05|liman|Tersane|timber niko kemal-reis galley|shipyard crane slipway
+8.06|deniz|Modon ve Koron|piri-reis galley guard dock|kemal-reis cannon tower
+8.07|liman|Ege kıyıları|scroll ledger shipyard cog|sailor rope
+8.08|insaat|İstanbul|rubble waterskin tent wall|meryem stretcher scaffold
+8.09|yol|Anadolu|scroll horse guard farmer|tent wagon
+8.10|divan|İstanbul|ledger guard shield seal|desk chest
+9.01|divan|İstanbul|guard flag seal map|desk
+9.02|yol|Doğu yolu|map hay camel camp|ox tent
+9.03|ova|Çaldıran|watchtower cannon shield horse|cannonballs mantlet guard
+9.04|yayla|Turnadağ|pass guard camp idris|boulder pine
+9.05|ova|Mercidâbık|horse map cannon sacks|hadim-sinan cart
+9.06|col|Sina|well waterskin camel flag|palm dune tent
+9.07|col|Ridâniye|mantlet cannon horse guard|hadim-sinan palm
+9.08|divan|Kahire|ledger crate map seal|piri-reis desk cairo-house
+10.01|divan|İstanbul|ledger chest seal map|desk
+10.02|nehir|Belgrad|boat bridge cannon guard|fort dock
+10.03|deniz|Rodos|galley cannon scroll gangway|tower boat
+10.04|nehir|Mohaç|bridge reed guard horse|cannon raft
+10.05|kusatma|Viyana|wagon cannon snow-pine horse|tent mantlet vienna-house
+10.06|liman|İstanbul tersanesi|scroll barbaros shipyard galley|piri-reis crane sailor
+10.07|yayla|Irakeyn|sacks pass gate map|camel boulder
+10.08|deniz|Preveze|map flag barbaros galley|sailor anchor
+10.09|nehir|Budin|cog wall ledger sacks|dock tower
+10.10|nehir|Estergon|dock fort seal guard|boat cannon
+10.11|divan|İstanbul|scroll ledger guard chest|desk
+10.12|insaat|Süleymaniye|mimar-sinan cart cut-stone hurrem|scaffold crane timber
+10.13|yayla|Doğu menzili|barn tent wagon horse|snow-pine camp
+10.14|divan|Amasya|desk map scroll horse|seal ledger
+10.15|insaat|Süleymaniye|mimar-sinan aqueduct imaret ledger|hasan fountain scaffold suleymaniye
+10.16|deniz|Malta|cog stretcher flag galley|cannon boat
+10.17|kusatma|Zigetvar|camp wagon cannon flag|guard tent mantlet
+10.18|divan|İstanbul|ledger scroll books flag|library desk suleymaniye

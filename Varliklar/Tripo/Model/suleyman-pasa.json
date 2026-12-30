@@ -1,0 +1,15 @@
+{
+  "asset": "suleyman-pasa",
+  "source_model_id": "01a2c57c-06ea-7151-b398-0514aa26561a",
+  "export_id": "01a2c57c-37fb-7de2-bdf6-59255725b4ed",
+  "task_id": "01a2c57c-37f3-765a-ad5b-4219e870ffc2",
+  "bytes": 6046640,
+  "sha256": "289b693077ef78eade83088a0b53b8d12634ff0d65af179b8048a2dae94aa2a7",
+  "triangles": 11804,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

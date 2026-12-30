@@ -1,0 +1,27 @@
+{
+  "id": "davud",
+  "source": "01a2c57a-9d9b-74f4-9821-46d645a3a629",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c703-0a1c-74f2-8661-21bdcdde6390"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c703-294e-7e34-bdc8-cc262f4d20d2"
+    },
+    {
+      "name": "run",
+      "task": "01a2c703-399e-7912-8747-95bf6242c913"
+    },
+    {
+      "name": "agree",
+      "task": "01a2c703-4b2e-7f15-afdf-976643f882d7"
+    }
+  ],
+  "model": "01a2c702-f7e8-7e06-bec9-db936f7ff9cf",
+  "rig": "01a2c702-cd8c-7511-bde4-be2e74893298",
+  "task": "01a2c703-5fb9-72b7-9393-cf151ddc381a",
+  "export": "01a2c703-8785-797e-8fcc-867b94d0d0c8",
+  "sha256": "e10cc2681a65dd8efd98559b1885e5ca294e30be749f0c9872cd3d459fbdd9b6"
+}

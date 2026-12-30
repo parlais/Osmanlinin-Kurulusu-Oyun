@@ -1,0 +1,15 @@
+{
+  "asset": "bayezid-pasa",
+  "source_model_id": "01a2c708-7719-7e0d-8bd4-5a533ecb3c83",
+  "export_id": "01a2c708-f1a7-7235-a3b8-f6dbf9813169",
+  "task_id": "01a2c708-cd62-71f0-8038-c1aee468e835",
+  "bytes": 2749784,
+  "sha256": "387a54f8257a0dbcdc1dbc84f52f1a56afa7315be417bc08c859f76c4cdeddd4",
+  "triangles": 11550,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "nilufer",
+  "source": "01a2c579-3289-7ccf-acbf-9b9df0357aa9",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c702-4422-7a19-aeb7-90ed42e8fdb5"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c702-55b6-7489-84d4-c1b9e276ce2a"
+    },
+    {
+      "name": "run",
+      "task": "01a2c702-65e7-7f19-8172-0a028e1fc715"
+    },
+    {
+      "name": "bow",
+      "task": "01a2c702-82e0-75dc-8a9c-f2220d60c22f"
+    }
+  ],
+  "model": "01a2c702-38af-7772-96b8-e2b02bbe6e17",
+  "rig": "01a2c701-f05e-7a3a-912d-43c9e30e967a",
+  "task": "01a2c702-9364-7610-9e4f-cd94c0bdd7cf",
+  "export": "01a2c702-b626-792b-b922-29394e568cd2",
+  "sha256": "9f2ff0b8dfa30720893b7593e2e73a041c82cbda4872bad6eebc743d6e032a7e"
+}

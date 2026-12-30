@@ -1,0 +1,27 @@
+{
+  "id": "akca",
+  "source": "01a2c55b-98d5-70ce-aa20-66c600ca2463",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c700-33e6-7769-b26f-8e6828878502"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c700-51ac-79b5-b5e9-8dbd3844bdb1"
+    },
+    {
+      "name": "run",
+      "task": "01a2c700-6225-7914-8ca2-4a9f866307b7"
+    },
+    {
+      "name": "agree",
+      "task": "01a2c700-81f2-7efb-bf4e-1132f47c249b"
+    }
+  ],
+  "model": "01a2c700-1dec-7273-9106-a99287fb7a25",
+  "rig": "01a2c6ff-d5c7-72e0-88dd-0ced715acb95",
+  "task": "01a2c700-a246-7375-8040-27b4dbbe2c64",
+  "export": "01a2c700-c57e-7a69-b945-51f1cac08f67",
+  "sha256": "63a9c119f0699f7270743fa5897e7cbf39583b9e1f82ff45306b966d6a8fbff2"
+}

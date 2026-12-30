@@ -1,0 +1,15 @@
+{
+  "asset": "cannonballs",
+  "source_model_id": "01a2c5bc-a452-74b1-9915-6c8fc1a4402b",
+  "export_id": "01a2c5bc-d508-7e3a-b096-0774b804f084",
+  "task_id": "01a2c5bc-d4fb-7e84-8b40-0ec5c37cd8cb",
+  "bytes": 5467936,
+  "sha256": "26ba59414ccc045a197a5d02c6ae9305ffc134be28670e12b930fccdbf68e067",
+  "triangles": 11816,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

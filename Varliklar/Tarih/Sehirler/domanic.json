@@ -1,0 +1,134 @@
+{
+  "id": "domanic",
+  "name": "Domaniç yaylağı",
+  "center": [39.8074, 29.5795],
+  "epochs": [
+    {
+      "year": 1280,
+      "label": "Söğüt’ten yaz otlaklarına",
+      "focus": "yaylak",
+      "scene": "yaylak"
+    }
+  ],
+  "note": "Söğüt’te kışlayan sürüler yaz başında İnegöl ovasını aşıp Domaniç’in yüksek otlaklarına gelirdi. Geçit ve Durabey bu hareketin yönünü, Domur ile Çarşamba ise yörede anlatılan göç hikâyelerini gösterir.",
+  "method": {
+    "note": "1280 oyun kesitidir. Kaynaklarda tek tek ağılların yerleri veya tam göç izi bulunmadığı için yayla simgesi güncel ilçe merkezine bağlandı. Herhangi bir patika, modern yürüyüş parkuru veya İkizce savaş hattı bu haritaya aktarılmadı."
+  },
+  "sources": [
+    {
+      "id": "osman",
+      "title": "TDV İslâm Ansiklopedisi · Osman I",
+      "url": "https://islamansiklopedisi.org.tr/osman-i",
+      "note": "Söğüt kışlağı, Domaniç yaylağı ve İnegöl ovasındaki geçiş sorunları."
+    },
+    {
+      "id": "inalcik",
+      "title": "Halil İnalcık · Osmanlı Beyliği’nin Kurucusu Osman Beg, Belleten 71/261",
+      "url": "https://belleten.gov.tr/eng/full-text/2716/tur",
+      "note": "Pazaryeri, İnegöl ovası, Yirce Dağları, Tahtaköprü, Ümraniye ve Durabey üzerinden yaylaya çıkış yorumu."
+    },
+    {
+      "id": "dag",
+      "title": "Doğu Coğrafya Dergisi · Domaniç’in konumu ve gelişimi",
+      "url": "https://dergipark.org.tr/tr/download/article-file/26721",
+      "note": "Yirce ve Domaniç dağları arasında yerleşim çevresinin topoğrafyası."
+    },
+    {
+      "id": "gecit",
+      "title": "Kocayayla Geçidi · Yeryüzü şekli kaydı",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJo1cTGnrZyxQRmR9mohr3ww4",
+      "note": "Günümüzdeki dağ geçidinin konumu. Ortaçağ’daki yol izi bu kayıttan çıkarılmadı."
+    },
+    {
+      "id": "mizik",
+      "title": "MEB · Mızık Çamı",
+      "url": "http://okuldisiogrenme.eba.gov.tr/mekan-detay/mizik-cami-2923",
+      "note": "Domur’daki tabiat anıtının ziyaret noktası ve beşiğe ilişkin rivayet."
+    },
+    {
+      "id": "hayme",
+      "title": "Türkiye Turizm Ansiklopedisi · Hayme Ana Türbesi",
+      "url": "https://turkiyeturizmansiklopedisi.com/hayme-ana-turbesi",
+      "note": "Çarşamba köyünde Hayme Ana’ya atfedilen yer ve 1892 tarihli türbe."
+    },
+    {
+      "id": "carsamba",
+      "title": "MEB · Hayme Ana Türbesi",
+      "url": "http://okuldisiogrenme.eba.gov.tr/mekan-detay/hayme-ana-turbesi-2904",
+      "note": "Sonradan inşa edilen türbenin konumu yalnız anma yerini belirler."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yerleşim merkezlerinin WGS84 koordinatları Overpass yer kayıtlarından alındı. Tarihî yerleşim sınırları ve yapıları bu noktalardan çıkarılamaz."
+    }
+  ],
+  "places": [
+    {
+      "id": "yaylak",
+      "name": "Domaniç yaz otlakları",
+      "point": [39.8014, 29.611854],
+      "model": "domanic-agil",
+      "from": null,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Tarihî yaylak bir köyden çok daha geniş bir otlak bölgesiydi. Güncel ilçe merkezindeki ağılla mevsimlik hayvancılığı anlatıyoruz. Burada bir ağıl kalıntısı bilinmiyor.",
+      "sources": [ "osman", "dag", "osm" ],
+      "yaw": -0.64,
+      "osm": "node/304849807"
+    },
+    {
+      "id": "durabey",
+      "name": "Durabey geçişi",
+      "point": [39.819697, 29.629294],
+      "model": null,
+      "from": null,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İnalcık’ın göç yolu tarifinde Ümraniye’den sonra Durabeg gelir. İşaret bugünkü köyü gösterir. Kervanların konakladığı yer bilinmiyor.",
+      "sources": [ "inalcik", "osm" ],
+      "yaw": 0,
+      "osm": "node/1223941546"
+    },
+    {
+      "id": "kocayayla",
+      "name": "Kocayayla Geçidi",
+      "point": [39.8638, 29.656368],
+      "model": "pass",
+      "from": null,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İnegöl yönündeki dağ geçidi coğrafi bir dayanak. Erken göç kolunun bugünkü geçidin neresinden geçtiği bilinmiyor.",
+      "sources": [ "dag", "gecit", "inalcik" ],
+      "yaw": -0.8
+    },
+    {
+      "id": "mizik",
+      "name": "Domur · Mızık Çamı rivayeti",
+      "point": [39.796333, 29.635706],
+      "model": "domanic-mizik",
+      "from": null,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Domur’daki karaçama Hayme Ana’nın beşik astığı anlatılır. Nokta bugünkü anıt ağacın ziyaret yeridir. Dalındaki boş beşik yalnız bu yerel anlatıyı canlandırır.",
+      "sources": [ "mizik" ],
+      "yaw": 0.3
+    },
+    {
+      "id": "carsamba",
+      "name": "Çarşamba · Hayme Ana anma yeri",
+      "point": [39.74995, 29.500105],
+      "model": null,
+      "from": null,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Yerel hafıza Hayme Ana’yı Çarşamba köyüyle ilişkilendirir. 1892’de yapılan türbe bu kesitte yoktur. Tarihî bir mezarın yeri veya bir konaklama noktası kesinleşmiş değildir.",
+      "sources": [ "carsamba", "hayme" ],
+      "yaw": 0
+    }
+  ],
+  "roads": [],
+  "rivers": [],
+  "walls": []
+}

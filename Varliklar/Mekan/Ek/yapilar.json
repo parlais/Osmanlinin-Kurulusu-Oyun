@@ -1,0 +1,1041 @@
+{
+  "source": "Codex görsel üretimi",
+  "sites": [
+    {
+      "id": "bursa-hisar",
+      "name": "Hisar Kapısı · Saltanat Kapısı",
+      "city": "Bursa",
+      "period": "Bizans döneminden itibaren",
+      "size": [
+        12,
+        5
+      ],
+      "sheet": "Y01",
+      "slot": 1,
+      "note": "Ana yolun doğu girişi. 1418, kaynakta onarım yılı olarak geçer. Geçidin yüksekliği, taş sıraları ve yandaki burcun biçimi temsili tutuldu.",
+      "sources": [
+        "gatesB0",
+        "gatesB5"
+      ]
+    },
+    {
+      "id": "bursa-zindan",
+      "name": "Zindan Kapı · Köşeli burç",
+      "city": "Bursa",
+      "period": "1418 onarımı sonrası",
+      "size": [
+        14,
+        8
+      ],
+      "sheet": "Y01",
+      "slot": 2,
+      "note": "Güneybatı surundaki kapının doğusunda 1418’de yaptırılan köşeli burç öne çıkar. Burcun tarihi kapının ilk yapım tarihini vermez. Kot farkı ve dar geçit oyun için sadeleştirildi.",
+      "sources": [
+        "gatesB2",
+        "gatesB3",
+        "gatesB5"
+      ]
+    },
+    {
+      "id": "bursa-kozahan",
+      "name": "Koza Hanı",
+      "city": "Bursa",
+      "period": "1491",
+      "size": [
+        17,
+        16
+      ],
+      "sheet": "Y01",
+      "slot": 3,
+      "note": "İki katlı revakların ortasında sekiz ayaklı, kubbeli köşk mescit ve altındaki şadırvan görülür. Avlu ölçeği ile dükkân sayısı azaltıldı. Doğudaki ahır avlusu bu kesitin dışında kalır.",
+      "sources": [
+        "markets0",
+        "markets6"
+      ]
+    },
+    {
+      "id": "bursa-muradiye",
+      "name": "Muradiye Camii · Bursa",
+      "city": "Bursa",
+      "period": "1426",
+      "size": [
+        12,
+        12
+      ],
+      "sheet": "Y01",
+      "slot": 4,
+      "note": "Arka arkaya iki ana kubbe, iki yan oda ve beş gözlü son cemaat yeri ayrı kütlelerdir. Belediye yayınındaki ilk evre yorumu izlenerek tek minare kullanıldı. Minaresinin özgün görünümü kesin olarak bilinmiyor.",
+      "sources": [
+        "mosquesB2",
+        "mosquesB3",
+        "mosquesB4"
+      ]
+    },
+    {
+      "id": "bursa-yildirim",
+      "name": "Yıldırım Camii",
+      "city": "Bursa",
+      "period": "14. yüzyıl sonu",
+      "size": [
+        14,
+        13
+      ],
+      "sheet": "Y01",
+      "slot": 5,
+      "note": "Bursa kemeri, geniş taş revak ve ters T planlı ibadet kütlesi belirleyici öğelerdir. Depremler ve yenilemeler nedeniyle erken iki minarenin yükseklikleri ve külahları yorumlandı.",
+      "sources": [
+        "mosquesB7",
+        "mosquesB0",
+        "mosquesB1"
+      ]
+    },
+    {
+      "id": "bursa-bedesten",
+      "name": "Yıldırım Bedesteni",
+      "city": "Bursa",
+      "period": "14. yüzyıl sonu",
+      "size": [
+        18,
+        8
+      ],
+      "sheet": "Y01",
+      "slot": 6,
+      "note": "İki sırada on dört kubbe, kalın taş duvarlar ve dört kapı kapalı ticaret alanını tanımlar. Dıştaki dükkânların sayısı ve tezgâh renkleri dönem ticaretini anlatır.",
+      "sources": [
+        "markets4",
+        "markets3"
+      ]
+    },
+    {
+      "id": "iznik-yenisehir",
+      "name": "Yenişehir Kapısı",
+      "city": "İznik",
+      "period": "Geç Bizans ve erken Osmanlı",
+      "size": [
+        12,
+        11
+      ],
+      "sheet": "Y02",
+      "slot": 1,
+      "note": "Güneydeki üç kademeli girişte iç kapıdan önce kareye yakın avlu görülür. Savunma hattının bütün derinliğini göstermek için kapılar arasındaki mesafeler kısaltıldı.",
+      "sources": [
+        "gatesI2",
+        "gatesI0"
+      ]
+    },
+    {
+      "id": "iznik-istanbul",
+      "name": "İstanbul Kapısı · İznik",
+      "city": "İznik",
+      "period": "Geç Bizans ve erken Osmanlı",
+      "size": [
+        14,
+        12
+      ],
+      "sheet": "Y02",
+      "slot": 2,
+      "note": "Kuzey girişinin üç kapısı, yarım silindir kuleler, devşirme taş lento ve oval avlu eksen boyunca sıralanır. Mermer kapının figürlü ayrıntıları küçük ölçekte sadeleştirildi.",
+      "sources": [
+        "gatesI2",
+        "gatesI0"
+      ]
+    },
+    {
+      "id": "iznik-yesil",
+      "name": "Yeşil Cami · İznik",
+      "city": "İznik",
+      "period": "1391–1392",
+      "size": [
+        9,
+        10
+      ],
+      "sheet": "Y02",
+      "slot": 3,
+      "note": "Açık sarı mermer bloklar, üç birimli derin son cemaat yeri ve çinili minare öne çıkar. Minarenin çini kuşakları son onarımlar nedeniyle döneme göre yorumlandı.",
+      "sources": [
+        "mosquesI2",
+        "mosquesI1"
+      ]
+    },
+    {
+      "id": "iznik-ozbek",
+      "name": "Hacı Özbek Camii",
+      "city": "İznik",
+      "period": "1333–1334",
+      "size": [
+        7,
+        7
+      ],
+      "sheet": "Y02",
+      "slot": 4,
+      "note": "Kiremit kaplı tek kubbe, iki sütun ve üç kemerli özgün yan revak kullanıldı. Yirminci yüzyıldaki yol çalışmasında kaybolan revak bugünkü ilaveden ayrılır.",
+      "sources": [
+        "mosquesI0"
+      ]
+    },
+    {
+      "id": "iznik-suleyman",
+      "name": "Süleyman Paşa Medresesi",
+      "city": "İznik",
+      "period": "1335–1359 arasında",
+      "size": [
+        14,
+        11
+      ],
+      "sheet": "Y02",
+      "slot": 5,
+      "note": "Avluyu üç yönden saran revaklar ve on iki kapalı birim gösterilir. Kaynaklardan biri on bir öğrenci odası, diğeri on öğrenci odası ve bir müderris odası tarif eder. İkisinde de bir dershane bulunur.",
+      "sources": [
+        "schoolI1",
+        "schoolI0"
+      ]
+    },
+    {
+      "id": "izmit-hamam",
+      "name": "Süleyman Paşa Çifte Hamamı",
+      "city": "İzmit",
+      "period": "14. yüzyıl",
+      "size": [
+        11,
+        13
+      ],
+      "sheet": "Y02",
+      "slot": 6,
+      "note": "İki bölümün önünde yüksek birer kubbe, geride alçalan halvet kubbeleri ve külhan vardır. Kapı, baca ve cam ışıklıkların yerleri temsili tutuldu.",
+      "sources": [
+        "schoolI7",
+        "schoolI5"
+      ]
+    },
+    {
+      "id": "sogut-tomb",
+      "name": "Ertuğrul Gazi Türbesi",
+      "city": "Söğüt",
+      "period": "Çelebi Mehmed devri, 15. yüzyıl başı",
+      "size": [
+        6,
+        6
+      ],
+      "sheet": "Y03",
+      "slot": 1,
+      "note": "İlk türbenin planı ve kesin tarihi bilinmiyor. Altıgen plan ile taş ve tuğla sıraları mevcut yapıdan hareketle yorumlandı. Geç dönem çeşmeleri, bezemeler ve kitabeler eklenmedi.",
+      "sources": [
+        "sogut2",
+        "sogut3"
+      ]
+    },
+    {
+      "id": "sogut-grave",
+      "name": "Ertuğrul Gazi’nin açık mezarı",
+      "city": "Söğüt",
+      "period": "13. yüzyıl sonu",
+      "size": [
+        2.5,
+        4
+      ],
+      "sheet": "Y03",
+      "slot": 2,
+      "note": "Açık mezar geleneği kaynakta aktarılır. Toprak yüzey, sade işaretsiz taşlar ve bitki örtüsü tasarım tercihidir. Bir sonraki dönemde aynı konumda türbe gösterilir.",
+      "sources": [
+        "sogut3"
+      ]
+    },
+    {
+      "id": "sogut-cami",
+      "name": "Çelebi Sultan Mehmed Camii · İlk evre",
+      "city": "Söğüt",
+      "period": "Çelebi Mehmed devri, 15. yüzyıl başı",
+      "size": [
+        9,
+        7
+      ],
+      "sheet": "Y03",
+      "slot": 3,
+      "note": "İlk yapının ayakta kalan belirgin öğesi minare kaidesidir. Sekizgen kaide ve almaşık örgü izlendi. Altı küçük kubbe ve giriş saçağı varsayımsaldır. Bugünkü on iki kubbeli geç dönem camisi bu modele taşınmadı.",
+      "sources": [
+        "sogut0"
+      ]
+    },
+    {
+      "id": "darica-castle",
+      "name": "Darıca Kalesi",
+      "city": "Darıca",
+      "period": "Geç Bizans, 1329 kesiti",
+      "size": [
+        14,
+        11
+      ],
+      "sheet": "Y03",
+      "slot": 4,
+      "note": "Dairesel güneybatı burcu, büyük temel taşları ve tuğla kuşakları kaynakta tarif edilir. Kuruluş tarihi ile tam çevre duvarı belirsizdir. Kıyı kapısı, küçük garnizon yapısı ve mazgallar yorumlandı.",
+      "sources": [
+        "darica0",
+        "darica3"
+      ]
+    },
+    {
+      "id": "bursa-gumus",
+      "name": "Gümüşlü Kümbet · Bizans şapeli",
+      "city": "Bursa",
+      "period": "1326 öncesi ve ilk türbe evresi",
+      "size": [
+        8,
+        8
+      ],
+      "sheet": "Y03",
+      "slot": 5,
+      "note": "Eski plan çizimlerini inceleyen çalışmadaki yuvarlak gövde ile nartheks esas alındı. Kurşun kubbeli dış kütle manastır şapeli ile ilk türbe gösteriminde ortaktır. 19. yüzyılın sekizgen türbesi ayrı bir yapıdır.",
+      "sources": [
+        "gumus0",
+        "gumus1",
+        "gumus9"
+      ]
+    },
+    {
+      "id": "anadolu-hisar",
+      "name": "Anadolu Hisarı · İlk savunma çekirdeği",
+      "city": "İstanbul",
+      "period": "I. Bayezid devri, 14. yüzyıl sonu",
+      "size": [
+        12,
+        11
+      ],
+      "sheet": "Y03",
+      "slot": 6,
+      "note": "Kare başkule, yükseltilmiş ahşap köprü ve sıkı çevre duvarı ilk evreyi anlatır. Yapım yılı tartışmalıdır. II. Mehmed devrinde eklenen dış hisarpeçe ve büyük top burçları bu modelin dışında kalır.",
+      "sources": [
+        "castles0",
+        "castles1"
+      ]
+    },
+    {
+      "id": "valens",
+      "name": "Bozdoğan Kemeri · Valens",
+      "size": [
+        20,
+        4
+      ],
+      "city": "İstanbul",
+      "period": "Geç Roma ve Bizans çekirdeği",
+      "sheet": "Y04",
+      "slot": 1,
+      "note": "Valens devrine atfedilen iki katlı hattın kısa bir kesiti. Göz sayısı ve uzunluğu oyun ölçeğine uyarlandı. Sonraki dönem onarımları tüm hat boyunca aynı görünümü taşımaz.",
+      "sources": [
+        "valens0",
+        "valens5"
+      ]
+    },
+    {
+      "id": "cemberlitas",
+      "name": "Konstantin Sütunu · Çemberlitaş",
+      "size": [
+        5,
+        5
+      ],
+      "city": "İstanbul",
+      "period": "Komnenos onarımı sonrası gövde",
+      "sheet": "Y04",
+      "slot": 2,
+      "note": "Porfir gövde ve beyaz mermer başlık esas alındı. Demir takviyeler erken Bizans döneminde de bulunuyordu. Üstteki dönemsel haç ve sonraki kılıf gösterilmedi. Bilezikler silik, kaide ve basamaklar temsili tutuldu.",
+      "sources": [
+        "constantine0"
+      ]
+    },
+    {
+      "id": "kariye",
+      "name": "Khora Kilisesi · Kariye",
+      "size": [
+        12,
+        11
+      ],
+      "city": "İstanbul",
+      "period": "14. yüzyıl yapısı",
+      "sheet": "Y04",
+      "slot": 3,
+      "note": "Kubbe, yan şapel ile iç ve dış girişleri ayrı hacimlerdir. Minare eklenmeden önceki çekirdek gösterilir. II. Bayezid zamanında Atik Ali Paşa eliyle camiye çevrildi. Kaynaklar kesin tarih üzerinde birleşmiyor.",
+      "sources": [
+        "kariye0",
+        "kariyeDate0"
+      ]
+    },
+    {
+      "id": "zeyrek",
+      "name": "Pantokrator Kiliseleri · Zeyrek",
+      "size": [
+        17,
+        12
+      ],
+      "city": "İstanbul",
+      "period": "12. yüzyıl yapıları",
+      "sheet": "Y04",
+      "slot": 4,
+      "note": "Yandaki iki kilisenin arasında iki kubbeli dar bir şapel yer alır. Fetihten sonra medrese ve ibadet işlevleri birlikte görülür. Minare ile Osmanlı onarımları bu çekirdek modelde yer almaz.",
+      "sources": [
+        "zeyrek2",
+        "zeyrek5"
+      ]
+    },
+    {
+      "id": "irene",
+      "name": "Aya İrini",
+      "size": [
+        11,
+        17
+      ],
+      "city": "İstanbul",
+      "period": "Bizans bazilikası",
+      "sheet": "Y04",
+      "slot": 5,
+      "note": "Ön avlu, yüksek kasnak ve geniş yan kemerler bazilikayı ayırt eder. Yapının Osmanlı döneminde saray cephaneliği olarak kullanımı sonraki işlevini anlatır. İç düzen ve depolar canlandırılmadı.",
+      "sources": [
+        "irene2",
+        "ireneDate0",
+        "irene7"
+      ]
+    },
+    {
+      "id": "little-hagia",
+      "name": "Sergios ve Bakkhos · Küçük Ayasofya",
+      "size": [
+        11,
+        12
+      ],
+      "city": "İstanbul",
+      "period": "6. yüzyıl merkezî planı",
+      "sheet": "Y04",
+      "slot": 6,
+      "note": "Dalgalı kubbe ve çevre galerisi erken dönemin yorumudur. II. Bayezid devrinde Hüseyin Ağa camiye çevirdi. 1507 vakfiye özetinin tarihidir. Osmanlı revakları ve minare bu erken kütleye eklenmedi.",
+      "sources": [
+        "little0",
+        "little1"
+      ]
+    },
+    {
+      "id": "old-bedesten",
+      "name": "Eski Bedesten · İstanbul",
+      "size": [
+        15,
+        11
+      ],
+      "city": "İstanbul",
+      "period": "Fatih devri, yaklaşık 1460",
+      "sheet": "Y05",
+      "slot": 1,
+      "note": "Üç sırada on beş kubbe ile dört giriş çarşının ilk çekirdeğini anlatır. Mimari kabuk ve küçük ticaret öğeleri dışarıdan görülebilir. Genişleyen Kapalıçarşı sokakları ayrı bir ölçektedir.",
+      "sources": [
+        "istanbulbedesten0",
+        "istanbulbedesten3"
+      ]
+    },
+    {
+      "id": "beyazit",
+      "name": "Beyazıt Camii · İstanbul",
+      "size": [
+        18,
+        17
+      ],
+      "city": "İstanbul",
+      "period": "II. Bayezid devri, 1505",
+      "sheet": "Y05",
+      "slot": 2,
+      "note": "Geniş tabhâne kollarının uçlarına yerleştirilen minareler, iki yarım kubbe ve yanlardaki dörder küçük kubbe belirleyicidir. Avlu kısaltıldı. 1509 depremi sonrasına ait onarım ekleri ayrı katılmadı.",
+      "sources": [
+        "bayezid0",
+        "bayezid3"
+      ]
+    },
+    {
+      "id": "sehzade",
+      "name": "Şehzade Camii",
+      "size": [
+        15,
+        19
+      ],
+      "city": "İstanbul",
+      "period": "1548",
+      "sheet": "Y05",
+      "slot": 3,
+      "note": "Mimar Sinan’ın dört yarım kubbeli, köşelerde dört küçük kubbeli düzeni ve ikişer şerefeli minareleri izlenir. Kabartmalı taş süslemeler ve revaklar küçültüldü. Avluya sade bir su haznesi kondu.",
+      "sources": [
+        "sehzade0",
+        "sehzade1"
+      ]
+    },
+    {
+      "id": "edirne-yildirim",
+      "name": "Yıldırım Camii · Edirne",
+      "size": [
+        13,
+        14
+      ],
+      "city": "Edirne",
+      "period": "1397–1400",
+      "sheet": "Y05",
+      "slot": 4,
+      "note": "Dört eyvan, küçük merkez kubbesi, iki yan tabhâne ve beş gözlü giriş avlunun gerisine yerleşir. Yapıda eski bir Bizans yapısının kollarından yararlanıldığı kabul edilir. Tek minarenin yüksekliği ve örtüler temsili tutuldu.",
+      "sources": [
+        "edirnecamii1"
+      ]
+    },
+    {
+      "id": "gazi-mihal",
+      "name": "Gazi Mihal Bey Camii",
+      "size": [
+        13,
+        11
+      ],
+      "city": "Edirne",
+      "period": "1422",
+      "sheet": "Y05",
+      "slot": 5,
+      "note": "Orta kemeri yükseltilen giriş, iki kubbeli yan tabhâne ve arkada üçgen alınlık yapan tonozlu eyvan öne çıkar. TDV’nin 1752 depreminden sonraya bağladığı soğan biçimli minare pabucu eklenmedi. İlk minarenin biçimi varsayımsaldır.",
+      "sources": [
+        "gazi0",
+        "gazi3"
+      ]
+    },
+    {
+      "id": "edirne-bedesten",
+      "name": "Edirne Bedesteni",
+      "size": [
+        19,
+        8
+      ],
+      "city": "Edirne",
+      "period": "1417–1418",
+      "sheet": "Y05",
+      "slot": 6,
+      "note": "Eski Cami’ye gelir sağlayan çarşı iki sırada on dört kubbe, dört kapı, iki renkli taş ve tuğla dizileri, yüksek pencereler ve dış dükkân kemerleriyle gösterilir. Dükkân sayısı azaltıldı.",
+      "sources": [
+        "edirnebedesten1",
+        "edirnebedesten2"
+      ]
+    },
+    {
+      "id": "konya-alaeddin",
+      "name": "Alâeddin Camii ve iki kümbet",
+      "size": [
+        18,
+        13
+      ],
+      "city": "Konya",
+      "period": "1397, Selçuklu çekirdeği",
+      "sheet": "Y06",
+      "slot": 1,
+      "note": "Düz toprak damlı geniş harim ve mahmuzlu avlu duvarı iki Selçuklu kümbetini çevreler. Batıdaki ikinci kümbetin özgün üst örtüsü bilinmediğinden açık gösterildi. Cami ve avlunun düzensiz biçimi kısaltıldı.",
+      "sources": [
+        "alaeddin0"
+      ]
+    },
+    {
+      "id": "konya-palace",
+      "name": "Alâeddin Köşkü · II. Kılıçarslan",
+      "size": [
+        8,
+        7
+      ],
+      "city": "Konya",
+      "period": "1397, Karamanoğlu kullanımı",
+      "sheet": "Y06",
+      "slot": 2,
+      "note": "Burcun üstündeki kare cihannümâ, her cephede üç konsol, geniş balkon açıklığı ve yanlarda ikişer pencere tarihî tariften alındı. Ahşap korkuluk, çatı ve çini düzeni temsili yorumdur.",
+      "sources": [
+        "alaeddin1"
+      ]
+    },
+    {
+      "id": "konya-karatay",
+      "name": "Karatay Medresesi",
+      "size": [
+        12,
+        12
+      ],
+      "city": "Konya",
+      "period": "1397, 13. yüzyıl medresesi",
+      "sheet": "Y06",
+      "slot": 3,
+      "note": "Tek katlı ve kapalı avlulu kütlede gök ve beyaz mermer kapı vurgulandı. Kapı ile ana kütle arasındaki kayıp bölümlerin ilk planı tartışmalı. Kapının özgün konumu için farklı görüşler bulunur.",
+      "sources": [
+        "karatay1",
+        "konya9",
+        "konya2"
+      ]
+    },
+    {
+      "id": "konya-ince",
+      "name": "İnce Minareli Medrese",
+      "size": [
+        14,
+        12
+      ],
+      "city": "Konya",
+      "period": "1397, 1901 öncesi tam minare",
+      "sheet": "Y06",
+      "slot": 4,
+      "note": "Öndeki yüksek taçkapı, bitişik mescit ve sırlı tuğla minarenin iki şerefesi birlikte gösterilir. Kabartma şeritler geometrik motiflerle sadeleştirildi.",
+      "sources": [
+        "karatay0"
+      ]
+    },
+    {
+      "id": "konya-sircali",
+      "name": "Sırçalı Medrese",
+      "size": [
+        12,
+        16
+      ],
+      "city": "Konya",
+      "period": "1397, açık avlulu medrese",
+      "sheet": "Y06",
+      "slot": 5,
+      "note": "İki katlı revaklar avlunun uzun kenarlarındadır. Giriş ve ana eyvan birbirine bakar. Sivri kemerler ve mavi çini alanları uzaktan okunacak ölçüye getirildi.",
+      "sources": [
+        "sircali0"
+      ]
+    },
+    {
+      "id": "konya-mevlana",
+      "name": "Mevlânâ Türbesi · Kubbe-i Hadrâ",
+      "size": [
+        8,
+        8
+      ],
+      "city": "Konya",
+      "period": "1397, Karamanoğlu evresi",
+      "sheet": "Y06",
+      "slot": 6,
+      "note": "On altı dilimli yüksek çini gövde ile konik külâh belirleyicidir. Sırlı yüzeyin tonu ve alt kütlenin görünümü yoruma açıktır. Osmanlı semâhânesi ve geç dönem kanatları bu modele eklenmedi.",
+      "sources": [
+        "mevlana0",
+        "mevlana3"
+      ]
+    },
+    {
+      "id": "amasya-fort",
+      "name": "Harşena Kalesi",
+      "size": [
+        18,
+        13
+      ],
+      "city": "Amasya",
+      "period": "1555, üst kale kesiti",
+      "sheet": "Y07",
+      "slot": 1,
+      "note": "Kayaya oturan üst savunma hattı, kademeli surlar, merdivenler ve iç kısımda bir sarnıç yer alır. Yeşilırmak’a inen sekiz kademenin tamamı bu kesite sığdırılmadı. Kaya yükseltisi ve sur kesimi temsilen gösteriliyor.",
+      "sources": [
+        "harsena1",
+        "harsena4"
+      ]
+    },
+    {
+      "id": "amasya-rock",
+      "name": "Pontus Kral Kaya Mezarları · Doğu grubu",
+      "size": [
+        17,
+        7
+      ],
+      "city": "Amasya",
+      "period": "1555, Helenistik mezarların kaya izleri",
+      "sheet": "Y07",
+      "slot": 2,
+      "note": "Güneye bakan doğu grubunda soldan sağa C yuvarlak, B ve daha alçaktaki A alınlıklı cephelidir. Merdivenler ve yüksek kapı açıklıkları kayadan çıkarıldı. A ve B’nin Helenistik sütunları 1555 için kesin olarak bilinmediğinden sağlam şekilde gösterilmedi.",
+      "sources": [
+        "harsena2",
+        "tombABC0",
+        "tombABC1"
+      ]
+    },
+    {
+      "id": "amasya-gok",
+      "name": "Gökmedrese Camii ve bitişik türbe",
+      "size": [
+        13,
+        13
+      ],
+      "city": "Amasya",
+      "period": "1555, 13. yüzyıl yapısı",
+      "sheet": "Y07",
+      "slot": 3,
+      "note": "Yedi basamaklı giriş, iki köşe kulesi, anıtsal pencere nişleri ve morla turkuazın görüldüğü sekizgen türbe kasnağı bir aradadır. Kuzeydoğuya bitişik türbenin sahibi bilinmiyor. Seyfeddin Torumtay’ın kendi türbesi sokağın karşısındadır.",
+      "sources": [
+        "gok0",
+        "bimar4",
+        "gokD1"
+      ]
+    },
+    {
+      "id": "amasya-bimar",
+      "name": "Amasya Dârüşşifâsı",
+      "size": [
+        12,
+        15
+      ],
+      "city": "Amasya",
+      "period": "1555, 1308–1309 yapısı",
+      "sheet": "Y07",
+      "slot": 4,
+      "note": "İlhanlı yapısının karşılıklı iki eyvanı, uzun kenarlarda sivri kemerli revakları ve taş bezemeli giriş kapısı izlenir. Hasta odalarının sayısı ve tonoz yükseklikleri oyun ölçeğinde sadeleştirildi.",
+      "sources": [
+        "bimar0",
+        "bimar3"
+      ]
+    },
+    {
+      "id": "amasya-bayezid",
+      "name": "II. Bayezid Camii ve külliye kanatları",
+      "size": [
+        20,
+        15
+      ],
+      "city": "Amasya",
+      "period": "1555, 1486 yapısı",
+      "sheet": "Y07",
+      "slot": 5,
+      "note": "Ana eksende iki, yanlarda üçer kubbe vardır. Ön cephenin sol minaresindeki düşey kırmızı çizgiler ve sağdakinin zikzak deseni ayrı işlendi. Külliye kanatlarının hücre sayısı azaltıldı.",
+      "sources": [
+        "amasya0",
+        "burmali5"
+      ]
+    },
+    {
+      "id": "amasya-burmali",
+      "name": "Burmalı Minare Camii ve bitişik türbe",
+      "size": [
+        11,
+        13
+      ],
+      "city": "Amasya",
+      "period": "1555, minare ekleri öncesi",
+      "sheet": "Y07",
+      "slot": 6,
+      "note": "Güncel ad yerin tanınması içindir. Ahşap minare 1602–1603 yangını, taş minare 1730–1731 yangını sonrası aktarıldığından ikisi de eklenmedi. Eksen üzerindeki üç kiremit kubbenin ve türbenin piramidal örtüsünün 1555 biçimi belirsizdir.",
+      "sources": [
+        "burmalitarih0",
+        "burmalitarih4",
+        "burmali7"
+      ]
+    }
+  ],
+  "sources": {
+    "gatesB0": {
+      "title": "Kültür Portalı · Hisar Kapısı",
+      "url": "http://kulturportali.gov.tr/turkiye/bursa/kulturenvanteri/hisar-saltanat-kapisi"
+    },
+    "gatesB2": {
+      "title": "Kültür Portalı · Bursa Surları",
+      "url": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/bursa-surlari"
+    },
+    "gatesB3": {
+      "title": "Bursa Büyükşehir Belediyesi · Zindan Kapı kazıları",
+      "url": "https://www.bursa.bel.tr/haber/zindan-kapi-gun-yuzune-cikiyor-2"
+    },
+    "gatesB5": {
+      "title": "Bursa Alan Başkanlığı · Bursa Surları",
+      "url": "https://alanbaskanligi.bursa.bel.tr/bursa-surlari"
+    },
+    "markets0": {
+      "title": "TDV İslâm Ansiklopedisi · Koza Hanı",
+      "url": "https://islamansiklopedisi.org.tr/koza-hani"
+    },
+    "markets6": {
+      "title": "Bursa Alan Başkanlığı · Koza Han",
+      "url": "https://alanbaskanligi.bursa.bel.tr/koza-han-yeni-han-han-i-cedid-simkes-han-sirmakes-han-acem-han-beylik-han-yeni-kervansaray"
+    },
+    "markets4": {
+      "title": "Kültür Portalı · Yıldırım Bayezid Bedesteni",
+      "url": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/yildirim-beyazid-bedesteni"
+    },
+    "markets3": {
+      "title": "Bursa’da Kültür · Bedesten",
+      "url": "https://bursadakultur.org/carsi3.htm"
+    },
+    "mosquesB2": {
+      "title": "TDV İslâm Ansiklopedisi · Murâdiye Külliyesi, Bursa",
+      "url": "https://islamansiklopedisi.org.tr/muradiye-kulliyesi--bursa"
+    },
+    "mosquesB3": {
+      "title": "Bursa Büyükşehir Belediyesi · Muradiye rehberi",
+      "url": "https://www.bursa.bel.tr/storage/medya/yayinlar/c91ryjofbq0cgk.pdf"
+    },
+    "mosquesB4": {
+      "title": "Kültür Portalı · Bursa Muradiye Camii",
+      "url": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/muradiye-camii"
+    },
+    "mosquesB7": {
+      "title": "TDV İslâm Ansiklopedisi · Yıldırım Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/yildirim-kulliyesi"
+    },
+    "mosquesB0": {
+      "title": "Fatih Sultan Mehmet Vakıf Üniversitesi · Bursa minarelerinin geçirdiği onarımlar",
+      "url": "https://acikerisim.fsm.edu.tr/server/api/core/bitstreams/41371039-2b03-4d83-bc7c-6dcd05a19cfc/content"
+    },
+    "mosquesB1": {
+      "title": "Bursa İl Kültür ve Turizm Müdürlüğü · Camiler",
+      "url": "https://bursa.ktb.gov.tr/TR-70236/camiler.html"
+    },
+    "gatesI2": {
+      "title": "Kültür Portalı · İznik Surları",
+      "url": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/znik-surlari"
+    },
+    "gatesI0": {
+      "title": "Amisos · Nikaia surlarının mimarisi",
+      "url": "https://dergipark.org.tr/en/download/article-file/3035520"
+    },
+    "mosquesI0": {
+      "title": "TDV İslâm Ansiklopedisi · Hacı Özbek Camii",
+      "url": "https://islamansiklopedisi.org.tr/haci-ozbek-camii"
+    },
+    "mosquesI1": {
+      "title": "İznik Belediyesi · Yeşil Cami",
+      "url": "https://iznik.bel.tr/tr/sayfa/yesil-cami-55"
+    },
+    "mosquesI2": {
+      "title": "TDV İslâm Ansiklopedisi · Yeşilcami Külliyesi, İznik",
+      "url": "https://islamansiklopedisi.org.tr/yesilcami-kulliyesi--iznik"
+    },
+    "schoolI0": {
+      "title": "TDV İslâm Ansiklopedisi · İznik",
+      "url": "https://islamansiklopedisi.org.tr/iznik"
+    },
+    "schoolI1": {
+      "title": "Kültür Portalı · Süleyman Paşa Medresesi",
+      "url": "https://kulturportali.gov.tr/turkiye/bursa/gezilecekyer/suleyman-pasa-medresesi"
+    },
+    "schoolI5": {
+      "title": "Kültür Portalı · Süleymanpaşa Hamamı",
+      "url": "http://www.kulturportali.gov.tr/turkiye/kocaeli/kulturenvanteri/suleymanpasa-hamami-dere-hamami"
+    },
+    "schoolI7": {
+      "title": "Kocaeli Büyükşehir Belediyesi · Tarihî ve kültürel miras",
+      "url": "https://www.kocaeli.bel.tr/tarihi-ve-kulturel-miras.html"
+    },
+    "sogut0": {
+      "title": "TDV İslâm Ansiklopedisi · Çelebi Sultan Mehmed Camii, Söğüt",
+      "url": "https://islamansiklopedisi.org.tr/celebi-sultan-mehmed-camii--sogut"
+    },
+    "sogut2": {
+      "title": "Söğüt Belediyesi · Ertuğrulgazi Türbesi",
+      "url": "https://sogut.bel.tr/ertugrulgazi-turbesi"
+    },
+    "sogut3": {
+      "title": "Bilecik İl Kültür ve Turizm Müdürlüğü · Ertuğrul Gazi Türbesi",
+      "url": "https://bilecik.ktb.gov.tr/TR-69107/ertugrul-gazi-turbesi.html"
+    },
+    "darica0": {
+      "title": "Kocaeli Ansiklopedisi · Darıca Kalesi",
+      "url": "https://www.kocaeliansiklopedisi.com/Default/MaddeDetay/310"
+    },
+    "darica3": {
+      "title": "Kocaeli Tarihi · Darıca Kalesi",
+      "url": "http://kocaelitarihi.com/places/darica-kalesi"
+    },
+    "gumus0": {
+      "title": "Semavi Eyice · Bursa’da Osman ve Orhan Gazi türbeleri",
+      "url": "https://dergipark.org.tr/tr/download/article-file/6424774"
+    },
+    "gumus1": {
+      "title": "TDV İslâm Ansiklopedisi · Osman Gazi Türbesi",
+      "url": "https://islamansiklopedisi.org.tr/osman-gazi-turbesi"
+    },
+    "gumus9": {
+      "title": "Kültür Portalı · Osman Gazi Türbesi",
+      "url": "http://www.kulturportali.gov.tr/turkiye/bursa/kulturenvanteri/osman-gazi-turbesi"
+    },
+    "castles0": {
+      "title": "TDV İslâm Ansiklopedisi · Anadoluhisarı",
+      "url": "https://islamansiklopedisi.org.tr/anadoluhisari"
+    },
+    "castles1": {
+      "title": "İBB · Anadolu Hisarı Müzesi",
+      "url": "https://ataturkkitapligi.ibb.gov.tr/tr/Kitaplik/Muzelerimiz/Anadolu-Hisari-Muzesi/15"
+    },
+    "valens0": {
+      "title": "TDV İslâm Ansiklopedisi · Bozdoğan Kemeri",
+      "url": "http://islamansiklopedisi.org.tr/bozdogan-kemeri"
+    },
+    "valens5": {
+      "title": "Fatih Kaymakamlığı · Bozdoğan Su Kemeri",
+      "url": "https://fatih.gov.tr/bozdogan-su-kemeri"
+    },
+    "constantine0": {
+      "title": "Columbia Üniversitesi · Column of Constantine",
+      "url": "https://mcid.mcah.columbia.edu/istanbul-documentation-project/column-constantine"
+    },
+    "kariye0": {
+      "title": "TDV İslâm Ansiklopedisi · Kariye Camii",
+      "url": "https://islamansiklopedisi.org.tr/kariye-camii"
+    },
+    "kariyeDate0": {
+      "title": "Kariye Müzesi Sanat Tarihi Raporu",
+      "url": "https://dergipark.org.tr/tr/download/article-file/807474"
+    },
+    "zeyrek2": {
+      "title": "TDV İslâm Ansiklopedisi · Zeyrek Kilise Camii",
+      "url": "https://islamansiklopedisi.org.tr/zeyrek-kilise-camii"
+    },
+    "zeyrek5": {
+      "title": "Büyük İstanbul Tarihi · Osmanlı İstanbul’unda geleneksel eğitim ve ulemâ",
+      "url": "https://istanbultarihi.ist/331-osmanli-istanbulunda-geleneksel-egitim-ve-ulema"
+    },
+    "irene2": {
+      "title": "Büyük İstanbul Tarihi · Bizans dönemi mimarisi",
+      "url": "https://istanbultarihi.ist/assets/uploads/pdf/istanbulun-bizans-donemi-mimarisi-298.pdf"
+    },
+    "irene7": {
+      "title": "Küre Ansiklopedi · Aya İrini Kilise Müzesi",
+      "url": "https://kureansiklopedi.com/tr/detay/aya-irini-kilise-muzesi-a808d"
+    },
+    "ireneDate0": {
+      "title": "İstanbul Araştırmaları Enstitüsü · Osmanlı döneminde Aya İrini",
+      "url": "https://www.iae.org.tr/Repo/StaticContent/Attachments/2013_Ar.pdf"
+    },
+    "little0": {
+      "title": "TDV İslâm Ansiklopedisi · Küçük Ayasofya Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/kucuk-ayasofya-kulliyesi"
+    },
+    "little1": {
+      "title": "DergiPark · Hüseyin Ağa ve Küçük Ayasofya vakfiyesi",
+      "url": "https://dergipark.org.tr/tr/download/article-file/3768667"
+    },
+    "istanbulbedesten0": {
+      "title": "TDV İslâm Ansiklopedisi · Bedesten",
+      "url": "https://islamansiklopedisi.org.tr/bedesten"
+    },
+    "istanbulbedesten3": {
+      "title": "İstanbul İl Kültür ve Turizm Müdürlüğü · Çarşılar ve bedestenler",
+      "url": "https://istanbul.ktb.gov.tr/TR-276803/carsilar-bedestenler.html"
+    },
+    "bayezid0": {
+      "title": "TDV İslâm Ansiklopedisi · Beyazıt II Camii ve Külliyesi",
+      "url": "http://islamansiklopedisi.org.tr/beyazit-ii-camii-ve-kulliyesi--istanbul"
+    },
+    "bayezid3": {
+      "title": "Fatih Kaymakamlığı · Beyazıt Camii",
+      "url": "https://fatih.gov.tr/beyazit-camii-ve-sultan-ii-beyazid-han-turbesi"
+    },
+    "sehzade0": {
+      "title": "TDV İslâm Ansiklopedisi · Şehzade Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/sehzade-kulliyesi"
+    },
+    "sehzade1": {
+      "title": "Kültür Portalı · Şehzade Camii",
+      "url": "https://www.kulturportali.gov.tr/turkiye/istanbul/gezilecekyer/sehzade-camii"
+    },
+    "edirnecamii1": {
+      "title": "TDV İslâm Ansiklopedisi · Yıldırım Camii, Edirne",
+      "url": "https://islamansiklopedisi.org.tr/yildirim-camii--edirne"
+    },
+    "gazi0": {
+      "title": "TDV İslâm Ansiklopedisi · Gazi Mihal Bey Camii",
+      "url": "https://islamansiklopedisi.org.tr/gazi-mihal-bey-camii"
+    },
+    "gazi3": {
+      "title": "Kültür Portalı · Gazi Mihal Bey Camii",
+      "url": "https://www.kulturportali.gov.tr/turkiye/edirne/kulturenvanteri/gazi-mihal-bey-camii"
+    },
+    "edirnebedesten1": {
+      "title": "Kültür Portalı · Edirne Bedesten Çarşısı",
+      "url": "https://www.kulturportali.gov.tr/turkiye/edirne/kulturenvanteri/bedesten-carsisi"
+    },
+    "edirnebedesten2": {
+      "title": "Edirne Belediyesi · Bedesten Çarşısı",
+      "url": "http://www.edirne.bel.tr/kultur/detay?kulturid=af44f1fc-f08d-43e3-b4cd-7822915a64e0"
+    },
+    "alaeddin0": {
+      "title": "TDV İslâm Ansiklopedisi · Konya Alâeddin Camii",
+      "url": "https://islamansiklopedisi.org.tr/alaeddin-camii--konya"
+    },
+    "alaeddin1": {
+      "title": "TDV İslâm Ansiklopedisi · Alâeddin Köşkü",
+      "url": "https://islamansiklopedisi.org.tr/alaeddin-kosku"
+    },
+    "karatay1": {
+      "title": "TDV İslâm Ansiklopedisi · Karatay Medresesi",
+      "url": "https://islamansiklopedisi.org.tr/karatay-medresesi"
+    },
+    "konya9": {
+      "title": "Kültür Portalı · Karatay Medresesi",
+      "url": "https://www.kulturportali.gov.tr/turkiye/konya/gezilecekyer/karatay-medresesi-cini-eserler-muzesi"
+    },
+    "konya2": {
+      "title": "Konya-Karatay Medresesi’nin Taçkapısı Üzerine Yeniden Düşünmek",
+      "url": "https://dergipark.org.tr/tr/pub/usad/article/1541121"
+    },
+    "karatay0": {
+      "title": "TDV İslâm Ansiklopedisi · İnce Minareli Medrese",
+      "url": "https://islamansiklopedisi.org.tr/ince-minareli-medrese"
+    },
+    "sircali0": {
+      "title": "TDV İslâm Ansiklopedisi · Sırçalı Medrese",
+      "url": "http://islamansiklopedisi.org.tr/sircali-medrese"
+    },
+    "mevlana0": {
+      "title": "TDV İslâm Ansiklopedisi · Mevlânâ Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/mevlana-kulliyesi"
+    },
+    "mevlana3": {
+      "title": "İstem · Kubbe-i Hadrâ’nın Karamanoğlu döneminden günümüze değişen çinileri",
+      "url": "https://dergipark.org.tr/tr/pub/istem/article/833936"
+    },
+    "harsena1": {
+      "title": "Amasya Belediyesi · Harşena Kalesi",
+      "url": "https://amasya.bel.tr/muzeler/harsena-kalesi"
+    },
+    "harsena4": {
+      "title": "Kültür Varlıkları ve Müzeler Genel Müdürlüğü · Harşena ve mezarlar",
+      "url": "https://kvmgm.ktb.gov.tr/TR-137900/harsena-dagi-ve-pontus-kral-kaya-mezarlari-amasya-2015.html"
+    },
+    "harsena2": {
+      "title": "Amasya Belediyesi · Kral Kaya Mezarlıkları",
+      "url": "https://amasya.bel.tr/muzeler/kral-kaya-mezarliklari"
+    },
+    "tombABC0": {
+      "title": "Robert Fleischer · The Rock-Tombs of the Pontic Kings in Amaseia",
+      "url": "https://antikmuseet.au.dk/fileadmin/www.antikmuseet.au.dk/Pontosfiler/BSS_9/BSS9_06_fleischer.pdf"
+    },
+    "tombABC1": {
+      "title": "American Journal of Archaeology · Die Felsgräber der Könige von Pontos in Amasya",
+      "url": "https://ajaonline.org/book-review/3734"
+    },
+    "gok0": {
+      "title": "TDV İslâm Ansiklopedisi · Gökmedrese Camii",
+      "url": "https://islamansiklopedisi.org.tr/gokmedrese-camii"
+    },
+    "bimar4": {
+      "title": "Kültür Portalı · Amasya Gök Medrese",
+      "url": "https://www.kulturportali.gov.tr/turkiye/amasya/gezilecekyer/gok-medrese"
+    },
+    "gokD1": {
+      "title": "TDV İslâm Ansiklopedisi · Gökmedrese Camii, basılı madde",
+      "url": "https://cdn2.islamansiklopedisi.org.tr/dosya/14/C14004966.pdf"
+    },
+    "bimar0": {
+      "title": "TDV İslâm Ansiklopedisi · Amasya Dârüşşifâsı",
+      "url": "https://islamansiklopedisi.org.tr/amasya-darussifasi"
+    },
+    "bimar3": {
+      "title": "Archnet · Amasya Bimarhanesi",
+      "url": "https://www.archnet.org/sites/3611"
+    },
+    "amasya0": {
+      "title": "TDV İslâm Ansiklopedisi · Beyazıt II Camii ve Külliyesi, Amasya",
+      "url": "https://islamansiklopedisi.org.tr/beyazit-ii-camii-ve-kulliyesi--amasya"
+    },
+    "burmali5": {
+      "title": "Amasya Belediyesi · Sultan II. Bayezid Külliyesi",
+      "url": "https://kentrehberi.amasya.bel.tr/kategoriler/ibadethaneler/sultan-ii-bayezid-kulliyesi"
+    },
+    "burmalitarih0": {
+      "title": "TDV İslâm Ansiklopedisi · Burmalı Minare Camii ve Türbesi",
+      "url": "https://islamansiklopedisi.org.tr/burmali-minare-camii-ve-turbesi"
+    },
+    "burmalitarih4": {
+      "title": "Türkiye Turizm Ansiklopedisi · Burmalı Minare Camii",
+      "url": "https://turkiyeturizmansiklopedisi.com/burmali-minare-camii"
+    },
+    "burmali7": {
+      "title": "Kültür Portalı · Burmalı Minare Camii ve Cumudar Türbesi",
+      "url": "https://www.kulturportali.gov.tr/turkiye/amasya/gezilecekyer/burmali-mnare-cam-ve-cumudar-turbes"
+    }
+  }
+}

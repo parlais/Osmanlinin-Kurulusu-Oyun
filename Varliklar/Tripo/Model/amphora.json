@@ -1,0 +1,15 @@
+{
+  "asset": "amphora",
+  "source_model_id": "01a2c568-f628-7b10-99a9-355a90230f7a",
+  "export_id": "01a2c569-77e4-7393-856d-60cc5ea5f922",
+  "task_id": "01a2c569-77da-7a9e-8440-761ea93dd3a3",
+  "bytes": 6422856,
+  "sha256": "a0fb2f13523a85913ed55f563d22568139602bb5a368ba676597c2654632870d",
+  "triangles": 11728,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

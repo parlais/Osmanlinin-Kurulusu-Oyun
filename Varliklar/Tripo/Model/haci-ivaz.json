@@ -1,0 +1,15 @@
+{
+  "asset": "haci-ivaz",
+  "source_model_id": "01a2c596-630b-7bc1-ad64-cbb7728ab417",
+  "export_id": "01a2c596-69f7-7f1f-b89b-963ae2923426",
+  "task_id": "01a2c596-69ed-7718-a515-db156eb71cad",
+  "bytes": 5966708,
+  "sha256": "6a1394941fdacbd7bd30875387df13d516abb2935b58eda2ffc7bd1d77a95c38",
+  "triangles": 11722,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

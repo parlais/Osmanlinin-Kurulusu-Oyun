@@ -1,0 +1,27 @@
+{
+  "id": "archer",
+  "source": "01a2c515-40b0-764a-9642-3763fd641075",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6ef-09a6-7105-8e8f-b7b694c9b14d"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6ef-19d9-748e-8eeb-2dc1a89f999a"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6ef-369b-7320-be9b-6facf8d23632"
+    },
+    {
+      "name": "look_around",
+      "task": "01a2c6ef-5463-7e2d-9ccb-03172e61359c"
+    }
+  ],
+  "model": "01a2c6ee-fb2e-7e87-9d92-c2cb1790c377",
+  "rig": "01a2c6ee-bb5a-7791-b34e-a067fc08a151",
+  "task": "01a2c6ef-7096-7496-a7e3-cff31fd85a9b",
+  "export": "01a2c6ef-b0c3-75ae-92d1-b41b14856cf9",
+  "sha256": "b2763ad925f7693542e559bb8d846ec56d2b96cd0b59d83d82ed601a06c36935"
+}

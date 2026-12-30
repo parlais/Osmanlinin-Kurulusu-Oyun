@@ -1,0 +1,695 @@
+{
+  "id": "malta",
+  "name": "Malta",
+  "center": [35.89308, 14.51978],
+  "epochs": [
+    {
+      "year": 1565,
+      "label": "Saint Elmo kuşatması",
+      "focus": "elmo",
+      "scene": "malta"
+    },
+    {
+      "year": 1565.5,
+      "label": "Birgu ve Senglea savunması",
+      "focus": "kastilya",
+      "scene": "malta"
+    }
+  ],
+  "note": "1565 Büyük Kuşatması sırasında Büyük Liman ve Marsamxett. İlk görünüm Saint Elmo düşmeden öncesini, ikincisi Birgu ve Senglea’ya yönelen yaz taarruzlarını gösterir. Sciberras’ta Valletta henüz kurulmamıştı. Tahkimat izleri ile yapıların yönleri yaklaşık, liman dolgularından önceki koylar şematiktir.",
+  "sources": [
+    {
+      "id": "camocio",
+      "title": "UNESCO • Camocio’nun 1565 Malta haritaları",
+      "url": "https://media.unesco.org/sites/default/files/webform/mow001/czechrepublic_malta_camociomaps_eng.pdf",
+      "note": "Venedik’te yayımlanan kuşatma haritasının dört baskı durumu. Temmuzda Senglea’ya denizden yönelen hücum ve eylül baskısı birbirinden ayrılır."
+    },
+    {
+      "id": "plan",
+      "title": "Renaissance Quarterly • 1565 kuşatmasının haritaları",
+      "url": "https://www.journals.uchicago.edu/doi/full/10.1017/rqx.2022.105",
+      "note": "Béatrizet’nin gravüründe kuzey sol üsttedir. Sciberras, Birgu ve Senglea burunları ile her birini koruyan hisar anlatılır."
+    },
+    {
+      "id": "gravur",
+      "title": "Royal Collection Trust • RCIN 721033.l",
+      "url": "https://militarymaps.rct.uk/ottoman-habsburg-wars-1521-1791/the-siege-of-malta-1565-malta-independent-political-entity-35deg5500n-14deg2600eplate-xi-an-overview",
+      "note": "Matteo Pérez d’Aleccio, levha XI, 1582. 1565 kuşatmasının genel görünüşü ve topçu mevzileri. Perspektifli baskı doğrudan ölçüm için kullanılmadı."
+    },
+    {
+      "id": "kusatma",
+      "title": "Royal Collection Trust • 1565 Malta kuşatması",
+      "url": "https://militarymaps.rct.uk/ottoman-habsburg-wars-1521-1791/the-siege-of-malta-1565-malta-independent-political-entity-35deg5500n-14deg2600e",
+      "note": "18 Mayıs–11 Eylül 1565 kuşatmasını anlatan gravür dizisi. Levhalar 1582’de basıldı."
+    },
+    {
+      "id": "birgu",
+      "title": "Royal Collection Trust • Birgu ve Saint Angelo",
+      "url": "https://www.rct.uk/collection/721033.h",
+      "note": "RCIN 721033.h, 6 Temmuz 1565’te Birgu ve Saint Angelo’ya yönelen saldırı."
+    },
+    {
+      "id": "elmo",
+      "title": "Heritage Malta • Saint Elmo Kalesi",
+      "url": "https://heritagemalta.mt/explore/fort-st-elmo-national-war-museum",
+      "note": "Sciberras burnundaki savunma noktasının 1551 sonrasındaki tahkimatı."
+    },
+    {
+      "id": "yildiz",
+      "title": "École française de Rome • XVI. yüzyılda Saint Elmo",
+      "url": "https://books.openedition.org/efr/117?dir=prev",
+      "note": "Belge 2, 1552’de Pietro Prato’nun tasarladığı yıldız biçimli kale ve kara yönündeki hendeği."
+    },
+    {
+      "id": "haziran",
+      "title": "J. F. Grima • Saint Elmo’nun düşüşü",
+      "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/69848/1/Grima_Joseph%20F._The%20loss%20of%20Fort%20St%20Elmo%2C%201565_The%20Sunday%20Times%20of%20Malta_2020_7_21.pdf",
+      "note": "Malta Üniversitesi arşivi. 23 Haziran 1565 son hücumu ve daha sonra kurulan Valletta."
+    },
+    {
+      "id": "angelo",
+      "title": "Heritage Malta • Saint Angelo Kalesi",
+      "url": "https://heritagemalta.mt/explore/fort-st-angelo",
+      "note": "1530’dan sonra tarikatın karargâhı olan Ortaçağ kalesi ve 1565 kuşatmasındaki konumu."
+    },
+    {
+      "id": "senglea",
+      "title": "Malta Restorasyon Müdürlüğü • Senglea tahkimatı",
+      "url": "https://restawr.gov.mt/wp-content/uploads/2024/04/ERDF-BOOK-2015.pdf",
+      "note": "S. 284, 1552’deki ilk kule, 1553’te başlatılan çevre suru ve yel değirmenleriyle anılan eski tepe."
+    },
+    {
+      "id": "hisar",
+      "title": "Büyük Liman’da savunmanın gelişimi, 1530–1565",
+      "url": "https://futouristic.scholasticahq.com/article/141967-the-defensive-developments-in-the-grand-harbour-and-their-role-in-the-great-siege-of-1565-1530-1565.pdf",
+      "note": "Isola yarımadasının boynunda Saint Michael ve Saint Elmo’nun alınışına dair bölüm 4. Şekil 4.2 ikinci evrenin başlangıcını destekler."
+    },
+    {
+      "id": "zincir",
+      "title": "Büyük Liman • Senglea ve Birgu savunması",
+      "url": "https://futouristic.scholasticahq.com/article/141967.pdf",
+      "note": "Şekil 2.1 ve 2.3. İki yarımada arasındaki zincirin 1564’te yenilenmesi ve Saint Angelo önündeki batarya."
+    },
+    {
+      "id": "kastilya",
+      "title": "Birgu Città Vittoriosa • Şövalye konakları ve mevzileri",
+      "url": "https://birgu-a2020vision.org/auberges-posts-and-gates",
+      "note": "Kalkara üzerindeki savunma kesiminin Kastilyalı şövalyelere ayrılması, kısa süreli gedik ve Birgu’daki eski Fransa Hanı."
+    },
+    {
+      "id": "sokak",
+      "title": "The Malta Independent • Birgu’da Fransız konakları",
+      "url": "https://www.independent.com.mt/articles/2007-01-10/news/the-auberges-of-france-in-birgu-167442",
+      "note": "Birgu meydanından Kastilya mevzisine giden Strada della Castiglia, günümüzde Hilda Tabone. Hanların tarihî dizilişi."
+    },
+    {
+      "id": "fransa",
+      "title": "Fondazzjoni Kottonera • Auberge de France",
+      "url": "https://www.kottonera.mt/things_to_do/auberge-of-france",
+      "note": "Yaklaşık 1533’te eski bir yapının Fransız şövalyelerinin konağına dönüşmesi. Konum vakfın harita kaydıyla eşleştirildi."
+    },
+    {
+      "id": "hastane",
+      "title": "Vittoriosa Tarih Derneği • İlk Sacra Infermeria",
+      "url": "https://vittoriosahistorica.org/Leaflets/Sacra-Infermeria.pdf",
+      "note": "Hastanenin liman girişine bakan yeri, Kasım 1532 temel töreni ve 1533’te hizmete açılması."
+    },
+    {
+      "id": "tip",
+      "title": "BMJ Military Health • Malta kuşatmasında sağlık hizmetleri",
+      "url": "https://militaryhealth.bmj.com/content/160/1/79",
+      "note": "D’Aleccio freskinde hastanenin konumu belirlenir. Kastilya mevzisi yakınındaki hastanenin önündeki bazı evlerin kaldırılması anlatılır."
+    },
+    {
+      "id": "manastir",
+      "title": "Times of Malta • Birgu ve Santa Venera armaları",
+      "url": "https://timesofmalta.com/article/Heraldic-coats-of-arms-in-Birgu-and-Santa-Venera.533886",
+      "note": "İlk hastane binası 1652’de Benedikten manastırı oldu. Bugünkü yer tespiti bu sürekliliğe dayanır."
+    },
+    {
+      "id": "lawrenz",
+      "title": "S. Fiorini • Birgu’da San Lawrenz, 1530 öncesi",
+      "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/8509/1/St%20Lawrence%20of%20Birgu.pdf",
+      "note": "Malta Üniversitesi, Symposia Melitensia 11. Birgu eski kilisesinin Ortaçağ kayıtları ve çevresindeki daha küçük kiliseler."
+    },
+    {
+      "id": "kent",
+      "title": "Malta Üniversitesi • 1565 kuşatmasının temsilleri",
+      "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/133906/1/%281994%29%20Maltese%20Cross%20Peter%20Serrac%20Inglott%2BCharles%20Camilleri%281485.pdf",
+      "note": "1565 kuşatma haritaları ile 1566’da başlayan Valletta kuruluşunu ayırır."
+    },
+    {
+      "id": "yenilenen-kilise",
+      "title": "Din l-Art Ħelwa • Birgu yürüyüş rehberi",
+      "url": "https://dinlarthelwa.org/wp-content/uploads/2011/10/birgu_walks3.pdf",
+      "note": "San Lawrenz Kilisesi’nin 1532 yangınından sonra Rönesans üslubunda yeniden yapımı ve 1681 sonrasındaki değişiklikler."
+    },
+    {
+      "id": "yel",
+      "title": "Malta Üniversitesi • Gozo değirmenleri",
+      "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/76556/1/From_wheat_to_bread_through_the_Gozo_windmills_1997.pdf",
+      "note": "Nelli ve Lafreri gravürlerinde Saint Michael çevresinde bir veya iki yel değirmeni görülür."
+    },
+    {
+      "id": "mil",
+      "title": "eMalta • Yel değirmenleri",
+      "url": "https://emalta.com/Windmills.html",
+      "note": "Senglea’daki ilk değirmenler ahşap gövdenin merkezî bir direk üzerinde döndüğü tipte yorumlanır."
+    },
+    {
+      "id": "salvo",
+      "title": "New World Encyclopedia • 1565 Malta kuşatması",
+      "url": "https://www.newworldencyclopedia.org/entry/Siege_of_Malta_%281565%29",
+      "note": "De Guiral’in deniz seviyesindeki bataryasının beş topu ve denizden hücuma karşı kullanılması."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "WGS84 konumları, kalıntılar ve akarsu izleri güncel haritadan alındı. Adlar, kullanım tarihleri ve eksik kesimler tarihî kaynaklara göre yorumlandı."
+    }
+  ],
+  "places": [
+    {
+      "id": "elmo",
+      "name": "Saint Elmo Kalesi",
+      "point": [35.901978, 14.518627],
+      "model": "st-elmo",
+      "from": 1552,
+      "to": 1565.5,
+      "accuracy": "yaklaşık",
+      "note": "İki limanın arasındaki Sciberras burnunu tutan küçük yıldız kale. 1552 yapısının üzerine eklenen sonraki dış savunmalar gösterilmez.",
+      "sources": [ "elmo", "yildiz", "plan", "haziran", "osm" ],
+      "yaw": -0.98,
+      "osm": "relation/7893491"
+    },
+    {
+      "id": "elmo-sonra",
+      "name": "Saint Elmo • Osmanlıların aldığı kale",
+      "point": [35.901978, 14.518627],
+      "model": "malta-elmo-ruin",
+      "from": 1565.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "23 Haziran’daki son hücumla Osmanlıların eline geçti. Hasarlı çevre duvarı, gedik ve yıkıntılar temsili. Kuşatma sonrası yenileme henüz başlamadı.",
+      "sources": [ "haziran", "hisar", "gravur", "kusatma", "osm" ],
+      "yaw": -0.98,
+      "osm": "relation/7893491"
+    },
+    {
+      "id": "angelo",
+      "name": "Saint Angelo Kalesi",
+      "point": [35.891819, 14.518206],
+      "model": "st-angelo",
+      "from": 1530,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Tarikatın Birgu ucundaki karargâhı. Ortaçağ kalesi 1530’dan sonra güçlendirildi. Deniz tarafındaki ateş mevzileri iki yarımada arasındaki koyu koruyordu.",
+      "sources": [ "angelo", "plan", "birgu", "zincir", "osm" ],
+      "yaw": -2.28,
+      "osm": "way/54896162"
+    },
+    {
+      "id": "michael",
+      "name": "Saint Michael Kalesi",
+      "point": [35.884803, 14.518724],
+      "model": "st-michael",
+      "from": 1552,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Isola yarımadasının karaya bağlandığı boyunda kuruldu. Bugünkü Senglea surları sonraki değişiklikleri de taşıdığı için ilk kalenin sınırı yaklaşık.",
+      "sources": [ "senglea", "hisar", "plan", "osm" ],
+      "yaw": 0.73
+    },
+    {
+      "id": "kastilya",
+      "name": "Kastilya mevzisi",
+      "point": [35.887607, 14.524468],
+      "model": "castile-post",
+      "from": 1565,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Birgu’nun Kalkara koyuna bakan cephesi Kastilyalı şövalyelere ayrılmıştı. Kuşatmada bu kesimde açılan gedik kısa sürede kapatıldı.",
+      "sources": [ "kastilya", "tip", "camocio", "osm" ],
+      "yaw": 1.43,
+      "osm": "node/1513473056"
+    },
+    {
+      "id": "han",
+      "name": "Fransa Hanı • Auberge de France",
+      "point": [35.888528, 14.522886],
+      "model": "birgu-auberge",
+      "from": 1533,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bugünkü Hilda Tabone Sokağı’nda Fransız şövalyelerinin konağı. Yaklaşık 1533’te eski bir yapıdan dönüştürüldü.",
+      "sources": [ "fransa", "sokak", "kastilya", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "hastane",
+      "name": "Birgu Şövalye Hastanesi",
+      "point": [35.889007, 14.522366],
+      "model": "birgu-hospital",
+      "from": 1533,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1533’te açılan ilk Sacra Infermeria, kuşatmada yaralıları kabul etti. Bugünkü Santa Skolastika Manastırı’nın yeri esas alındı. 1565 yapısının sınırları yaklaşık.",
+      "sources": [ "hastane", "tip", "manastir", "osm" ],
+      "yaw": 0.65,
+      "osm": "way/397967719"
+    },
+    {
+      "id": "lawrenz",
+      "name": "San Lawrenz Kilisesi",
+      "point": [35.887293, 14.521422],
+      "model": "malta-lawrenz",
+      "from": 1530,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1532 yangınından sonra Rönesans üslubunda yeniden yapılan tarikat kilisesi. Konumu bugünkü kiliseyi, biçimi XVI. yüzyıl yapısını yaklaşık gösterir. Sonraki Barok kubbe ve kuleler eklenmedi.",
+      "sources": [ "lawrenz", "sokak", "yenilenen-kilise", "osm" ],
+      "yaw": -1.55,
+      "osm": "way/136730135"
+    },
+    {
+      "id": "meydan",
+      "name": "Birgu meydanı",
+      "point": [35.888024, 14.521925],
+      "model": null,
+      "from": 1533,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Tarikat konaklarının toplandığı Collacchio bölgesinin girişinde, Kastilya yolunun başladığı meydan.",
+      "sources": [ "sokak", "kastilya", "osm" ],
+      "yaw": 0,
+      "osm": "way/136730148"
+    },
+    {
+      "id": "degirmen",
+      "name": "Senglea • Değirmenler Tepesi",
+      "point": [35.88758, 14.516689],
+      "model": "malta-postmill",
+      "from": 1552,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "1565 gravürlerinde Saint Michael çevresinde bir veya iki değirmen görülür. Ahşap gövdeli tek örnek tepedeki değirmenleri temsil eder.",
+      "sources": [ "senglea", "plan", "yel", "mil", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "sciberras",
+      "name": "Sciberras sırtı",
+      "point": [35.899232, 14.51409],
+      "model": null,
+      "from": 1565,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Saint Elmo’nun gerisindeki kayalık sırt. 1565’te burada henüz Valletta şehri yoktu.",
+      "sources": [ "kent", "plan", "elmo", "gravur", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "batarya",
+      "name": "De Guiral bataryası",
+      "point": [35.891098, 14.519232],
+      "model": "malta-guiral",
+      "from": 1565,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Saint Angelo eteğinde Kadırga Koyu’nu koruyan deniz seviyesindeki batarya. Anlatılarda beş top bulunur. Kıyıdaki yer ve mazgal dizilişi yaklaşık.",
+      "sources": [ "zincir", "angelo", "gravur", "hisar", "salvo", "osm" ],
+      "yaw": -0.74
+    }
+  ],
+  "water": [
+    [
+      [35.899883, 14.500592],
+      [35.89667, 14.50006],
+      [35.89767, 14.49529],
+      [35.89633, 14.49062],
+      [35.89506, 14.49095],
+      [35.8965, 14.49732],
+      [35.89289, 14.49748],
+      [35.89433, 14.49807],
+      [35.89478, 14.50053],
+      [35.89784, 14.50346],
+      [35.90054, 14.50846],
+      [35.90022, 14.50996],
+      [35.90224, 14.51236],
+      [35.90154, 14.51534],
+      [35.9035, 14.51791],
+      [35.90322, 14.5195],
+      [35.90268, 14.52005],
+      [35.90098, 14.51911],
+      [35.89914, 14.51795],
+      [35.89712, 14.51658],
+      [35.89595, 14.51438],
+      [35.89284, 14.51107],
+      [35.89104, 14.5096],
+      [35.88888, 14.50679],
+      [35.88729, 14.50534],
+      [35.88634, 14.50311],
+      [35.88455, 14.50088],
+      [35.88312, 14.50092],
+      [35.88109, 14.50038],
+      [35.88074, 14.49764],
+      [35.87889, 14.49605],
+      [35.87699, 14.49732],
+      [35.87787, 14.50028],
+      [35.8797, 14.50278],
+      [35.88238, 14.50291],
+      [35.88398, 14.50571],
+      [35.88462, 14.50745],
+      [35.88652, 14.51178],
+      [35.88647, 14.51339],
+      [35.88506, 14.51421],
+      [35.88297, 14.51505],
+      [35.8817, 14.51538],
+      [35.8817, 14.51673],
+      [35.88239, 14.51798],
+      [35.88339, 14.5181],
+      [35.88451, 14.51759],
+      [35.88628, 14.51638],
+      [35.88927, 14.51399],
+      [35.89066, 14.51362],
+      [35.89105, 14.51412],
+      [35.88968, 14.51694],
+      [35.88832, 14.5177],
+      [35.88598, 14.52],
+      [35.88432, 14.52021],
+      [35.88285, 14.52049],
+      [35.88195, 14.52117],
+      [35.88178, 14.52197],
+      [35.88266, 14.5222],
+      [35.8841, 14.52195],
+      [35.8854, 14.52135],
+      [35.88651, 14.52075],
+      [35.88914, 14.51961],
+      [35.89046, 14.51924],
+      [35.89102, 14.51974],
+      [35.89111, 14.5196],
+      [35.89064, 14.51931],
+      [35.89057, 14.51913],
+      [35.89151, 14.51741],
+      [35.89201, 14.51652],
+      [35.89271, 14.51669],
+      [35.89309, 14.51774],
+      [35.89275, 14.51887],
+      [35.89117, 14.51975],
+      [35.89003, 14.52118],
+      [35.88986, 14.52175],
+      [35.88922, 14.52288],
+      [35.88885, 14.52519],
+      [35.88756, 14.52622],
+      [35.88785, 14.52677],
+      [35.88849, 14.52689],
+      [35.89028, 14.52473],
+      [35.8912, 14.52377],
+      [35.89243, 14.52267],
+      [35.89424, 14.52462],
+      [35.89323, 14.52567],
+      [35.89359, 14.52775],
+      [35.89658, 14.52597],
+      [35.89791, 14.52488],
+      [35.89836, 14.52538],
+      [35.89794, 14.52632],
+      [35.89726, 14.5275],
+      [35.89739, 14.52882],
+      [35.89626, 14.53094],
+      [35.89633, 14.53329],
+      [35.89407, 14.5357],
+      [35.8954, 14.53842],
+      [35.89328, 14.54235],
+      [35.88905, 14.54692],
+      [35.8882, 14.55098],
+      [35.88511, 14.55247],
+      [35.8844, 14.55566],
+      [35.88153, 14.55856],
+      [35.87872, 14.56405],
+      [35.87726, 14.56422],
+      [35.8679, 14.5705],
+      [35.8535, 14.576],
+      [35.825, 14.588],
+      [35.959, 14.588],
+      [35.959, 14.4857],
+      [35.93036, 14.48965],
+      [35.92908, 14.49274],
+      [35.92207, 14.49094],
+      [35.9192, 14.49007],
+      [35.91707, 14.49384],
+      [35.91452, 14.49366],
+      [35.91549, 14.49496],
+      [35.91527, 14.49759],
+      [35.9189, 14.49887],
+      [35.91532, 14.50696],
+      [35.91368, 14.5071],
+      [35.91171, 14.50712],
+      [35.91109, 14.51013],
+      [35.909116, 14.511271],
+      [35.90827, 14.51176],
+      [35.90753, 14.51281],
+      [35.90645, 14.51468],
+      [35.90577, 14.51443],
+      [35.90528, 14.51224],
+      [35.906819, 14.509055],
+      [35.905, 14.5073],
+      [35.904491, 14.506633],
+      [35.90369, 14.50832],
+      [35.90121, 14.50504],
+      [35.90127, 14.50305],
+      [35.901466, 14.502667],
+      [35.899883, 14.500592]
+    ],
+    [
+      [35.906819, 14.509055],
+      [35.90871, 14.50514],
+      [35.90749, 14.49938],
+      [35.90299, 14.4956],
+      [35.90133, 14.49686],
+      [35.89999, 14.50061],
+      [35.899883, 14.500592],
+      [35.901466, 14.502667],
+      [35.90288, 14.4999],
+      [35.90313, 14.49711],
+      [35.9043, 14.49684],
+      [35.90542, 14.49929],
+      [35.90532, 14.50489],
+      [35.904491, 14.506633],
+      [35.905, 14.5073],
+      [35.906819, 14.509055]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Büyük Liman",
+      "point": [35.89426, 14.52053]
+    },
+    {
+      "name": "Marsamxett",
+      "point": [35.90284, 14.51065]
+    },
+    {
+      "name": "Kalkara koyu",
+      "point": [35.89, 14.52346]
+    },
+    {
+      "name": "Kadırga koyu",
+      "point": [35.88786, 14.51942]
+    },
+    {
+      "name": "Akdeniz",
+      "point": [35.90486, 14.52431]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Strada della Castiglia • hanlar yolu",
+      "points": [
+        [35.888024, 14.521925],
+        [35.88816, 14.52213],
+        [35.88834, 14.52226],
+        [35.88844, 14.52272],
+        [35.88841, 14.52392],
+        [35.88812, 14.52433],
+        [35.887607, 14.524468]
+      ],
+      "sources": [ "sokak", "fransa", "kastilya", "osm" ],
+      "from": 1533,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü Hilda Tabone Sokağı ve kale cephesine uzanan yaklaşık bağlantı."
+    },
+    {
+      "name": "Hastane sokağı",
+      "points": [
+        [35.88834, 14.52226],
+        [35.8886, 14.52222],
+        [35.88888, 14.52211],
+        [35.88925, 14.52187],
+        [35.88942, 14.52166],
+        [35.88962, 14.52122]
+      ],
+      "sources": [ "hastane", "manastir", "tip", "osm" ],
+      "from": 1533,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Birgu meydanı ve Saint Angelo",
+      "points": [
+        [35.888024, 14.521925],
+        [35.88776, 14.52161],
+        [35.88771, 14.52112],
+        [35.88841, 14.52074],
+        [35.88865, 14.52066],
+        [35.88931, 14.52031],
+        [35.88987, 14.52017],
+        [35.89041, 14.51973],
+        [35.89053, 14.51964],
+        [35.89076, 14.51967]
+      ],
+      "sources": [ "sokak", "angelo", "lawrenz", "plan", "osm" ],
+      "from": 1533,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "San Lawrenz hizasından kaleye yaklaşım. Güzergâh kara hendeğini aşan tarihî geçişin başında sonlanır."
+    },
+    {
+      "name": "Senglea sırt yolu",
+      "points": [
+        [35.884803, 14.518724],
+        [35.88566, 14.5182],
+        [35.88676, 14.51732],
+        [35.88758, 14.516689],
+        [35.88851, 14.51617],
+        [35.8892, 14.51545],
+        [35.88995, 14.51469],
+        [35.89066, 14.5143]
+      ],
+      "sources": [ "senglea", "plan", "osm" ],
+      "from": 1553,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Sciberras’tan kaleye yaklaşım",
+      "points": [
+        [35.899232, 14.51409],
+        [35.89995, 14.51649],
+        [35.90074, 14.5175],
+        [35.90147, 14.51855]
+      ],
+      "sources": [ "yildiz", "plan", "gravur", "osm" ],
+      "from": 1552,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kayalık sırtın genel yönü. Kuşatma sırasında burada sonradan kurulan Valletta’nın sokak ağı yoktu."
+    },
+    {
+      "name": "Birgu ve Senglea arasındaki liman zinciri",
+      "points": [
+        [35.89094, 14.51892],
+        [35.89066, 14.5143]
+      ],
+      "sources": [ "zincir", "birgu", "osm" ],
+      "from": 1564,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kadırga koyunun ağzını kapatan zincirin doğrultusu. Deniz tarafındaki tam bağlantı noktaları bilinmiyor.",
+      "kind": "chain"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Birgu kara cephesi",
+      "points": [
+        [35.88579, 14.52116],
+        [35.88582, 14.52189],
+        [35.88606, 14.52256],
+        [35.88586, 14.52317],
+        [35.88637, 14.5233],
+        [35.88719, 14.52418],
+        [35.887607, 14.524468]
+      ],
+      "sources": [ "camocio", "kastilya", "plan", "osm" ],
+      "from": 1565,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kalkara cephesi",
+      "points": [
+        [35.887607, 14.524468],
+        [35.88784, 14.5248],
+        [35.88844, 14.52461],
+        [35.88891, 14.52316],
+        [35.88925, 14.52245],
+        [35.8896, 14.52174],
+        [35.88994, 14.521],
+        [35.89048, 14.52023],
+        [35.89076, 14.51967]
+      ],
+      "sources": [ "plan", "tip", "kastilya", "osm" ],
+      "from": 1565,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Senglea kara cephesi",
+      "points": [
+        [35.88519, 14.51976],
+        [35.88496, 14.51935],
+        [35.884803, 14.518724],
+        [35.88452, 14.51815],
+        [35.88483, 14.51758]
+      ],
+      "sources": [ "senglea", "hisar", "plan", "osm" ],
+      "from": 1553,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Senglea batı perdesi",
+      "points": [
+        [35.88483, 14.51758],
+        [35.88609, 14.51663],
+        [35.88727, 14.51589],
+        [35.88892, 14.51455],
+        [35.88973, 14.5142],
+        [35.89055, 14.51399],
+        [35.89066, 14.5143]
+      ],
+      "sources": [ "senglea", "zincir", "plan", "osm" ],
+      "from": 1553,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Şövalye döneminin genel dış çevrimi. Birgu’ya bakan koya sonradan eklenen savunmalar gösterilmez."
+    },
+    {
+      "name": "Saint Angelo’nun Birgu yönündeki hendeği",
+      "points": [
+        [35.89088, 14.51895],
+        [35.89114, 14.51881],
+        [35.89142, 14.51941]
+      ],
+      "sources": [ "angelo", "birgu", "zincir", "osm" ],
+      "from": 1565,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "plan", "camocio", "gravur", "zincir", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Tarihî burunlar ve koylarla uyum için geniş rıhtım dolguları, modern kuru havuzlar ve dış dalgakıranlar çıkarıldı. Marsamxett’teki adacığı karada bırakmak üzere alan bölündü. Eski kıyının ayrıntıları yaklaşıktır."
+    },
+    {
+      "sources": [ "plan", "camocio", "gravur", "zincir", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Marsamxett’in batı kolu. Su parçaları tek körfezin devamıdır."
+    }
+  ]
+}

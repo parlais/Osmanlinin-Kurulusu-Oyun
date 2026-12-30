@@ -1,0 +1,15 @@
+{
+  "asset": "stretcher",
+  "source_model_id": "01a2c5cc-e921-70ed-a5bf-742aea16d72b",
+  "export_id": "01a2c5cd-0ada-719a-812e-28fc8c340d03",
+  "task_id": "01a2c5cd-0ad0-71ee-8097-06c435555834",
+  "bytes": 5317376,
+  "sha256": "07074d6c3a192fe59e4834d2a67712d3ea9fbc0b0e72ef69d5302a0138d7bb6c",
+  "triangles": 11908,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

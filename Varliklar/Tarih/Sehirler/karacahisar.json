@@ -1,0 +1,355 @@
+{
+  "id": "karacahisar",
+  "name": "Karacahisar",
+  "center": [39.732935, 30.446055],
+  "epochs": [
+    {
+      "year": 1288,
+      "label": "Kale ve doğu girişi",
+      "focus": "kapi",
+      "scene": "karacahisar"
+    },
+    {
+      "year": 1300,
+      "label": "İç surdaki hayat",
+      "focus": "sokak",
+      "scene": "karacahisar"
+    }
+  ],
+  "note": "Kalenin doğu girişi, güneybatıdaki sarnıç ve iç sur hattı kazı yayınına dayanır. Hava fotoğrafını sekiz noktadan kalenin güncel çevresine oturttuk. 1288 geleneksel tarihtir. Açmalardaki kalıntılar birden fazla yerleşim evresine aittir.",
+  "sources": [
+    {
+      "id": "kazi",
+      "title": "H. Yılmazyaşar ve Y. Karasu • Karacahisar, s. 339, görsel 1 ve 2",
+      "url": "https://dergipark.org.tr/tr/download/article-file/2578422#page=4",
+      "note": "Hava fotoğrafı, 1999–2014 açmaları ve iç sur arkasındaki sokak dokusu."
+    },
+    {
+      "id": "saha",
+      "title": "Eskişehir İl Kültür ve Turizm Müdürlüğü • Kazılar",
+      "url": "https://eskisehir.ktb.gov.tr/TR-156588/karacahisar-kalesi-kazilari.html",
+      "note": "Kapıya paralel iç sur ile ona bitişik yapı sıraları."
+    },
+    {
+      "id": "kale",
+      "title": "Kültür Portalı • Karacahisar",
+      "url": "https://www.kulturportali.gov.tr/turkiye/eskisehir/gezilecekyer/karacahisar-kalesi",
+      "note": "Fetih anlatısı ve kale-kent niteliği."
+    },
+    {
+      "id": "su",
+      "title": "Hasan Yılmazyaşar • Sarnıç ölçüleri",
+      "url": "https://www.aa.com.tr/tr/kultur/anadoluda-kale-yerlesimlerindeki-en-buyuk-sarniclardan-biri-gun-yuzune-cikarildi-/3015256",
+      "note": "Kazı başkanının açıkladığı yaklaşık boyutlar."
+    },
+    {
+      "id": "anadolu",
+      "title": "Anadolu Üniversitesi • Karacahisar kazısı",
+      "url": "https://sanattarihi.anadolu.edu.tr/arkeolojik-kazilar/karacahisar-kalesi-kazisi",
+      "note": "Geç Bizans’tan Osmanlı’ya yerleşimin sürekliliği."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "kapi",
+      "name": "Doğu giriş kapısı",
+      "point": [39.7327538, 30.4477669],
+      "model": "karaca-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğu yamacındaki eşik ve arkasındaki geçiş kazılarda izlendi. Kapının yüksekliği ve kule tepeleri çizim için yorumlandı.",
+      "sources": [ "kazi", "saha", "kale" ],
+      "yaw": 1.085
+    },
+    {
+      "id": "ic",
+      "name": "İç sur geçidi",
+      "point": [39.732954, 30.4470733],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Giriş duvarına yaklaşık paralel uzanan ikinci hat, iç mahalleyi girişten ayırıyor. Geçit noktası plandan okundu.",
+      "sources": [ "saha", "kazi" ],
+      "yaw": 0
+    },
+    {
+      "id": "sokak",
+      "name": "Ocaklı evler ve ara sokak",
+      "point": [39.7328958, 30.4472811],
+      "model": "karaca-street",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Karşılıklı iki sıra harçsız taş mekân ve ocak izleri belgelendi. Sırlı kaplar buluntulardan esinlendi. Çatılar temsilîdir.",
+      "sources": [ "kazi", "saha" ],
+      "yaw": -0.24
+    },
+    {
+      "id": "sarnic",
+      "name": "Güneybatı sarnıcı",
+      "point": [39.7323938, 30.4452364],
+      "model": "karaca-cistern",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yaklaşık 45 × 15 m tabanlı, 6 m derinliğindeki su deposu. İçini göstermek için kesit olarak çizildi. Konumu hava fotoğrafından hesaplandı.",
+      "sources": [ "kazi", "su" ],
+      "yaw": 0.043
+    },
+    {
+      "id": "evler",
+      "name": "Z alanı",
+      "point": [39.7326963, 30.4457566],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İç surun batısında ayrı bir açma grubu. Kalıntıların 1288’deki işlevini varsaymadığımız için yalnız konum işaretlendi.",
+      "sources": [ "kazi", "anadolu" ],
+      "yaw": 0
+    }
+  ],
+  "water": [],
+  "waterLabels": [],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Doğu giriş hattı",
+      "points": [
+        [39.7325834, 30.4482373],
+        [39.7326607, 30.4479503],
+        [39.7327538, 30.4477669],
+        [39.7328337, 30.447561],
+        [39.7328958, 30.4472811],
+        [39.7329541, 30.4470776],
+        [39.7331272, 30.4471565]
+      ],
+      "sources": [ "kazi", "saha" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Konutların arası",
+      "points": [
+        [39.7332758, 30.4474292],
+        [39.7328958, 30.4472811],
+        [39.7325646, 30.4471118]
+      ],
+      "sources": [ "kazi" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Kale çevresi",
+      "points": [
+        [39.732853, 30.4478833],
+        [39.7326042, 30.4476262],
+        [39.7324813, 30.4469483],
+        [39.7322858, 30.446465],
+        [39.7320347, 30.446126],
+        [39.7320197, 30.4460876],
+        [39.7320089, 30.4460469],
+        [39.7320023, 30.4460027],
+        [39.7320005, 30.4459576],
+        [39.7320037, 30.4459128],
+        [39.7321564, 30.4448386],
+        [39.7321573, 30.4447687],
+        [39.7321644, 30.4446994],
+        [39.7321776, 30.4446317],
+        [39.7321966, 30.4445663],
+        [39.7322218, 30.4445031],
+        [39.7322525, 30.4444442],
+        [39.7322883, 30.4443904],
+        [39.7323286, 30.4443423],
+        [39.7323501, 30.4443077],
+        [39.7323757, 30.4442782],
+        [39.7324048, 30.4442547],
+        [39.7324365, 30.4442379],
+        [39.7324699, 30.4442283],
+        [39.7325076, 30.4442264],
+        [39.7325449, 30.4442336],
+        [39.7325805, 30.4442496],
+        [39.7326133, 30.4442739],
+        [39.7329908, 30.444864],
+        [39.7331021, 30.4449673],
+        [39.733124, 30.4449751],
+        [39.7331466, 30.4449756],
+        [39.7331687, 30.4449689],
+        [39.7331888, 30.4449552],
+        [39.7332052, 30.4449362],
+        [39.7332177, 30.4449126],
+        [39.7332254, 30.4448858],
+        [39.733228, 30.4448573],
+        [39.7332679, 30.4448287],
+        [39.7333105, 30.4448077],
+        [39.7333582, 30.444794],
+        [39.7334071, 30.4447899],
+        [39.7334558, 30.4447954],
+        [39.7335033, 30.4448104],
+        [39.7335384, 30.4448092],
+        [39.7335732, 30.4448159],
+        [39.7336065, 30.4448303],
+        [39.7336374, 30.444852],
+        [39.7336642, 30.4448793],
+        [39.7336872, 30.444912],
+        [39.7337055, 30.4449493],
+        [39.7337189, 30.4449901],
+        [39.7338684, 30.44543],
+        [39.7336096, 30.4460777],
+        [39.7334301, 30.4465659],
+        [39.7334006, 30.4472487],
+        [39.732853, 30.4478833]
+      ],
+      "sources": [ "osm", "kazi", "kale" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "İç sur",
+      "points": [
+        [39.7333245, 30.4472163],
+        [39.7329504, 30.4470602],
+        [39.7325396, 30.4470117]
+      ],
+      "sources": [ "kazi", "saha" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "registration": {
+    "source": "kazi",
+    "page": 339,
+    "figure": 1,
+    "method": "affine",
+    "meters": [111000, 86000],
+    "unit": "px",
+    "frame": "3520 px uzun kenar, sol üst (180,315) başlangıçlı bölüm",
+    "anchors": [
+      {
+        "name": "Doğu uç",
+        "pixel": [
+          958,
+          380
+        ],
+        "point": [
+          39.732853,
+          30.447883
+        ]
+      },
+      {
+        "name": "Güneydoğu",
+        "pixel": [
+          888,
+          459
+        ],
+        "point": [
+          39.732604,
+          30.447626
+        ]
+      },
+      {
+        "name": "Güney köşe",
+        "pixel": [
+          529,
+          636
+        ],
+        "point": [
+          39.732002,
+          30.446003
+        ]
+      },
+      {
+        "name": "Güneybatı duvarı",
+        "pixel": [
+          182,
+          579
+        ],
+        "point": [
+          39.732178,
+          30.444632
+        ]
+      },
+      {
+        "name": "Batı uç",
+        "pixel": [
+          100,
+          451
+        ],
+        "point": [
+          39.73247,
+          30.444228
+        ]
+      },
+      {
+        "name": "İç kıvrım",
+        "pixel": [
+          257,
+          264
+        ],
+        "point": [
+          39.733102,
+          30.444967
+        ]
+      },
+      {
+        "name": "Kuzeybatı girintisi",
+        "pixel": [
+          220,
+          196
+        ],
+        "point": [
+          39.733358,
+          30.444794
+        ]
+      },
+      {
+        "name": "Kuzeydoğu uç",
+        "pixel": [
+          770,
+          201
+        ],
+        "point": [
+          39.733401,
+          30.447249
+        ]
+      }
+    ],
+    "rms": 4.8,
+    "points": {
+      "kapi": [
+        921,
+        413
+      ],
+      "sokak": [
+        804,
+        362
+      ],
+      "ic": [
+        754,
+        341
+      ],
+      "sarnic": [
+        334,
+        502
+      ],
+      "evler": [
+        450,
+        410
+      ]
+    }
+  }
+}

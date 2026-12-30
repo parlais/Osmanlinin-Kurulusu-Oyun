@@ -1,0 +1,15 @@
+{
+  "asset": "fire",
+  "source_model_id": "01a2c587-c158-7e2e-bbd9-e662fec2e36f",
+  "export_id": "01a2c587-e86d-7d97-8961-8a26de4979e2",
+  "task_id": "01a2c587-e863-7c46-a9e6-53c2af4e6546",
+  "bytes": 6012432,
+  "sha256": "52989a0d8b769aecf9b56454ffa36d661da35adf093a405cce6244253275ac77",
+  "triangles": 11938,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "asset": "barbaros",
+  "source_model_id": "01a2c5d2-b79c-77fd-949f-36129171e1e5",
+  "export_id": "01a2c5d2-f5fc-7876-bb2d-0faa9b6bafb5",
+  "task_id": "01a2c5d2-f5ef-7942-a5d3-52e8b54ea748",
+  "bytes": 6262008,
+  "sha256": "02f6c14f5677be7a6f7ee043473e6eadf6b73380ff60cf9726c30f9b36438f18",
+  "triangles": 11902,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

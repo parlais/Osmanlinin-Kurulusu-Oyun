@@ -1,0 +1,576 @@
+{
+  "id": "manisa",
+  "name": "Manisa",
+  "center": [38.609, 27.43],
+  "epochs": [
+    {
+      "year": 1390,
+      "label": "Saruhan ilinin ilk devri",
+      "focus": "ulu",
+      "scene": "bati-anadolu"
+    },
+    {
+      "year": 1451,
+      "label": "Şehzadenin Edirne’ye çağrılması",
+      "focus": "saray",
+      "scene": "manisa-haberi"
+    },
+    {
+      "year": 1523,
+      "label": "Hafsa Sultan’ın vakfı",
+      "focus": "sultan",
+      "scene": "kanuni-divan"
+    },
+    {
+      "year": 1539,
+      "label": "Sultâniye’de şifa ve su",
+      "focus": "sifa",
+      "scene": "kanuni-divan"
+    }
+  ],
+  "note": "Manisa önce Spil yamacında kaleden Ulucami’ye yayıldı. Şehzade sarayı ve çarşı ovaya inen kenti kuzeye, Hafsa Sultan Külliyesi batıya çekti.",
+  "method": {
+    "note": "Beylikler haritasındaki numaralı yapı işaretleri konum kontrolü sağlar. Sarayda ayakta kalan kule, kalede Fetih Mescidi ve yükseklik eğrileri dayanak alındı. Girişler, sokaklar ve kayıp sur bölümleri yaklaşık gösterilir."
+  },
+  "sources": [
+    {
+      "id": "sehir",
+      "title": "TDV İslâm Ansiklopedisi · Manisa",
+      "url": "https://islamansiklopedisi.org.tr/manisa",
+      "note": "1389–90 kışı, şehzadelerin gelişi, tahrir kayıtları, çarşı ve iskânın yayılma yönleri."
+    },
+    {
+      "id": "beylik",
+      "title": "TDV İslâm Ansiklopedisi · Saruhanoğulları",
+      "url": "https://islamansiklopedisi.org.tr/saruhanogullari",
+      "note": "İshak Bey’in cami, medrese ve mevlevîhânesi. Yapıların tarihlendirmeleri ve birbirlerine göre konumu."
+    },
+    {
+      "id": "doku",
+      "title": "Güneş, Uğurlu ve Yüksek · Manisa Tarihi Kent Dokusundaki Morfolojik Değişimin Analizi, 2025",
+      "url": "https://dergipark.org.tr/en/download/article-file/4378759",
+      "note": "Karakuyu verileriyle yeniden çizilen beylikler ve XVI. yüzyıl yerleşimi. Şekil 6 ve 8, s. 54 ve 57. İlk haritadaki oklar kent gelişimini gösterir."
+    },
+    {
+      "id": "plan",
+      "title": "Sema Gündüz Küskü · Saruhanlı Beyliği Dönemi Manisa Kent Kurgusu Üzerine Düşünceler, 2017",
+      "url": "https://dergipark.org.tr/en/download/article-file/783168",
+      "note": "Şekil 1–4, s. 202–204. Kuzey oku aşağı bakan kale planında 1 yukarı kale, 5 aşağı sur, 16 Fetih Mescidi. Kuzeydeki girişlerden biri 1576’ya ait olabilir."
+    },
+    {
+      "id": "surlar",
+      "title": "Manisa Celal Bayar Üniversitesi · Manisa Sempozyumu, c. I, Sandıkkale ve Topkale yüzey araştırmaları",
+      "url": "https://manisasempozyumu.mcbu.edu.tr/docs/kitap/Cilt1.pdf",
+      "note": "İç kale surları yaklaşık 15.000 m² alanı çevirir. Beşgen planlı çevre ve tepedeki 75 × 50 m düzlük ayrı ele alındı."
+    },
+    {
+      "id": "kot",
+      "title": "Mapzen · USGS SRTM, N38E027 arazi yükseklikleri",
+      "url": "https://elevation-tiles-prod.s3.amazonaws.com/skadi/N38/N38E027.hgt.gz",
+      "note": "Otuz metre dolayında örnek aralığıyla planın 200, 300 ve 400 metre eğrileri karşılaştırıldı. HGT verisi tek tek duvarların izini vermez."
+    },
+    {
+      "id": "kale",
+      "title": "Türkiye Kültür Portalı · Manisa Kalesi",
+      "url": "https://www.kulturportali.gov.tr/turkiye/manisa/gezilecekyer/manisa-kalesi",
+      "note": "III. Ioannes Vatatzes dönemi, tahkimatın yenilenmesi ve Saruhan Bey’in mescidi."
+    },
+    {
+      "id": "fetih",
+      "title": "Kültür Envanteri · Fetih Mescidi",
+      "url": "https://kulturenvanteri.com/en/asset/fetih-mescidi",
+      "note": "Kuzey girişi yanındaki Hacet Mescidi’nin koordinatı, kale planı için başlangıç olarak kullanıldı."
+    },
+    {
+      "id": "haki",
+      "title": "Kültür Envanteri · Hâki Baba Camii",
+      "url": "https://kulturenvanteri.com/yer/haki-baba-camii",
+      "note": "Beylikler haritasının batı ucundaki 7 numaralı işaretin karşılığı."
+    },
+    {
+      "id": "gulgun",
+      "title": "Kültür Envanteri · Yedi Kızlar Türbesi",
+      "url": "https://kulturenvanteri.com/yer/yedi-kizlar-turbesi-manisa",
+      "note": "Gülgün Hatun Külliyesi’nin 20 numaralı yapısının konumu."
+    },
+    {
+      "id": "revak",
+      "title": "Kültür Envanteri · Revak Sultan Türbesi",
+      "url": "https://kulturenvanteri.com/en/asset/revak-sultan-turbesi-manisa",
+      "note": "19 numaralı yapının koordinatı dört ondalıklı verilir."
+    },
+    {
+      "id": "ilyas",
+      "title": "İlyas Bey Camii · Şehzadeler, harita kaydı",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJRRnv2EOcuRQRimZROuqGv70",
+      "note": "14 numaralı mescidin güncel işareti."
+    },
+    {
+      "id": "darphane",
+      "title": "Manisa Darphanesi · Şehzadeler, harita kaydı",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJESK1UwCduRQRnk1qONAs43g",
+      "note": "9 numaralı yapının konumu. İşaret yapının tarihî kullanımını tek başına doğrulamaz."
+    },
+    {
+      "id": "turbe",
+      "title": "Manisa İl Kültür ve Turizm Müdürlüğü · Türbeler",
+      "url": "https://manisa.ktb.gov.tr/TR-73047/turbeler.html",
+      "note": "İshak Çelebi’nin dedesi Saruhan Bey için yaptırdığı tonoz girişli türbe."
+    },
+    {
+      "id": "medrese",
+      "title": "Manisa Ulucamii’nde yeni bulgular · Fethiye Medresesi",
+      "url": "https://dergipark.org.tr/tr/download/article-file/1418113",
+      "note": "1378–79 kitâbesi, camiyle bitişik iki katlı medrese, kuzey kapısı ve iki çeşme."
+    },
+    {
+      "id": "saray",
+      "title": "Şakir Çakmak ve İnci Kuyulu Ersoy · Manisa Saray Hamamı, 2012",
+      "url": "https://dergipark.org.tr/tr/download/article-file/152460",
+      "note": "Sayfa 40. II. Murad’ın 1445–46 sarayı, II. Mehmed devrindeki ekler ve son şehzadelerin ayrılışı."
+    },
+    {
+      "id": "kule",
+      "title": "Visit Manisa · Saray-ı Âmire",
+      "url": "https://visitmanisa.org/icerik/saray-i-amire",
+      "note": "Sarayın bir parçası olarak Fatih Kulesi ve hasbahçe."
+    },
+    {
+      "id": "konum",
+      "title": "Fatih Kulesi · Belediye Caddesi, harita kaydı",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJWQq4iwKduRQRuHWOCherN60",
+      "note": "Güncel kule işareti 38,615285° K ve 27,433420° D çevresinde."
+    },
+    {
+      "id": "han",
+      "title": "TDV İslâm Ansiklopedisi · Kurşunlu Han",
+      "url": "https://islamansiklopedisi.org.tr/kursunlu-han",
+      "note": "Hüsnüşah Hatun vakfının 1497–98 tarihli belgesindeki han, ahır ve bitişik dükkânlar."
+    },
+    {
+      "id": "hafsa",
+      "title": "TDV İslâm Ansiklopedisi · Hafsa Sultan Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/hafsa-sultan-kulliyesi",
+      "note": "1523 vakfiyesi, hamam ve dârüşşifâ eklerinin yılları, yirmi hânelik iskân ve yapı planları."
+    },
+    {
+      "id": "avlu",
+      "title": "Selçuklu ve Osmanlı Döneminde Darüşşifaların Avlu Özellikleri",
+      "url": "https://www.derleme.gen.tr/index.php/derleme/article/download/341/334/1019",
+      "note": "Bölüm 6. Hafsa Sultan Dârüşşifâsı için avlu boyutları, giriş yönü ve üç kubbeli revak."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Overpass üzerinden alınan WGS84 koordinatları bugünkü yapı ve kalıntıların yerini gösterir. Yapı izlerinin orta noktaları ve baskın kenarları konum ve yön için dayanak alındı. Tarihî parsel sınırları ve giriş yönleri kesin değildir."
+    }
+  ],
+  "places": [
+    {
+      "id": "kale",
+      "name": "Sandıkkale · Yukarı kale",
+      "point": [38.602004, 27.431352],
+      "model": "manisa-kale",
+      "from": 1222,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bizans iç kalesi Saruhanlılarca da kullanıldı. İşaret, Fetih Mescidi’nden yukarıdaki tepe düzlüğüne taşınmış bir tahmindir. 1531’e doğru sur içi konutlar boşalır.",
+      "sources": [ "plan", "surlar", "kot", "kale", "fetih", "sehir" ],
+      "yaw": 3.141592653589793
+    },
+    {
+      "id": "fetih",
+      "name": "Fetih Mescidi",
+      "point": [38.606834, 27.429624],
+      "model": "mosque",
+      "from": 1345,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Saruhan Bey’in kuzey girişlerinin iç yanında yaptırdığı mescit Hacet adıyla da bilinir. 1345 dolayları tarihlemede üst sınır olarak alındı.",
+      "sources": [ "plan", "doku", "fetih" ],
+      "yaw": 3.141592653589793
+    },
+    {
+      "id": "ulu",
+      "name": "İshak Çelebi Ulucamii ve Medresesi",
+      "point": [38.608127, 27.430101],
+      "model": "manisa-ulu",
+      "from": 1379,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Cami 1366’da, batısındaki iki katlı Fethiye Medresesi 1378–79’da tamamlandı. Minare ve İshak Çelebi Türbesi iki avlunun arasında kalır. İşaret cami bölümündedir.",
+      "sources": [ "beylik", "plan", "medrese", "osm" ],
+      "yaw": -2.992,
+      "osm": "relation/15541637"
+    },
+    {
+      "id": "mevlevihane",
+      "name": "İshak Çelebi Mevlevîhânesi",
+      "point": [38.608431, 27.439981],
+      "model": "school",
+      "from": 1369,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1368–69’da doğu yamacında kurulan mevlevîhâne, yolculara yemek de sağlıyordu. Onarımlar geçiren yapının günümüzdeki yeri kullanıldı.",
+      "sources": [ "beylik", "plan", "doku", "osm" ],
+      "yaw": -2.712,
+      "osm": "way/1238848505"
+    },
+    {
+      "id": "saruhan",
+      "name": "Saruhan Bey Türbesi",
+      "point": [38.609733, 27.42776],
+      "model": "manisa-saruhan",
+      "from": 1388,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İshak Çelebi’nin dedesi için yaptırdığı, kubbeli ana mekânına tonozlu bir bölümden girilen türbe. 1388, ihtiyatlı bir dönem sınırıdır.",
+      "sources": [ "turbe", "doku", "plan", "osm" ],
+      "yaw": -2.654,
+      "osm": "way/328763205"
+    },
+    {
+      "id": "gulgun",
+      "name": "Gülgün Hatun Külliyesi",
+      "point": [38.606289, 27.42355],
+      "model": null,
+      "from": 1380,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Derehamam Mahallesi’ndeki ikinci yerleşim odağında hamam, çeşme, mescit ve türbe bulunurdu. İşaret Yedi Kızlar adıyla bilinen türbenin yerindedir.",
+      "sources": [ "doku", "gulgun" ],
+      "yaw": 0
+    },
+    {
+      "id": "saray",
+      "name": "Saray-ı Âmire · Şehzadeler Sarayı",
+      "point": [38.615285, 27.43342],
+      "model": "manisa-saray",
+      "from": 1446,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "II. Murad’ın ovada kurduğu saray, II. Mehmed devrinde büyütüldü. 1451’de Mehmed buradan Edirne’ye çağrıldı. Saray işareti Fatih Kulesi’ne dayanır. Ahşap dairelerin planı temsildir.",
+      "sources": [ "sehir", "saray", "kule", "konum" ],
+      "yaw": 0
+    },
+    {
+      "id": "cesnigir",
+      "name": "Çaşnigîr Camii",
+      "point": [38.611138, 27.432943],
+      "model": "mosque",
+      "from": 1474,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Çarşı Mahallesi’nin güneyinde 1474 tarihli cami, Ulucami’den ovaya inen çarşı çevresinin genişlemesini izlemeye yarar.",
+      "sources": [ "sehir", "osm" ],
+      "yaw": -2.934,
+      "osm": "way/327480363"
+    },
+    {
+      "id": "ivaz",
+      "name": "İvaz Paşa Camii",
+      "point": [38.607008, 27.422137],
+      "model": "mosque",
+      "from": 1484,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Çaybaşı’nda 1484’te yapılan cami, dağın eteği boyunca gelişen batı mahallelerinin bir odağıydı.",
+      "sources": [ "sehir", "hafsa", "doku", "osm" ],
+      "yaw": -2.857,
+      "osm": "way/303599507"
+    },
+    {
+      "id": "hatuniye",
+      "name": "Hatuniye Camii",
+      "point": [38.612849, 27.434145],
+      "model": "mosque",
+      "from": 1490,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Hüsnüşah Hatun’un camisi eski pazar alanının yanında yer aldı. Şehrin ticaret merkezi bu düzlükte yoğunlaştı.",
+      "sources": [ "sehir", "han", "doku", "osm" ],
+      "yaw": -3.06,
+      "osm": "way/300235498"
+    },
+    {
+      "id": "han",
+      "name": "Kurşunlu Han",
+      "point": [38.612358, 27.43448],
+      "model": "inn",
+      "from": 1498,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Hatuniye için gelir sağlayan hanın vakfiyesinde yirmi bir dükkân kayıtlıdır. 1497–98 vakfiyenin tarihidir. Han camiyle aynı dönemde yapılmış olmalıdır.",
+      "sources": [ "han", "sehir", "osm" ],
+      "yaw": -1.57,
+      "osm": "relation/4598877"
+    },
+    {
+      "id": "sultan",
+      "name": "Hafsa Sultan Camii",
+      "point": [38.610821, 27.427245],
+      "model": "manisa-sultan",
+      "from": 1523,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Cami ve külliyenin ilk birimleri 1523’te tamamlandı. İmaretin mutfağı yemek dağıtıyor, medrese talebeleri yevmiye alıyordu. Vakıf, batı yana yirmi hânenin yerleşmesini sağladı.",
+      "sources": [ "hafsa", "sehir", "doku", "osm" ],
+      "yaw": -2.741,
+      "osm": "relation/5910974"
+    },
+    {
+      "id": "hamam",
+      "name": "Sultan Hamamı",
+      "point": [38.611544, 27.426959],
+      "model": "bath",
+      "from": 1538,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kanûnî, annesinin ölümünden sonra 1538’de çifte hamamı ekletti. Sıbyan mektebi, hamam ile medresenin arasında yer alır.",
+      "sources": [ "hafsa", "osm" ],
+      "yaw": -2.992,
+      "osm": "way/327748824"
+    },
+    {
+      "id": "sifa",
+      "name": "Hafsa Sultan Dârüşşifâsı",
+      "point": [38.611126, 27.426337],
+      "model": "manisa-sifa",
+      "from": 1539,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1539’da caminin batısına eklenen şifa yapısında on oda avlu çevresine dizilir. Girişte iki devşirme sütun üç kubbeli revakı taşır.",
+      "sources": [ "hafsa", "osm", "avlu" ],
+      "yaw": 0.367,
+      "osm": "relation/5910973"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Kale kapısı, Ulucami ve pazar",
+      "points": [
+        [38.60694, 27.4301],
+        [38.60759, 27.43043],
+        [38.608266, 27.43069],
+        [38.60864, 27.43028],
+        [38.609568, 27.431352],
+        [38.61122, 27.43356],
+        [38.61262, 27.43379]
+      ],
+      "accuracy": "temsili",
+      "note": "Kapı önünden caminin kuzeyine ve daha sonra Hatuniye’nin kurulacağı pazar düzlüğüne inen bağlantı. Ortaçağ sokaklarının tam dönüşleri bilinmiyor.",
+      "sources": [ "sehir", "plan", "doku", "osm" ]
+    },
+    {
+      "name": "Çarşıdan şehzade sarayına",
+      "points": [
+        [38.61262, 27.43379],
+        [38.61384, 27.43315],
+        [38.61483, 27.43334],
+        [38.615285, 27.43342]
+      ],
+      "accuracy": "temsili",
+      "note": "Çarşı çevresi ile hasbahçe arasındaki ilişki, saray kapısının tam yeri bilinmeden gösterildi.",
+      "sources": [ "sehir", "saray", "konum" ],
+      "from": 1446
+    },
+    {
+      "name": "Çaybaşı ve Sultâniye",
+      "points": [
+        [38.607338, 27.42206],
+        [38.608745, 27.422735],
+        [38.60966, 27.42471],
+        [38.61096, 27.42568],
+        [38.61055, 27.42656],
+        [38.61099, 27.42804],
+        [38.61154, 27.43115],
+        [38.61262, 27.43379]
+      ],
+      "accuracy": "temsili",
+      "note": "Batıdaki İvaz Paşa çevresinden külliyenin yanına ve çarşıya ulaşan yerleşim doğrultusu. Yolun eni ve parseller bilinmiyor.",
+      "sources": [ "doku", "sehir", "hafsa", "osm" ],
+      "from": 1523
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Çaybaşı Deresi",
+      "points": [
+        [38.604878, 27.423499],
+        [38.60531, 27.42321],
+        [38.605764, 27.422672],
+        [38.606177, 27.422397],
+        [38.607137, 27.4223],
+        [38.607311, 27.422237],
+        [38.607425, 27.422195],
+        [38.607686, 27.4221],
+        [38.608482, 27.421848],
+        [38.608547, 27.421828],
+        [38.609197, 27.421576],
+        [38.609531, 27.421448],
+        [38.609854, 27.421354],
+        [38.61018, 27.421311],
+        [38.610557, 27.421296],
+        [38.610858, 27.421373],
+        [38.61143, 27.421638],
+        [38.611764, 27.421797],
+        [38.612058, 27.421797],
+        [38.612434, 27.421814],
+        [38.612881, 27.421909],
+        [38.613138, 27.421941],
+        [38.613338, 27.422065],
+        [38.613557, 27.422444],
+        [38.613771, 27.422776],
+        [38.613946, 27.422984],
+        [38.614061, 27.423058],
+        [38.614203, 27.423098],
+        [38.614502, 27.423105],
+        [38.614933, 27.423041],
+        [38.615434, 27.422988],
+        [38.615979, 27.422958],
+        [38.616395, 27.423036]
+      ],
+      "accuracy": "yaklaşık",
+      "note": "İvaz Paşa çevresinin dere koridorudur. Güncel su ekseninin açık ya da örtülü bölümleri dönem yatağının yaklaşık yönünü verir.",
+      "sources": [ "sehir", "osm" ],
+      "osmRefs": [
+        "way/1047645106",
+        "way/1047645108",
+        "way/1047645107",
+        "way/1047645110",
+        "way/1047645109",
+        "way/1047645111"
+      ]
+    }
+  ],
+  "walls": [
+    {
+      "name": "Sandıkkale’nin beşgen çevresi",
+      "points": [
+        [38.601695, 27.432348],
+        [38.601436, 27.432051],
+        [38.601493, 27.431328],
+        [38.601638, 27.430805],
+        [38.602224, 27.430363],
+        [38.602584, 27.431119],
+        [38.602666, 27.431585],
+        [38.60276, 27.431874],
+        [38.602451, 27.431979],
+        [38.602029, 27.43234],
+        [38.601695, 27.432348]
+      ],
+      "accuracy": "temsili",
+      "note": "Kale planı kuzeye çevrilip Fetih Mescidi’ne göre kondu. İç çevre için 15.000 m² bilgisi ile yükselti eğrileri dikkate alındı. Tek tek kulelerin yeri belirsizdir.",
+      "sources": [ "plan", "fetih", "kot", "surlar" ],
+      "from": 1222
+    },
+    {
+      "name": "Topkale yamacı ve aşağı surlar",
+      "points": [
+        [38.60276, 27.431874],
+        [38.603196, 27.432284],
+        [38.603889, 27.432726],
+        [38.604986, 27.433361],
+        [38.606109, 27.433136],
+        [38.60643, 27.432646],
+        [38.606336, 27.43226],
+        [38.606317, 27.431754],
+        [38.606084, 27.431593],
+        [38.606096, 27.431392],
+        [38.60638, 27.431014],
+        [38.606884, 27.430854],
+        [38.606922, 27.430588],
+        [38.606922, 27.43009],
+        [38.606954, 27.4296],
+        [38.606903, 27.428965],
+        [38.606538, 27.428298],
+        [38.606046, 27.427655],
+        [38.605794, 27.426835],
+        [38.605472, 27.426457],
+        [38.604904, 27.426691],
+        [38.604753, 27.42624],
+        [38.604028, 27.426739],
+        [38.603328, 27.427189],
+        [38.603038, 27.427583],
+        [38.602496, 27.429053],
+        [38.602224, 27.430363]
+      ],
+      "accuracy": "temsili",
+      "note": "Planın 5 numaralı çizgileri yamaçtan kuzey girişlerine iner. Bugün büyük ölçüde kayıp kesimler sadeleştirildi. 1576’ya tarihlenebilen ek kapı gösterilmez.",
+      "sources": [ "plan", "fetih", "kot", "surlar" ],
+      "from": 1222
+    }
+  ],
+  "registration": {
+    "source": "doku",
+    "page": 54,
+    "figure": 6,
+    "method": "affine",
+    "meters": [111008, 87099],
+    "unit": "px",
+    "frame": "Güneş, Uğurlu ve Yüksek, PDF s. 11. Sayfa 3300 piksel eninde. Soldan yüzde 17–86, üstten yüzde 26,5–45,7 kırpım. Ölçüler 2277 × 897 piksellik görüntünün sol üst köşesinden, numaralı işaretlerin ortasından alındı.",
+    "anchors": [
+      {
+        "name": "Hâki Baba Camii",
+        "pixel": [425, 212],
+        "point": [38.607338, 27.41283],
+        "source": "haki"
+      },
+      {
+        "name": "Attar Hoca Camii",
+        "pixel": [878, 342],
+        "point": [38.608639, 27.420244],
+        "source": "osm",
+        "osm": "way/1238848507"
+      },
+      {
+        "name": "Gülgün Hatun Türbesi",
+        "pixel": [1075, 478],
+        "point": [38.606289, 27.42355],
+        "source": "gulgun"
+      },
+      {
+        "name": "Revak Sultan Türbesi",
+        "pixel": [1071, 548],
+        "point": [38.6056, 27.4237],
+        "source": "revak"
+      },
+      {
+        "name": "Hacı İlyas Bey Mescidi",
+        "pixel": [1218, 294],
+        "point": [38.60824, 27.426143],
+        "source": "ilyas"
+      },
+      {
+        "name": "Saruhan Bey Türbesi",
+        "pixel": [1321, 208],
+        "point": [38.609733, 27.42776],
+        "source": "osm",
+        "osm": "way/328763205"
+      },
+      {
+        "name": "Darphane",
+        "pixel": [1417, 370],
+        "point": [38.607927, 27.42903],
+        "source": "darphane"
+      },
+      {
+        "name": "Ulucami",
+        "pixel": [1464, 368],
+        "point": [38.608127, 27.430101],
+        "source": "osm",
+        "osm": "relation/15541637"
+      },
+      {
+        "name": "Mevlevîhâne",
+        "pixel": [2030, 287],
+        "point": [38.608431, 27.439981],
+        "source": "osm",
+        "osm": "way/1238848505"
+      }
+    ],
+    "points": {},
+    "rms": 66.9
+  }
+}

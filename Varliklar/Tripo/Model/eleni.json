@@ -1,0 +1,15 @@
+{
+  "asset": "eleni",
+  "source_model_id": "01a2c5ec-b5ac-7687-aa69-6a768937101b",
+  "export_id": "01a2c5ec-bf69-7e4e-9b46-e70c7fa33554",
+  "task_id": "01a2c5ec-bf60-702e-85eb-115c17640b9c",
+  "bytes": 6584208,
+  "sha256": "9d038a5f666437c40094d578307e55906d34c6a5fdc693c03d6a3fd300fabe5b",
+  "triangles": 11740,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

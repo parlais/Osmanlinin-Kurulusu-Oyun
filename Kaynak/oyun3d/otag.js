@@ -6,7 +6,7 @@ for(const id of Object.keys(royalSheets)){
 function reigning(){return S.era===1?'osman':'orhan'}
 function currentStudy(k){
  if(k!==reigning())return officialStudy[k];
- if(k==='orhan')return 0;
+ if(k==='orhan')return stageAtMission(Orhan.chapter(S.orhan.orders.length).id).n;
  return S.pass?2:lvl('drill')&&(lvl('market')||lvl('barn'))?1:0
 }
 function likeness(k,n=currentStudy(k)){

@@ -1,0 +1,94 @@
+/* Sefer haritası */
+#scene.regional :is(#map,#land3d,#lens,#targets,#modeMark){display:none!important}
+#region,#atlas,#places{position:absolute;inset:0;width:100%;height:100%}
+#region{background:linear-gradient(155deg,#1e685f 0 32%,#c99d52 33% 100%);color:#fff2cc;z-index:2}
+.toVillage,.journal,.routeTitle,.port,#convoy{position:absolute}
+.toVillage,.journal,.routeTitle{bottom:12px;font-weight:650;background:#173e38f2;color:#fff1ce;border:1px solid #edd194e0;box-shadow:0 2px 9px #4028145c;border-radius:7px;padding:8px 11px;line-height:1.25;font-size:13px}
+.toVillage{left:12px}.journal{right:12px}.routeTitle{bottom:auto;top:13px;right:12px;letter-spacing:.025em;font:17px var(--serif)}
+.port{display:flex;flex-direction:column;min-width:85px;align-items:center;padding:6px 11px;color:#fff7dd;gap:2px;line-height:1.14;border-radius:8px;transform:translate(-50%,17px);box-shadow:0 2px 9px #2a130d96;background:#173c33f7;border:1px solid #f0cb89}
+.port b{font:600 clamp(15px,1.32vw,19px)/1.1 var(--serif)}
+.port .point{position:absolute;bottom:calc(100% + 7px);width:17px;height:17px;transform:rotate(45deg);background:#8b3721;border:3px solid #fbd78e;box-shadow:0 0 0 1px #61381b,1px 2px 6px #21110052}
+.port small{font-size:11px;line-height:1.13;color:#fdd48c;letter-spacing:.036em}
+.port.future{background:#263b40ed;border-color:#d2d4c7}
+.port.current .point{background:#c13b1f;box-shadow:0 0 0 4px #fff0bb91,1px 2px 6px #21110052}
+.port[aria-pressed=true],.port:hover,.toVillage:hover,.journal:hover{background:#ffeaab;color:#412b19;border-color:#85471e}
+.port[aria-pressed=true] small,.port:hover small{color:#723820}
+#convoy{transform:translate(-50%,-50%);display:grid;place-items:center;border-radius:50%;height:40px;width:40px;background:var(--dark);border:2px solid var(--gold);pointer-events:none;box-shadow:0 4px 9px #42260d88}
+/* Kararlar ve şehir yönetimi */
+.decisions,.decision,.unitList,.lines,.lineup,.stock,.tickets,.tourRow{display:grid;gap:7px}
+.decision{display:block;width:100%;min-height:56px;padding:10px 11px;text-align:left;border:1px solid #baa472;background:#fffaf0;box-shadow:0 2px 0 #d8caa7;border-radius:8px;line-height:1.3}
+.decision:not(:disabled):hover,.ticket:not(:disabled):hover,.unitList button:hover{background:#e8efd4;border-color:#667957}
+.decision:not(:disabled):active,.ticket:not(:disabled):active{transform:translateY(1px);box-shadow:none}
+.decision:disabled{opacity:.87;filter:saturate(.64);background:#eee6d0;box-shadow:none}
+.decision strong{font-size:14px;color:#153f32}.decision .price,.ticket .price{float:right;margin-left:4px;background:#f6e4ae;padding:3px 6px;border-radius:5px;font-size:12px}
+.decision small{clear:both;display:block;font-size:12.5px;line-height:1.37;margin-top:3px}
+.decision .saving,.decision .power,.decision .missing{display:block;font-size:11.5px;line-height:1.24;color:#477048;font-weight:650;margin-top:4px}
+.decision .missing{color:#973122}.missing:empty{display:none}
+.decisions+button,.district>button,.weaver>button,.lineup+button{margin-top:8px}
+.district .project{box-shadow:none;border-color:#c9c098}
+.weaver{margin:12px 0 8px;border-left:3px solid #c7a358;padding:0 0 0 10px}
+.weaver .sub{margin-bottom:2px}.seats b+b{margin:5px 0 2px}
+.footActions,.tourRow{display:flex;flex-wrap:wrap;gap:5px 13px;justify-content:space-between}
+.footActions{padding-top:4px}
+.tourRow{padding:10px 0 3px;margin:11px 0 3px;gap:6px;border-top:1px solid var(--line)}
+button.tour{flex:1;border-radius:7px;border:1px solid #bdab77;color:#285146;background:#fffdf2;min-height:35px;padding:6px 9px;font-size:12px;font-weight:650;white-space:nowrap}
+button.tour:first-child{background:#1b5044;color:white;border-color:#244740}
+button.tour:hover{background:#f0d29b;color:#47291c}
+button.tour:nth-child(3){flex-basis:100%}
+.inScene{padding:8px 0 3px}
+.inScene h4{margin:0 0 6px;color:#675032;font-size:12px;font-weight:650}
+.inScene>div{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:6px}
+.inScene button{display:flex;flex-direction:column;align-items:stretch;gap:4px;overflow:hidden;background:#fffaf0;border:1px solid #d8c6a0;border-radius:7px;color:#214439;font-size:12px;line-height:1.2;padding:0 0 5px}
+.inScene button:hover,.inScene button:focus-visible{border-color:#216053;color:#144b42;background:#fbebcd}
+.inScene img{width:100%;height:clamp(62px,9.5vh,91px);object-fit:contain;background:#f1eadc;display:block}
+.inScene span{margin:auto 3px;overflow-wrap:anywhere}
+.lines{grid-template-columns:1fr 1fr;gap:6px}
+.lines span,.stock span{padding:6px;border-radius:7px;text-align:center;color:#763e21;background:#f6debd;font-size:12px}
+.lines b,.stock b{display:block;font:700 17px var(--serif)}
+.lines .safe,.stock span{background:#e0ecd6;color:#225344}
+.unitList{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px}
+.unitList button{display:flex;gap:6px;border:1px solid #cbb174;background:#fffaf0;text-align:left;border-radius:5px;padding:5px 7px;align-items:center;font-size:12px}
+.unitList button[aria-pressed=true]{background:#254f45;color:#fffce5;border-color:#123229}
+.unitList b{display:block;font-size:11px}
+.lineup{margin-bottom:10px}.lineup small{font-size:12px}
+.bookChapter{border:1px solid #d7cba8;background:#f8eed6;border-radius:8px;margin:7px 0;overflow:hidden}
+.bookChapter summary{padding:10px 11px;font-weight:600;cursor:pointer}
+.bookChapter summary span{font-size:12px;color:var(--brown);margin-right:6px}
+.bookChapter ol{padding:5px 18px 0 34px;background:#fffaf0}
+#modalBody .bookChapter li{padding:3px 0 9px;font-size:13px;color:#626557;margin:0}
+.bookChapter li span{display:block;font-size:12px;line-height:1.4}
+.bookChapter .logged b{color:#27543d}.bookChapter .logged b:after{content:' ✓'}
+.bookChapter .upcoming b{color:#aa462b}.bookChapter .smallbtn{margin-left:13px}
+.bookTitle{margin-top:5px}.stock{grid-template-columns:repeat(3,1fr);margin:9px 0 13px}.tickets{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ticket{border:1px solid #ccbb90;border-radius:8px;padding:11px 10px;text-align:left;font-size:14px;background:#fffaf0;min-height:85px}
+.ticket small{display:block;clear:both;margin-top:9px;font-size:12px;color:inherit}.ticket[aria-pressed=true]{background:var(--alt);color:#fff7db;border-color:#184935}.ticket[aria-pressed=true]:hover{background:#2b6256}
+#citiesDialog{max-width:100%;max-height:100%;width:100%;height:100dvh;border:0;padding:0;margin:0;overflow:hidden;border-radius:0;background:#163932}
+#citySheet,#cityFrame{height:100%;width:100%;border:0;display:block}
+#cityFrame{position:absolute;inset:0}#returnGame{position:absolute;top:10px;right:11px;background:var(--gold);font-size:24px;border-radius:6px;width:38px;height:38px}
+#citySheet .waitTour{text-align:center;font:21px var(--serif);color:#ffe9bc;padding:40vh 10px}
+footer{flex-wrap:wrap;align-items:center}
+#slot,#cities{font-weight:600}
+@media(max-width:800px){
+ .toolbar button{padding:5px 7px}.tourRow button{min-height:39px}.unitList{grid-template-columns:repeat(auto-fit,minmax(112px,1fr))}
+ footer{justify-content:center;gap:6px 14px;text-align:center}
+}
+@media(max-width:530px){
+ .port{min-width:67px;padding:5px 6px;transform:translate(-50%,11px)}
+ .port b{font-size:14px}.port small{font-size:10px}.port .point{width:13px;height:13px;border-width:2px;bottom:calc(100% + 4px)}
+ #convoy{width:30px;height:30px}#convoy svg{width:21px}
+ .routeTitle,.journal,.toVillage{font-size:11px;padding:6px 8px}
+ .journal,.toVillage{bottom:6px}.toVillage{left:7px}
+ .routeTitle{right:7px;top:7px;font-size:14px}
+ .ticket{padding:8px;font-size:12px}.ticket .price{font-size:11px}.ticket small{font-size:11px}
+ .tickets{gap:5px}#modalBody .ticket b{display:block}
+ footer{padding:13px 9px}
+}
+#region{container-type:inline-size}
+@container(max-width:710px){
+ .journal{top:7px;bottom:auto;left:7px;right:auto}
+}
+@container(max-width:365px){
+ .toVillage{display:none}
+ .port[data-port=sogut]{transform:translate(-50%,-54px)}
+ .port[data-port=sogut] .point{top:calc(100% + 6px);bottom:auto}
+}

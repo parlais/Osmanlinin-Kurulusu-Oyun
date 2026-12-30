@@ -1,0 +1,15 @@
+{
+  "asset": "piri-reis",
+  "source_model_id": "01a2c710-7983-79a8-b0a7-c8eb72eb7cd0",
+  "export_id": "01a2c711-01e1-75f1-ae32-43ad39c2d7ea",
+  "task_id": "01a2c710-dea6-7beb-a901-c32e8cf6abf3",
+  "bytes": 2685316,
+  "sha256": "9e388e0bc8a521504cf8306861d9b9ebc2f0094c0d3ef34e4e4ed24009048a3e",
+  "triangles": 11752,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

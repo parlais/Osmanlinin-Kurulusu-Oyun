@@ -1,0 +1,15 @@
+{
+  "asset": "waterskin",
+  "source_model_id": "01a2c5cb-baa3-715d-bf25-6bb7c29b1105",
+  "export_id": "01a2c5cb-d506-7d39-bc8f-14774e258436",
+  "task_id": "01a2c5cb-d4fd-7621-b1a3-5c4bad3696b4",
+  "bytes": 5931836,
+  "sha256": "2a382d7bc4d09d0b8294d08a95b52242f19e33f6a0f23923f680297974199452",
+  "triangles": 11722,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "asset": "oak",
+  "source_model_id": "01a2c597-f95a-7b37-a1f8-9bc52df95265",
+  "export_id": "01a2c598-2554-7331-a828-0f092c168f65",
+  "task_id": "01a2c598-2549-7c2b-8568-47895896d5a2",
+  "bytes": 6877900,
+  "sha256": "15ddf2a679bf1d3000d9c7d662dda31ac076798b619e58ba6acc62fa85e37b3d",
+  "triangles": 11818,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

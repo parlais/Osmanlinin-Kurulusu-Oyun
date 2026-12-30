@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Beylikten Cihana • Söğüt ve Bursa</title>
+<link rel="icon" href="data:,">
 <style>
 :root{--dark:#0c2929;--deep:#102f2c;--alt:#1d4941;--leaf:#195243;--par:#faf3df;--page:#fffaf0;--text:#2c352c;--dim:#536057;--gold:#f7d591;--brown:#895036;--red:#87372c;--line:#dbd0b4;--serif:Georgia,'Liberation Serif',serif}
 *{box-sizing:border-box}html{min-height:100%;background:var(--dark)}
@@ -89,18 +90,36 @@ dialog::backdrop{background:#061d1ac2;backdrop-filter:blur(2px)}
 @media(max-width:365px){.brand .sig{display:none}header{padding-inline:7px}h1{font-size:22px}.toolbar button{padding:4px 7px}.wallet{padding-inline:1px}.resource svg{width:19px}.resource em{font-size:9px}.resource b{font-size:16px}.resource small{font-size:9px}.nav button{font-size:11px}.actionList.bld{grid-template-columns:1fr}#targets button .tag{font-size:9px}.option.bld{padding:4px}}
 @media(prefers-reduced-motion:reduce){#targets button.suggest:before{animation:none}}
 </style>
+<link rel="stylesheet" href="oyun3d/sefer.css">
 </head><body>
+<img id="marmara" alt="" hidden src="../Varliklar/Esya/Referanslar/Marmara.png">
 <div class="shell"><header><div class="brand"><svg class="sig" viewBox="0 0 40 48" aria-hidden="true"><path d="M2 2H38V34L20 46 2 34Z" fill="#993f2b" stroke="#f1cc88" stroke-width="2"/><g fill="none" stroke="#ffdda0" stroke-width="1.5"><path d="M20 7 34 21 20 35 6 21Z"/><path d="M10 11H30V31H10Z"/><path fill="#ffdda0" d="M20 15 26 21 20 27 14 21Z"/></g></svg><div><span class="stamp">Söğüt ve Bursa</span><h1>Beylikten Cihana</h1></div></div>
 <div class="toolbar"><button id="pause" aria-label="Oyunu duraklat" title="Duraklat">❚❚</button><button id="speed" title="Oyun hızı" aria-label="Oyun hızını değiştir">1×</button><button id="help" aria-label="Nasıl oynanır">? <span>Rehber</span></button><button id="reset" aria-label="Yeni oyun" title="Yeni oyun">↻</button></div></header>
 <main><section class="land" aria-label="Yerleşim ve sefer haritası">
 <div class="wallet" id="wallet"></div>
-<div id="scene"><canvas id="map" width="1620" height="1350" aria-label="Söğüt yerleşimi, Dimbos geçidi ve Bursa’yı gösteren temsilî harita"></canvas><div id="targets"></div><div id="toast" role="status"></div><div id="pausesheet" hidden><button id="resume">▶ Devam et</button></div></div>
+<div id="scene"><canvas id="map" width="1620" height="1350" aria-label="Söğüt yerleşimi, Dimbos geçidi ve Bursa’yı gösteren temsilî harita"></canvas><div id="targets"></div>
+<div id="region" hidden role="region" aria-label="Orhan Gazi’nin sefer haritası">
+<canvas id="atlas" width="1620" height="1350" aria-hidden="true"></canvas>
+<div id="places"></div><div id="convoy" hidden></div>
+<div class="routeTitle" id="routeTitle"></div>
+<button class="toVillage" onclick="switchTo('build')">← Söğüt</button>
+<button class="journal" onclick="campaignBook()">Sefer defteri</button>
+</div>
+<div id="toast" role="status"></div><div id="pausesheet" hidden><button id="resume">▶ Devam et</button></div></div>
 <nav class="nav" id="nav" aria-label="Beylik yönetimi"></nav>
 </section>
 <aside class="console" id="console"><div id="objective"></div><div id="info"><div id="infoPane"></div></div><div class="log" id="log"></div></aside></main>
-<footer><span id="save">Yalnızca bu cihazda</span><span>Tek oyunculu örnek · Harita ölçeksizdir · <button id="historical">Tarih notları</button></span></footer>
+<footer><span id="save">Yalnızca bu cihazda</span><button id="slot" onclick="slotDialog()">Orhan seferini dene</button><button id="cities" onclick="openCities()">Şehirleri gez</button><span>Harita ölçeksizdir · <button id="historical">Tarih notları</button></span></footer>
 </div>
 <dialog id="dialog"><div class="modalHead"><h2 id="modalTitle"></h2><button id="close" aria-label="Kapat">×</button></div><div id="modalBody"></div></dialog>
+<dialog id="citiesDialog" data-gallery="../Varliklar/Sehirler.html" aria-label="Şehirler ve tarihi mekânlar">
+ <div id="citySheet"></div>
+ <button id="returnGame" onclick="exitCities()" title="Oyuna dön" aria-label="Oyuna dön">×</button>
+</dialog>
+<script src="oyun3d/orhan.js"></script>
+<script src="oyun3d/carsi.js"></script>
+<script src="oyun3d/bolge.js"></script>
+<script src="oyun3d/sefer.js"></script>
 <script>
 'use strict';
 const $=id=>document.getElementById(id),clamp=(n,a,b)=>Math.max(a,Math.min(b,n)),num=n=>Math.floor(n).toLocaleString('tr-TR');
@@ -293,8 +312,11 @@ function moving(t){
  if(S.trip||S.wagon){let p=S.trip?S.progress:S.wprogress;const [x,y]=S.trip?loc:travel(wagonRoad,p);rect(x-31,y-54,62,8,'#2e3e25');rect(x-29,y-52,58*p,4,'#fada6e')}
  if(S.siege>0&&!S.done){rect(126,61,125,11,'#352e20');rect(128,63,121*S.siege,7,'#e2af41')}
 }
-function paint(t){ctx.drawImage(bg,0,0,900,750);buildingLayer(t);moving(t)}
-const key='bc-sogut-bursa-3';
+function paint(t){if(!$('region').hidden){Province.move(S.orhan);return}ctx.drawImage(bg,0,0,900,750);buildingLayer(t);moving(t)}
+const slotKeys=['bc-sogut-bursa-3','bc-orhan-seferi-1'];
+let quick=location.hash==='#orhan'||document.documentElement.dataset.start==='orhan';
+let key=slotKeys[+quick],canSave=false;
+const inMemory=new Map();
 const defs={
  market:['Pazar',45,'Her tur hazineye +8. Kervan yolunu açar.'],
  barn:['Ambar',35,'Her tur +9 erzak üretir.'],
@@ -304,10 +326,34 @@ const defs={
 };
 const names=Object.keys(defs);
 function base(){return {v:3,era:1,gold:170,food:100,xp:0,plots:[null,null,null,null,null],troops:['horse','bow'],pass:false,camp:false,trip:0,progress:0,wagon:false,wprogress:0,sent:false,siege:0,besieging:false,done:false,sec:0,turns:0,roadWins:0,smithWins:0,steel:0,hero:'',wins:{},merchant:'',smith:'',log:'Söğüt’te bir yapı yeri seç. İlk yatırımın pazar, ambar ya da talim alanı olabilir.'}}
-let S=base(),canSave=false;try{const a=JSON.parse(localStorage.getItem(key));if(a?.v===3&&Array.isArray(a.plots)&&a.plots.length===5&&Array.isArray(a.troops))S={...base(),...a};localStorage.setItem(key,JSON.stringify(S));canSave=true}catch{}
-function save(){if(canSave)try{localStorage.setItem(key,JSON.stringify(S))}catch{canSave=false}$('save').textContent=canSave?'İlerleme bu tarayıcıya kaydedilir.':'İlerleme yalnızca bu sekmede tutulur.'}
+function startingState(){
+ const s={...base(),field:'',orhan:Orhan.initial()};
+ if(quick)Object.assign(s,{
+  era:2,pass:true,camp:true,sent:true,wprogress:1,siege:1,done:true,gold:220,food:145,xp:170,
+  plots:[{type:'market',lv:3},{type:'drill',lv:2},{type:'barn',lv:1},null,null],
+  troops:['horse','bow','horse','bow','horse'],hero:'ayse',
+  log:'Bursa teslim oldu. Hazır şehirle oynuyorsun. Söğüt kaydın ayrı tutulur.'
+ });
+ return s;
+}
+function loadSlot(){
+ key=slotKeys[+quick];let a=inMemory.get(key);
+ try{if(!a)a=JSON.parse(localStorage.getItem(key));canSave=true}catch{canSave=false}
+ const s=a?.v===3&&Array.isArray(a.plots)&&a.plots.length===5&&Array.isArray(a.troops)
+  ?{...base(),...a,orhan:Orhan.load(a.orhan)}:startingState();
+ s.field=s.done&&s.orhan.orders.length&&isField(a?.field)?a.field:'';
+ if(s.done&&s.orhan.orders.length&&isField(s.hero)){s.field=s.hero;s.hero=''}
+ return s;
+}
+let S=loadSlot();
+function save(){
+ inMemory.set(key,S);
+ if(canSave)try{localStorage.setItem(key,JSON.stringify(S))}catch{canSave=false}
+ $('save').textContent=(quick?'Orhan denemesi':'Ana sefer')+' · '+(canSave?'Bu tarayıcıda kayıtlı':'Yalnızca bu sekmede');
+ $('slot').textContent=quick?'Ana sefere dön':'Orhan seferini dene';
+}
 const building=k=>S.plots.find(p=>p?.type===k),lvl=k=>building(k)?.lv||0;
-const thresholds=[0,30,75,135,210],eco=()=>thresholds.filter(n=>n<=S.xp).length;
+const thresholds=[0,30,75,135,210,300],eco=()=>thresholds.filter(n=>n<=S.xp&&(S.done||n<300)).length;
 const roster={
  ayse:['Ayşe Hatun','Kurgusal tüccar','Pazarın varsa tur başına +2 gelir.','Pazar kur.',()=>lvl('market')>0,'market'],
  ali:['Ali Usta','Kurgusal demirci','Demircilik ödülüne +1 ordu gücü.','Demirhane kur.',()=>lvl('forge')>0,'forge'],
@@ -318,18 +364,22 @@ const roster={
  konur:['Konuralp','Tarihî kişi · Uç beyi','Teslim görüşmelerini %30 hızlandırır.','Bursa önünde kamp kur.',()=>S.camp,'drill']
 };
 const rank=k=>Math.min(3,1+Math.floor((S.wins[k]||0)/3));
-function helpHero(k){return S.hero===k?rank(k):0}
-const gain=()=>3+lvl('market')*8+lvl('inn')*4+2*helpHero('ayse')+eco()-1+(S.merchant==='market'?2:0);
-const farm=()=>2+lvl('barn')*9+3*helpHero('selma')+(S.smith==='barn'?3:0);
-const force=()=>S.troops.reduce((n,k)=>n+(k==='horse'?14:11),0)+Math.max(0,lvl('drill')-1)*3+lvl('forge')*3+4*helpHero('akca')+S.steel+(S.smith==='drill'?4:0);
+function isField(k){return ['mihal','akca','konur'].includes(k)}
+function twoSeats(){return S.done&&S.orhan.orders.length>0}
+function active(k){return k===S.hero||k===S.field}
+function helpHero(k){return active(k)?rank(k):0}
+const bonuses=()=>Orhan.benefits(S.orhan);
+const gain=()=>3+lvl('market')*8+lvl('inn')*4+2*helpHero('ayse')+eco()-1+(S.merchant==='market'?2:0)+bonuses().gold;
+const farm=()=>2+lvl('barn')*9+3*helpHero('selma')+(S.smith==='barn'?3:0)+bonuses().food;
+const force=()=>S.troops.reduce((n,k)=>n+(k==='horse'?14:11),0)+Math.max(0,lvl('drill')-1)*3+lvl('forge')*3+4*helpHero('akca')+S.steel+(S.smith==='drill'?4:0)+bonuses().power;
 const worth=()=>S.gold+10*gain();
 function improve(n){const last=eco();S.xp+=n;if(eco()>last)return ' Ekonomi '+eco()+'. seviyeye ulaştı.';return ''}
-function grant(){if(S.hero)S.wins[S.hero]=(S.wins[S.hero]||0)+1}
-let section='build',selected=-1,chosen='',person='',paused=false,speed=1,anim=0,old=0,lastPaint=0,to=0,modalMode='',menuState='';
+function grant(field=false){const k=twoSeats()&&field?S.field:S.hero;if(k)S.wins[k]=(S.wins[k]||0)+1}
+let section=S.done?'campaign':'build',selected=-1,chosen='',person='',paused=false,speed=1,anim=0,old=0,lastPaint=0,to=0,modalMode='',menuState='';
 function toast(t){$('toast').textContent=t;clearTimeout(to);to=setTimeout(()=>$('toast').textContent='',3000)}
 function record(t,notify=true){S.log=t;if(notify)toast(t);else{clearTimeout(to);$('toast').textContent=''}save();drawUI()}
 const story=()=>{
- if(S.done)return [7,'Bursa teslim oldu','Şehrini büyütmeye, ustalarını geliştirmeye ve kervan göndermeye devam edebilirsin.','town'];
+ if(S.done)return orhanGoal();
  if(S.era===2)return [6,S.besieging?'Görüşmeler sürüyor':'Bursa 1326',S.besieging?'Ordu ve iaşe hazır. Şehrin teslimi için görüşmeler sürüyor.':'Bursa’ya dokun. En az 55 güç ve 30 erzakla teslim görüşmesini başlat.','fort'];
  if(S.camp&&S.sent)return [5,'Orhan Gazi’ye devir','Bey otağına dokun. Şehri, hazineyi ve orduyu Orhan Gazi’ye devret.','town'];
  if(S.pass&&(!S.sent||!S.camp))return [4,'Bursa ablukası',!S.camp?S.trip===2?'Birlikler Bursa önlerine ilerliyor.':'Abluka alanına dokunup orduyu gönder.':S.wagon?'Erzak arabası köprüden geçiyor.':'Bey otağından 40 erzakla bir araba gönder.',!S.camp?'camp':'town'];
@@ -371,17 +421,21 @@ function runAction(a){
 function tick(dt){
  S.sec+=dt;
  if(S.sec>=4){S.sec-=4;S.turns++;S.gold+=gain();S.food+=farm();save();refresh()}
+ if(S.done&&S.orhan.march){
+  const result=Orhan.tick(S,dt);
+  if(result)completeOrder(result);
+ }
  if(S.trip){
  S.progress+=dt/((S.trip===1?8:6)*(1-.25*Number(S.hero==='mihal')-.05*Math.max(0,helpHero('mihal')-1)));
  if(S.progress>=1){let first=S.trip===1;S.trip=0;S.progress=0;grant();section='campaign';
  if(first){S.pass=true;person='camp';record('Geçit güvende. Akça Koca göreve hazır.')}else{S.camp=true;person='town';section='town';record('Abluka hattı kuruldu. Otağdan erzak gönder.')}}
  }
  if(S.wagon){S.wprogress+=dt/7;if(S.wprogress>=1){S.wagon=false;S.sent=true;grant();record('Kervan ulaştı. Otağda yönetimi devredebilirsin.'+improve(12))}}
- if(S.besieging){S.siege+=dt*(1+.3*Number(S.hero==='konur')+.1*Math.max(0,helpHero('konur')-1))/8;if(S.siege>=1){S.siege=1;S.done=true;S.besieging=false;S.gold+=60;grant();record('Bursa teslim oldu. Hazineye 60 birim eklendi.'+improve(30),false);winPage()}}
+ if(S.besieging){S.siege+=dt*(1+.3*Number(S.hero==='konur')+.1*Math.max(0,helpHero('konur')-1))/8;if(S.siege>=1){S.siege=1;S.done=true;S.besieging=false;S.gold+=60;section='campaign';person='';grant();record('Bursa teslim oldu. Hazineye 60 birim eklendi.'+improve(30),false);winPage()}}
 }
 function loop(t){
  const dt=Math.max(0,Math.min(.14,(t-old)/1000));old=t;
- if(!paused&&!$('dialog').open&&!document.hidden){anim+=dt*speed;tick(dt*speed);if(t-lastPaint>42){paint(anim);lastPaint=t}}
+ if(!paused&&!$('dialog').open&&!$('citiesDialog').open&&!document.hidden){anim+=dt*speed;tick(dt*speed);if(t-lastPaint>42){paint(anim);lastPaint=t}}
  else if(modalMode==='forge'&&$('dialog').open)forgeloop(dt);
  requestAnimationFrame(loop)
 }
@@ -393,13 +447,20 @@ function refresh(){
  $('wallet').innerHTML=stats.map(([k,name,n,plus])=>'<button aria-label="'+name+' '+n+'" class="resource" onclick="'+(k==='army'?"switchTo('campaign')":"plot('town')")+'">'+ico(k,31)+'<span><small>'+name+'</small><b>'+n+'</b><em>'+plus+'</em></span></button>').join('');
  $('log').innerHTML='<b>Günce</b>';$('log').append(document.createTextNode(S.log));
  if($('wealthNum'))$('wealthNum').textContent=num(worth());
+ if(S.done)refreshCosts();
 }
 function switchTo(s){section=s;selected=-1;chosen='';person='';drawUI();reach()}
-function focusGoal(){let target=story()[3];if(target==='empty')tapPlot(S.plots.findIndex(p=>!p));else if(target==='drill')tapPlot(S.plots.findIndex(p=>p?.type==='drill'));else plot(target)}
+function focusGoal(){let target=story()[3];if(target==='region')switchTo('campaign');else if(target==='empty')tapPlot(S.plots.findIndex(p=>!p));else if(target==='drill')tapPlot(S.plots.findIndex(p=>p?.type==='drill'));else plot(target)}
 function drawUI(){
  refresh();const [step,goal,desc,target]=story();
- $('objective').innerHTML='<button id="focusGoal" title="Hedefi aç"><span class="flex"><span class="stamp">'+(S.era===1?'1. Seviye · Osman Gazi':'2. Seviye · Orhan Gazi')+'</span><span class="num">'+(S.done?'✓':step+' / 6')+'</span></span><h2>'+goal+'</h2><p>'+desc+'</p><span class="segments">'+[1,2,3,4,5,6].map(n=>'<i class="'+(step>n?'completed':'')+'"></i>').join('')+'</span></button>';$('focusGoal').onclick=focusGoal;
- const panels={build:'Yapılar',campaign:'Sefer',people:'Kişiler',side:'Yan oyunlar'};
+ const chapter=Orhan.chapter(S.orhan.orders.length),total=S.done?4:6,finished=S.orhan.orders.length===Orhan.last;
+ const stamp=S.done?'Orhan Gazi · '+chapter.id:(S.era===1?'1. Seviye · Osman Gazi':'2. Seviye · Orhan Gazi');
+ $('objective').innerHTML='<button id="focusGoal" title="Hedefi aç"><span class="flex"><span class="stamp">'+stamp+'</span><span class="num">'+(finished?'✓':step+' / '+total)+'</span></span><h2>'+goal+'</h2><p>'+desc+'</p><span class="segments">'+Array.from({length:total},(_,i)=>'<i class="'+(finished||step>i+1?'completed':'')+'"></i>').join('')+'</span></button>';$('focusGoal').onclick=focusGoal;
+ const regional=S.done&&section==='campaign';
+ $('region').hidden=!regional;$('scene').classList.toggle('regional',regional);
+ if(regional)Province.draw(S.orhan,viewedCity());
+ document.querySelector('.brand .stamp').textContent=quick?'Orhan seferi · Deneme':S.done?'Bursa ve İzmit':'Söğüt ve Bursa';
+ const panels={build:S.done?'Söğüt':'Yapılar',campaign:'Sefer',people:'Kişiler',side:'Yan oyunlar'};
  $('nav').innerHTML=Object.entries(panels).map(([s,title])=>'<button aria-pressed="'+(section===s||s==='build'&&section==='town')+'" onclick="switchTo(\''+s+'\')">'+ico(s,24)+title+'</button>').join('');
  const nodes=[['town',home,'Otağ',''],['pass',pass,S.pass?'Geçit ✓':'Dimbos',''],['camp',siege,S.camp?'Ordugâh':'Abluka',''],['fort',fort,'Bursa',S.done?'✓':'']];
  let markup='';
@@ -411,7 +472,7 @@ function drawUI(){
  markup+=mapBtn(x,y,p?(isReady(p.type)?'◆ ':'')+defs[p.type][0]:'',p?p.lv:'','tapPlot('+j+')',(!p?'empty':'')+(flagged?' suggest':'')+(selected===j?' active':''),p?defs[p.type][0]+' seviye '+p.lv:'Boş arsa '+(j+1));
  }
  $('targets').innerHTML=markup;
- const pane=$('infoPane');let h='';const id=section+'-'+selected;let oldScroll=id===menuState?pane.scrollTop:0;menuState=id;
+ const pane=$('infoPane');let h='';const id=section+'-'+selected+(regional?'-'+viewedCity()+'-'+S.orhan.orders.length:'');let oldScroll=id===menuState?pane.scrollTop:0;menuState=id;
  if(section==='build'){
  if(selected>=0&&S.plots[selected])h=showBuilding(selected);
  else{
@@ -427,7 +488,7 @@ function drawUI(){
  else if(section==='people')h=showPeople();
  else if(section==='side')h=showGames();
  else h=showTown();
- pane.innerHTML=h;pane.scrollTop=oldScroll;paint(anim)
+ pane.innerHTML=h+tourPanel();pane.scrollTop=oldScroll;if(S.done)refreshCosts();paint(anim)
 }
 const stories={
  merchant:['Ayşe Hatun','Üç esnafın borcu','Pazar kur. Kişiler’den Ayşe Hatun’u görevlendirip bir kervanı ulaştır.','Üç esnaf borcunu mal ile ödedi. Bu malları dağıtmak için pazar ya da kervansaraya dokun.','Pazardaki tezgâhların geliri Bursa çarşısına taşındı.','Uzak kervanlar Bursa’ya mal taşıyor.'],
@@ -478,8 +539,8 @@ function showBuilding(i){const p=S.plots[i],k=p.type,m=p.lv;
 function trainPanel(){return '<div class="flex"><b>Birlikler '+S.troops.length+' / 7</b><b>'+force()+' güç</b></div><p class="sub">'+S.troops.filter(k=>k==='horse').length+' atlı ve '+S.troops.filter(k=>k==='bow').length+' okçu birliği</p><div class="actionList">'+
  option("train('horse')",'army','Atlı yetiştir','+14 güç','18 H / 10 E',S.troops.length>=7||S.trip||S.besieging)+option("train('bow')",'drill','Okçu yetiştir','+11 güç','10 H / 15 E',S.troops.length>=7||S.trip||S.besieging)+'</div>'}
 function showCampaign(){
- const q=story(),root=!person;let s='<span class="stamp">Ordu gücü '+force()+'</span><h2>'+({pass:'Dimbos geçidi',camp:'Bursa önleri',fort:'Bursa'}[person]||'Sefer hazırlığı')+'</h2>';
- if(S.done)return s+'<div class="reward">Bursa 1326’da teslim oldu. Bu kısa sefer burada tamamlandı.</div>'+bt('winPage()','Mirası incele')+'<div class="btrow">'+bt("switchTo('side')",'Yan oyunlara git','soft wide')+'</div>';
+ if(S.done)return orhanPanel();
+ let s='<span class="stamp">Ordu gücü '+force()+'</span><h2>'+({pass:'Dimbos geçidi',camp:'Bursa önleri',fort:'Bursa'}[person]||'Sefer hazırlığı')+'</h2>';
  if(person==='fort'&&S.era===1)s+='<p class="sub">Bursa’yı Orhan Gazi döneminde teslim alabilirsin. Önce abluka ve iaşe hattını tamamla.</p>';
  if(person==='camp'&&!S.pass)s+='<p class="sub">Abluka için önce Dimbos geçidini emniyete al.</p>';
  if(!S.pass){
@@ -494,26 +555,32 @@ function showCampaign(){
  if(lvl('drill')&&!S.trip&&!S.besieging)s+='<div class="summary">'+trainPanel()+'</div>';return s;
 }
 function showTown(){
- const e=eco(),amt=e<5?thresholds[e]:210;
- return '<span class="stamp">Bey otağı</span><h2>Ekonomi seviyesi '+e+'</h2><div class="miniBar"><i style="width:'+Math.min(100,S.xp/amt*100)+'%"></i></div><p class="sub">'+(e<5?S.xp+' / '+amt+' deneyim. Yapı kurarak, yükselterek veya yan oyunlarla ilerle.':'Bu örneğin en yüksek ekonomi seviyesindesin.')+'</p>'+
+ const e=eco(),max=S.done?thresholds.length:5,amt=thresholds[Math.min(e,max-1)];
+ return '<span class="stamp">Bey otağı</span><h2>Ekonomi seviyesi '+e+'</h2><div class="miniBar"><i style="width:'+Math.min(100,S.xp/amt*100)+'%"></i></div><p class="sub">'+(e<max?S.xp+' / '+amt+' deneyim. Yapı kurarak, yükselterek veya yan oyunlarla ilerle.':'Bu örneğin en yüksek ekonomi seviyesindesin.')+'</p>'+
  (S.camp&&!S.sent?bt("runAction('wagon')",S.wagon?'Erzak arabası yolda':'Erzak gönder · 40 E','main wide',S.wagon):'')+
  (S.camp&&S.sent&&S.era===1?bt("runAction('hand')",'Orhan Gazi’ye devret','main wide warm'):'')+
- (S.done?bt('winPage()','Bursa’nın mirasını incele'):'')+
+ (S.done?bt("switchTo('campaign')",'Orhan seferine git')+bt('campaignBook()','Sefer defterini incele','smallbtn')+provinceIncome():'')+
  '<div class="token"><b>Servet puanı <span id="wealthNum">'+num(worth())+'</span></b>Hazine ile on turluk net gelirin toplamı. Her tur +'+gain()+' hazine ve +'+farm()+' erzak.</div>'+
  traces(true)+'<div class="token"><b>Yapı dalları</b>Pazar ve ekonomi 2, kervansarayı açar. Talim alanı demirhaneyi açar. Her ekonomi seviyesi +1 gelir sağlar.</div>'+
- '<p class="sub">Görevli kişi <b>'+(S.hero?roster[S.hero][0]:'Henüz yok')+'</b></p>'+bt("switchTo('people')",'Görevli seç','soft wide')+'<div class="btrow">'+bt("switchTo('build')",'Yapılara dön','smallbtn')+'</div>';
+ seats()+bt("switchTo('people')",'Görevli seç','soft wide')+'<div class="btrow">'+bt("switchTo('build')",'Yapılara dön','smallbtn')+'</div>';
 }
 function showPeople(){
- return '<span class="stamp">Kadro · '+Object.values(roster).filter(a=>a[4]()).length+' / 7</span><h2>Görev ver</h2><p class="sub">Aynı anda bir kişi görev alır. Yapı, eğitim, sefer ve yan oyun başarılarında deneyim kazanır. Her üç başarıda bir seviye artar. Üst sınır 3. Ayşe Hatun ve Ali Usta’nın öyküleri Yan oyunlar sekmesinde.</p><div class="roles">'+Object.entries(roster).sort((a,b)=>Number(b[1][4]())-Number(a[1][4]())).map(([k,[name,desc,effect,req,ok,img]])=>{
- const text=k==='mihal'?'Sonraki iki seviyede oran %30 ve %35 olur.':k==='konur'?'İlerledikçe %40 ve %50 olur.':'Her seviyede bu kadar daha artar.';
- return option("assign('"+k+"')",img,name,desc+'<br>'+(ok()?effect+' '+text:req),!ok()?'Kilitli':(S.hero===k?'✓ ':'')+'Sv. '+rank(k),!ok(),S.hero===k?'select':'')
+ return '<span class="stamp">Kadro · '+Object.values(roster).filter(a=>a[4]()).length+' / 7</span><h2>Görev ver</h2>'+seats()+'<p class="sub">'+(twoSeats()?'Şehirde bir görevli seç. Seferde uç beylerinden kalan birikimlerden birini kullan.':'Aynı anda bir kişi görev alır.')+' Üç başarıda bir ustalık artar. Üst sınır 3.</p><div class="roles">'+Object.entries(roster).sort((a,b)=>Number(b[1][4]())-Number(a[1][4]())).map(([k,[name,desc,effect,req,ok,img]])=>{
+ const text=twoSeats()&&isField(k)?'':k==='mihal'?'Sonraki iki seviyede oran %30 ve %35 olur.':k==='konur'?'İlerledikçe %40 ve %50 olur.':'Her seviyede bu kadar daha artar.';
+ return option("assign('"+k+"')",img,name,(twoSeats()&&isField(k)?'Sefer mirası':desc)+'<br>'+(ok()?skillText(k)+' '+text:req),!ok()?'Kilitli':(active(k)?'✓ ':'')+'Sv. '+rank(k),!ok(),active(k)?'select':'')
  }).join('')+'</div>'
 }
-function assign(k){if(roster[k]?.[4]()){S.hero=k;record(roster[k][0]+' göreve geldi. '+roster[k][2])}}
+function assign(k){
+ if(!roster[k]?.[4]())return;
+ const field=twoSeats()&&isField(k);
+ if(field)S.field=k;else S.hero=k;
+ record(roster[k][0]+(field?' mirası seçildi. ':' göreve geldi. ')+skillText(k))
+}
 function showGames(){
- return '<span class="stamp">Bağımsız ilerleme</span><h2>Yan oyunlar</h2><p class="sub">İki oyun da ana seferden bağımsız tekrar oynanır. Şehir, yan oyun açıkken duraklar.</p><div class="actionList">'+
+ return '<span class="stamp">Bağımsız ilerleme</span><h2>Yan oyunlar</h2><p class="sub">Her oyunu tekrar oynayabilirsin. Yan oyun açıkken şehir duraklar.</p><div class="actionList">'+
  option(lvl('market')?'startRoad()':"switchTo('build')",'market','Kervan yolu',lvl('market')?'Yolu bağla, kervanını pazara ulaştır.':'Önce pazar kur.',lvl('market')?'Oyna':'Yapılar')+
- option(lvl('forge')?'startForge()':"switchTo('build')",'forge','Demirci ocağı',lvl('forge')?'Doğru anda üç vuruş yap.':'Talim alanı ve demirhane kur.',lvl('forge')?'Oyna':'Yapılar')+'</div>'+
+ option(lvl('forge')?'startForge()':"switchTo('build')",'forge','Demirci ocağı',lvl('forge')?'Doğru anda üç vuruş yap.':'Talim alanı ve demirhane kur.',lvl('forge')?'Oyna':'Yapılar')+
+ (S.done?marketLink():'')+'</div>'+(S.done?loomPanel():'')+
  '<h3 style="margin:15px 0 0">Yan öyküler</h3>'+traces()+
  '<div class="token"><b>Kervancı Sinan · '+S.roadWins+' sefer</b>'+(S.roadWins>0?'Kadroya katıldı. Üçüncü teslimattan itibaren her kervanda +10 hazine alırsın.':'İlk başarılı teslimattan sonra Sinan göreve gelebilir.')+'</div>'+
  '<div class="token"><b>Demirci Ali · '+S.smithWins+' sipariş</b>Teçhizatın orduya +'+S.steel+' güç veriyor. Teçhizat katkısı en çok 12 olabilir.</div>'+
@@ -523,11 +590,18 @@ function modal(type,title,html){modalMode=type;$('modalTitle').textContent=title
 function closeModal(){$('dialog').close();modalMode='';old=performance.now()}
 $('close').onclick=closeModal;$('dialog').onclose=()=>{modalMode='';old=performance.now()};
 function inheritance(){modal('hand','Orhan Gazi dönemi','<span class="stamp">Seviye 2 · Bursa 1326</span><p>Osman Gazi’nin başlattığı ablukayı Orhan Gazi sürdürüyor. Şehri ve geçidi yeniden kurman gerekmiyor.</p><div class="token"><b>Devraldığın beylik</b>'+S.plots.filter(Boolean).length+' yapı, '+num(S.gold)+' hazine, '+num(S.food)+' erzak, '+force()+' ordu gücü. Ekonomi seviyen '+eco()+'.</div>'+traces(true)+'<p>En az 55 güç ve 30 erzak hazır olduğunda Bursa’ya dokun ve teslim şartlarını görüş.</p>'+bt('closeModal()','Haritaya dön'))}
-function winPage(){modal('win','Bursa teslim oldu','<span class="stamp">Seviye 2 · Orhan Gazi</span><p>Bursa’nın 1326’da teslim alınmasıyla bu kısa sefer sona erdi. Yerleşim, yan oyunlar ve ustalıklar açık kalır.</p><div class="reward">Servet '+num(worth())+' · Ordu '+force()+' · Ekonomi '+eco()+'</div><p>'+S.plots.filter(Boolean).length+' yapı kurdun, '+S.roadWins+' kervan teslim ettin ve '+S.smithWins+' demircilik siparişi tamamladın.</p>'+traces(true)+'<p class="hint">Tam oyun planında sırada Bursa çarşısı, Pelekanon ve İznik var. Bu örnek ilk iki dönemden seçili anları kapsar.</p>'+bt("closeModal();switchTo('build')",'Şehre dön'))}
-$('help').onclick=()=>modal('help','Nasıl oynanır','<ul><li><b>Şehir kur.</b> Haritadaki + işaretine, sonra yapıya dokun. Kurulu yapıya dokununca yükseltmeler açılır. Üretim dört oyun saniyesinde bir gelir.</li><li><b>Dilediğin yoldan büyü.</b> Pazardan ticarete, talim alanından demirciliğe geç. Kişiler menüsünden bir görevli seç. Ekonomi ve binalar, ana hikâyeden ayrı gelişir.</li><li><b>Yan öyküleri keşfet.</b> Ayşe Hatun’la kervan götür veya Ali Usta’yla demir döv. Haritada ◆ işaretli yapılardan birine teslimat yap. Her öykü farklı bir kalıcı katkı bırakır.</li><li><b>Orduyu yola çıkar.</b> Geçit için 38, Bursa için 55 güç gerekir. Kırmızı görev alanına dokunarak sıradaki hedefi açabilirsin.</li><li><b>Otağa dön.</b> Erzak gönderip Orhan Gazi’ye devret. Şehrin yerinde kalır.</li></ul><p class="hint">H hazineyi, E erzağı gösterir. Hız düğmesiyle akışı değiştirebilirsin. Bu örnekte gerçek para ve çevrimiçi oyuncu yoktur.</p>'+bt('closeModal()','Oyna'));
-$('historical').onclick=()=>modal('history','Tarih ve oyun kurgusu','<p>Söğüt, Dimbos ve Bursa arasındaki mesafeler ile yönler oynanış için değiştirildi. Yapı yerleri, süreler, ekonomi, beceriler ve yol görevleri kurgudur.</p><p>Osman döneminde başlayan Bursa ablukası, Orhan döneminde 1326’da şehrin teslimiyle sonuçlandı. Burada bu uzun tarihî süreç birkaç harekete sığdırıldı.</p><p>Köse Mihal, Akça Koca ve Konuralp tarihî kişilerdir. Bu örnekteki görevlendirmeleri temsilîdir. Diğer dört görevli kurgusaldır.</p><p class="hint">Başvuru eserleri arasında TDV İslâm Ansiklopedisi’nin Osman I, Orhan ve Bursa maddeleri bulunur.</p>'+bt('closeModal()','Haritaya dön'));
-$('reset').onclick=()=>modal('reset','Yeni oyun','<p>Bu tarayıcıdaki mevcut beylik, yapılar ve yan oyun ilerlemesi silinecek.</p><div class="btrow">'+bt('closeModal()','Vazgeç','soft')+bt('newGame()','Yeniden başla','main warm')+'</div>');
-function newGame(){S=base();closeModal();speed=1;$('speed').textContent='1×';paused=false;pauseUI();switchTo('build');save();window.scrollTo(0,0)}
+function winPage(){
+ modal('win','Bursa teslim oldu','<span class="stamp">2.01 · Orhan Gazi · 1326</span><p>Hisarın kapıları açıldı. Şimdi Bursa halkına erzak ulaştır ve çarşıyı canlandır. Kıyıdan gelecek haberler seni İznik ve İzmit’e götürecek.</p><div class="reward">Servet '+num(worth())+' · Ordu '+force()+' · Ekonomi '+eco()+'</div>'+traces(true)+
+ bt("closeModal();switchTo('campaign')",'Bursa’nın iaşesini düzenle')+'<div class="btrow">'+bt("closeModal();switchTo('build')",'Şehre dön','soft wide')+'</div>')
+}
+$('help').onclick=()=>modal('help','Nasıl oynanır','<ul><li><b>Şehir kur.</b> Haritadaki + işaretine, sonra yapıya dokun. Kurulu yapıya dokununca yükseltmeler açılır. Üretim dört oyun saniyesinde bir gelir.</li><li><b>Dilediğin yoldan büyü.</b> Pazardan ticarete, talim alanından demirciliğe geç. Kişiler menüsünden bir görevli seç. Ekonomi ve binalar, ana hikâyeden ayrı gelişir.</li><li><b>Yan öyküleri keşfet.</b> Ayşe Hatun’la kervan götür veya Ali Usta’yla demir döv. Haritada ◆ işaretli yapılardan birine teslimat yap. Her öykü farklı bir kalıcı katkı bırakır.</li><li><b>Orduyu yola çıkar.</b> Geçit için 38, Bursa için 55 güç gerekir. Kırmızı görev alanına dokunarak sıradaki hedefi açabilirsin.</li><li><b>Otağa dön.</b> Erzak gönderip Orhan Gazi’ye devret. Şehrin yerinde kalır.</li><li><b>Bursa’dan İzmit’e.</b> Bursa halkını besle. Sefer haritasındaki sancak sıradaki hedefi gösterir. Çarşı, medrese ve iskele yatırımlarını daha sonra da yapabilirsin. Sefer defterinde kararlarının sonuçlarını gör.</li><li><b>İki ayrı kayıt.</b> Oyunun altından hazır bir şehirle Orhan seferini deneyebilir, dilediğinde ana sefere dönebilirsin.</li></ul><p class="hint">H hazineyi, E erzağı gösterir. Hız düğmesiyle akışı değiştirebilirsin. Bu örnekte gerçek para ve çevrimiçi oyuncu yoktur.</p>'+bt('closeModal()','Oyna')+bt('slotDialog()',quick?'Ana sefere dön':'Orhan seferini dene','smallbtn'));
+$('historical').onclick=()=>modal('history','Tarih ve oyun kurgusu','<p>Söğüt, Dimbos ve Bursa arasındaki mesafeler ile yönler oynanış için değiştirildi. Yapı yerleri, süreler, ekonomi, beceriler ve yol görevleri kurgudur.</p><p>Osman döneminde başlayan Bursa ablukası, Orhan döneminde 1326’da şehrin teslimiyle sonuçlandı. Burada bu uzun tarihî süreç birkaç harekete sığdırıldı.</p><p>Köse Mihal, Akça Koca ve Konuralp tarihî kişilerdir. Bu örnekteki görevlendirmeleri temsilîdir. Diğer dört görevli kurgusaldır.</p>'+regionHistory()+''+bt('closeModal()','Haritaya dön'));
+$('reset').onclick=()=>modal('reset','Yeni oyun','<p>'+(quick?'Orhan denemesi hazır şehirle baştan başlayacak. Ana seferin korunur.':'Ana seferdeki yapılar ve yan oyun ilerlemesi silinecek. Orhan denemen korunur.')+'</p><div class="btrow">'+bt('closeModal()','Vazgeç','soft')+bt('newGame()','Yeniden başla','main warm')+'</div>');
+function newGame(){S=startingState();restartView()}
+function restartView(){
+ closeModal();speed=1;$('speed').textContent='1×';paused=false;pauseUI();menuState='';
+ clearTimeout(to);$('toast').textContent='';switchTo(S.done?'campaign':'build');save();window.scrollTo(0,0);
+}
 function pauseUI(){$('pausesheet').hidden=!paused;$('pause').setAttribute('aria-pressed',String(paused));$('pause').textContent=paused?'▶':'❚❚';$('pause').setAttribute('aria-label',paused?'Oyuna devam et':'Oyunu duraklat');$('pause').title=paused?'Devam et':'Duraklat'}
 $('pause').onclick=()=>{paused=!paused;pauseUI()};$('resume').onclick=$('pause').onclick;
 $('speed').onclick=()=>{speed=speed===1?2:speed===2?4:1;$('speed').textContent=speed+'×'};
@@ -563,7 +637,7 @@ function paintRoad(){
  let marks=i===4?'<path d="M2 28 28 50 2 72Z" fill="#ffe076" stroke="#5f4516" stroke-width="3"/>':i===11?'<path d="M76 29 98 50 76 71Z" fill="#c23923" stroke="#ffebae" stroke-width="3"/>':'';
  return '<button class="tile '+(lit?'lit':'')+'" onclick="spin('+i+')" aria-label="Yol '+(i+1)+' · '+['kuzey','doğu','güney','batı'].filter((a,k)=>n&(1<<k)).join(' ve ')+'"><svg viewBox="0 0 100 100"><circle cx="19" cy="23" r="9" fill="#466c3d"/><circle cx="17" cy="20" r="7" fill="#689348"/><circle cx="80" cy="79" r="6" fill="#729043"/><path d="'+d+'" stroke="#68542d" stroke-width="31" stroke-linecap="round"/><path d="'+d+'" stroke="'+(lit?'#ffda6e':'#d3b987')+'" stroke-width="25" stroke-linecap="round"/>'+marks+'</svg></button>'}).join('');
  $('roadcount').textContent=actions+' hamle';
- if(won&&!roadsDone){roadsDone=true;S.roadWins++;const coins=28+15*lvl('inn')+10*helpHero('sinan')+(S.roadWins>=3?10:0)+(S.merchant==='inn'?15:0);S.gold+=coins;grant();const extra=S.hero==='ayse'?activate('merchant'):'';const msg='Kervan ulaştı. +'+coins+' hazine, +12 ekonomi deneyimi.'+improve(12)+(S.roadWins===1?' Sinan kadrona katıldı.':'')+extra;record(msg,false);$('roadresult').innerHTML='<div class="reward">'+msg+'</div><div class="btrow">'+bt('startRoad()','Yeni yol','soft')+bt('closeModal()','Şehre dön','main')+'</div>'}
+ if(won&&!roadsDone){roadsDone=true;S.roadWins++;const coins=28+15*lvl('inn')+10*helpHero('sinan')+(S.roadWins>=3?10:0)+(S.merchant==='inn'?15:0)+bonuses().caravan;S.gold+=coins;grant();const extra=S.hero==='ayse'?activate('merchant'):'';const msg='Kervan ulaştı. +'+coins+' hazine, +12 ekonomi deneyimi.'+improve(12)+(S.roadWins===1?' Sinan kadrona katıldı.':'')+extra;record(msg,false);$('roadresult').innerHTML='<div class="reward">'+msg+'</div><div class="btrow">'+bt('startRoad()','Yeni yol','soft')+bt('closeModal()','Şehre dön','main')+'</div>'}
 }
 let armtime=0,hits=[],forgeOver=false,slow=false,px=0,center=0;
 function startForge(){

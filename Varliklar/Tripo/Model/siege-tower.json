@@ -1,0 +1,15 @@
+{
+  "asset": "siege-tower",
+  "source_model_id": "01a2c5c1-7d03-76cb-a45d-dd8e3680fde8",
+  "export_id": "01a2c5c2-89da-7d14-b5d1-df5143481e55",
+  "task_id": "01a2c5c2-89d0-7a54-b49e-6ad25b4e4172",
+  "bytes": 6163248,
+  "sha256": "91b50ae3ffce3d799229f6e0cb95fe8cfd4ef87ef0ff83c863782a368fcb3a47",
+  "triangles": 10920,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

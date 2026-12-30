@@ -1,0 +1,529 @@
+{
+  "id": "egriboz",
+  "name": "Eğriboz",
+  "center": [38.4558, 23.5911],
+  "epochs": [
+    {
+      "year": 1470,
+      "label": "Negroponte • Haziran ve Temmuz kuşatması",
+      "focus": "bogaz",
+      "scene": "egriboz"
+    },
+    {
+      "year": 1470.5,
+      "label": "12 Temmuz sonrası • Osmanlı garnizonu",
+      "focus": "meryem-fatih",
+      "scene": "egriboz"
+    }
+  ],
+  "note": "Batıda Boiotia kıyısı, doğuda Eğriboz Adası. Venedik yönetimindeki Negroponte’nin çekirdeği bugünkü Halkida’nın Kastro semtindeydi. Kuşatmada kalıcı köprüye ek olarak kuzey ve güneyde geçici gemi köprüleri kuruldu. Kale 12 Temmuz 1470’te düştü. İkinci görünüm garnizonun yerleştiği ilk dönemi anlatır. 1280, daha eski yerler için oyunun başlangıcıdır.",
+  "sources": [
+    {
+      "id": "plan",
+      "title": "N. D. Kontogiannis ve S. S. Skartsis • Halkida kazı planı",
+      "url": "https://www.cambridge.org/core/journals/byzantine-and-modern-greek-studies/article/reading-social-change-on-a-potters-wheel-chalcis-euboea-from-the-byzantine-to-the-modern-greek-era/2D434AA62410992FF98A46D17569CD07",
+      "note": "Byzantine and Modern Greek Studies 45/2, 2021. Şekil 1’de Yukarı Kapı (2), duvarlar (1 ve 3), Kotsou (20), Dominiken kilisesi (23), boğaz kalesi (25), deniz kapısı (26), Bailo binası (29) ve sinagog çevresi (32)."
+    },
+    {
+      "id": "kent",
+      "title": "M. Kiel • TDV İslâm Ansiklopedisi, Eğriboz",
+      "url": "https://islamansiklopedisi.org.tr/egriboz",
+      "note": "Venedik suru, 1415–1417’de tahkim edilen hendek, fetihten sonraki garnizon, Meryem Kilisesi ve vakıf kayıtları."
+    },
+    {
+      "id": "fetih",
+      "title": "Eğriboz Eski Eserler Dairesi • Eğriboz’un Osmanlı dönemi",
+      "url": "https://www.medievalroutes.gr/en/digital-exhibits/egriboz-one-city-many-identities",
+      "note": "12 Temmuz 1470 tarihi, nüfus değişimi ve Osmanlı deniz üssünün oluşması."
+    },
+    {
+      "id": "kusatma",
+      "title": "Yunanistan eğitim arşivi • Halkida’nın 1470 kuşatması",
+      "url": "http://photodentro.edu.gr/aggregator/lo/photodentro-aggregatedcontent-8526-6348",
+      "note": "İki yüzer geçit, Vourkos, bugünkü yüksek köprü, kuzey suru, Karababa tepesindeki toplar ve kuzeydoğudaki karargâhın tarifi. Gemi sayıları ile tam yerler kesin kabul edilmedi."
+    },
+    {
+      "id": "kopru",
+      "title": "Arx et Scientia • Ortaçağ Eğriboz tahkimatı",
+      "url": "https://mab.hypotheses.org/442",
+      "note": "Boğaz kalesinin kule tabanı ve sultanın şehri iki gemi köprüsü kurarak çevirmesi."
+    },
+    {
+      "id": "yapi",
+      "title": "W. M. Leake ve Coronelli’nin boğaz köprüsü betimleri",
+      "url": "http://www.romeartlover.it/Negroponte.html",
+      "note": "Kara tarafında kemerler, Venedik kulesi ve ada tarafında kaldırılır ahşap geçit. Sonraki yüzyılların betimleri yalnızca biçim için kullanıldı."
+    },
+    {
+      "id": "yuzer",
+      "title": "Y. İnce ve Y. Pekdemir • Deniz üstünde köprü yüzdürmek",
+      "url": "https://dergipark.org.tr/tr/download/article-file/5200999",
+      "note": "Tablolar 1 ve 2 ve 91. not. Eğriboz’da kayıkların zincirlerle birleştirilmesi ve gemilerin karadan taşınması."
+    },
+    {
+      "id": "guney",
+      "title": "Evia Greece • Eğriboz’un yeni yüksek köprüsü",
+      "url": "https://eviagreece.gr/en/item/high-bridge-evripos-en",
+      "note": "Kuşatma tarifindeki güney geçidine çağdaş coğrafi dayanak. Güncel köprü 1470 görünümüne eklenmedi."
+    },
+    {
+      "id": "bailo",
+      "title": "Eğriboz Eski Eserler Dairesi • Bailo binası",
+      "url": "https://efaeuv.gr/portfolio/mnimeia-istorikou-kentrou-chalkidas-oikia-vailou",
+      "note": "Stamati 18’de, bazilikanın karşısındaki XIV. yüzyıl kamusal yapı. Güney kanadı ve sivri kemerli revak eski evreye ait. Venedik valisinin burada oturduğu kesinleşmiş değil."
+    },
+    {
+      "id": "kilise",
+      "title": "Religious Greece • Agia Paraskevi",
+      "url": "https://www.religiousgreece.gr/en/attractions/church-agia-paraskevi-0",
+      "note": "Latin döneminde yenilenen bazilikanın 1470’ten sonra camiye dönüştürülmesi ve binanın sonraki kullanım evreleri."
+    },
+    {
+      "id": "mahalle",
+      "title": "Yunanistan Yahudi Cemaatleri Merkez Konseyi • Halkida",
+      "url": "https://www.kis.gr/en/communities/chalkida/history",
+      "note": "Kastro’nun kuzeydoğusunda Yahudi mahallesi. Kotsou ekseni ve Frizi ile Papanastasiou kavşağı. İlk sinagogun inşa tarihi bilinmiyor."
+    },
+    {
+      "id": "belediye",
+      "title": "Halkida Belediyesi • Kentin tarihî gelişimi",
+      "url": "https://dimoschalkideon.gr/en/i-chalkida/istoria-2/",
+      "note": "Bizans ve Venedik ticaret merkezi, Giudecca mahallesi ve 1885’ten itibaren surların kaldırılarak hendeğin doldurulması."
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap katkıcıları • ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel WGS84 yapı merkezleri ve kıyılar Overpass üzerinden alındı. Dönem adları ve işlevler tarihî kaynaklarla denetlendi."
+    }
+  ],
+  "places": [
+    {
+      "id": "meryem",
+      "name": "Meryem ve Aziz Dominikus Kilisesi",
+      "point": [38.4601799, 23.5914828],
+      "model": "euripus-church",
+      "from": 1350,
+      "to": 1470.5,
+      "accuracy": "konum",
+      "note": "Kastro içindeki üç nefli Dominiken kilisesi. Bugünkü Agia Paraskevi adı daha sonraki kullanımına aittir. Kilisenin Latin katedrali olduğu görüşü kesinleşmiş değildir.",
+      "sources": [ "plan", "bailo", "kilise", "osm" ],
+      "yaw": -1.58,
+      "osm": "way/406265440",
+      "level": 1
+    },
+    {
+      "id": "meryem-fatih",
+      "name": "Fâtih Camii • eski Dominiken kilisesi",
+      "point": [38.4601799, 23.5914828],
+      "model": "euripus-church",
+      "from": 1470.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Fetihten sonra garnizonun kullanımına ayrılan eski kilise. İlk dönüşümde özgün yapı korundu. Daha sonraki depo kullanımı bu kesite alınmadı.",
+      "sources": [ "plan", "kent", "kilise", "osm" ],
+      "yaw": -1.58,
+      "osm": "way/406265440",
+      "level": 2
+    },
+    {
+      "id": "bailo",
+      "name": "Bailo adıyla bilinen Venedik yapısı",
+      "point": [38.4601414, 23.5908633],
+      "model": "euripus-bailo",
+      "from": 1350,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Meydana bakan sivri kemerli revak ve üst kattaki salon kamu işlevi düşündürür. Kesin kullanım belirsiz. Geç Osmanlı kanadı ve XIX. yüzyıl değişiklikleri gösterilmedi.",
+      "sources": [ "plan", "bailo", "osm" ],
+      "yaw": 1.64,
+      "osm": "way/712333127"
+    },
+    {
+      "id": "bogaz",
+      "name": "Evripos • kuleli köprü",
+      "point": [38.462922, 23.58925],
+      "model": "euripus-crossing",
+      "from": 1400,
+      "to": 1470.5,
+      "accuracy": "yaklaşık",
+      "note": "Akıntılı geçidin eski ada kulesi ve kente açılan ahşap kısım. Ortaçağ kulesinden kalan parçaya göre köprü ekseni yaklaşık yerleştirildi.",
+      "sources": [ "plan", "kopru", "yapi", "osm" ],
+      "yaw": -0.425,
+      "osm": "node/5275400642",
+      "level": 1
+    },
+    {
+      "id": "bogaz-sonra",
+      "name": "Evripos • köprü geçidi",
+      "point": [38.462922, 23.58925],
+      "from": 1470.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuşatma anlatıları köprünün yandığını bildirir. Onarımın bitişi kesin olmadığından geçidin yeri korunur. Sonraki Osmanlı kalesi henüz gösterilmez.",
+      "sources": [ "plan", "kusatma", "kent", "osm" ],
+      "yaw": -0.425,
+      "osm": "node/5275400642"
+    },
+    {
+      "id": "kara",
+      "name": "Porta di Cristo • Yukarı Kapı",
+      "point": [38.461687, 23.593886],
+      "model": "euripus-gate",
+      "from": 1417,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Papanastasiou ve Frizi yakınında, Kotsou ticaret ekseninin kara tarafındaki çıkışı. Hendeğin doldurulması eski eşiğin tam yerini belirsizleştiriyor.",
+      "sources": [ "plan", "mahalle", "belediye", "osm" ],
+      "yaw": 1.38
+    },
+    {
+      "id": "iskele",
+      "name": "Deniz kapısı önündeki iskele",
+      "point": [38.46247, 23.589727],
+      "model": "euripus-quay",
+      "from": 1304,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Deniz kapısının yakınında yük aktarımını gösterir. Tek tek iskelelerin ve ahşap vincin yerleri bilinmediğinden kıyıda temsili bir nokta seçildi.",
+      "sources": [ "plan", "kent", "belediye", "osm" ],
+      "yaw": -1.6
+    },
+    {
+      "id": "yuzer",
+      "name": "Güneyde Osmanlı gemi köprüsü",
+      "point": [38.44488, 23.590833],
+      "model": "euripus-pontoon",
+      "from": 1470,
+      "to": 1470.5,
+      "accuracy": "temsili",
+      "note": "Milemoza yakınlarında bugünkü yüksek köprünün bulunduğu kesimde zincirlenmiş gemilerle geçiş kuruldu. Konum ve tekne sayısı temsilidir.",
+      "sources": [ "kusatma", "yuzer", "guney", "kopru", "osm" ],
+      "yaw": 1.24
+    },
+    {
+      "id": "kuzey",
+      "name": "Kuzeydeki ikinci gemi köprüsü",
+      "point": [38.4645, 23.590174],
+      "from": 1470,
+      "to": 1470.5,
+      "accuracy": "temsili",
+      "note": "Kuzey suru açığındaki ikinci geçişin doğrultusu belirsiz. Vourkos’tan taşınan gemilerle ilişkilendirilir. İşaret açık su kesimini gösterir.",
+      "sources": [ "kusatma", "kopru", "yuzer", "osm" ],
+      "yaw": 0.09
+    },
+    {
+      "id": "karababa",
+      "name": "Karababa Tepesi • kuşatma topları",
+      "point": [38.4651638, 23.5843947],
+      "model": "bombard",
+      "from": 1470,
+      "to": 1470.5,
+      "accuracy": "temsili",
+      "note": "Boğazı gören Boiotia tepesine Osmanlı topları yerleştirildi. Daha geç Karababa Kalesi’nin bulunduğu yükselti dayanak alındı. Bataryanın kesin yeri bilinmiyor.",
+      "sources": [ "kusatma", "kopru", "osm" ],
+      "yaw": 1.22,
+      "osm": "way/963312877"
+    },
+    {
+      "id": "giudecca",
+      "name": "Giudecca • Yahudi mahallesi",
+      "point": [38.4617827, 23.592595],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Romanyot Yahudilerin Yukarı Kapı yakınındaki mahallesi. Bugünkü sinagog konuma yardımcı olur. İlk sinagogun tarihi bilinmediği için yapı çizilmedi.",
+      "sources": [ "plan", "mahalle", "belediye", "osm" ],
+      "yaw": 0,
+      "osm": "way/770941912"
+    },
+    {
+      "id": "karargah",
+      "name": "Eğriboz yakasındaki kuşatma ordugâhı",
+      "point": [38.46659, 23.59825],
+      "model": "camp",
+      "from": 1470,
+      "to": 1470.5,
+      "accuracy": "temsili",
+      "note": "Güney geçişinden sonra karargâhın kentin yaklaşık yarım mil kuzeydoğusuna alındığı aktarılır. Çadır grubunun gerçek sınırları bilinmiyor.",
+      "sources": [ "kusatma", "plan", "osm" ],
+      "yaw": -0.63
+    }
+  ],
+  "water": [
+    [
+      [38.422, 23.601],
+      [38.429967, 23.598555],
+      [38.43191, 23.597851],
+      [38.43236, 23.597336],
+      [38.433873, 23.597276],
+      [38.435339, 23.596667],
+      [38.436112, 23.595448],
+      [38.435659, 23.594391],
+      [38.43593, 23.59313],
+      [38.43791, 23.5932],
+      [38.437225, 23.598141],
+      [38.43743, 23.599268],
+      [38.438428, 23.599534],
+      [38.441941, 23.598238],
+      [38.442566, 23.597439],
+      [38.442922, 23.596135],
+      [38.442774, 23.593398],
+      [38.443971, 23.591327],
+      [38.444736, 23.58852],
+      [38.445306, 23.587863],
+      [38.44598, 23.582715],
+      [38.447376, 23.580364],
+      [38.447426, 23.578992],
+      [38.446412, 23.576685],
+      [38.446656, 23.573225],
+      [38.446367, 23.57029],
+      [38.447037, 23.569743],
+      [38.448087, 23.569752],
+      [38.4491, 23.569158],
+      [38.449954, 23.569012],
+      [38.450159, 23.568632],
+      [38.450567, 23.568482],
+      [38.451929, 23.56845],
+      [38.45268, 23.568625],
+      [38.454087, 23.569836],
+      [38.456097, 23.570532],
+      [38.458111, 23.570554],
+      [38.459846, 23.572402],
+      [38.460378, 23.572521],
+      [38.461134, 23.573206],
+      [38.463251, 23.575562],
+      [38.463607, 23.57787],
+      [38.463465, 23.580977],
+      [38.462523, 23.585053],
+      [38.46223, 23.58629],
+      [38.46238, 23.5879],
+      [38.46266, 23.58863],
+      [38.463126, 23.588908],
+      [38.464423, 23.588576],
+      [38.466413, 23.588241],
+      [38.467267, 23.58863],
+      [38.467946, 23.590108],
+      [38.468533, 23.590218],
+      [38.469306, 23.58975],
+      [38.4697, 23.590273],
+      [38.469468, 23.590845],
+      [38.471485, 23.590982],
+      [38.472364, 23.592712],
+      [38.472663, 23.591838],
+      [38.473335, 23.591921],
+      [38.475151, 23.591131],
+      [38.47596, 23.590031],
+      [38.476226, 23.589011],
+      [38.475756, 23.587183],
+      [38.476352, 23.586157],
+      [38.476273, 23.58575],
+      [38.476898, 23.584084],
+      [38.477328, 23.583484],
+      [38.477906, 23.583518],
+      [38.491, 23.572],
+      [38.483, 23.6135],
+      [38.47314, 23.611215],
+      [38.473456, 23.610529],
+      [38.4731, 23.610082],
+      [38.473308, 23.609516],
+      [38.472771, 23.608632],
+      [38.472851, 23.608383],
+      [38.473859, 23.607799],
+      [38.4749, 23.60817],
+      [38.474403, 23.606065],
+      [38.474635, 23.605023],
+      [38.475391, 23.604469],
+      [38.476115, 23.604598],
+      [38.476812, 23.603903],
+      [38.476802, 23.603585],
+      [38.47498, 23.60379],
+      [38.47329, 23.60267],
+      [38.47192, 23.60294],
+      [38.471389, 23.60113],
+      [38.472143, 23.59959],
+      [38.473113, 23.599482],
+      [38.47121, 23.59879],
+      [38.470628, 23.598859],
+      [38.470005, 23.597374],
+      [38.470034, 23.596736],
+      [38.469367, 23.596718],
+      [38.46846, 23.596252],
+      [38.468299, 23.595235],
+      [38.468907, 23.594635],
+      [38.468871, 23.59427],
+      [38.467842, 23.593634],
+      [38.46627, 23.5928],
+      [38.464612, 23.59204],
+      [38.464351, 23.591716],
+      [38.463424, 23.590351],
+      [38.462912, 23.589637],
+      [38.46258, 23.589657],
+      [38.46204, 23.589661],
+      [38.461266, 23.589492],
+      [38.460922, 23.58957],
+      [38.45956, 23.58983],
+      [38.45842, 23.59008],
+      [38.457888, 23.590675],
+      [38.45722, 23.592818],
+      [38.45723, 23.59391],
+      [38.456191, 23.593169],
+      [38.454879, 23.591554],
+      [38.454243, 23.591257],
+      [38.452617, 23.591755],
+      [38.452482, 23.591137],
+      [38.452139, 23.591059],
+      [38.451951, 23.589969],
+      [38.45103, 23.589317],
+      [38.450056, 23.587987],
+      [38.449155, 23.58748],
+      [38.447737, 23.587764],
+      [38.44656, 23.59009],
+      [38.44578, 23.590622],
+      [38.445471, 23.591626],
+      [38.445969, 23.593952],
+      [38.447111, 23.595154],
+      [38.448187, 23.595531],
+      [38.449424, 23.596613],
+      [38.450479, 23.594724],
+      [38.451313, 23.595068],
+      [38.453228, 23.597874],
+      [38.453275, 23.598347],
+      [38.452887, 23.599545],
+      [38.452524, 23.599529],
+      [38.452314, 23.600822],
+      [38.451493, 23.601993],
+      [38.449895, 23.603513],
+      [38.449681, 23.604401],
+      [38.449953, 23.605351],
+      [38.450392, 23.605785],
+      [38.45368, 23.6063],
+      [38.4544, 23.60782],
+      [38.454325, 23.609782],
+      [38.45397, 23.61234],
+      [38.44914, 23.61557],
+      [38.436, 23.648],
+      [38.415, 23.652],
+      [38.411, 23.614]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Kuzey Eğriboz Körfezi",
+      "point": [38.46911, 23.59233]
+    },
+    {
+      "name": "Evripos Boğazı",
+      "point": [38.46376, 23.589499]
+    },
+    {
+      "name": "Vourkos",
+      "point": [38.45594, 23.591813]
+    },
+    {
+      "name": "Güney Eğriboz Körfezi",
+      "point": [38.44361, 23.59486]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Kotsou • eski ticaret sokağı",
+      "points": [
+        [38.462755, 23.589824],
+        [38.462449, 23.590623],
+        [38.462119, 23.591605],
+        [38.461935, 23.59225],
+        [38.46182, 23.592839],
+        [38.461687, 23.593886]
+      ],
+      "sources": [ "plan", "mahalle", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kotsou üzerindeki kazılar ile Yukarı Kapı ve mahalle tariflerinden yaklaşık çıkarıldı."
+    },
+    {
+      "name": "Dominiken meydanına yaklaşım",
+      "points": [
+        [38.462119, 23.591605],
+        [38.461879, 23.591363],
+        [38.461484, 23.591126],
+        [38.460952, 23.591188],
+        [38.460386, 23.591206],
+        [38.46017, 23.59115]
+      ],
+      "sources": [ "plan", "bailo", "osm" ],
+      "from": 1350,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kilise ile revak arasındaki açıklığa iniş. Ara sokakların dönüşleri yaklaşıktır."
+    },
+    {
+      "name": "Geçit ile deniz kapısı",
+      "points": [
+        [38.4630291, 23.5890471],
+        [38.462922, 23.58925],
+        [38.462755, 23.589824],
+        [38.4625, 23.589956]
+      ],
+      "sources": [ "plan", "kopru", "yapi", "osm" ],
+      "from": 1400,
+      "to": 1470.5,
+      "accuracy": "yaklaşık",
+      "note": "Kalıcı köprünün Venedik dönemindeki yaklaşımı. Güncel köprü kıyıları ile tarihî kule yeri referans alındı."
+    },
+    {
+      "name": "Vourkos’tan kuzey körfezine tekne nakli",
+      "points": [
+        [38.45732, 23.59386],
+        [38.45884, 23.594807],
+        [38.460825, 23.595055],
+        [38.462964, 23.594626],
+        [38.46443, 23.592118]
+      ],
+      "sources": [ "kusatma", "yuzer", "plan", "osm" ],
+      "from": 1470,
+      "to": 1470.5,
+      "accuracy": "temsili",
+      "note": "Kara üzerinden taşınan tekneler için iki kıyı arasındaki yön gösterildi. Tam güzergâh bilinmiyor.",
+      "kind": "portage"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Kastro • Venedik kent suru",
+      "points": [
+        [38.462755, 23.589824],
+        [38.463032, 23.590521],
+        [38.463498, 23.591588],
+        [38.463525, 23.592263],
+        [38.462981, 23.593065],
+        [38.462294, 23.593695],
+        [38.461687, 23.593886],
+        [38.460688, 23.59384],
+        [38.45986, 23.59341],
+        [38.459369, 23.59248],
+        [38.459267, 23.5916],
+        [38.45944, 23.59052],
+        [38.45991, 23.590067],
+        [38.460762, 23.58982],
+        [38.461761, 23.589856],
+        [38.4625, 23.589956],
+        [38.462755, 23.589824]
+      ],
+      "sources": [ "plan", "kent", "belediye", "mahalle", "osm" ],
+      "from": 1417,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Duvar izleri ve kapı yerleri arasında yaklaşık orta hat. Sonraki burçlar, hendek dolgusu ve kuzeybatıdaki yeni kıyı yapıları çıkarıldı."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "plan", "belediye", "kusatma", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "İki körfez, Vourkos ve anakarayla adayı ayıran boğaz güncel kıyının ana kırıklarından izlendi. İleri rıhtımlar sadeleştirildi. Köprü önündeki kayalığın ve güneydeki küçük adaların eski sınırları bilinmiyor."
+    }
+  ]
+}

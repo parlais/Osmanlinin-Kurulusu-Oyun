@@ -1,0 +1,15 @@
+{
+  "asset": "books",
+  "source_model_id": "01a2c573-9387-79d9-af5e-70433e0fff73",
+  "export_id": "01a2c573-be0a-7efb-924f-20949c79bdea",
+  "task_id": "01a2c573-be00-7844-9b37-50cfb56243b3",
+  "bytes": 7556132,
+  "sha256": "477a123e1b9ee4b4b91bc726d0ff8f95047c61647b5a549b5e156a4e2932bf66",
+  "triangles": 11296,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

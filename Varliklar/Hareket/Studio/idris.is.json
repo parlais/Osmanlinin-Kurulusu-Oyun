@@ -1,0 +1,27 @@
+{
+  "id": "idris",
+  "source": "01a2c5d1-5061-7e2d-8fcf-f6b6fe2866b8",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c712-44e9-733d-8824-7b441fca3cff"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c712-55c3-793c-94a7-b2cd11816e79"
+    },
+    {
+      "name": "run",
+      "task": "01a2c712-65e9-7544-b1be-29829c1190f7"
+    },
+    {
+      "name": "bow",
+      "task": "01a2c712-769a-745c-b58a-886a50b36163"
+    }
+  ],
+  "model": "01a2c712-3c63-70b2-95f4-5f8808c1d1c7",
+  "rig": "01a2c712-07f3-71c1-8346-2a7dca494fe4",
+  "task": "01a2c712-86d6-7302-a77c-ff9daa7df863",
+  "export": "01a2c712-acef-74ce-b17a-755e295a7fa4",
+  "sha256": "e0323c21cf05bb591f8fd7eed29ce5fcb5ccd16c9c51989195891168f99e07b2"
+}

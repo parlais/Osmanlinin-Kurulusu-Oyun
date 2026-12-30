@@ -1,0 +1,325 @@
+{
+  "id": "izmir",
+  "name": "İzmir",
+  "center": [38.417817, 27.138826],
+  "epochs": [
+    {
+      "year": 1503,
+      "label": "1503 dolayları • Ege’de onarım ve ticaret",
+      "focus": "kalafat",
+      "scene": "ege-onarim"
+    }
+  ],
+  "note": "Venedik’le barış dönemindeki kıyı görevini İzmir’de gösteriyoruz. Bu görev belirli bir geminin onarım kaydı değildir. İç limanın Kemeraltı’na kadar sokulduğu kıyı yaklaşık çizildi. Kuzeydeki modern rıhtımlar, sonradan dolan limanda yükselen hanlar ve Hisar Camii bu görünüme alınmadı. Güneydoğuda Kadifekale yer alır.",
+  "sources": [
+    {
+      "id": "kent",
+      "title": "TDV İslâm Ansiklopedisi • İzmir",
+      "url": "https://islamansiklopedisi.org.tr/izmir",
+      "note": "İzmir’in kıyı, kale ve Basmane yerleşimleri. İlk ayrıntılı Osmanlı tahriri 1528 tarihli. Bu tarihteki bütün mahalleler 1503’e taşınmadı."
+    },
+    {
+      "id": "baris",
+      "title": "TDV İslâm Ansiklopedisi • II. Bayezid",
+      "url": "https://islamansiklopedisi.org.tr/bayezid-ii",
+      "note": "Venedik’le savaş ve ardından yeniden kurulan barışın dönemi."
+    },
+    {
+      "id": "kiyi",
+      "title": "İzmir Dergisi • İzmir Liman Kalesi",
+      "url": "https://www.izmirdergisi.com/tr/dergi-arsivi/49-25inci-sayi/1734-yikildi-ama-ismi-yasiyor-izmir-liman-kalesi",
+      "note": "Anafartalar Caddesi ve Kemeraltı yayının eski iç liman çevresiyle ilişkisi."
+    },
+    {
+      "id": "hisar",
+      "title": "Visit İzmir • Liman Kalesi",
+      "url": "https://www.visitizmir.org/tr/Destinasyon/14743",
+      "note": "Hisar Camii önü, Fevzi Paşa Bulvarı ve Keresteciler Caddesi yönündeki eski kale. 1402’deki yıkım ve Fatih döneminde yenileme."
+    },
+    {
+      "id": "yapim",
+      "title": "Hafıza İzmir • Evliyâ Çelebi’nin Kaleminden İzmir Liman Kalesi",
+      "url": "https://hafizaizmir.com/evliya-celebinin-kaleminden-izmir-liman-kalesi",
+      "note": "1479 tarihli yeniden inşa kararı ve üç köşeli plan yorumu. 1671’de kaleyi gören Evliya Çelebi’nin dört köşeli tarifiyle farklılık gösterir."
+    },
+    {
+      "id": "yukari",
+      "title": "İzmir İl Kültür ve Turizm Müdürlüğü • Kadifekale",
+      "url": "https://izmir.ktb.gov.tr/TR-77369/kadifekale.html",
+      "note": "Bugün korunan batı kuleleri ve güney duvarları."
+    },
+    {
+      "id": "mescit",
+      "title": "Smyrna Kazıları • Kale Mescidi",
+      "url": "https://www.smyrnaagorasi.com/museum/kale-mescidi",
+      "note": "1308–1309 tarihli ibadet yapısı ile sonradan bitişiğine yapılan küçük sarnıç."
+    },
+    {
+      "id": "kazi",
+      "title": "Türkiye Turizm Ansiklopedisi • Kadifekale",
+      "url": "https://turkiyeturizmansiklopedisi.com/kadifekale",
+      "note": "İç kalenin en yüksek yerindeki mescit, kubbe ve son cemaat yeri."
+    },
+    {
+      "id": "sarnic",
+      "title": "İzmir Büyükşehir Belediyesi • Kadifekale kazıları",
+      "url": "https://www.izmir.bel.tr/HaberDetay/14400/tr",
+      "note": "Büyük sarnıcın yirmi dikdörtgen filayağı ve on beş payandası. XIII. yüzyıl Laskaris dönemi."
+    },
+    {
+      "id": "agora",
+      "title": "Smyrna Kazıları • Namazgâh",
+      "url": "https://www.smyrnaagorasi.com/en/museum/namazgah",
+      "note": "Agoranın XVI. yüzyılda mezarlık ve XVII. yüzyıldan itibaren kısmen namazgâh olarak kullanımı."
+    },
+    {
+      "id": "tiyatro",
+      "title": "A. Ersoy, S. Alatepeli ve O. Çakmak • Smyrna Tiyatrosu",
+      "url": "https://hoyuk.gov.tr/tam-metin/145/tur",
+      "note": "Kale eteğindeki antik tiyatro, agora ve Yeşildere üzerindeki tarihî geçişler."
+    },
+    {
+      "id": "envanter",
+      "title": "Kültür Envanteri • Kadifekale Mescidi",
+      "url": "https://www.kulturenvanteri.com/asset/kadifekale-mescidi",
+      "note": "İbadet yapısı için verilen 38,4136314° K, 27,1464348° D harita konumu."
+    },
+    {
+      "id": "olcu",
+      "title": "Sarp Alatepeli • Smyrna Su Yapıları, 2.1.6.1, Kadifekale Büyük Sarnıç",
+      "url": "https://www.apikam.org.tr/YuklenenDosyalar/Dokumanlar/441512.pdf",
+      "note": "Kuzeydoğu ile güneybatı arasında uzanan yaklaşık 35 × 25 m sarnıç. Dörderli beş sıra taşıyıcı ve haçvari tonoz."
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap katkıcıları • ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Kadifekale’nin batı suru 183252565, kuleler 965327666–672. İç limana bakan Anafartalar yayı 54376789 ve 23629431. Meles deresi güncel alt yatağından yaklaşık çizildi."
+    }
+  ],
+  "places": [
+    {
+      "id": "kalafat",
+      "name": "İç liman • kalafat yeri",
+      "point": [38.41814, 27.13355],
+      "model": "smyrna-yard",
+      "from": 1503,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Dönemin kıyı ticaretini göstermek için seçilmiş temsili bir onarım kızağı. Yerleşim eski liman kavisini izler. Burada belirli bir tersane kalıntısı saptanmış değil.",
+      "sources": [ "baris", "kiyi", "kent", "osm" ],
+      "yaw": -2.595
+    },
+    {
+      "id": "hisar",
+      "name": "Liman Kalesi",
+      "point": [38.421728, 27.132968],
+      "model": "smyrna-hisar",
+      "from": 1480,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1472 deniz baskınından sonra eski temeller üzerinde yeniden kurulan kale. Bugünkü Hisar Camii çevresinde, eski iç limanın girişinde. Üçgen plan yorumu kullanıldı.",
+      "sources": [ "hisar", "yapim", "kiyi", "osm" ],
+      "yaw": -2.706
+    },
+    {
+      "id": "rihtim",
+      "name": "İç liman • yükleme kıyısı",
+      "point": [38.419839, 27.13537],
+      "from": 1503,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kemeraltı yayında kıyı ticaretini işaretler. 1528 tahririndeki Liman mahallesinin tam sınırı olarak okunmamalı.",
+      "sources": [ "kent", "kiyi", "osm" ],
+      "yaw": -1.174
+    },
+    {
+      "id": "kale",
+      "name": "Kadifekale • batı burcu",
+      "point": [38.4140979, 27.1447709],
+      "model": "tower",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Yukarı Kale’nin batı savunma hattındaki burç. Sur üzerinde Helenistik, Bizans ve Türk dönemlerinden farklı onarım izleri vardır.",
+      "sources": [ "yukari", "kazi", "osm" ],
+      "yaw": -2.863,
+      "osm": "way/965327669"
+    },
+    {
+      "id": "sarnic",
+      "name": "Kadifekale • büyük sarnıç",
+      "point": [38.4136745, 27.1460145],
+      "model": "smyrna-cistern",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Andezit kayaya oyulmuş su yapısı. Üst örtüyü taşıyan yirmi taş ayak ve tonozlar açık kesitle gösterildi. Mescide sonradan eklenen küçük hazneden ayrıdır.",
+      "sources": [ "olcu", "sarnic", "yukari", "osm" ],
+      "yaw": -0.785,
+      "osm": "node/8930191111"
+    },
+    {
+      "id": "mescit",
+      "name": "Yukarı Kale Mescidi",
+      "point": [38.4136314, 27.1464348],
+      "from": 1309,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kare planlı, kubbeli erken mescit. Ayakta bir minaresi bulunmadığı için genel minareli cami modeli yerine yapı konumu gösterilir.",
+      "sources": [ "mescit", "kazi", "envanter" ],
+      "yaw": -2.98
+    },
+    {
+      "id": "agora",
+      "name": "Antik agora alanı",
+      "point": [38.4189814, 27.1384144],
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "XVI. yüzyıl içinde mezarlık olarak kullanılan eski agora sahası. İlk gömü yılı bilinmediğinden yalnız arazi işaretlendi. XVII. yüzyıl namazgâhı henüz yok.",
+      "sources": [ "agora", "tiyatro", "osm" ],
+      "yaw": 0,
+      "osm": "way/256317190"
+    },
+    {
+      "id": "tiyatro",
+      "name": "Yamaçtaki tiyatro kalıntısı",
+      "point": [38.4160873, 27.1440403],
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kadifekale yamacında antik tiyatronun bulunduğu yer. 1503 için sağlam bir seyir yapısı varsayılmadı.",
+      "sources": [ "tiyatro", "osm" ],
+      "yaw": 0,
+      "osm": "node/11828823163"
+    }
+  ],
+  "water": [
+    [
+      [38.408, 27.107],
+      [38.408, 27.113],
+      [38.412, 27.122],
+      [38.415707, 27.12621],
+      [38.417528, 27.129983],
+      [38.418418, 27.131668],
+      [38.41824, 27.131898],
+      [38.418078, 27.132455],
+      [38.418089, 27.132834],
+      [38.418322, 27.133401],
+      [38.418625, 27.13397],
+      [38.419572, 27.135036],
+      [38.420522, 27.135439],
+      [38.421296, 27.135271],
+      [38.421345, 27.134491],
+      [38.421317, 27.133209],
+      [38.421433, 27.132474],
+      [38.42195, 27.132289],
+      [38.423684, 27.132467],
+      [38.426842, 27.133343],
+      [38.433391, 27.139551],
+      [38.442, 27.139886],
+      [38.442, 27.107]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "İzmir Körfezi",
+      "point": [38.4231, 27.127804]
+    },
+    {
+      "name": "İç liman",
+      "point": [38.41965, 27.133126]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Meles • Yeşildere",
+      "points": [
+        [38.403179, 27.14432],
+        [38.406084, 27.144508],
+        [38.407967, 27.146754],
+        [38.408619, 27.149534],
+        [38.409067, 27.151408],
+        [38.408346, 27.154101],
+        [38.408558, 27.154778],
+        [38.410881, 27.156447],
+        [38.4116, 27.15798],
+        [38.412203, 27.158292],
+        [38.412698, 27.158114],
+        [38.413724, 27.156816],
+        [38.415028, 27.157133],
+        [38.41638, 27.156155],
+        [38.419124, 27.155926],
+        [38.41995, 27.153084],
+        [38.421601, 27.152594],
+        [38.422267, 27.152011],
+        [38.423417, 27.151977],
+        [38.42537, 27.151409]
+      ],
+      "sources": [ "tiyatro", "osm" ],
+      "from": 1503,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "425465443, 24711556, 24711548 ve 23629458 numaralı kesimlerin güncel ekseni. Eski kıvrımlar ve denize döküldüğü yer kesinleşmedi."
+    }
+  ],
+  "roads": [
+    {
+      "name": "Kemeraltı yayı • liman gerisi",
+      "points": [
+        [38.4180873, 27.1335931],
+        [38.4184206, 27.1342],
+        [38.4189341, 27.1348526],
+        [38.4194386, 27.1353221],
+        [38.4198259, 27.1355511],
+        [38.4204926, 27.1357801]
+      ],
+      "sources": [ "kiyi", "kent", "hisar", "osm" ],
+      "from": 1503,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Eski iç limanda onarım kızağıyla yükleme yeri arasındaki kıyı ticaretini gösterir. Hat, Anafartalar yayının yaklaşık 30 m kara tarafında çizildi. Bu uzaklık ve sokak kıvrımları temsili. 1528 tahririndeki mahalle sınırlarını göstermiyor."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Kadifekale • batı ve güney bedeni",
+      "points": [
+        [38.414175, 27.145436],
+        [38.414067, 27.145046],
+        [38.414057, 27.144725],
+        [38.413936, 27.144619],
+        [38.413474, 27.144453],
+        [38.413392, 27.14449],
+        [38.413337, 27.145216],
+        [38.41313, 27.145808]
+      ],
+      "sources": [ "yukari", "kazi", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "183252565 numaralı çevre kırıkları, yalnız korunmuş batı ve güney bölümü."
+    },
+    {
+      "name": "Kadifekale • kuzey eki",
+      "points": [
+        [38.414858, 27.145756],
+        [38.414265, 27.145584],
+        [38.414235, 27.145536]
+      ],
+      "sources": [ "yukari", "kazi", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeydeki kısa duvarın 965327674 numaralı izi. Yapım evresi kesin ayırt edilemiyor."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "kiyi", "hisar", "yapim", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Anafartalar Caddesi’nin batıdaki yayından eski rıhtım çevresi yaklaşık çıkarıldı. Körfeze açılan kesim, dolgu öncesi liman tarifinden tamamlandı. Eski su seviyesi ve rıhtım ölçüleri bilinmiyor."
+    }
+  ]
+}

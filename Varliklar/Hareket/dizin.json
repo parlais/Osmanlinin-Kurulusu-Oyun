@@ -1,0 +1,1725 @@
+{
+  "mihal": {
+    "id": "mihal",
+    "name": "Köse Mihal",
+    "code": "K07",
+    "height": 1.76,
+    "joints": 78,
+    "triangles": 11438,
+    "colorSize": 2048,
+    "sha256": "76dff095c66cb85fd974f52c3f600f241c669b73c10132422b884dad6a48fd25",
+    "packageSha256": "1be1a0d5640d77892caadc92e3438d49870810b5f67f89cecef27bd266044266",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.171,
+        "pace": 1.098
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.212,
+        "pace": 3.212
+      },
+      {
+        "id": "look_around",
+        "name": "Etrafa bakma",
+        "duration": 15.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "akca": {
+    "id": "akca",
+    "name": "Akça Koca",
+    "code": "K08",
+    "height": 1.84,
+    "joints": 78,
+    "triangles": 11956,
+    "colorSize": 2048,
+    "sha256": "c60c0e07fab3db4dc5f9339a7625eb3a15ce3024577cf844425a33e9c0bff4c3",
+    "packageSha256": "6dcaf2d3664592b84e0a4c2d98144314205032c6373f7e4597b3ece24c701ae2",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.102,
+        "pace": 1.005
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.964,
+        "pace": 2.559
+      },
+      {
+        "id": "agree",
+        "name": "Onaylama",
+        "duration": 4.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "konur": {
+    "id": "konur",
+    "name": "Konuralp",
+    "code": "K09",
+    "height": 1.82,
+    "joints": 78,
+    "triangles": 11564,
+    "colorSize": 2048,
+    "sha256": "d6c69faf6567d0274ecc6fcf36e3c0b17e0f0746740e697d54cca04822a43c22",
+    "packageSha256": "bb0c28f328a877f591cd8dc14aba7dfad333c57201d7bb80178feb6ab87c4fff",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.119,
+        "pace": 1.074
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.026,
+        "pace": 3.166
+      },
+      {
+        "id": "standing_relax",
+        "name": "Dinlenme",
+        "duration": 17.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "nilufer": {
+    "id": "nilufer",
+    "name": "Nilüfer Hatun",
+    "code": "K10",
+    "height": 1.65,
+    "joints": 78,
+    "triangles": 11520,
+    "colorSize": 2048,
+    "sha256": "56084cce8c43fdd1ad9b21dd989f4871da2413260eff500a773a7b8fa860cf55",
+    "packageSha256": "6223531407dc18590e7d5500f9982a37bc091ccfc56c15bd2adca703189d3506",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.047,
+        "pace": 0.62
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.767,
+        "pace": 1.209
+      },
+      {
+        "id": "bow",
+        "name": "Eğilerek selam",
+        "duration": 6.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ],
+    "fittedFrom": "zehra"
+  },
+  "davud": {
+    "id": "davud",
+    "name": "Dâvûd-i Kayserî",
+    "code": "K11",
+    "height": 1.78,
+    "joints": 78,
+    "triangles": 11366,
+    "colorSize": 2048,
+    "sha256": "8157953aec9da6d8a90f331d051ef271e75d325ae2c80bb5f1eeba7bd878bc01",
+    "packageSha256": "f978e25e54a4c0d1c766781deb4dc4b950c75dfbc9702732e463a2dbe890e3c7",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.149,
+        "pace": 0.831
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.132,
+        "pace": 1.624
+      },
+      {
+        "id": "agree",
+        "name": "Onaylama",
+        "duration": 4.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "suleyman-pasa": {
+    "id": "suleyman-pasa",
+    "name": "Süleyman Paşa",
+    "code": "K12",
+    "height": 1.84,
+    "joints": 78,
+    "triangles": 11804,
+    "colorSize": 2048,
+    "sha256": "9bfec6bdd3357540235f784ae1e4e7afbad2c6fa717f91978f12dfde5a8cd2c9",
+    "packageSha256": "e7c098b0336ed1a10938b4aa81b3807a42d1990375cc8b792f607db11034f0d4",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.203,
+        "pace": 1.16
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.326,
+        "pace": 3.047
+      },
+      {
+        "id": "greet_03",
+        "name": "Selamlama",
+        "duration": 9.1,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "lala-sahin": {
+    "id": "lala-sahin",
+    "name": "Lala Şahin Paşa",
+    "code": "K13",
+    "height": 1.83,
+    "joints": 78,
+    "triangles": 11920,
+    "colorSize": 2048,
+    "sha256": "223504d95c43e71212f1607e046c103e033330665cc8bdcc00ddd245ac3c9351",
+    "packageSha256": "64478e8116bbbe18a46cccf73dddad82199bb8ee87f6d61b7a3a529f7c665705",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.105,
+        "pace": 1.008
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.974,
+        "pace": 2.559
+      },
+      {
+        "id": "look_around",
+        "name": "Etrafa bakma",
+        "duration": 15.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "evrenos": {
+    "id": "evrenos",
+    "name": "Evrenos Bey",
+    "code": "K14",
+    "height": 1.76,
+    "joints": 78,
+    "triangles": 11670,
+    "colorSize": 2048,
+    "sha256": "337fcc90bda8a6bc15687ef8655e72560334c105a70baf9170c1fd85c23ce58c",
+    "packageSha256": "05a0f5adf4e41951756f6236ea04faf8fe9674d2f23bc20804249f5d8f6a5571",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 0.906,
+        "pace": 0.995
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.258,
+        "pace": 2.575
+      },
+      {
+        "id": "wait",
+        "name": "Sabırla bekleme",
+        "duration": 6.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "timurtas": {
+    "id": "timurtas",
+    "name": "Timurtaş Paşa",
+    "code": "K15",
+    "height": 1.82,
+    "joints": 78,
+    "triangles": 11540,
+    "colorSize": 2048,
+    "sha256": "22bda6a39ccbe6976ee677d5db95011f59811e60e856aee03967274a885426de",
+    "packageSha256": "7c6082f513702bdad09e16b7d0bc51266d4c27aaaf2fc1843a97cf35ea6b9076",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.086,
+        "pace": 1.013
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.905,
+        "pace": 2.753
+      },
+      {
+        "id": "standing_relax",
+        "name": "Dinlenme",
+        "duration": 17.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "candarli-ali": {
+    "id": "candarli-ali",
+    "name": "Çandarlı Ali Paşa",
+    "code": "K16",
+    "height": 1.83,
+    "joints": 78,
+    "triangles": 11232,
+    "colorSize": 2048,
+    "sha256": "e82a16a0dadfcb3dd62f720ad2dcd9cdb23af7724e4ba45d5a9bc510e059b780",
+    "packageSha256": "4ea4b14044734aa2517cab956e56e5c1a1c3ef483ebfb87f1b886e21998daf7f",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.147,
+        "pace": 0.664
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.125,
+        "pace": 1.309
+      },
+      {
+        "id": "bow",
+        "name": "Eğilerek selam",
+        "duration": 6.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "bayezid-pasa": {
+    "id": "bayezid-pasa",
+    "name": "Bayezid Paşa",
+    "code": "K17",
+    "height": 1.77,
+    "joints": 78,
+    "triangles": 11550,
+    "colorSize": 2048,
+    "sha256": "72fcbf57b1c6ca2f02a2da353419571e421c89649b7ea8ee7c4906bf0f5f98a2",
+    "packageSha256": "7b6619080213f40a769d4a4cae995fdbd768255bb0f250051365876411602b83",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.158,
+        "pace": 0.796
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.163,
+        "pace": 1.335
+      },
+      {
+        "id": "agree",
+        "name": "Onaylama",
+        "duration": 4.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "haci-ivaz": {
+    "id": "haci-ivaz",
+    "name": "Hacı İvaz Paşa",
+    "code": "K18",
+    "height": 1.75,
+    "joints": 78,
+    "triangles": 11722,
+    "colorSize": 2048,
+    "sha256": "746bc9b8b27dcffe511a43e49d9ad2f6c595ad80ee1c559a08e4e1c0b83b477a",
+    "packageSha256": "db1bdd37685d7c9f68d9177a0d7b70a2609ff78c320da035e723e95a755c8ba9",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 0.899,
+        "pace": 0.94
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.232,
+        "pace": 2.774
+      },
+      {
+        "id": "look_around",
+        "name": "Etrafa bakma",
+        "duration": 15.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "turahan": {
+    "id": "turahan",
+    "name": "Turahan Bey",
+    "code": "K19",
+    "height": 1.85,
+    "joints": 78,
+    "triangles": 11872,
+    "colorSize": 2048,
+    "sha256": "f1198a48bbcb103982ef9dfedb9eb4d6173a7a596cf540bc437d732e5403cb35",
+    "packageSha256": "f9c9a79d33a5227b1f9d666f03fd70be5eb3e8562e94b71554d0a308e69dfba4",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.134,
+        "pace": 1.056
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.08,
+        "pace": 2.861
+      },
+      {
+        "id": "standing_relax",
+        "name": "Dinlenme",
+        "duration": 17.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "candarli-halil": {
+    "id": "candarli-halil",
+    "name": "Çandarlı Halil Paşa",
+    "code": "K20",
+    "height": 1.84,
+    "joints": 78,
+    "triangles": 11782,
+    "colorSize": 2048,
+    "sha256": "adca049113165ffe289a2da343272f69dec009937b07f6bf7908827b8bee9d2b",
+    "packageSha256": "891ed7fa4a8076a75e6254803870abe76c1a551cd9944d180b6ee398cdc76529",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.158,
+        "pace": 0.656
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.165,
+        "pace": 1.307
+      },
+      {
+        "id": "agree",
+        "name": "Onaylama",
+        "duration": 4.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "zaganos": {
+    "id": "zaganos",
+    "name": "Zağanos Paşa",
+    "code": "K21",
+    "height": 1.87,
+    "joints": 78,
+    "triangles": 11664,
+    "colorSize": 2048,
+    "sha256": "14c584204d07f90f07162b17232125f0cdc0a038152a22ca7e34c54285efd1b6",
+    "packageSha256": "3306b312e7e0a019b5a6f10d972390434636a4be1cd749574cd198c278636fa3",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.138,
+        "pace": 1.062
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.094,
+        "pace": 2.33
+      },
+      {
+        "id": "greet_04",
+        "name": "Selamlama",
+        "duration": 2.8,
+        "speed": 0.734,
+        "pace": 0.734
+      }
+    ]
+  },
+  "ali-kuscu": {
+    "id": "ali-kuscu",
+    "name": "Ali Kuşçu",
+    "code": "K22",
+    "height": 1.75,
+    "joints": 78,
+    "triangles": 11524,
+    "colorSize": 2048,
+    "sha256": "96dc15fce13b2380fdd72c0fbc7a2c5db8ae996774421811fa8d7e1edd85bf5a",
+    "packageSha256": "8fa1be941bc0d19664eb7c76148a1b4ecd6b0054c9debc6e10c97b35e1c7fbc0",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 0.971,
+        "pace": 0.68
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.493,
+        "pace": 1.84
+      },
+      {
+        "id": "look_around",
+        "name": "Etrafa bakma",
+        "duration": 15.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "gedik-ahmed": {
+    "id": "gedik-ahmed",
+    "name": "Gedik Ahmed Paşa",
+    "code": "K23",
+    "height": 1.87,
+    "joints": 78,
+    "triangles": 11356,
+    "colorSize": 2048,
+    "sha256": "7d2ae4013df05c6ad88afdd17f6eeb98017e619f7f2725c33617cd0f16ae47d0",
+    "packageSha256": "fa2237a0f31da17c48c00427d59622d756341bea14a61326255024fde2b97c4d",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.071,
+        "pace": 0.744
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.852,
+        "pace": 1.609
+      },
+      {
+        "id": "wait",
+        "name": "Sabırla bekleme",
+        "duration": 6.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "kemal-reis": {
+    "id": "kemal-reis",
+    "name": "Kemal Reis",
+    "code": "K24",
+    "height": 1.76,
+    "joints": 78,
+    "triangles": 11774,
+    "colorSize": 2048,
+    "sha256": "d106799e9413486687d6f267e2ef14a954a23e6a06e0cf9316e1a5212f9698ec",
+    "packageSha256": "4ae280ea9ec312352188d6557fbe619977557f1ee5cf25beb8aa4d075f7256bf",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.071,
+        "pace": 0.944
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.85,
+        "pace": 1.731
+      },
+      {
+        "id": "wave_goodbye_02",
+        "name": "Veda",
+        "duration": 5.9,
+        "speed": 0.333,
+        "pace": 0.333
+      }
+    ]
+  },
+  "piri-reis": {
+    "id": "piri-reis",
+    "name": "Pîrî Reis",
+    "code": "K25",
+    "height": 1.78,
+    "joints": 78,
+    "triangles": 11752,
+    "colorSize": 2048,
+    "sha256": "ead822b65e8c5c6cfcc28acbae4d964637eb596f637cc279a4955405ebbf2d42",
+    "packageSha256": "5c5db671c9211d40bad0d03f06143762f312afcd142f57d6f28698877bdcc9c8",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.1,
+        "pace": 0.996
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.956,
+        "pace": 2.836
+      },
+      {
+        "id": "look_around",
+        "name": "Etrafa bakma",
+        "duration": 15.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "hadim-sinan": {
+    "id": "hadim-sinan",
+    "name": "Hadım Sinan Paşa",
+    "code": "K26",
+    "height": 1.86,
+    "joints": 78,
+    "triangles": 11616,
+    "colorSize": 2048,
+    "sha256": "5e2c541fa61456213d5336f124d7bb39c9c3095ba3bf33d36c4ccf27ee74b44a",
+    "packageSha256": "97490a25212658aeaee14942168933772c1145c1c8a09fbc01a597577bf7b0d8",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.163,
+        "pace": 1.103
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.182,
+        "pace": 2.388
+      },
+      {
+        "id": "greet_02",
+        "name": "Selamlama",
+        "duration": 5.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "idris": {
+    "id": "idris",
+    "name": "İdrîs-i Bitlisî",
+    "code": "K27",
+    "height": 1.84,
+    "joints": 78,
+    "triangles": 11446,
+    "colorSize": 2048,
+    "sha256": "53cce737539f5a09bb0ddc24fcd477fbaabc39b6970a82665351dea07f826398",
+    "packageSha256": "96f4759f1697d6a23eb54ff17d7c84572e829691491095890d59bbc2f130a44a",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.178,
+        "pace": 0.85
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.238,
+        "pace": 1.7
+      },
+      {
+        "id": "bow",
+        "name": "Eğilerek selam",
+        "duration": 6.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "barbaros": {
+    "id": "barbaros",
+    "name": "Barbaros Hayreddin Paşa",
+    "code": "K28",
+    "height": 1.88,
+    "joints": 78,
+    "triangles": 11902,
+    "colorSize": 2048,
+    "sha256": "24588e9297ae60ed5ae64cc2f5c671fb339bb7264f81398259c0124f84617ec4",
+    "packageSha256": "f692cc49472168876a85eca1c6e5627bbc907fbef6cea25d602d2f926d2d0a4e",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 0.987,
+        "pace": 0.87
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.55,
+        "pace": 1.219
+      },
+      {
+        "id": "agree",
+        "name": "Onaylama",
+        "duration": 4.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "hurrem": {
+    "id": "hurrem",
+    "name": "Hürrem Sultan",
+    "code": "K29",
+    "height": 1.71,
+    "joints": 78,
+    "triangles": 11774,
+    "colorSize": 2048,
+    "sha256": "f94c6fb9690c2151052708a83698a84cdecf7ebd4c047601c7523c13501e861c",
+    "packageSha256": "46adcb6c3d79e2edc7415614aa7061f5e1d8e31da077cb85a2db2b64aecddc47",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.105,
+        "pace": 0.838
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.975,
+        "pace": 2.267
+      },
+      {
+        "id": "agree",
+        "name": "Onaylama",
+        "duration": 4.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "mimar-sinan": {
+    "id": "mimar-sinan",
+    "name": "Mimar Sinan",
+    "code": "K30",
+    "height": 1.76,
+    "joints": 78,
+    "triangles": 11828,
+    "colorSize": 2048,
+    "sha256": "c163064553649b913c64b0bd93ea0b7c367ce61a4e7d1f2cec56ff8bc543f24b",
+    "packageSha256": "03b41c29792fda5a5a012910842cde5259848fca5eb6253724e74722e18a1482",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.062,
+        "pace": 1.017
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.819,
+        "pace": 1.493
+      },
+      {
+        "id": "look_around",
+        "name": "Etrafa bakma",
+        "duration": 15.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "ayse": {
+    "id": "ayse",
+    "name": "Ayşe Hatun",
+    "code": "K31",
+    "height": 1.67,
+    "joints": 78,
+    "triangles": 11886,
+    "colorSize": 2048,
+    "sha256": "45d7094e6beac400d66bced7a6e0733db5d504d3c7723b8edbfb29389a76ff9b",
+    "packageSha256": "8e9c2b05ed508dfdaea6c1c64a3dc498d34de3ccd180b61163fd315bee3a9410",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.124,
+        "pace": 0.785
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.044,
+        "pace": 2.218
+      },
+      {
+        "id": "greet_01",
+        "name": "Yürürken selam",
+        "duration": 3.5,
+        "speed": 1.105,
+        "pace": 1.105
+      }
+    ]
+  },
+  "ali": {
+    "id": "ali",
+    "name": "Ali Usta",
+    "code": "Arşiv",
+    "height": 1.794,
+    "joints": 78,
+    "triangles": 34468,
+    "colorSize": 1024,
+    "sha256": "d505e1eb8c849c71543c2514f0cc29042683f055bf0582c77647760813230bc1",
+    "packageSha256": "2c60a6da32329aed8d8d3d58e84091641af72f32b9f6b4fd2968ebc1080b8c9a",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.109,
+        "pace": 0.823
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.99,
+        "pace": 2.831
+      },
+      {
+        "id": "agree",
+        "name": "Onaylama",
+        "duration": 4.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "selma": {
+    "id": "selma",
+    "name": "Selma Ana",
+    "code": "K33",
+    "height": 1.59,
+    "joints": 78,
+    "triangles": 11758,
+    "colorSize": 2048,
+    "sha256": "681f6865a25adf2a41f954025be32eaf8a5f697603126a686deeeb68797b8624",
+    "packageSha256": "2c3a15dd43da3d6422768d4f20b73eca8557773236b505ab08c16a86421e1860",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.058,
+        "pace": 0.72
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.803,
+        "pace": 1.242
+      },
+      {
+        "id": "look_around",
+        "name": "Etrafa bakma",
+        "duration": 15.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "sinan": {
+    "id": "sinan",
+    "name": "Kervancı Sinan",
+    "code": "K34",
+    "height": 1.8,
+    "joints": 78,
+    "triangles": 11468,
+    "colorSize": 2048,
+    "sha256": "118443fd100f517923acecfb9dce940ab6a4e0d4ea86b92fd1cb62c08b23d04d",
+    "packageSha256": "08e87b990b570f35adf4996b8907c13cb8e415bc43754b170a96d1996f6ce5a9",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.173,
+        "pace": 1.088
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.219,
+        "pace": 2.86
+      },
+      {
+        "id": "greet_02",
+        "name": "Selamlama",
+        "duration": 5.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "eleni": {
+    "id": "eleni",
+    "name": "Eleni Usta",
+    "code": "K35",
+    "height": 1.66,
+    "joints": 78,
+    "triangles": 11740,
+    "colorSize": 2048,
+    "sha256": "da8e33a088a725bb472e6bd7f8439448e4a658e49401540c4c8ac346ca778629",
+    "packageSha256": "3d98e8e09278e645832b65fb0e7aee93aea17a0ccd86a7afd3874d8c138bfbaa",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.116,
+        "pace": 0.716
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.013,
+        "pace": 2.145
+      },
+      {
+        "id": "agree",
+        "name": "Onaylama",
+        "duration": 4.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "yusuf": {
+    "id": "yusuf",
+    "name": "Yusuf Reis",
+    "code": "K36",
+    "height": 1.76,
+    "joints": 78,
+    "triangles": 11902,
+    "colorSize": 2048,
+    "sha256": "2dc7432c01af4e11af766a5c947466124660699f27db4b8413b26ca522bd1eae",
+    "packageSha256": "cfb0015137c0bc34d1fd1a32c57faea5e3196df992046acd4f05f9c7206e7892",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.076,
+        "pace": 1.016
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.868,
+        "pace": 3.112
+      },
+      {
+        "id": "greet_03",
+        "name": "Selamlama",
+        "duration": 9.1,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "marko": {
+    "id": "marko",
+    "name": "Marko Usta",
+    "code": "K37",
+    "height": 1.77,
+    "joints": 78,
+    "triangles": 11928,
+    "colorSize": 2048,
+    "sha256": "906bf7f14dcc27da30a20fe18c9d00d3488b1d7dec6b312fd085d7500f8130c5",
+    "packageSha256": "87125009c6d120a01a049fe2e3e2b79a0cccaf90f34cd0adc39593e36e6578ad",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.098,
+        "pace": 0.981
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.95,
+        "pace": 2.891
+      },
+      {
+        "id": "look_around",
+        "name": "Etrafa bakma",
+        "duration": 15.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "zehra": {
+    "id": "zehra",
+    "name": "Zehra",
+    "code": "K38",
+    "height": 1.66,
+    "joints": 78,
+    "triangles": 11698,
+    "colorSize": 2048,
+    "sha256": "18bc3bcea89d02a7d9d00b93aa7a75ef21a9ab02d85e33287000807e67c551f5",
+    "packageSha256": "1d17690615f6a11e49ae0f387cb6954286d1ea68c22f9de77807899c7fe552e6",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.054,
+        "pace": 0.738
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.79,
+        "pace": 1.752
+      },
+      {
+        "id": "bow",
+        "name": "Eğilerek selam",
+        "duration": 6.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "ester": {
+    "id": "ester",
+    "name": "Ester",
+    "code": "K39",
+    "height": 1.66,
+    "joints": 78,
+    "triangles": 11320,
+    "colorSize": 2048,
+    "sha256": "78fca54e1bab3669e17443b37f42d8525c2d3a19715047a7e1327fc6c9df78f0",
+    "packageSha256": "ca4004dafa24ae12be307fde9e4ce24d6f794e2436901f2bc2a279aa67614d84",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.187,
+        "pace": 0.904
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.271,
+        "pace": 2.466
+      },
+      {
+        "id": "wait",
+        "name": "Sabırla bekleme",
+        "duration": 6.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "niko": {
+    "id": "niko",
+    "name": "Niko",
+    "code": "K40",
+    "height": 1.81,
+    "joints": 78,
+    "triangles": 11942,
+    "colorSize": 2048,
+    "sha256": "0a44b8d3f300cf9252efd1546a5e02107f2c6faf1dd9bd9ea9e05cd103f93722",
+    "packageSha256": "e5e6b40779fe2df50a9bc678cc8ba59c1dbd1792a5bda1a27bde3a19e78341f2",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.127,
+        "pace": 1.0
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.052,
+        "pace": 3.095
+      },
+      {
+        "id": "wait",
+        "name": "Sabırla bekleme",
+        "duration": 6.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "meryem": {
+    "id": "meryem",
+    "name": "Meryem",
+    "code": "K41",
+    "height": 1.64,
+    "joints": 78,
+    "triangles": 11558,
+    "colorSize": 2048,
+    "sha256": "9d9c5b5cd0e4b76fa912784a7a7ec24dcfb5545dc36417522eed74c7836fcfdc",
+    "packageSha256": "6fe53cec12c84a3109d75a5862e0e1fe69ed709d7d7b75d140489226391f3a97",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.026,
+        "pace": 0.598
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.689,
+        "pace": 1.172
+      },
+      {
+        "id": "agree",
+        "name": "Onaylama",
+        "duration": 4.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "hasan": {
+    "id": "hasan",
+    "name": "Hasan",
+    "code": "K42",
+    "height": 1.78,
+    "joints": 78,
+    "triangles": 11952,
+    "colorSize": 2048,
+    "sha256": "7dc429bea716ba7287d29f2d14592f3fb2d7b4e93b2fee5e899cf4c6ecbcba78",
+    "packageSha256": "3cc8de530051381e8b3f33b2c04be58a48f181d2e772f78ffcafb27ab7579adc",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.104,
+        "pace": 1.069
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.969,
+        "pace": 3.182
+      },
+      {
+        "id": "standing_relax",
+        "name": "Dinlenme",
+        "duration": 17.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "archer": {
+    "id": "archer",
+    "name": "Okçu",
+    "code": "K03",
+    "height": 1.77,
+    "joints": 78,
+    "triangles": 11630,
+    "colorSize": 2048,
+    "sha256": "d2b4679ff2d978f4d57bdd1c8c4431e18c0fbacc8818321cc5b1602e202c7302",
+    "packageSha256": "5cda245eab5c87836f66f70a947d19ace474398fe29cf33c3c833d4514d97e63",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.133,
+        "pace": 1.0
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.076,
+        "pace": 2.221
+      },
+      {
+        "id": "look_around",
+        "name": "Etrafa bakma",
+        "duration": 15.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "guard": {
+    "id": "guard",
+    "name": "Muhafız",
+    "code": "K01",
+    "height": 1.86,
+    "joints": 78,
+    "triangles": 11456,
+    "colorSize": 2048,
+    "sha256": "39b50a4c9e868299bfb5091c9db099f62b19c61ad8cbd9bff433862c7addba35",
+    "packageSha256": "4a559ff9d4f75ab1f967eef092e1d5330e235843ea02107c06884bab0ffce13d",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.146,
+        "pace": 0.894
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.121,
+        "pace": 1.839
+      },
+      {
+        "id": "standing_relax",
+        "name": "Dinlenme",
+        "duration": 17.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "porter": {
+    "id": "porter",
+    "name": "Hamal",
+    "code": "K02",
+    "height": 1.79,
+    "joints": 78,
+    "triangles": 11810,
+    "colorSize": 2048,
+    "sha256": "ee302eaae19dcecb5effdb2567384a6228f8d11a698ebfb66769edbcde394bee",
+    "packageSha256": "597a3225309a6d2b4d9e517cd840e1fa871768f852465a2ae3a380e5beeab75d",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.201,
+        "pace": 1.16
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.318,
+        "pace": 3.259
+      },
+      {
+        "id": "wait",
+        "name": "Sabırla bekleme",
+        "duration": 6.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "student": {
+    "id": "student",
+    "name": "Öğrenci",
+    "code": "K06",
+    "height": 1.75,
+    "joints": 78,
+    "triangles": 11704,
+    "colorSize": 2048,
+    "sha256": "327958636869d98712f1337cc848b70cc7c8a45d122ee628f5178a457cefe314",
+    "packageSha256": "ee8c6e7007e43b46b32e2507b6bdeccbfd2c2eda8774d77a4c405f8c4f9e2f95",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.132,
+        "pace": 0.831
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 4.072,
+        "pace": 1.662
+      },
+      {
+        "id": "agree",
+        "name": "Onaylama",
+        "duration": 4.0,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "farmer": {
+    "id": "farmer",
+    "name": "Çiftçi",
+    "code": "K05",
+    "height": 1.62,
+    "joints": 78,
+    "triangles": 11454,
+    "colorSize": 2048,
+    "sha256": "5fa9368ba0567d2437c2a64ed867b7efd550c62cb608c72553334729cddcced9",
+    "packageSha256": "c97a1cb0aaf027df65ccc9b0c3d83e60b567688303367ba32e82fdd1dfd89d81",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.053,
+        "pace": 0.699
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.788,
+        "pace": 1.012
+      },
+      {
+        "id": "look_around",
+        "name": "Etrafa bakma",
+        "duration": 15.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  },
+  "sailor": {
+    "id": "sailor",
+    "name": "Denizci",
+    "code": "K04",
+    "height": 1.76,
+    "joints": 78,
+    "triangles": 11804,
+    "colorSize": 2048,
+    "sha256": "e74f46265d088db5dd8a10696a6103c90f8dc9fab4fdebf7b49a43fa211d9a99",
+    "packageSha256": "814c2ed7829a3c8bd0e5f8140a872e89d2d6826e395645470922994d7057e059",
+    "clips": [
+      {
+        "id": "idle",
+        "name": "Bekleme",
+        "duration": 15.333334,
+        "speed": 0,
+        "pace": 0
+      },
+      {
+        "id": "walk",
+        "name": "Yürüme",
+        "duration": 2.333333,
+        "speed": 1.101,
+        "pace": 0.945
+      },
+      {
+        "id": "run",
+        "name": "Koşma",
+        "duration": 1.266667,
+        "speed": 3.958,
+        "pace": 2.834
+      },
+      {
+        "id": "wave_goodbye_01",
+        "name": "El sallama",
+        "duration": 6.6,
+        "speed": 0,
+        "pace": 0
+      }
+    ]
+  }
+}

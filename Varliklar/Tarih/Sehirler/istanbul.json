@@ -1,0 +1,1991 @@
+{
+  "id": "istanbul",
+  "name": "İstanbul",
+  "center": [41.0389, 28.9935],
+  "epochs": [
+    {
+      "year": 1395,
+      "label": "Boğazın Anadolu yakası",
+      "focus": "anadolu",
+      "scene": "bogaz-kontrol"
+    },
+    {
+      "year": 1422,
+      "label": "II. Murad’ın kuşatması",
+      "focus": "topkapi-kara",
+      "scene": "istanbul-1422"
+    },
+    {
+      "year": 1452,
+      "label": "Boğazkesen",
+      "focus": "rumeli",
+      "scene": "rumeli-hisari"
+    },
+    {
+      "year": 1453,
+      "label": "Kuşatma ve Haliç",
+      "focus": "zincir",
+      "scene": "istanbul-1453"
+    },
+    {
+      "year": 1453.5,
+      "label": "Fetih sonrası",
+      "focus": "aya-fatih",
+      "scene": "istanbul-iase"
+    },
+    {
+      "year": 1459,
+      "label": "Eyüp ve Yedikule",
+      "focus": "eyup",
+      "scene": "istanbul-iase"
+    },
+    {
+      "year": 1461,
+      "label": "Bedesten ve çarşı",
+      "focus": "bedesten",
+      "scene": "istanbul-iase"
+    },
+    {
+      "year": 1463,
+      "label": "Fatih Külliyesi inşaatı",
+      "focus": "fatih-insa",
+      "scene": "istanbul-iase"
+    },
+    {
+      "year": 1470,
+      "label": "Fatih Külliyesi",
+      "focus": "fatih",
+      "scene": "istanbul-iase"
+    },
+    {
+      "year": 1479,
+      "label": "Saray-ı Cedîd",
+      "focus": "saray",
+      "scene": "venedik-barisi"
+    },
+    {
+      "year": 1505,
+      "label": "Bayezid meydanı",
+      "focus": "beyazit",
+      "scene": "istanbul-deprem"
+    },
+    {
+      "year": 1509,
+      "label": "Küçük kıyamet",
+      "focus": "galata-hasar",
+      "scene": "istanbul-deprem"
+    },
+    {
+      "year": 1512,
+      "label": "Onarımların ardından",
+      "focus": "galata-son",
+      "scene": "selim-culus"
+    },
+    {
+      "year": 1520,
+      "label": "Kanûnî’nin cülûsu",
+      "focus": "saray",
+      "scene": "kanuni-divan"
+    },
+    {
+      "year": 1534,
+      "label": "Haliç Tersanesi",
+      "focus": "tersane",
+      "scene": "donanma"
+    },
+    {
+      "year": 1547,
+      "label": "Şehzade inşaatı",
+      "focus": "sehzade-insa",
+      "scene": "bati-elcileri"
+    },
+    {
+      "year": 1550,
+      "label": "Süleymaniye temeli",
+      "focus": "suleyman-insa",
+      "scene": "suleymaniye-temel"
+    },
+    {
+      "year": 1557,
+      "label": "Süleymaniye açılışı",
+      "focus": "suleyman",
+      "scene": "suleymaniye"
+    },
+    {
+      "year": 1566,
+      "label": "Kanûnî devrinin sonu",
+      "focus": "suleyman",
+      "scene": "kanuni-mirasi"
+    }
+  ],
+  "note": "Konstantinopolis’in sur içi, Galata, Eyüp ve Boğaz geçişi bir arada. 1453’ün ilk görünümü kuşatmayı, ikincisi fetih sonrasını gösterir. Yol ve kıyılar dönem planlarıyla güncel izlerden yorumlandı. Model yönleri yaklaşık, 1280 daha eski yapıların oyun içindeki alt sınırıdır.",
+  "sources": [
+    {
+      "id": "batiplan",
+      "title": "Büyük İstanbul Tarihi • Batı kaynaklı haritalar",
+      "url": "https://istanbultarihi.ist/28-bati-kaynakli-haritalardaki-istanbul",
+      "note": "Buondelmonti’nin XV. yüzyıl başına ait görünümü ile Vavassore’ye atfedilen XVI. yüzyıl görünümü. Yapı ve kıyı ilişkileri için kullanıldı. Perspektif çizimler ölçekli değildir."
+    },
+    {
+      "id": "osmanliplan",
+      "title": "Büyük İstanbul Tarihi • Osmanlı haritalarında İstanbul",
+      "url": "https://istanbultarihi.ist/assets/uploads/pdf/osmanli-haritalarinda-istanbul-29.pdf",
+      "note": "Matrakçı Nasûh’un Beyân-ı Menâzil’deki İstanbul ve Galata minyatürü. XVI. yüzyıl yerleşimi ve kıyı ilişkileri."
+    },
+    {
+      "id": "bizans",
+      "title": "Büyük İstanbul Tarihi • Bizans İstanbul’u, topoğrafya ve yerleşim",
+      "url": "https://istanbultarihi.ist/assets/uploads/pdf/bizans-istanbulu-topografya-ve-yerlesim-20.pdf",
+      "note": "Bizans kentinin yerleşim alanları, anıtları ve karayolu ağının topografyayla ilişkisi."
+    },
+    {
+      "id": "yol",
+      "title": "Büyük İstanbul Tarihi • Konstantinopolis’te ulaşım",
+      "url": "https://istanbultarihi.ist/218-konstantinopoliste-ulasim",
+      "note": "Mese, Capitolium çevresindeki ayrım ve Altınkapı ile Edirnekapı yönlerindeki iki ana kol. Hatlar üzerinde farklı rekonstrüksiyonlar bulunur."
+    },
+    {
+      "id": "surlar",
+      "title": "Koç Üniversitesi • İstanbul surları",
+      "url": "https://istanbulsurlari.ku.edu.tr/",
+      "note": "Kara ve deniz surlarının envanteri, kapılar ve harita. Ayakta kalan parçalar güncel OSM duvar izleriyle karşılaştırıldı."
+    },
+    {
+      "id": "deniz",
+      "title": "Koç Üniversitesi • Deniz surları",
+      "url": "https://istanbulsurlari.ku.edu.tr/tr/essay/60/deniz-surlari",
+      "note": "Marmara ve Haliç cephelerinin tarihî kıyı ile ilişkisi."
+    },
+    {
+      "id": "liman",
+      "title": "İstanbul Üniversitesi • Kontoskalion ve Kadırga Meydanı",
+      "url": "https://iupress.istanbul.edu.tr/journal/art-sanat/article/a-lost-ottoman-square-in-a-lost-harbour-of-istanbul-kontaskalion-kadirga-harbour-kadirga-square.pdf",
+      "note": "Marmara kıyısında zamanla dolan Kadırga Limanı’nın konumu. Koyun sınırı ve sığlaşması yaklaşık işlendi."
+    },
+    {
+      "id": "liman-plan",
+      "title": "Çelik ve Kara Pilehvarian • Kadırga Limanı ve tersanesi",
+      "url": "https://dergipark.org.tr/tr/download/article-file/1906444",
+      "note": "Art-Sanat 16, s. 64, şekil 2. Müller-Wiener’in yaklaşık 1500 için hazırladığı restitüsyon. Aynı yazının s. 65’inde 1462 kuleleri ve Haliç tersanesinin açılması anlatılır."
+    },
+    {
+      "id": "yenikapi",
+      "title": "From Theodosian Harbour to Yenikapı Shipwrecks",
+      "url": "https://dergipark.org.tr/en/download/article-file/1714842",
+      "note": "Dolmuş Theodosios Limanı ve Osmanlı döneminde kadırgaların barındığı eski Kontoskalion."
+    },
+    {
+      "id": "tdv",
+      "title": "TDV • İstanbul",
+      "url": "https://islamansiklopedisi.org.tr/istanbul",
+      "note": "Bizans ve Osmanlı şehir tarihi, kuşatmalar, mahalleler ve imar."
+    },
+    {
+      "id": "murad",
+      "title": "TDV • II. Murad",
+      "url": "https://islamansiklopedisi.org.tr/murad-ii",
+      "note": "1422 kuşatması, son hücum ve kuşatmanın sonuçsuz kalışı."
+    },
+    {
+      "id": "fetih",
+      "title": "Büyük İstanbul Tarihi • Konstantinopolis’in son kuşatması ve düşüşü",
+      "url": "https://istanbultarihi.ist/55-konstantinopolisin-son-kusatmasi-ve-dususu",
+      "note": "Kentenarion ve Galata arasındaki zincir, kuşatma cephesi ve gemi naklinde tartışılan Kabataş, Dolmabahçe veya Beşiktaş başlangıçları."
+    },
+    {
+      "id": "ttk",
+      "title": "Türk Tarih Kurumu • İstanbul’un Fethi",
+      "url": "https://ttk.gov.tr/istanbulun-fethi",
+      "note": "Zincir için Yalıköşkü ile Kurşunlu Mahzen tarifleri ve Kasımpaşa’ya iniş. Kuşatma anlatılarında nakil yolu için farklı görüşler bulunur."
+    },
+    {
+      "id": "halic",
+      "title": "TDV • Haliç",
+      "url": "https://islamansiklopedisi.org.tr/halic",
+      "note": "1453 zinciri, donanmanın Haliç’e indirilmesi, kıyı ve liman yerleşimi."
+    },
+    {
+      "id": "anadolu",
+      "title": "TDV • Anadoluhisarı",
+      "url": "https://islamansiklopedisi.org.tr/anadoluhisari",
+      "note": "1390–1391 ile 1394–1395 önerileri ve Fatih devrindeki ekler."
+    },
+    {
+      "id": "rumeli",
+      "title": "TDV • Rumelihisarı",
+      "url": "https://islamansiklopedisi.org.tr/rumelihisari",
+      "note": "Dukas’a göre 1452 baharında başlayan inşaat ve 1509 depremi."
+    },
+    {
+      "id": "tekfur",
+      "title": "Columbia Üniversitesi • Tekfur Sarayı",
+      "url": "https://mcid.mcah.columbia.edu/istanbul-documentation-project/tekfur-sarayi",
+      "note": "XIII–XIV. yüzyıla tarihlenen imparatorluk konutu ve harita konumu."
+    },
+    {
+      "id": "hip",
+      "title": "TDV • Atmeydanı",
+      "url": "https://islamansiklopedisi.org.tr/atmeydani",
+      "note": "Hipodromdan Osmanlı meydanına, eksendeki eski anıtlara ve meydanın kullanımına ilişkin tarihçe."
+    },
+    {
+      "id": "aya",
+      "title": "TDV • Ayasofya",
+      "url": "https://islamansiklopedisi.org.tr/ayasofya",
+      "note": "Fetihte camiye dönüşüm. Semavi Eyice ahşap ilk minarenin 1574’e dek kaldığını, tuğla minarenin II. Bayezid dönemine ait olabileceğini belirtir."
+    },
+    {
+      "id": "aya2",
+      "title": "Büyük İstanbul Tarihi • Ayasofya",
+      "url": "https://istanbultarihi.ist/300-ayasofya",
+      "note": "İlk ahşap minare ve Fatih veya II. Bayezid’e tarihlenen tuğla minare. Minarelerin aidiyeti tartışmalıdır."
+    },
+    {
+      "id": "galata",
+      "title": "TDV • Galata Kulesi",
+      "url": "https://islamansiklopedisi.org.tr/galata-kulesi",
+      "note": "Ceneviz devri, 1509 depremi ve Murad b. Hayreddin yönetiminde 1510 ortasında tamamlanan onarım."
+    },
+    {
+      "id": "pera",
+      "title": "Université de Poitiers • Galata Kulesi’nin Ceneviz dönemi",
+      "url": "https://in-scription.edel.univ-poitiers.fr/index.php?id=480",
+      "note": "Ceneviz surları, 1453’teki yıkıma dair çelişen tanıklıklar ve tarihî belgeler. Fetihten sonra kara cephesinin tam çevrimi gösterilmedi."
+    },
+    {
+      "id": "kemer",
+      "title": "TDV • Bozdoğan Kemeri",
+      "url": "https://islamansiklopedisi.org.tr/bozdogan-kemeri",
+      "note": "Geç Roma su yolu, 1403’te Clavijo’nun gözlemleri ve onarımlar."
+    },
+    {
+      "id": "sutun",
+      "title": "Columbia Üniversitesi • Konstantin Sütunu",
+      "url": "https://mcid.mcah.columbia.edu/istanbul-documentation-project/column-constantine",
+      "note": "Antik sütunun bilezikleri ve Komnenos döneminde eklenen haç."
+    },
+    {
+      "id": "sarnic",
+      "title": "İBB Atatürk Kitaplığı • Yerebatan Sarnıcı",
+      "url": "https://ataturkkitapligi.ibb.gov.tr/tr/Kitaplik/Muzelerimiz/Yerebatan-Sarnici-Muzesi/11",
+      "note": "Sarnıcın Bizans ve erken Osmanlı dönemindeki su işlevi."
+    },
+    {
+      "id": "irini",
+      "title": "Kültür Portalı • Aya İrini",
+      "url": "https://www.kulturportali.gov.tr/turkiye/istanbul/gezilecekyer/aya-rini-kilisesi-muzesi",
+      "note": "İlk avluda yer alan eski kilisenin iç cephane olarak kullanımı."
+    },
+    {
+      "id": "kariye",
+      "title": "TDV • Kariye Camii",
+      "url": "https://islamansiklopedisi.org.tr/kariye-camii",
+      "note": "Khora Kilisesi ve II. Bayezid devrinde Atik Ali Paşa’nın camiye dönüştürmesi."
+    },
+    {
+      "id": "kariye-tarih",
+      "title": "Kariye Müzesi Sanat Tarihi Raporu",
+      "url": "https://dergipark.org.tr/tr/download/article-file/807474",
+      "note": "Kariye’nin dönüşümünün 1509 depremine göre tarihlendirilmesi hakkında yorum."
+    },
+    {
+      "id": "zeyrek",
+      "title": "TDV • Zeyrek Kilise Camii",
+      "url": "https://islamansiklopedisi.org.tr/zeyrek-kilise-camii",
+      "note": "Pantokrator kiliseleri ve fetihten sonraki eğitim ve ibadet işlevi."
+    },
+    {
+      "id": "egitim",
+      "title": "Büyük İstanbul Tarihi • Osmanlı İstanbul’unda geleneksel eğitim ve ulema",
+      "url": "https://istanbultarihi.ist/331-osmanli-istanbulunda-geleneksel-egitim-ve-ulema",
+      "note": "Zeyrek’teki ilk öğretim çevresi ve Fatih medreseleri."
+    },
+    {
+      "id": "kucuk",
+      "title": "TDV • Küçük Ayasofya Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/kucuk-ayasofya-kulliyesi",
+      "note": "Sergios ve Bakhos Kilisesi, II. Bayezid devri ve Hüseyin Ağa’nın 913 (1507) tarihli vakfiye özeti."
+    },
+    {
+      "id": "patrik",
+      "title": "TDV • Fethiye Camii",
+      "url": "https://islamansiklopedisi.org.tr/fethiye-camii--istanbul",
+      "note": "Patrikhânenin On İki Havari’den Pammakaristos’a 1455’te taşınması. Bu ikinci kilise senaryonun bitiminden sonra cami oldu."
+    },
+    {
+      "id": "eski",
+      "title": "TDV • Sarây-ı Atîk-i Âmire",
+      "url": "https://islamansiklopedisi.org.tr/saray-i-atik-i-amire",
+      "note": "İstanbul’daki ilk Osmanlı sarayının Beyazıt çevresinde inşası ve değişen sınırları."
+    },
+    {
+      "id": "erken",
+      "title": "Büyük İstanbul Tarihi • İstanbul’da erken dönem Osmanlı mimarisi",
+      "url": "https://istanbultarihi.ist/301-istanbulda-erken-donem-osmanli-mimarisi",
+      "note": "İlk saraydaki 1455 ikameti, devam eden inşaat, Bedesten ve Fatih devri."
+    },
+    {
+      "id": "eyup",
+      "title": "TDV • Eyüp Sultan Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/eyup-sultan-kulliyesi",
+      "note": "İlk cami için Ayvansarâyî’nin verdiği 863 (1458–1459) kitâbe tarihi. Daha sonraki cami ayrıldı."
+    },
+    {
+      "id": "yedi",
+      "title": "Yedikule Hisarı • Osmanlı dönemi",
+      "url": "https://www.yedikulehisari.com/osmanli-donemi",
+      "note": "1458’de Altınkapı’nın eski burçlarına üç kuleli yeni hat bağlanması."
+    },
+    {
+      "id": "bedesten",
+      "title": "Büyük İstanbul Tarihi • Fatih Sultan Mehmed’in İstanbul’u",
+      "url": "https://istanbultarihi.ist/3-fatih-sultan-mehmedin-istanbulu",
+      "note": "Bedesten için 1456 kararı ve 1460–1461 kışında tamamlanma, çarşıların gelişimi."
+    },
+    {
+      "id": "fatih",
+      "title": "TDV • Fatih Camii ve Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/fatih-camii-ve-kulliyesi",
+      "note": "Havâriyun Kilisesi, 1463–1470 ilk yapı, deprem hasarları ve 1766 sonrasında yeniden inşa."
+    },
+    {
+      "id": "saray",
+      "title": "TDV • Topkapı Sarayı",
+      "url": "https://islamansiklopedisi.org.tr/topkapi-sarayi",
+      "note": "İnşaatın başlangıcındaki belirsizlik, Çinili Köşk’ün 1472 ve ana kapının 1478 tarihli kitâbeleri."
+    },
+    {
+      "id": "saray2",
+      "title": "Büyük İstanbul Tarihi • Topkapı Sarayı",
+      "url": "https://istanbultarihi.ist/302-topkapi-sarayi",
+      "note": "İkinci avluya açılan Bâbüsselâm ve Fatih ile Kanûnî dönemlerinin katmanları."
+    },
+    {
+      "id": "bayezid",
+      "title": "TDV • Beyazıt II Camii ve Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/beyazit-ii-camii-ve-kulliyesi--istanbul",
+      "note": "Kitâbe ve inşaat kayıtlarının ortak bitiş tarihi 1505."
+    },
+    {
+      "id": "tersane",
+      "title": "TDV • Tersâne-i Âmire",
+      "url": "https://islamansiklopedisi.org.tr/tersane-i-amire",
+      "note": "Haliç’teki Osmanlı tersanesinin I. Selim devrinde genişletilmesi, 1515’te tamamlanan gözler."
+    },
+    {
+      "id": "sehzade",
+      "title": "TDV • Şehzade Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/sehzade-kulliyesi",
+      "note": "1543’te başlayan külliye. Caminin temeli 1544, ibadete açılışı Ağustos 1548."
+    },
+    {
+      "id": "suleymaniye",
+      "title": "TDV • Süleymaniye Camii ve Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/suleymaniye-camii-ve-kulliyesi",
+      "note": "1550 temel tarihi ve caminin 1557’deki açılışı."
+    },
+    {
+      "id": "pege",
+      "title": "Turkish Archaeological News • Pege Kapısı",
+      "url": "https://turkisharchaeonews.net/object/gate-spring-silivrikap%C4%B1-theodosian-walls-constantinople",
+      "note": "İç ve dış kapı ile kaynak yolu bağlantısı."
+    },
+    {
+      "id": "yerebatan",
+      "title": "İBB Kültür AŞ • Yerebatan Sarnıcı",
+      "url": "https://yerebatansarnici.gov.tr/tr/hakkimizda",
+      "note": "Taban ölçüsü, 336 sütun ve su depolama işlevi."
+    },
+    {
+      "id": "ibrahim",
+      "title": "TDV • İbrâhim Paşa Sarayı",
+      "url": "https://islamansiklopedisi.org.tr/ibrahim-pasa-sarayi",
+      "note": "1521 tarihli onarım belgesi, sarayın dört avlusu, meydan cephesi ve şenliklerdeki rolü."
+    },
+    {
+      "id": "haseki",
+      "title": "İBB Kültür Mirası • Haseki Hürrem Sultan Hamamı",
+      "url": "https://kulturelmiras.ibb.istanbul/haseki-hurrem-sultan-hamami",
+      "note": "1556–1557 tarih aralığı, ortak eksen ve kütle uzunluğu."
+    },
+    {
+      "id": "sfendon",
+      "title": "Encyclopaedia Romana • The Sphendone of the Hippodrome",
+      "url": "https://penelope.uchicago.edu/encyclopaedia_romana/circusmaximus/sphendone.html",
+      "note": "Erken XV. yüzyıl Rus hacısı ile Pierre Gilles’in anlattığı sütunlar ve Kanûnî döneminde söküm."
+    },
+    {
+      "id": "iskele",
+      "title": "TDV • Mihrimah Sultan Külliyesi, Üsküdar",
+      "url": "https://islamansiklopedisi.org.tr/mihrimah-sultan-kulliyesi--uskudar",
+      "note": "1547 cami kitâbesi, iskele ve kıyı çevresi, harim ve iki kademeli son cemaat yeri."
+    },
+    {
+      "id": "barbaros",
+      "title": "TDV • Barbaros Hayreddin Paşa Türbesi",
+      "url": "https://islamansiklopedisi.org.tr/barbaros-hayreddin-pasa-turbesi",
+      "note": "948 tarihli kitâbe, sekizgen plan, revak ve kubbe."
+    },
+    {
+      "id": "kiz",
+      "title": "Kültür ve Turizm Bakanlığı • Kız Kulesi tarihçesi",
+      "url": "https://kizkulesi.gov.tr/tarihce",
+      "note": "Fetihten sonra kayalık üzerindeki yeni kale ile nöbetçi birliği. Erken yapının biçimi kesin bilinmiyor."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "WGS84 konumları, kalıntılar ve akarsu izleri güncel haritadan alındı. Ayasofya’nın güneyinde bugünkü meydanın yönü de gözetildi (4885642, 1147323572). Adlar, kullanım tarihleri ve eksik kesimler tarihî kaynaklara göre yorumlandı."
+    }
+  ],
+  "places": [
+    {
+      "id": "altin",
+      "name": "Altınkapı • Porta Aurea",
+      "point": [40.993015, 28.922505],
+      "model": "golden-gate",
+      "from": 1280,
+      "to": 1458,
+      "accuracy": "konum",
+      "note": "İmparatorluk alaylarının eski zafer kapısı. Konum, iki kapı kulesinin arasındadır. 1458’den itibaren Yedikule bütününün içindedir.",
+      "sources": [ "surlar", "yedi", "yol", "osm" ],
+      "yaw": -1.44
+    },
+    {
+      "id": "silivri",
+      "name": "Silivrikapı • Pege",
+      "point": [41.006083, 28.92183],
+      "model": "pege-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kara surlarının güney yarısında, sur dışındaki kaynak ve manastıra yönelen kapı.",
+      "sources": [ "pege", "surlar", "yol", "osm" ],
+      "yaw": -1.72,
+      "osm": "node/1055512571"
+    },
+    {
+      "id": "topkapi-kara",
+      "name": "Topkapı • kara surları",
+      "point": [41.021642, 28.92629],
+      "model": "theodosian-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kuşatmalarda kara cephesindeki geçitlerden biri. Bizans kapı adları tartışmalı olduğundan bugünkü adı kullanıldı. Kapı modeli bu savunma tipini temsil eder.",
+      "sources": [ "surlar", "murad", "fetih", "osm" ],
+      "yaw": -2.15
+    },
+    {
+      "id": "edirnekapi",
+      "name": "Edirnekapı • Kharisios",
+      "point": [41.03016, 28.93539],
+      "model": "kharisios-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Mese’nin kuzeybatı kolunun sura vardığı yer. Nokta ayakta kalan hat ile eski yol yaklaşımından tahmin edildi.",
+      "sources": [ "surlar", "yol", "osm" ],
+      "yaw": -2.12
+    },
+    {
+      "id": "tekfur",
+      "name": "Tekfur Sarayı",
+      "point": [41.033955, 28.940535],
+      "model": "tekfur",
+      "from": 1300,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Blakhernai saray bölgesiyle ilişkili, XIII–XIV. yüzyıla tarihlenen konut. Başlangıç bir dönem eşiği. Fetih sonrasında imparatorluk konutu işlevini sürdürmedi.",
+      "sources": [ "tekfur", "surlar", "osm" ],
+      "yaw": -1.68,
+      "osm": "relation/21597522"
+    },
+    {
+      "id": "anadolu",
+      "name": "Anadolu Hisarı",
+      "point": [41.082092, 29.067019],
+      "model": "anadolu-hisar",
+      "from": 1395,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Yıldırım Bayezid’in başkulesi. 1390–1391 ve 1394–1395 önerilerinden ikincisi izlendi. 1452’deki dış tahkimat çekirdek simgeye dahil değildir.",
+      "sources": [ "anadolu", "osm" ],
+      "yaw": -1.94,
+      "osm": "relation/13234926"
+    },
+    {
+      "id": "rumeli",
+      "name": "Boğazkesen • Rumeli Hisarı",
+      "point": [41.084915, 29.056094],
+      "model": "rumeli-fort",
+      "from": 1452,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1452 ilkbaharında yapımına başlanan hisar, karşı kıyıdaki Anadolu Hisarı ile Boğaz trafiğini denetledi. 1509’da hasar gördü.",
+      "sources": [ "rumeli", "anadolu", "osm" ],
+      "yaw": 1.48,
+      "osm": "relation/7318154"
+    },
+    {
+      "id": "yedikule",
+      "name": "Yedikule Hisarı",
+      "point": [40.99304, 28.923209],
+      "model": "yedikule",
+      "from": 1458,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Altınkapı ile mevcut burçlar yeni üç kuleli hatla birleştirildi. İşaret 1458’deki Osmanlı iç kalesinin merkezindedir.",
+      "sources": [ "yedi", "surlar", "osm" ],
+      "yaw": 1.69,
+      "osm": "way/1035943038"
+    },
+    {
+      "id": "hipodrom",
+      "name": "Konstantinopolis Hipodromu",
+      "point": [41.005665, 28.97511],
+      "model": "hippodrome",
+      "from": 1280,
+      "to": 1453.5,
+      "accuracy": "konum",
+      "note": "Yılanlı Sütun, Theodosios Dikilitaşı ve Örme Dikilitaş’ın ekseni. Geç Bizans’ta eski yarış yapısının tamamı ayakta değildi.",
+      "sources": [ "hip", "bizans", "batiplan", "osm" ],
+      "yaw": -0.655,
+      "osm": "node/415157636"
+    },
+    {
+      "id": "atmeydani",
+      "name": "Atmeydanı",
+      "point": [41.005665, 28.97511],
+      "model": "hippodrome",
+      "from": 1453.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Eski Hipodrom alanı Osmanlı törenlerine ve şenliklerine sahne oldu. Üç anıtın ortak simgesi ortadaki Yılanlı Sütun’a oturur.",
+      "sources": [ "hip", "osmanliplan", "osm" ],
+      "yaw": -0.655,
+      "osm": "node/415157636"
+    },
+    {
+      "id": "sutun",
+      "name": "Konstantin Sütunu • Çemberlitaş",
+      "point": [41.008553, 28.971283],
+      "model": "cemberlitas",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Konstantin Forumu’nun porfir sütunu. Simgede Komnenos dönemi mermer başlığı bulunur. Bizans evresindeki haç gösterilmez.",
+      "sources": [ "sutun", "bizans", "osm" ],
+      "yaw": -0.1,
+      "osm": "way/1153684927"
+    },
+    {
+      "id": "kemer",
+      "name": "Valens • Bozdoğan Kemeri",
+      "point": [41.016158, 28.955167],
+      "model": "valens",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Su yolunun iki katlı orta bölümünün simgesi. 1403’te Clavijo çevresindeki bahçelerin sulanmasından söz eder.",
+      "sources": [ "kemer", "bizans", "osm" ],
+      "yaw": -0.62,
+      "osm": "way/23276526"
+    },
+    {
+      "id": "sarnic",
+      "name": "Bazilika Sarnıcı • Yerebatan",
+      "point": [41.008871, 28.977642],
+      "model": "basilica-cistern",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bizans’ın yeraltı su depolarından Yerebatan, fetih sonrasında da bir süre saraya su sağladı. Kesit 12 sırada toplam 336 sütunu ve kısmen açılan tuğla tonozları gösterir.",
+      "sources": [ "yerebatan", "sarnic", "bizans", "osm" ],
+      "yaw": 0.731,
+      "osm": "way/1184924695"
+    },
+    {
+      "id": "aya",
+      "name": "Ayasofya • Büyük Kilise",
+      "point": [41.008511, 28.979998],
+      "model": "hagia-sophia",
+      "from": 1280,
+      "to": 1453.5,
+      "accuracy": "konum",
+      "note": "İmparatorluk başkentinin katedrali. 1452’de kilise birliğinin ilanına tanık oldu. Fetih öncesinde minaresiz gösterilir.",
+      "sources": [ "aya", "tdv", "batiplan", "osm" ],
+      "yaw": -2.16,
+      "osm": "way/109862851"
+    },
+    {
+      "id": "aya-fatih",
+      "name": "Ayasofya • fetih camisi",
+      "point": [41.008511, 28.979998],
+      "model": "hagia-fatih",
+      "from": 1453.5,
+      "to": 1512,
+      "accuracy": "konum",
+      "note": "Fetihle camiye dönüştü. Erken görünüm ahşap ilk minareyi esas alır. Tuğla minareyi Fatih veya II. Bayezid devrine yerleştiren görüşler bulunduğundan tek minareli evrenin bitişi yaklaşık.",
+      "sources": [ "aya", "aya2", "osm" ],
+      "yaw": -2.16,
+      "osm": "way/109862851"
+    },
+    {
+      "id": "aya-son",
+      "name": "Ayasofya • iki minareli yorum",
+      "point": [41.008511, 28.979998],
+      "model": "hagia-kanuni",
+      "from": 1512,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Ahşap ilk minare ile tuğla minarenin bir arada olduğu yorum. 1512, II. Bayezid devrinin sonu olarak seçildi. Minarelerin yapım yılları ve sayısı tartışmalı.",
+      "sources": [ "aya", "aya2", "osmanliplan", "osm" ],
+      "yaw": -2.16,
+      "osm": "way/109862851"
+    },
+    {
+      "id": "irene",
+      "name": "Hagia Eirene • Aya İrini",
+      "point": [41.009829, 28.980948],
+      "model": "irene",
+      "from": 1280,
+      "to": 1453.5,
+      "accuracy": "konum",
+      "note": "Ayasofya’nın kuzeydoğusundaki Bizans kilisesi. Simge yapının erken çekirdeğini gösterir.",
+      "sources": [ "irini", "bizans", "osm" ],
+      "yaw": -2.29,
+      "osm": "relation/4742554"
+    },
+    {
+      "id": "cephane",
+      "name": "Aya İrini • eski kilise",
+      "point": [41.009829, 28.980948],
+      "model": "irene",
+      "from": 1453.5,
+      "to": 1478,
+      "accuracy": "konum",
+      "note": "Fetih sonrasında camiye çevrilmedi. Yeni sarayın ilk avlusuna alınacak yapı, kilise çekirdeğiyle gösterilir. Silah deposu olarak kullanıma geçişin tam yılı bilinmiyor.",
+      "sources": [ "irini", "saray", "osm" ],
+      "yaw": -2.29,
+      "osm": "relation/4742554"
+    },
+    {
+      "id": "cephane-saray",
+      "name": "Aya İrini • iç cephane",
+      "point": [41.009829, 28.980948],
+      "model": "irene",
+      "from": 1478,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Birinci avludaki eski kilise silah deposu ve bakım yeri oldu. 1478 saray kapısının tarihidir. Simge erken yapı çekirdeğini verir.",
+      "sources": [ "irini", "saray2", "osm" ],
+      "yaw": -2.29,
+      "osm": "relation/4742554"
+    },
+    {
+      "id": "kucuk-kilise",
+      "name": "Sergios ve Bakhos Kilisesi",
+      "point": [41.002743, 28.972201],
+      "model": "little-hagia",
+      "from": 1280,
+      "to": 1507,
+      "accuracy": "konum",
+      "note": "Marmara surları yanındaki VI. yüzyıl kilisesi. Camiye dönüşümün kesin tarihi bilinmiyor.",
+      "sources": [ "kucuk", "bizans", "osm" ],
+      "yaw": -1.84,
+      "osm": "way/303179753"
+    },
+    {
+      "id": "kucuk-cami",
+      "name": "Küçük Ayasofya Camii",
+      "point": [41.002743, 28.972201],
+      "model": "little-hagia",
+      "from": 1507,
+      "to": null,
+      "accuracy": "konum",
+      "note": "II. Bayezid devrinde Hüseyin Ağa camiye çevirdi. 1507 vakfiye özetinin tarihidir. Simge eski kilisenin çekirdeğiyle sınırlı.",
+      "sources": [ "kucuk", "osm" ],
+      "yaw": -1.84,
+      "osm": "way/303179753"
+    },
+    {
+      "id": "zeyrek-kilise",
+      "name": "Pantokrator Manastırı",
+      "point": [41.019702, 28.957177],
+      "model": "zeyrek",
+      "from": 1280,
+      "to": 1453.5,
+      "accuracy": "konum",
+      "note": "Haliç’e bakan sırtta yan yana üç Bizans kilisesi. Manastırın tüm hizmet binaları günümüze ulaşmadı.",
+      "sources": [ "zeyrek", "bizans", "osm" ],
+      "yaw": -1.98,
+      "osm": "way/137519649"
+    },
+    {
+      "id": "zeyrek-okul",
+      "name": "Zeyrek • medrese ve mescit",
+      "point": [41.019702, 28.957177],
+      "model": "zeyrek",
+      "from": 1453.5,
+      "to": 1470,
+      "accuracy": "konum",
+      "note": "Fethi izleyen ilk yıllarda öğretim ve ibadete ayrıldı. Geçiş yılı yaklaşık. Üçlü kilise çekirdeği, medrese odaları ve minare eklenmeden gösterildi.",
+      "sources": [ "zeyrek", "egitim", "osm" ],
+      "yaw": -1.98,
+      "osm": "way/137519649"
+    },
+    {
+      "id": "zeyrek-cami",
+      "name": "Zeyrek Camii",
+      "point": [41.019702, 28.957177],
+      "model": "zeyrek",
+      "from": 1470,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Fatih medreselerinin devreye girmesinden sonra cami işlevi öne çıktı. Simgede eski kiliselerin ortak çekirdeği korunur.",
+      "sources": [ "zeyrek", "egitim", "fatih", "osm" ],
+      "yaw": -1.98,
+      "osm": "way/137519649"
+    },
+    {
+      "id": "khora",
+      "name": "Khora Manastırı Kilisesi",
+      "point": [41.031213, 28.939039],
+      "model": "kariye",
+      "from": 1280,
+      "to": 1481,
+      "accuracy": "konum",
+      "note": "Edirnekapı yakınındaki geç Bizans kilisesi. Fetih anında camiye dönüşmedi.",
+      "sources": [ "kariye", "bizans", "osm" ],
+      "yaw": -1.82,
+      "osm": "relation/7614527"
+    },
+    {
+      "id": "khora-gecis",
+      "name": "Khora • Kariye’ye geçiş",
+      "point": [41.031213, 28.939039],
+      "model": "kariye",
+      "from": 1481,
+      "to": 1512,
+      "accuracy": "konum",
+      "note": "Atik Ali Paşa kiliseyi II. Bayezid devrinde camiye çevirdi. Dönüşümün kesin yılı tartışıldığı için bütün saltanat bir geçiş dönemi olarak işaretlendi.",
+      "sources": [ "kariye", "kariye-tarih", "osm" ],
+      "yaw": -1.82,
+      "osm": "relation/7614527"
+    },
+    {
+      "id": "kariye-cami",
+      "name": "Kariye Camii",
+      "point": [41.031213, 28.939039],
+      "model": "kariye",
+      "from": 1512,
+      "to": null,
+      "accuracy": "konum",
+      "note": "II. Bayezid devrinde dönüştürülen yapı cami olarak kullanılıyordu. 1512 saltanat sonu eşiği. Simge ilk kilise çekirdeğini minaresiz verir.",
+      "sources": [ "kariye", "kariye-tarih", "osm" ],
+      "yaw": -1.82,
+      "osm": "relation/7614527"
+    },
+    {
+      "id": "havari",
+      "name": "On İki Havari Kilisesi",
+      "point": [41.01975, 28.94976],
+      "model": "holy-apostles",
+      "from": 1280,
+      "to": 1455,
+      "accuracy": "yaklaşık",
+      "note": "İmparator mezarlarının bulunduğu kilise fetihten sonra bir süre patriklik merkezi oldu. 1455 burada patriklik döneminin sonudur. Yıkımın tam tarihi ve planı belirsiz.",
+      "sources": [ "fatih", "patrik", "yol", "osm" ],
+      "yaw": -1.45
+    },
+    {
+      "id": "pammakaristos",
+      "name": "Pammakaristos Manastırı",
+      "point": [41.029081, 28.9464],
+      "model": "pammakaristos",
+      "from": 1280,
+      "to": 1455,
+      "accuracy": "konum",
+      "note": "Kara surları ile Haliç arasındaki kadınlar manastırı. Osmanlı devrinde önce patrikhâneye tahsis edildi.",
+      "sources": [ "patrik", "osm" ],
+      "yaw": -1.696,
+      "osm": "way/136456159"
+    },
+    {
+      "id": "patrikhane",
+      "name": "Pammakaristos • Patrikhâne",
+      "point": [41.029081, 28.9464],
+      "model": "pammakaristos",
+      "from": 1455,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Patrikhâne 1455’te buraya taşındı. Bugünkü Fethiye Camii adı bu dönemde henüz kullanılmıyordu.",
+      "sources": [ "patrik", "osm" ],
+      "yaw": -1.696,
+      "osm": "way/136456159"
+    },
+    {
+      "id": "galata",
+      "name": "Galata Kulesi • Ceneviz",
+      "point": [41.025634, 28.974213],
+      "model": "galata",
+      "from": 1348,
+      "to": 1453.5,
+      "accuracy": "konum",
+      "note": "Ceneviz kolonisinin yüksek kuzey burcu. 1348 geleneksel tarihtir. Haliç zincirini tutan kıyı kulesinden ayrıdır.",
+      "sources": [ "galata", "pera", "batiplan", "osm" ],
+      "yaw": -0.35,
+      "osm": "way/23236783"
+    },
+    {
+      "id": "galata-ilk",
+      "name": "Galata Kulesi • erken Osmanlı",
+      "point": [41.025634, 28.974213],
+      "model": "galata",
+      "from": 1453.5,
+      "to": 1509,
+      "accuracy": "konum",
+      "note": "Galata teslim olunca tahkimat kısmen söküldü. Kuledeki ilk onarımların ayrıntıları tartışmalı. Burada erken gövde simgesi korunur.",
+      "sources": [ "galata", "pera", "osm" ],
+      "yaw": -0.35,
+      "osm": "way/23236783"
+    },
+    {
+      "id": "galata-hasar",
+      "name": "Galata Kulesi • deprem",
+      "point": [41.025634, 28.974213],
+      "model": "galata",
+      "from": 1509,
+      "to": 1510,
+      "accuracy": "konum",
+      "note": "1509 depreminde kule ve çevre surları ağır hasar gördü. İşaret eski biçimiyle kulenin yerini gösterir. Onarım henüz tamamlanmadı.",
+      "sources": [ "galata", "osm" ],
+      "yaw": -0.35,
+      "osm": "way/23236783"
+    },
+    {
+      "id": "galata-son",
+      "name": "Galata Kulesi • onarım sonrası",
+      "point": [41.025634, 28.974213],
+      "model": "galata-late",
+      "from": 1510,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Murad b. Hayreddin yönetimindeki onarım 1510 ortasında bitti. Onarılan gövdenin üst bölümü ve örtüsü yorumdur.",
+      "sources": [ "galata", "osmanliplan", "osm" ],
+      "yaw": -0.35,
+      "osm": "way/23236783"
+    },
+    {
+      "id": "kastellion",
+      "name": "Galata kıyı kalesi • Kastellion",
+      "point": [41.022364, 28.976659],
+      "model": "kastellion",
+      "from": 1280,
+      "to": 1453.5,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü Yeraltı Camii yerindeki tahkimat, zincirin Galata ucuna dair kuvvetli adaydır. Ayakta kalan mahzen tüm kulenin planını vermez.",
+      "sources": [ "galata", "fetih", "ttk", "osm" ],
+      "yaw": 0.94,
+      "osm": "way/225989341"
+    },
+    {
+      "id": "mahzen",
+      "name": "Kurşunlu Mahzen",
+      "point": [41.022364, 28.976659],
+      "model": "galata-vault",
+      "from": 1453.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Galata kıyısında eski tahkimatın alt yapısı. Buradaki Yeraltı Camii ancak XVIII. yüzyılda açıldı.",
+      "sources": [ "galata", "ttk", "osm" ],
+      "yaw": -0.632,
+      "osm": "way/225989341"
+    },
+    {
+      "id": "zincir",
+      "name": "Haliç zinciri • Sirkeci ucu",
+      "point": [41.01611, 28.97905],
+      "model": "chain-tower",
+      "from": 1453,
+      "to": 1453.5,
+      "accuracy": "yaklaşık",
+      "note": "Haliç’e gemi girişini kesen zincirin şehir tarafı Sirkeci yakasında, karşı ucu Galata kıyı kalesi yakınında kabul edildi. İki bağlama noktası, kule ve mekanizma yorumdur.",
+      "sources": [ "fetih", "ttk", "halic", "osm" ],
+      "yaw": -2.793915
+    },
+    {
+      "id": "nakil",
+      "name": "Gemilerin Haliç’e indirilişi",
+      "point": [41.03096, 28.96869],
+      "model": "halic-haul",
+      "from": 1453,
+      "to": 1453.5,
+      "accuracy": "temsili",
+      "note": "21–22 Nisan gecesindeki naklin Kasımpaşa kıyısına ulaştığı alan. Dolmabahçe’ye yakın başlangıç bir yorumdur. Tophane’den başlayan daha kısa bir güzergâh da önerilir.",
+      "sources": [ "fetih", "ttk", "halic", "osm" ],
+      "yaw": -0.681
+    },
+    {
+      "id": "mesoteikhion",
+      "name": "Mesoteikhion • kuşatma cephesi",
+      "point": [41.02446, 28.929442],
+      "model": null,
+      "from": 1453,
+      "to": 1453.5,
+      "accuracy": "temsili",
+      "note": "Lykos vadisine yakın orta sur kesimi kuşatmanın ağırlık merkezlerindendi. İşaret belirli bir gedik ya da hücumun kesin yeri değildir.",
+      "sources": [ "fetih", "surlar", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "kadirga",
+      "name": "Kontoskalion • kadırga limanı",
+      "point": [41.0037155, 28.9696694],
+      "model": "kontoskalion",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Geç Bizans’ın donanma limanı, fetihten sonra da kadırgalara hizmet verdi. Fatih 1462’de tahkimatı güçlendirdi. Yaklaşık 1500 için çizilen plana göre işaret iç havzanın doğu kıyısındaki çekekleri gösteriyor. Koy zamanla doldu.",
+      "sources": [ "liman", "yenikapi", "osm", "liman-plan", "kucuk" ],
+      "yaw": -1.665
+    },
+    {
+      "id": "eski-saray",
+      "name": "Eski Saray • Beyazıt",
+      "point": [41.01286, 28.9645],
+      "model": "beyazit-palace",
+      "from": 1455,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Fetih sonrası Beyazıt sırtında kurulan ilk saray. Fatih’in 1455 kışındaki ikameti esas alındı. Binaların yerleri kesin bilinmiyor.",
+      "sources": [ "eski", "erken", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "eyup",
+      "name": "Eyüp Sultan • ilk cami",
+      "point": [41.048014, 28.93374],
+      "model": "eyup-old",
+      "from": 1459,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Eyüp Sultan Türbesi çevresindeki ilk cami 1458–1459’a tarihlenir. Konum sonraki caminin tabanına dayanır. İlk avlu ve harim birer yorumdur.",
+      "sources": [ "eyup", "halic", "osm" ],
+      "yaw": -2.57,
+      "osm": "way/261821356"
+    },
+    {
+      "id": "bedesten",
+      "name": "Eski Bedesten • Cevahir Bedesteni",
+      "point": [41.010665, 28.968509],
+      "model": "old-bedesten",
+      "from": 1461,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Fatih devrinde 1460–1461 kışında tamamlanan çarşı çekirdeği. Bugünkü Kapalıçarşı’nın bütün sokakları bu dönemde mevcut değildi.",
+      "sources": [ "bedesten", "erken", "osm" ],
+      "yaw": 0.2,
+      "osm": "way/303807318"
+    },
+    {
+      "id": "fatih-insa",
+      "name": "Fatih Külliyesi inşaatı",
+      "point": [41.019748, 28.949762],
+      "model": "fatih-site",
+      "from": 1463,
+      "to": 1470,
+      "accuracy": "yaklaşık",
+      "note": "Havâriyun’un bulunduğu tepede 1463’te başlayan inşaat. İlk külliyenin yeri bugünkü cami hizasında yaklaşık, iskele ve duvarların ilerleme düzeyi temsilîdir.",
+      "sources": [ "fatih", "erken", "osm" ],
+      "yaw": -2.5,
+      "osm": "relation/1661399"
+    },
+    {
+      "id": "fatih",
+      "name": "Fatih Camii • ilk yapı",
+      "point": [41.019748, 28.949762],
+      "model": "fatih-old",
+      "from": 1470,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Aralık 1470’te tamamlanan ilk cami medreselerle çevrelenmişti. 1766 depreminden sonra farklı bir planla yeniden yapıldı. Simge ilk yapıyı anlatır.",
+      "sources": [ "fatih", "egitim", "osm" ],
+      "yaw": -2.5,
+      "osm": "relation/1661399"
+    },
+    {
+      "id": "cinili",
+      "name": "Çinili Köşk",
+      "point": [41.012022, 28.981238],
+      "model": "cinili",
+      "from": 1472,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Fatih’in 1472 tarihli köşkü, Sarayburnu’ndaki sarayın ana kapısından önce tamamlanmıştı.",
+      "sources": [ "saray", "osm" ],
+      "yaw": 1.886,
+      "osm": "way/103339339"
+    },
+    {
+      "id": "saray",
+      "name": "Saray-ı Cedîd • Bâbüsselâm",
+      "point": [41.011403, 28.983235],
+      "model": "topkapi",
+      "from": 1478,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bugünkü Topkapı Sarayı’nın ikinci avlu girişi. Başlangıç için dış kapının 1478 kitâbesi alındı. İkiz kuleli simge Fatih ve Kanûnî dönemlerinin izlerini bir arada taşır.",
+      "sources": [ "saray", "saray2", "osm" ],
+      "yaw": -0.48,
+      "osm": "way/335402649"
+    },
+    {
+      "id": "beyazit",
+      "name": "II. Bayezid Camii",
+      "point": [41.010284, 28.965277],
+      "model": "beyazit",
+      "from": 1505,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Beyazıt meydanının Divanyolu kenarında 1505’te tamamlandı. Medrese ve mektep gibi ekler izleyen yıllardandır.",
+      "sources": [ "bayezid", "osmanliplan", "osm" ],
+      "yaw": -2.45,
+      "osm": "relation/12342892"
+    },
+    {
+      "id": "tersane",
+      "name": "Tersâne-i Âmire • Haliç",
+      "point": [41.028426, 28.968013],
+      "model": "halic-arsenal",
+      "from": 1515,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Haliç kıyısındaki tersanenin Yavuz Sultan Selim döneminde genişletilen kısmı. 1515 genişlemenin bitişini gösterir. Gözlerin dizilişi ve sayısı temsilîdir.",
+      "sources": [ "tersane", "halic", "osmanliplan", "osm" ],
+      "yaw": -1.19,
+      "osm": "way/225989460"
+    },
+    {
+      "id": "sehzade-insa",
+      "name": "Şehzade Camii inşaatı",
+      "point": [41.013882, 28.957083],
+      "model": "sehzade-site",
+      "from": 1544,
+      "to": 1548,
+      "accuracy": "konum",
+      "note": "Külliyenin yapımı Şehzade Mehmed’in ölümünün ardından başladı. Caminin temeli Mayıs 1544’te atıldı.",
+      "sources": [ "sehzade", "osm" ],
+      "yaw": -2.41,
+      "osm": "relation/7656706"
+    },
+    {
+      "id": "sehzade",
+      "name": "Şehzade Camii",
+      "point": [41.013882, 28.957083],
+      "model": "sehzade",
+      "from": 1548,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Sinan’ın Şehzade Mehmed adına kurduğu külliyenin camisi Ağustos 1548’de ibadete açıldı.",
+      "sources": [ "sehzade", "osm" ],
+      "yaw": -2.41,
+      "osm": "relation/7656706"
+    },
+    {
+      "id": "suleyman-insa",
+      "name": "Süleymaniye • temel ve inşaat",
+      "point": [41.01624, 28.963825],
+      "model": "suleymaniye-site",
+      "from": 1550,
+      "to": 1557,
+      "accuracy": "konum",
+      "note": "Haliç’e bakan sırtın üstünde caminin temeli 1550’de atıldı. İnşaat sürerken bitmiş külliye gösterilmiyor.",
+      "sources": [ "suleymaniye", "osm" ],
+      "yaw": -2.41,
+      "osm": "relation/1564032"
+    },
+    {
+      "id": "suleyman",
+      "name": "Süleymaniye Camii",
+      "point": [41.01624, 28.963825],
+      "model": "suleymaniye",
+      "from": 1557,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Sinan’ın inşa ettiği cami 1557’de ibadete açıldı. Simge cami ile avluyu kapsar. Külliyenin bütün birimleri aynı gün tamamlanmadı.",
+      "sources": [ "suleymaniye", "osm" ],
+      "yaw": -2.41,
+      "osm": "relation/1564032"
+    },
+    {
+      "id": "sfendon",
+      "name": "Hipodrom • Sfendon",
+      "point": [41.0042712, 28.9739195],
+      "model": "sphendone",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Hipodromun güney ucundaki yarım daire biçimli altyapı. XV. yüzyıl başında otuz, Pierre Gilles’in anlatısında on yedi sütun vardır. Kanûnî devrinde söküldüler. Sayılar anlatılara dayanır, evre sınırları yaklaşıktır.",
+      "sources": [ "sfendon", "hip", "osm" ],
+      "yaw": -0.21,
+      "osm": "way/321386212"
+    },
+    {
+      "id": "kiz-kulesi",
+      "name": "Kız Kulesi • Osmanlı hisarı",
+      "point": [41.0210942, 29.0041147],
+      "model": "maiden-fort",
+      "from": 1453.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Fatih’in fetih sonrasında Üsküdar açıklarında kurdurduğu kale. Adacık konumu bugünkü kayalığa dayanır. Erken duvar, kule ve topların biçimi yorumdur. İlk görünüm dönemin başlangıcını gösterir.",
+      "sources": [ "kiz", "deniz", "osm" ],
+      "yaw": 0.16,
+      "osm": "way/103821246"
+    },
+    {
+      "id": "ibrahim",
+      "name": "İbrâhim Paşa Sarayı",
+      "point": [41.0063975, 28.9748082],
+      "model": "ibrahim-palace",
+      "from": 1521,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Atmeydanı’na bakan dört avlulu saray. 1521’de mevcut konak üzerindeki inşaat belgelenir. Meydan şenliklerini izlemeye elverişli seyir bölümü ve cephe yorumlanmıştır.",
+      "sources": [ "ibrahim", "hip", "osm" ],
+      "yaw": 0.985,
+      "osm": "relation/8120955"
+    },
+    {
+      "id": "barbaros",
+      "name": "Barbaros Hayreddin Paşa Türbesi",
+      "point": [41.0419227, 29.0068359],
+      "model": "barbaros-tomb",
+      "from": 1542,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Beşiktaş kıyısındaki sekizgen türbe kitâbesine göre 1541–42’de yapıldı. Kaptanıderyâ Barbaros Hayreddin Paşa 1546’da burada toprağa verildi. Yakınındaki bugünkü anıt bu dönemde yoktu.",
+      "sources": [ "barbaros", "osm" ],
+      "yaw": -2.82,
+      "osm": "node/269497288"
+    },
+    {
+      "id": "mihrimah",
+      "name": "Üsküdar • Mihrimah Sultan Camii",
+      "point": [41.0268155, 29.0159642],
+      "model": "mihrimah-port",
+      "from": 1547,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Üsküdar iskelesi üzerindeki Mimar Sinan yapısı. Cami kitâbesinde 1547 tarihi okunur. Üç yarım kubbe, çift son cemaat yeri ve iki minare gösterildi. Külliyenin diğer yapıları bu kütleye katılmadı.",
+      "sources": [ "iskele", "osm" ],
+      "yaw": -2.43,
+      "osm": "way/333931123"
+    },
+    {
+      "id": "haseki",
+      "name": "Haseki Hürrem Sultan Hamamı",
+      "point": [41.0069427, 28.9788736],
+      "model": "haseki-bath",
+      "from": 1557,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Ayasofya ile Atmeydanı arasındaki çifte hamamı Hürrem Sultan, Sinan’a 1556–57’de yaptırdı. İki bölüm aynı uzun eksen üzerinde, girişleri farklı yönlerdedir.",
+      "sources": [ "haseki", "hip", "osm" ],
+      "yaw": 2.55,
+      "osm": "way/151790453"
+    }
+  ],
+  "water": [
+    [
+      [40.9671, 28.85],
+      [40.9757, 28.8821],
+      [40.9826, 28.9032],
+      [40.98765, 28.9131],
+      [40.98886, 28.9202],
+      [40.98974, 28.92444],
+      [40.99129, 28.92598],
+      [40.99214, 28.92763],
+      [40.99463, 28.92987],
+      [40.99763, 28.93261],
+      [40.99906, 28.93291],
+      [41.00132, 28.93464],
+      [41.0013, 28.93805],
+      [41.00013, 28.94071],
+      [41.00048, 28.94461],
+      [41.0029, 28.95142],
+      [41.0033, 28.9532],
+      [41.00348, 28.9586],
+      [41.0029141, 28.9628589],
+      [41.002761, 28.9635364],
+      [41.0029951, 28.9639999],
+      [41.0034183, 28.9644634],
+      [41.0036615, 28.9646655],
+      [41.0037965, 28.9650102],
+      [41.0038596, 28.9656045],
+      [41.0038506, 28.9660086],
+      [41.0037785, 28.9665078],
+      [41.0038326, 28.9667098],
+      [41.0039676, 28.9672328],
+      [41.0040847, 28.9677558],
+      [41.0040937, 28.9684214],
+      [41.0041387, 28.9689919],
+      [41.0040847, 28.9691702],
+      [41.0039226, 28.9693009],
+      [41.0035984, 28.9693603],
+      [41.0032833, 28.9693603],
+      [41.0031662, 28.9692652],
+      [41.0030762, 28.9687185],
+      [41.0030582, 28.9683144],
+      [41.0030131, 28.9677439],
+      [41.0030221, 28.9672209],
+      [41.0030041, 28.9666147],
+      [41.002743, 28.9666147],
+      [41.002653, 28.9672922],
+      [41.0026439, 28.9683619],
+      [41.002707, 28.9689681],
+      [41.0026079, 28.9695743],
+      [41.0024278, 28.9701329],
+      [41.0022027, 28.970846],
+      [41.0021037, 28.9715354],
+      [41.0021847, 28.9722248],
+      [41.0021397, 28.9730805],
+      [41.00215, 28.97641],
+      [41.00194, 28.97823],
+      [41.00287, 28.98193],
+      [41.00465, 28.98432],
+      [41.00643, 28.98586],
+      [41.01045, 28.98767],
+      [41.0124, 28.98792],
+      [41.01472, 28.98742],
+      [41.01661, 28.98648],
+      [41.01677, 28.98482],
+      [41.0164, 28.98205],
+      [41.01626, 28.97909],
+      [41.01636, 28.9775],
+      [41.01692, 28.9747],
+      [41.01635, 28.97203],
+      [41.01731, 28.96961],
+      [41.01858, 28.96742],
+      [41.01893, 28.96493],
+      [41.02158, 28.9609],
+      [41.02444, 28.95691],
+      [41.02717, 28.95579],
+      [41.02938, 28.95265],
+      [41.032, 28.94939],
+      [41.03624, 28.94643],
+      [41.03984, 28.94306],
+      [41.0424, 28.93935],
+      [41.04606, 28.9382],
+      [41.04962, 28.93525],
+      [41.05243, 28.93562],
+      [41.05495, 28.93837],
+      [41.05592, 28.94128],
+      [41.05739, 28.94329],
+      [41.06051, 28.94432],
+      [41.0639, 28.94444],
+      [41.06433, 28.94706],
+      [41.06165, 28.94759],
+      [41.05851, 28.94843],
+      [41.05552, 28.94771],
+      [41.05237, 28.94055],
+      [41.05046, 28.93943],
+      [41.04882, 28.9398],
+      [41.04677, 28.941],
+      [41.04405, 28.94588],
+      [41.04128, 28.94943],
+      [41.03861, 28.95122],
+      [41.03647, 28.95404],
+      [41.0346, 28.9594],
+      [41.0336, 28.9622],
+      [41.03112, 28.96608],
+      [41.03083, 28.96868],
+      [41.02945, 28.96855],
+      [41.02849, 28.96752],
+      [41.02621, 28.96733],
+      [41.0249, 28.96771],
+      [41.0232, 28.96991],
+      [41.02249, 28.97238],
+      [41.02185, 28.97658],
+      [41.02262, 28.97844],
+      [41.02403, 28.98085],
+      [41.02656, 28.98411],
+      [41.02873, 28.98802],
+      [41.03206, 28.99106],
+      [41.03562, 28.99386],
+      [41.03756, 28.99681],
+      [41.03891, 28.99891],
+      [41.03952, 29.00129],
+      [41.03959, 29.005],
+      [41.04237, 29.00858],
+      [41.0448, 29.01644],
+      [41.049752, 29.032799],
+      [41.059498, 29.036586],
+      [41.062889, 29.040786],
+      [41.066763, 29.042271],
+      [41.067891, 29.046376],
+      [41.075001, 29.044072],
+      [41.077867, 29.044471],
+      [41.080629, 29.053947],
+      [41.082947, 29.056843],
+      [41.090318, 29.057102],
+      [41.094848, 29.054005],
+      [41.099062, 29.053814],
+      [41.099176, 29.065092],
+      [41.095624, 29.065072],
+      [41.094401, 29.067466],
+      [41.093017, 29.065587],
+      [41.085107, 29.066916],
+      [41.081104, 29.06624],
+      [41.076372, 29.063693],
+      [41.073464, 29.055397],
+      [41.066421, 29.05696],
+      [41.061502, 29.052419],
+      [41.057464, 29.053278],
+      [41.054127, 29.051637],
+      [41.048238, 29.052117],
+      [41.038412, 29.0316],
+      [41.026153, 29.013168],
+      [41.025955, 29.009519],
+      [41.022314, 29.006367],
+      [41.02058, 29.00719],
+      [41.01544, 29.01098],
+      [41.0109, 29.01117],
+      [41.00609, 29.01312],
+      [41.00239, 29.01592],
+      [40.99861, 29.01978],
+      [40.99768, 29.02269],
+      [40.99556, 29.02446],
+      [40.99346, 29.02349],
+      [40.99289, 29.01971],
+      [40.99291, 29.01543],
+      [40.98654, 29.01944],
+      [40.98065, 29.02056],
+      [40.9786, 29.0225],
+      [40.98074, 29.03365],
+      [40.97738, 29.03773],
+      [40.97041, 29.05892],
+      [40.95468, 29.05892],
+      [40.95468, 28.85],
+      [40.9671, 28.85]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Marmara Denizi",
+      "point": [40.98832, 28.96418]
+    },
+    {
+      "name": "Haliç",
+      "point": [41.02784, 28.96211]
+    },
+    {
+      "name": "İstanbul Boğazı",
+      "point": [41.0542, 29.04122]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Kâğıthane Deresi",
+      "points": [
+        [41.084194, 28.977379],
+        [41.083377, 28.976474],
+        [41.080387, 28.974826],
+        [41.078903, 28.971576],
+        [41.072019, 28.965398],
+        [41.070324, 28.964767],
+        [41.069638, 28.963348],
+        [41.068406, 28.962568],
+        [41.068295, 28.961025],
+        [41.067579, 28.959922],
+        [41.067911, 28.958727],
+        [41.067881, 28.955689],
+        [41.067331, 28.955139],
+        [41.066435, 28.955619],
+        [41.065698, 28.954836],
+        [41.064585, 28.948268],
+        [41.06415, 28.94679]
+      ],
+      "sources": [ "halic", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "width": 23
+    },
+    {
+      "name": "Alibey Deresi",
+      "points": [
+        [41.075815, 28.949702],
+        [41.074018, 28.949417],
+        [41.073361, 28.948491],
+        [41.071255, 28.94689],
+        [41.069112, 28.94332],
+        [41.068562, 28.943289],
+        [41.066944, 28.94445],
+        [41.064791, 28.944059],
+        [41.06367, 28.94479]
+      ],
+      "sources": [ "halic", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "width": 25
+    },
+    {
+      "name": "Göksu",
+      "points": [
+        [41.075697, 29.080947],
+        [41.075672, 29.07949],
+        [41.074989, 29.077637],
+        [41.075904, 29.07726],
+        [41.076707, 29.076203],
+        [41.077523, 29.076173],
+        [41.078469, 29.075191],
+        [41.080757, 29.074856],
+        [41.081162, 29.074518],
+        [41.082706, 29.070945],
+        [41.08212, 29.068009],
+        [41.081283, 29.066272]
+      ],
+      "sources": [ "anadolu", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "width": 22
+    }
+  ],
+  "roads": [
+    {
+      "name": "Mese • Milion–Taurus–Capitolium",
+      "points": [
+        [41.008084, 28.978007],
+        [41.00862, 28.97369],
+        [41.00871, 28.9713],
+        [41.0089, 28.96955],
+        [41.00942, 28.96585],
+        [41.00991, 28.96006],
+        [41.01029, 28.95675]
+      ],
+      "sources": [ "yol", "bizans", "batiplan", "osm" ],
+      "from": 1280,
+      "to": 1453.5,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Mese • Havariyun ve Kharisios kolu",
+      "points": [
+        [41.01029, 28.95675],
+        [41.01185, 28.9554],
+        [41.01452, 28.95595],
+        [41.01542, 28.95602],
+        [41.0175, 28.9516],
+        [41.01932, 28.94822],
+        [41.02186, 28.94519],
+        [41.02481, 28.94182],
+        [41.0273, 28.93878],
+        [41.0292, 28.93676],
+        [41.03016, 28.93539]
+      ],
+      "sources": [ "yol", "bizans", "osm" ],
+      "from": 1280,
+      "to": 1453.5,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Mese • Altınkapı kolu",
+      "points": [
+        [41.01029, 28.95675],
+        [41.00916, 28.95073],
+        [41.00847, 28.94507],
+        [41.00544, 28.93884],
+        [41.00312, 28.93531],
+        [40.99984, 28.93216],
+        [40.99683, 28.92834],
+        [40.99479, 28.92515],
+        [40.993015, 28.922505]
+      ],
+      "sources": [ "yol", "bizans", "yedi", "osm" ],
+      "from": 1280,
+      "to": 1458,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Edirne yolu",
+      "points": [
+        [41.03016, 28.93539],
+        [41.03121, 28.93433],
+        [41.03422, 28.93166],
+        [41.03885, 28.92817],
+        [41.04316, 28.92489],
+        [41.04971, 28.91861],
+        [41.05401, 28.91246]
+      ],
+      "sources": [ "yol", "tdv", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Topkapı yaklaşımı",
+      "points": [
+        [41.021642, 28.92629],
+        [41.02047, 28.9292],
+        [41.01796, 28.93193],
+        [41.01542, 28.93736],
+        [41.01161, 28.94437],
+        [41.00916, 28.95073]
+      ],
+      "sources": [ "yol", "surlar", "bizans", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kara surlarından iç mahallelere açılan yaklaşık koridor."
+    },
+    {
+      "name": "Ayasofya ve Hipodrom",
+      "points": [
+        [41.008084, 28.978007],
+        [41.00787, 28.97885],
+        [41.00675, 28.97765],
+        [41.00541, 28.97594],
+        [41.00453, 28.97494]
+      ],
+      "sources": [ "hip", "bizans", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Blakhernai–Edirnekapı",
+      "points": [
+        [41.03016, 28.93539],
+        [41.0308, 28.93755],
+        [41.03206, 28.93914],
+        [41.03371, 28.94085],
+        [41.03556, 28.94126],
+        [41.03836, 28.94276]
+      ],
+      "sources": [ "tekfur", "yol", "batiplan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Galata kıyısı ve kule",
+      "points": [
+        [41.022364, 28.976658],
+        [41.02337, 28.9752],
+        [41.02432, 28.97477],
+        [41.025634, 28.974213]
+      ],
+      "sources": [ "galata", "pera", "osm" ],
+      "from": 1348,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Haliç zinciri",
+      "points": [
+        [41.01611, 28.97905],
+        [41.01728, 28.97849],
+        [41.01966, 28.9775],
+        [41.02185, 28.97658],
+        [41.022364, 28.976658]
+      ],
+      "sources": [ "fetih", "ttk", "halic", "osm" ],
+      "from": 1453,
+      "to": 1453.5,
+      "accuracy": "yaklaşık",
+      "note": "Kentenarion ile Galata kıyı kalesi arasındaki deniz engeli. İki uç tartışmalıdır.",
+      "kind": "chain"
+    },
+    {
+      "name": "Gemilerin karadan nakli",
+      "points": [
+        [41.03933, 28.99884],
+        [41.04029, 28.99548],
+        [41.04051, 28.99171],
+        [41.03954, 28.98813],
+        [41.03754, 28.98441],
+        [41.03592, 28.98043],
+        [41.03363, 28.97764],
+        [41.03236, 28.97383],
+        [41.03184, 28.97096],
+        [41.03096, 28.96869]
+      ],
+      "sources": [ "fetih", "ttk", "halic", "osm" ],
+      "from": 1453,
+      "to": 1453.5,
+      "accuracy": "yaklaşık",
+      "note": "Kasımpaşa’ya iniş için olası güzergâhlardan biri. Tophane çıkışlı başka bir okuma da vardır.",
+      "kind": "portage"
+    },
+    {
+      "name": "Divanyolu • Beyazıt doğrultusu",
+      "points": [
+        [41.008597, 28.981487],
+        [41.007723, 28.98018],
+        [41.007583, 28.979117],
+        [41.008084, 28.978007],
+        [41.00862, 28.97369],
+        [41.00871, 28.9713],
+        [41.0089, 28.96955],
+        [41.00942, 28.96585],
+        [41.00991, 28.96006],
+        [41.01029, 28.95675]
+      ],
+      "sources": [ "tdv", "erken", "yol", "osmanliplan", "osm" ],
+      "from": 1453.5,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Fatih ve Edirnekapı yolu",
+      "points": [
+        [41.01029, 28.95675],
+        [41.01185, 28.9554],
+        [41.01452, 28.95595],
+        [41.01542, 28.95602],
+        [41.0175, 28.9516],
+        [41.01932, 28.94822],
+        [41.02186, 28.94519],
+        [41.02481, 28.94182],
+        [41.0273, 28.93878],
+        [41.0292, 28.93676],
+        [41.03016, 28.93539]
+      ],
+      "sources": [ "yol", "fatih", "sehzade", "osmanliplan", "osm" ],
+      "from": 1453.5,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Yedikule ve Kocamustafapaşa yönü",
+      "points": [
+        [41.01029, 28.95675],
+        [41.00916, 28.95073],
+        [41.00847, 28.94507],
+        [41.00544, 28.93884],
+        [41.00312, 28.93531],
+        [40.99984, 28.93216],
+        [40.99683, 28.92834],
+        [40.99479, 28.92515],
+        [40.99304, 28.923209]
+      ],
+      "sources": [ "yol", "yedi", "osmanliplan", "osm" ],
+      "from": 1458,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Eyüp yolu",
+      "points": [
+        [41.03979, 28.94255],
+        [41.04021, 28.94096],
+        [41.04139, 28.93982],
+        [41.04396, 28.93788],
+        [41.04606, 28.93668],
+        [41.048015, 28.93374]
+      ],
+      "sources": [ "eyup", "halic", "osmanliplan", "osm" ],
+      "from": 1459,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Bedesten’den Haliç iskelelerine",
+      "points": [
+        [41.00899, 28.96823],
+        [41.01026, 28.96815],
+        [41.01134, 28.96804],
+        [41.01292, 28.96891],
+        [41.01475, 28.9701],
+        [41.01602, 28.97116]
+      ],
+      "sources": [ "bedesten", "halic", "erken", "osm" ],
+      "from": 1461,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Birinci avlu",
+      "points": [
+        [41.008597, 28.981487],
+        [41.00982, 28.98177],
+        [41.011403, 28.983235]
+      ],
+      "sources": [ "saray", "saray2", "osm" ],
+      "from": 1478,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Süleymaniye yolu",
+      "points": [
+        [41.00942, 28.96585],
+        [41.01054, 28.96657],
+        [41.01237, 28.96615],
+        [41.01455, 28.96572],
+        [41.01583, 28.96458]
+      ],
+      "sources": [ "suleymaniye", "bayezid", "eski", "osm" ],
+      "from": 1550,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Theodosios kara surları",
+      "points": [
+        [40.989019, 28.920152],
+        [40.990494, 28.920663],
+        [40.991528, 28.921871],
+        [40.992129, 28.922524],
+        [40.993015, 28.922505],
+        [40.994204, 28.922069],
+        [40.99711, 28.92127],
+        [40.99983, 28.920538],
+        [41.000896, 28.9205],
+        [41.0059, 28.921819],
+        [41.006083, 28.92183],
+        [41.008083, 28.922155],
+        [41.009215, 28.922365],
+        [41.011074, 28.922583],
+        [41.013295, 28.921977],
+        [41.014086, 28.922069],
+        [41.016028, 28.922532],
+        [41.0192, 28.924416],
+        [41.021642, 28.92629],
+        [41.024176, 28.929118],
+        [41.02446, 28.929442],
+        [41.024789, 28.929787],
+        [41.028675, 28.934038],
+        [41.029121, 28.934474],
+        [41.03016, 28.93539],
+        [41.030571, 28.935601],
+        [41.031295, 28.936157],
+        [41.033103, 28.939705],
+        [41.033744, 28.940348]
+      ],
+      "sources": [ "surlar", "fetih", "bizans", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Ana duvarın izidir. Dış duvar ve hendekler tek çizgiye indirgenmiştir."
+    },
+    {
+      "name": "Blakhernai kara surları",
+      "points": [
+        [41.033744, 28.940348],
+        [41.034522, 28.940378],
+        [41.034958, 28.939119],
+        [41.036473, 28.939398],
+        [41.037379, 28.939205],
+        [41.037884, 28.93941],
+        [41.038229, 28.940486],
+        [41.038812, 28.941242],
+        [41.039712, 28.941721],
+        [41.03979, 28.94255]
+      ],
+      "sources": [ "surlar", "tekfur", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Marmara surları",
+      "points": [
+        [40.989019, 28.920152],
+        [40.98993, 28.92413],
+        [40.990802, 28.925296],
+        [40.992359, 28.927251],
+        [40.99478, 28.929476],
+        [40.997759, 28.932354],
+        [40.998964, 28.932562],
+        [41.00153, 28.93453],
+        [41.00164, 28.93812],
+        [41.00048, 28.9409],
+        [41.00087, 28.9443],
+        [41.0032, 28.95131],
+        [41.00377, 28.95369],
+        [41.00393, 28.95875],
+        [41.0031212, 28.9629183],
+        [41.0029321, 28.9635839],
+        [41.0032112, 28.963988],
+        [41.0035624, 28.9643921],
+        [41.0037515, 28.964404],
+        [41.0039136, 28.9645704],
+        [41.0040847, 28.9650221],
+        [41.0041117, 28.9656639],
+        [41.0040667, 28.9664008],
+        [41.0041207, 28.9666742],
+        [41.0042017, 28.9672803],
+        [41.0044179, 28.968255],
+        [41.004661, 28.9696218],
+        [41.0044899, 28.9701923],
+        [41.0042738, 28.9708698],
+        [41.0036345, 28.9707034],
+        [41.0031482, 28.970537],
+        [41.0026259, 28.9702755],
+        [41.0024188, 28.9707866],
+        [41.0022027, 28.9714997],
+        [41.0024819, 28.9715829],
+        [41.0023558, 28.9722842],
+        [41.0022928, 28.9730211],
+        [41.002365, 28.976974],
+        [41.00229, 28.97851],
+        [41.00309, 28.98168],
+        [41.00486, 28.98412],
+        [41.00636, 28.98554],
+        [41.010568, 28.987465],
+        [41.012441, 28.987672],
+        [41.01335, 28.987171],
+        [41.014336, 28.987286],
+        [41.014837, 28.986931],
+        [41.01604, 28.98629]
+      ],
+      "sources": [ "surlar", "deniz", "liman", "yenikapi", "osm", "liman-plan" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kaybolmuş liman ve mendireklerdeki süreklilik şematiktir."
+    },
+    {
+      "name": "Haliç surları",
+      "points": [
+        [41.01604, 28.98629],
+        [41.01633, 28.98474],
+        [41.01613, 28.98205],
+        [41.01611, 28.97905],
+        [41.01605, 28.97733],
+        [41.01667, 28.97476],
+        [41.01606, 28.97196],
+        [41.01704, 28.9694],
+        [41.01812, 28.96722],
+        [41.01853, 28.96458],
+        [41.02127, 28.96064],
+        [41.0241, 28.95651],
+        [41.02695, 28.95546],
+        [41.0291, 28.95227],
+        [41.03182, 28.94894],
+        [41.03604, 28.94607],
+        [41.03979, 28.94255]
+      ],
+      "sources": [ "surlar", "deniz", "halic", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Ceneviz Galatası • kara çevrimi",
+      "points": [
+        [41.02489, 28.96825],
+        [41.02592, 28.96932],
+        [41.02628, 28.97134],
+        [41.025166, 28.972879],
+        [41.025634, 28.974213],
+        [41.02705, 28.9771],
+        [41.02664, 28.97924],
+        [41.02445, 28.9807]
+      ],
+      "sources": [ "pera", "galata", "batiplan", "osm" ],
+      "from": 1348,
+      "to": 1453.5,
+      "accuracy": "yaklaşık",
+      "note": "Farklı evrelerden oluşan dış hattın geç Bizans görünümü. 1453’te sökülen kesimlerin tam kapsamı bilinmez."
+    },
+    {
+      "name": "Galata • kıyı cephesi",
+      "points": [
+        [41.02489, 28.96825],
+        [41.02351, 28.97012],
+        [41.02267, 28.9724],
+        [41.022364, 28.976658],
+        [41.02298, 28.97837],
+        [41.02445, 28.9807]
+      ],
+      "sources": [ "pera", "galata", "halic", "osm" ],
+      "from": 1348,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Sûr-ı Sultânî",
+      "points": [
+        [41.00523, 28.98458],
+        [41.005561, 28.982887],
+        [41.006593, 28.98181],
+        [41.008597, 28.981487],
+        [41.010981, 28.978252],
+        [41.013498, 28.978838],
+        [41.01482, 28.97977],
+        [41.01612, 28.98024]
+      ],
+      "sources": [ "saray", "saray2", "surlar", "osm" ],
+      "from": 1478,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kadırga • iç liman batı duvarı",
+      "points": [
+        [41.0040667, 28.9664008],
+        [41.0035714, 28.9665553],
+        [41.0036164, 28.9668168],
+        [41.0041207, 28.9666742]
+      ],
+      "sources": [ "liman-plan", "liman", "deniz" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yaklaşık 1500 için önerilen düzen, diğer yılların görünümüne de uyarlandı. İskele ve duvarların tek tek yıllardaki durumu bilinmiyor."
+    },
+    {
+      "name": "Kadırga • iç liman güney duvarı",
+      "points": [
+        [41.0033823, 28.9668406],
+        [41.0028601, 28.9669832],
+        [41.002797, 28.9673517],
+        [41.002788, 28.9685283],
+        [41.0029051, 28.96898],
+        [41.002752, 28.9690632],
+        [41.0028421, 28.9694079],
+        [41.002689, 28.9697407],
+        [41.002779, 28.969812],
+        [41.0026259, 28.9702755]
+      ],
+      "sources": [ "liman-plan", "liman", "deniz" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yaklaşık 1500 için önerilen düzen, diğer yılların görünümüne de uyarlandı. İskele ve duvarların tek tek yıllardaki durumu bilinmiyor."
+    },
+    {
+      "name": "Kadırga mendireği",
+      "points": [
+        [41.0028871, 28.9635482],
+        [41.0025989, 28.9639999],
+        [41.0023738, 28.9647725],
+        [41.0024008, 28.9652241],
+        [41.0024909, 28.9656758],
+        [41.00268, 28.9663057]
+      ],
+      "sources": [ "liman-plan", "liman", "deniz" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yaklaşık 1500 için önerilen düzen, diğer yılların görünümüne de uyarlandı. İskele ve duvarların tek tek yıllardaki durumu bilinmiyor."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "deniz", "liman", "yenikapi", "batiplan", "osmanliplan", "halic", "osm", "liman-plan" ],
+      "accuracy": "yaklaşık",
+      "note": "Boğaz’ın kuzey kesimi sadeleştirilmiş güncel iz. Yenikapı dolgusu ve modern rıhtımlar çıkarıldı. Kadırga ile Kasımpaşa koyları yaklaşık açıldı. Küçük adalar ve değişken sığlıklar ayrı çizilmedi. Kıyı bütün dönemlerde ortaktır."
+    }
+  ]
+}

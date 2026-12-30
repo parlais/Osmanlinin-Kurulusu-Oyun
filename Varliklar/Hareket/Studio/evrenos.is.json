@@ -1,0 +1,27 @@
+{
+  "id": "evrenos",
+  "source": "01a2c590-b521-7f04-9737-b1cba0f5c407",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c706-182b-7caa-be87-f175241bc7b4"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c706-29f8-7c07-be6d-60c7ffa7956a"
+    },
+    {
+      "name": "run",
+      "task": "01a2c706-4775-780f-9a32-569d4314070d"
+    },
+    {
+      "name": "wait",
+      "task": "01a2c706-581a-755e-b893-5f6cfdb7472b"
+    }
+  ],
+  "model": "01a2c705-fb83-7a07-b555-a6d8821a0a3c",
+  "rig": "01a2c705-5fa9-7ab3-aa01-07b246a39809",
+  "task": "01a2c706-753a-7058-94c0-ef4d179c7b40",
+  "export": "01a2c706-9489-78d0-8750-4c3fd0b7c757",
+  "sha256": "9c39b8413087eb213c59ccd242d100ad5da40a44ae7d8403fd2653baf686b7c2"
+}

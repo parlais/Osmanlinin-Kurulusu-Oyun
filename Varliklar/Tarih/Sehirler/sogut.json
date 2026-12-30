@@ -1,0 +1,193 @@
+{
+  "id": "sogut",
+  "name": "Söğüt",
+  "center": [40.01827, 30.17962],
+  "epochs": [
+    {
+      "year": 1280,
+      "label": "Söğüt vadisi",
+      "focus": "kuyu",
+      "scene": "sogut"
+    },
+    {
+      "year": 1300,
+      "label": "Kışlak ve pazar",
+      "focus": "mezar",
+      "scene": "sogut-pazari"
+    },
+    {
+      "year": 1421,
+      "label": "Çarşı çevresi",
+      "focus": "cami",
+      "scene": "sogut-pazari"
+    }
+  ],
+  "note": "Kuyu ve mezar için günümüzde bilinen yerler izleniyor. Erken çadırların, yürüyüş güzergâhının ve pazarın konumu tasviridir. Kayıtlar ilk kampın düzenini vermiyor.",
+  "sources": [
+    {
+      "id": "vadi",
+      "title": "TDV • Söğüt",
+      "url": "https://islamansiklopedisi.org.tr/sogut",
+      "note": "Söğüt vadisi, kışlak ve yaylak."
+    },
+    {
+      "id": "kuyu",
+      "title": "Bilecik İl Kültür ve Turizm Müdürlüğü • Kuyulu Mescit",
+      "url": "https://bilecik.ktb.gov.tr/TR-69117/ertugrul-gazi-mescidi-kuyulu-mescid.html",
+      "note": "Çay kenarındaki yapı ve 1902’de yenilenmesi."
+    },
+    {
+      "id": "turbe",
+      "title": "Kültür Portalı • Ertuğrul Gazi Türbesi",
+      "url": "https://www.kulturportali.gov.tr/turkiye/bilecik/gezilecekyer/ertugrul-gazi-turbesi",
+      "note": "Açık mezardan türbeye geçiş ve onarımlar."
+    },
+    {
+      "id": "cami",
+      "title": "TDV • Çelebi Sultan Mehmed Camii",
+      "url": "https://islamansiklopedisi.org.tr/celebi-sultan-mehmed-camii--sogut",
+      "note": "15. yüzyıla uzanan vakıf kaydı ve sonraki yapı."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "kuyu",
+      "name": "Kuyulu Mescit",
+      "point": [40.011705, 30.179827],
+      "model": "sogut-well",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İlk kampın bu çevrede kurulduğu rivayet edilir. İçinde kuyu bulunan mescit 1902’de aynı temellerde yenilendi. Burada erken yapıya dair bir yorum var.",
+      "sources": [ "kuyu", "osm" ],
+      "yaw": -2.69,
+      "osm": "way/439896415"
+    },
+    {
+      "id": "oba",
+      "name": "Kışlak",
+      "point": [40.01241, 30.18153],
+      "model": "tent",
+      "from": 1280,
+      "to": 1421,
+      "accuracy": "temsili",
+      "note": "Söğüt Çayı’na yakın çadırlar kışlak hayatını temsil eder. Tek bir çadırın bilinen bir yeri yoktur.",
+      "sources": [ "kuyu", "vadi" ],
+      "yaw": -0.6
+    },
+    {
+      "id": "mezar",
+      "name": "Ertuğrul Gazi’nin açık mezarı",
+      "point": [40.025481, 30.179296],
+      "model": "sogut-grave",
+      "from": 1290,
+      "to": 1421,
+      "accuracy": "konum",
+      "note": "İlk düzenleme açık mezar biçiminde aktarılır. 13. yüzyılın sonuna ait kesin bir yapım tarihi bilinmiyor.",
+      "sources": [ "turbe", "osm" ],
+      "yaw": 0.22,
+      "osm": "way/396740824"
+    },
+    {
+      "id": "turbe",
+      "name": "Ertuğrul Gazi Türbesi",
+      "point": [40.025481, 30.179296],
+      "model": "sogut-tomb",
+      "from": 1421,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Çelebi Mehmed devrindeki türbe geleneği. Sonraki yüzyıllardaki çeşmeler ve restorasyon ayrıntıları bu kesitte gösterilmiyor.",
+      "sources": [ "turbe", "osm" ],
+      "yaw": 0.22,
+      "osm": "way/396740824"
+    },
+    {
+      "id": "pazar",
+      "name": "Pazar yeri",
+      "point": [40.01396, 30.18229],
+      "model": "stall",
+      "from": 1300,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Pazar sahnesini çarşı çevresine bağlayan bir oyun işareti. 1300 yılı burada bir pazarın kurulduğunu belgeleyen tarih olarak okunmamalı.",
+      "sources": [ "vadi", "cami" ],
+      "yaw": 0.2
+    },
+    {
+      "id": "cami",
+      "name": "Çelebi Sultan Mehmed Camii",
+      "point": [40.013479, 30.183318],
+      "model": "sogut-cami",
+      "from": 1421,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Çarşı Camii olarak da anılan vakıf Çelebi Mehmed dönemine uzanır. Bugün görülen yapı 19. yüzyıldandır. Model erken dönem için bir tasvirdir.",
+      "sources": [ "cami", "osm" ],
+      "yaw": -2.56,
+      "osm": "way/396081829"
+    }
+  ],
+  "water": [],
+  "waterLabels": [],
+  "rivers": [
+    {
+      "name": "Söğüt Çayı",
+      "points": [
+        [40.0022, 30.18865],
+        [40.00838, 30.18333],
+        [40.00937, 30.18225],
+        [40.01069, 30.18182],
+        [40.01263, 30.18039],
+        [40.01292, 30.1796],
+        [40.01378, 30.17888],
+        [40.01484, 30.17904],
+        [40.01534, 30.17837],
+        [40.01653, 30.17795],
+        [40.0168, 30.17709],
+        [40.01761, 30.17673],
+        [40.01764, 30.17587],
+        [40.01832, 30.17465],
+        [40.01858, 30.17313],
+        [40.01931, 30.1729],
+        [40.0201, 30.17317],
+        [40.02193, 30.17174],
+        [40.02265, 30.16891],
+        [40.02354, 30.16846],
+        [40.02597, 30.16606],
+        [40.02843, 30.16483],
+        [40.037, 30.1592]
+      ],
+      "sources": [ "kuyu", "osm" ],
+      "from": 1280,
+      "to": null,
+      "width": 15,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Vadi içi patika",
+      "points": [
+        [40.011705, 30.179827],
+        [40.01279, 30.1816],
+        [40.01396, 30.18229],
+        [40.01553, 30.18194],
+        [40.0184, 30.1799],
+        [40.02158, 30.18036],
+        [40.02395, 30.18048],
+        [40.025481, 30.179296]
+      ],
+      "sources": [ "vadi", "kuyu", "turbe" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": []
+}

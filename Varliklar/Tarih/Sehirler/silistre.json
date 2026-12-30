@@ -1,0 +1,296 @@
+{
+  "id": "silistre",
+  "name": "Silistre • Drıstır",
+  "center": [44.12064, 27.26061],
+  "epochs": [
+    {
+      "year": 1443,
+      "label": "Tuna kıyısında erzak ve kale",
+      "focus": "iskele",
+      "scene": "tuna-iase"
+    }
+  ],
+  "note": "Drıstır’ın kuzey duvarı limana, güney kapısı iç bölgelere bakıyordu. Rıhtımla iç kale arasında yiyecek ve malzemenin nasıl taşınabileceğini inceleyebilirsin.",
+  "sources": [
+    {
+      "id": "sur",
+      "title": "Silistra–Călărași · Drıstır güney suru ve kapısı",
+      "url": "https://tourism-silistra-calarasi.com/en/2023/11/25/southern-fortress-wall-and-gate-of-durostorum-drustar",
+      "note": "1986–1987 ve 2007–2012 kazıları, 350 × 240 m iç kale, kalın duvarlar ve Orta Çağ boyunca kullanım."
+    },
+    {
+      "id": "plan",
+      "title": "Georgi Atanasov · Dorostol ve Drıstır kapıları · Şekil 1 ve 4",
+      "url": "https://ibn.idsi.md/sites/default/files/imag_file/237_247_Krepostnyie%20vorota%20rannevizantiyskogo%20Dorostola%20i%20srednevekovogo%20Dryistra%20VI%E2%80%94H%20vv..pdf",
+      "note": "Şekil 1’de güney kapısı 13 ile işaretli. Şekil 4’teki iki seçenek daha eski evreleri ele alır. XV. yüzyıl için yalnız genel biçimden yararlanıldı."
+    },
+    {
+      "id": "liman",
+      "title": "Silistre Tarih Müzesi · Kuzey ve güney surları",
+      "url": "https://www.museumsilistra.com/en/reserve/northern-and-southern-fortress-wall",
+      "note": "Kuzey cephesinin önündeki liman, taş ve tuğla duvarlar ile üç ve beş köşeli burçlar."
+    },
+    {
+      "id": "kilise",
+      "title": "Silistre Tarih Müzesi · Piskoposluk bazilikası ve patriklik",
+      "url": "https://museumsilistra.com/en/reserve/episcopal-and-patriarchal-basilica-and-residence",
+      "note": "Üç apsisli bazilika kuzey surunun güneyindeydi. Kilise olarak kullanımının XIV. yüzyıl sonunda bittiği belirtiliyor."
+    },
+    {
+      "id": "hisar",
+      "title": "Silistra–Călărași · Drıstır Kalesi",
+      "url": "https://tourism-silistra-calarasi.com/en/2023/11/26/drustar-fortress-durostorum",
+      "note": "Güney duvarının batı ucu ile doğu kesiminde belgelenmiş ayrı yapı evreleri. Günümüzdeki çevreyi yorumlamak için kullanıldı."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yapı, yer adı ve su çizgileri coğrafi dayanak sağlar. Ortaçağ konumlarının belirsizliği her kayıtta ayrıca belirtilir."
+    }
+  ],
+  "places": [
+    {
+      "id": "kale",
+      "name": "Drıstır • iç kale",
+      "point": [44.12073, 27.26048],
+      "model": "silistra-citadel",
+      "from": 1443,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Geniş iç kalenin kara yönündeki duvarlarında üçgen ve beşgen burçlar vardı. Oyun modeli sur aralıklarını kısaltır. Avludaki yapıların dizilişi temsilîdir.",
+      "sources": [ "sur", "plan", "liman", "osm" ],
+      "yaw": 0.35
+    },
+    {
+      "id": "guney",
+      "name": "Güney kapısı",
+      "point": [44.1197741, 27.2612952],
+      "model": "silistra-south",
+      "from": 1443,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Güneydeki kazı alanı kapının yerini yaklaşık gösterir. Öne uzanan kuleler için Atanasov’un daha eski kapı önerilerinden yararlandık. 1443’teki üst katlar bilinmiyor.",
+      "sources": [ "sur", "plan", "osm" ],
+      "yaw": 0.35,
+      "osm": "way/420896415"
+    },
+    {
+      "id": "iskele",
+      "name": "Tuna • kuzey limanı",
+      "point": [44.12164, 27.25963],
+      "model": "silistra-port",
+      "from": 1443,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Orta Çağ limanı kuzey duvarının önünde bulunuyordu. İskele, yükler ve sığ tekne o dönemdeki ikmal işlerini anlatır. Rıhtımın tam biçimi bilinmiyor.",
+      "sources": [ "liman", "osm" ],
+      "yaw": -2.73
+    },
+    {
+      "id": "kuzey",
+      "name": "Kıyı suru",
+      "point": [44.121549, 27.2593408],
+      "model": null,
+      "from": 1443,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kuzeyde kalan kısa duvar parçası, savunma ile nehir taşımacılığının nasıl yan yana geldiğini gösteriyor.",
+      "sources": [ "liman", "hisar", "osm" ],
+      "yaw": 0,
+      "osm": "way/421276035"
+    },
+    {
+      "id": "bazilika",
+      "name": "Eski patriklik bazilikası",
+      "point": [44.1213901, 27.2596574],
+      "model": null,
+      "from": 1443,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Üç apsisli bazilika kuzey surunun gerisindeydi. XIV. yüzyıl sonuna kadar kullanılan yapıyı bu tarihte faal bir kilise olarak göstermedik.",
+      "sources": [ "kilise", "osm" ],
+      "yaw": 0,
+      "osm": "way/421276766"
+    },
+    {
+      "id": "bati",
+      "name": "Batı surunun dönüşü",
+      "point": [44.1205363, 27.2586645],
+      "model": null,
+      "from": 1443,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bu kesimde savunma hattı kuzeydeki Tuna’ya döner. Duvar ve burç kalıntıları birden fazla inşa evresine aittir.",
+      "sources": [ "sur", "hisar", "plan", "osm" ],
+      "yaw": 0,
+      "osm": "way/421275551"
+    },
+    {
+      "id": "burc",
+      "name": "Güney surunun doğu ucu",
+      "point": [44.119868, 27.2618182],
+      "model": null,
+      "from": 1443,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Şehir meydanı ardındaki son duvar parçası. Kazılarda bazı kulelerin yalnızca temelleri bulundu.",
+      "sources": [ "sur", "osm" ],
+      "yaw": 0,
+      "osm": "way/420896060"
+    }
+  ],
+  "roads": [],
+  "walls": [
+    {
+      "name": "Güney suru • batı",
+      "points": [
+        [44.1196467, 27.2607675],
+        [44.1196651, 27.2608305],
+        [44.1196467, 27.2609963],
+        [44.119578, 27.2610406],
+        [44.1195713, 27.2610827],
+        [44.1195981, 27.261092],
+        [44.1196584, 27.261043],
+        [44.1197154, 27.2611037]
+      ],
+      "sources": [ "sur", "plan", "liman", "osm" ],
+      "from": 1443,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Korunmuş parçanın bugünkü hattı. Diğer kesimlere varsayımsal bir duvarla bağlanmadı."
+    },
+    {
+      "name": "Güney suru • doğu",
+      "points": [
+        [44.119868, 27.2618182],
+        [44.1198227, 27.2617458],
+        [44.1198445, 27.2615964],
+        [44.1198261, 27.2615147],
+        [44.1197423, 27.2614119]
+      ],
+      "sources": [ "sur", "plan", "liman", "osm" ],
+      "from": 1443,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Korunmuş parçanın bugünkü hattı. Diğer kesimlere varsayımsal bir duvarla bağlanmadı."
+    },
+    {
+      "name": "Batı duvarı",
+      "points": [
+        [44.1204204, 27.2588891],
+        [44.1204743, 27.2588328],
+        [44.1204729, 27.2586532],
+        [44.1204323, 27.2586437],
+        [44.1204106, 27.2586401],
+        [44.1203942, 27.2585814],
+        [44.1204309, 27.2585565],
+        [44.120457, 27.2585741],
+        [44.1204926, 27.2586097],
+        [44.1206784, 27.2584399]
+      ],
+      "sources": [ "sur", "plan", "liman", "osm" ],
+      "from": 1443,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Korunmuş parçanın bugünkü hattı. Diğer kesimlere varsayımsal bir duvarla bağlanmadı."
+    },
+    {
+      "name": "Kuzey • liman duvarı",
+      "points": [
+        [44.1215045, 27.2592036],
+        [44.1215935, 27.259478]
+      ],
+      "sources": [ "sur", "plan", "liman", "osm" ],
+      "from": 1443,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Korunmuş parçanın bugünkü hattı. Diğer kesimlere varsayımsal bir duvarla bağlanmadı."
+    }
+  ],
+  "rivers": [],
+  "water": [
+    [
+      [44.1224157, 27.2515],
+      [44.1244061, 27.2515],
+      [44.1248804, 27.2525151],
+      [44.1255613, 27.2537379],
+      [44.126416, 27.2555816],
+      [44.127119, 27.2571947],
+      [44.1276773, 27.2586255],
+      [44.128084, 27.2597009],
+      [44.128208, 27.2607812],
+      [44.1281184, 27.2615973],
+      [44.1282976, 27.2618134],
+      [44.1285342, 27.2620616],
+      [44.1288145, 27.262936],
+      [44.1288628, 27.2633209],
+      [44.12896, 27.2636176],
+      [44.12896, 27.2701],
+      [44.1249086, 27.2701],
+      [44.124911, 27.2697472],
+      [44.1248806, 27.2688196],
+      [44.1247885, 27.2676835],
+      [44.1247618, 27.2675657],
+      [44.1246137, 27.2671249],
+      [44.1245328, 27.2668487],
+      [44.1244011, 27.266779],
+      [44.1243162, 27.2663494],
+      [44.1243404, 27.2659741],
+      [44.1244057, 27.2657114],
+      [44.1241739, 27.2649466],
+      [44.1240234, 27.2641526],
+      [44.1238478, 27.2638243],
+      [44.1236502, 27.2632165],
+      [44.1234565, 27.2627622],
+      [44.1231804, 27.2622751],
+      [44.1229444, 27.2621667],
+      [44.1227079, 27.2619613],
+      [44.1222359, 27.2607324],
+      [44.1219751, 27.2600481],
+      [44.1219295, 27.2598563],
+      [44.1218008, 27.2595462],
+      [44.1219284, 27.2593831],
+      [44.121977, 27.2592802],
+      [44.1219812, 27.2591641],
+      [44.1219253, 27.2590436],
+      [44.1218525, 27.2590187],
+      [44.1216647, 27.2591215],
+      [44.1215862, 27.2590891],
+      [44.1213536, 27.2587855],
+      [44.1208506, 27.2583768],
+      [44.1202784, 27.258115],
+      [44.1199545, 27.2576424],
+      [44.1189998, 27.2561704]
+    ]
+  ],
+  "waterNotes": [
+    {
+      "note": "Modern Tuna kıyılarını iki tarafta güncel su sınırından aldık. Limanın XV. yüzyıldaki kesin kıyı çizgisi bilinmiyor.",
+      "accuracy": "yaklaşık",
+      "sources": [ "liman", "sur", "osm" ]
+    }
+  ],
+  "waterLabels": [
+    {
+      "name": "Tuna",
+      "point": [44.12397, 27.26097]
+    }
+  ],
+  "method": {
+    "note": "Kara tarafındaki ve kıyıdaki duvar izlerini koruduk. Kazı planındaki eksik kısımları birleştirmedik. Kapı ve liman arkeolojik tariflere göre yaklaşık yerlerinde. 1443, Tuna ikmal görevinin tarihidir. Belirli bir teknenin burada yük aldığına dair belge yok.",
+    "sources": [ "sur", "plan", "liman", "kilise", "hisar", "osm" ],
+    "controls": [
+      "way/219410790",
+      "way/219392049",
+      "way/219392092",
+      "way/219410745",
+      "way/421276035",
+      "way/420896059",
+      "way/421275551",
+      "way/420896060",
+      "way/421276766",
+      "way/420896415"
+    ]
+  }
+}

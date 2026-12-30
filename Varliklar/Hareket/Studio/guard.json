@@ -1,0 +1,15 @@
+{
+  "asset": "guard",
+  "source_model_id": "01a2c6f3-674e-7362-972e-1cce20b78c1f",
+  "export_id": "01a2c6f3-fb1c-7a5b-bc96-24694329be5e",
+  "task_id": "01a2c6f3-ce9f-743c-a754-b0a1ec2297db",
+  "bytes": 2889088,
+  "sha256": "c6c6129c4e8f69ebc216eae023bda37dbf2949c77b527f920601cf3ed51154b0",
+  "triangles": 11490,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

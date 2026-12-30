@@ -1,0 +1,15 @@
+{
+  "asset": "mantlet",
+  "source_model_id": "01a2c5be-7592-7752-b9ba-c4f6d9dd3a2c",
+  "export_id": "01a2c5be-92e8-7a64-a14b-ada37cdab1fb",
+  "task_id": "01a2c5be-92dd-7a5f-aa40-4a9235afdb17",
+  "bytes": 7129528,
+  "sha256": "2f3f72502b76c803707dd8b827d277c40b54b3714d132a1ebb19e4df78b79d37",
+  "triangles": 10930,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

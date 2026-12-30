@@ -1,0 +1,1355 @@
+{
+  "guard": {
+    "id": "guard",
+    "name": "Muhafız",
+    "code": "K01",
+    "bg": [
+      252,
+      238,
+      222
+    ],
+    "art": "Kadro/Tekil/K01.png",
+    "mesh": "GLB/Cesit/guard-tripo.glb",
+    "artSize": [
+      1024,
+      1536
+    ],
+    "bounds": [
+      237,
+      40,
+      854,
+      1499
+    ],
+    "sourceEye": [
+      530,
+      174
+    ],
+    "modelEye": [
+      -0.01581,
+      1.65354,
+      0.056902
+    ],
+    "height": 1.86,
+    "faces": 11490
+  },
+  "porter": {
+    "id": "porter",
+    "name": "Hamal",
+    "code": "K02",
+    "bg": [
+      252,
+      234,
+      212
+    ],
+    "art": "Kadro/Tekil/K02.png",
+    "mesh": "GLB/Cesit/porter-tripo.glb",
+    "artSize": [
+      1024,
+      1536
+    ],
+    "bounds": [
+      177,
+      48,
+      779,
+      1490
+    ],
+    "sourceEye": [
+      551,
+      135
+    ],
+    "modelEye": [
+      -0.02327,
+      1.65933,
+      0.199543
+    ],
+    "height": 1.79,
+    "faces": 11810
+  },
+  "archer": {
+    "id": "archer",
+    "name": "Okçu",
+    "code": "K03",
+    "bg": [
+      251,
+      230,
+      203
+    ],
+    "art": "Kadro/Tekil/K03.png",
+    "mesh": "GLB/Cesit/archer-tripo.glb",
+    "artSize": [
+      1024,
+      1536
+    ],
+    "bounds": [
+      241,
+      23,
+      802,
+      1509
+    ],
+    "sourceEye": [
+      515,
+      158
+    ],
+    "modelEye": [
+      -0.004425,
+      1.58415,
+      0.051967
+    ],
+    "height": 1.77,
+    "faces": 11630
+  },
+  "sailor": {
+    "id": "sailor",
+    "name": "Denizci",
+    "code": "K04",
+    "bg": [
+      252,
+      234,
+      212
+    ],
+    "art": "Kadro/Tekil/K04.png",
+    "mesh": "GLB/Cesit/sailor-tripo.glb",
+    "artSize": [
+      1024,
+      1536
+    ],
+    "bounds": [
+      182,
+      33,
+      767,
+      1489
+    ],
+    "sourceEye": [
+      508,
+      139
+    ],
+    "modelEye": [
+      0.02904,
+      1.60512,
+      0.058452
+    ],
+    "height": 1.76,
+    "faces": 11804
+  },
+  "farmer": {
+    "id": "farmer",
+    "name": "Çiftçi",
+    "code": "K05",
+    "bg": [
+      251,
+      231,
+      204
+    ],
+    "art": "Kadro/Tekil/K05.png",
+    "mesh": "GLB/Cesit/farmer-tripo.glb",
+    "artSize": [
+      1024,
+      1536
+    ],
+    "bounds": [
+      178,
+      68,
+      796,
+      1504
+    ],
+    "sourceEye": [
+      528,
+      145
+    ],
+    "modelEye": [
+      0.03807,
+      1.49283,
+      0.063987
+    ],
+    "height": 1.62,
+    "faces": 11454
+  },
+  "student": {
+    "id": "student",
+    "name": "Öğrenci",
+    "code": "K06",
+    "bg": [
+      253,
+      234,
+      210
+    ],
+    "art": "Kadro/Tekil/K06.png",
+    "mesh": "GLB/Cesit/student-tripo.glb",
+    "artSize": [
+      1024,
+      1536
+    ],
+    "bounds": [
+      243,
+      34,
+      781,
+      1495
+    ],
+    "sourceEye": [
+      506,
+      153
+    ],
+    "modelEye": [
+      -0.01225,
+      1.596,
+      0.102943
+    ],
+    "height": 1.75,
+    "faces": 11704
+  },
+  "mihal": {
+    "id": "mihal",
+    "name": "Köse Mihal",
+    "code": "K07",
+    "bg": [
+      243,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K07.png",
+    "mesh": "GLB/Cesit/mihal-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      372,
+      21,
+      837,
+      1219
+    ],
+    "sourceEye": [
+      627,
+      119
+    ],
+    "modelEye": [
+      0.01936,
+      1.60336,
+      0.071087
+    ],
+    "height": 1.76,
+    "faces": 11438
+  },
+  "akca": {
+    "id": "akca",
+    "name": "Akça Koca",
+    "code": "K08",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K08.png",
+    "mesh": "GLB/Cesit/akca-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      382,
+      30,
+      875,
+      1210
+    ],
+    "sourceEye": [
+      628,
+      147
+    ],
+    "modelEye": [
+      -0.0092,
+      1.63208,
+      0.053064
+    ],
+    "height": 1.84,
+    "faces": 11956
+  },
+  "konur": {
+    "id": "konur",
+    "name": "Konuralp",
+    "code": "K09",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K09.png",
+    "mesh": "GLB/Cesit/konur-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      413,
+      25,
+      848,
+      1214
+    ],
+    "sourceEye": [
+      630,
+      125
+    ],
+    "modelEye": [
+      -0.00728,
+      1.64255,
+      0.074329
+    ],
+    "height": 1.82,
+    "faces": 11564
+  },
+  "nilufer": {
+    "id": "nilufer",
+    "name": "Nilüfer Hatun",
+    "code": "K10",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K10.png",
+    "mesh": "GLB/Cesit/nilufer-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      356,
+      49,
+      887,
+      1209
+    ],
+    "sourceEye": [
+      628,
+      124
+    ],
+    "modelEye": [
+      0.0099,
+      1.5345,
+      0.133492
+    ],
+    "height": 1.65,
+    "faces": 11520
+  },
+  "davud": {
+    "id": "davud",
+    "name": "Dâvûd-i Kayserî",
+    "code": "K11",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K11.png",
+    "mesh": "GLB/Cesit/davud-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      363,
+      28,
+      876,
+      1229
+    ],
+    "sourceEye": [
+      630,
+      139
+    ],
+    "modelEye": [
+      0.01068,
+      1.60734,
+      0.095243
+    ],
+    "height": 1.78,
+    "faces": 11366
+  },
+  "suleyman-pasa": {
+    "id": "suleyman-pasa",
+    "name": "Süleyman Paşa",
+    "code": "K12",
+    "bg": [
+      243,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K12.png",
+    "mesh": "GLB/Cesit/suleyman-pasa-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      397,
+      22,
+      853,
+      1230
+    ],
+    "sourceEye": [
+      620,
+      113
+    ],
+    "modelEye": [
+      -0.01012,
+      1.69096,
+      0.082458
+    ],
+    "height": 1.84,
+    "faces": 11804
+  },
+  "lala-sahin": {
+    "id": "lala-sahin",
+    "name": "Lala Şahin Paşa",
+    "code": "K13",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K13.png",
+    "mesh": "GLB/Cesit/lala-sahin-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      408,
+      26,
+      840,
+      1208
+    ],
+    "sourceEye": [
+      635,
+      161
+    ],
+    "modelEye": [
+      0.00915,
+      1.59942,
+      0.087112
+    ],
+    "height": 1.83,
+    "faces": 11920
+  },
+  "evrenos": {
+    "id": "evrenos",
+    "name": "Evrenos Bey",
+    "code": "K14",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K14.png",
+    "mesh": "GLB/Cesit/evrenos-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      370,
+      22,
+      885,
+      1212
+    ],
+    "sourceEye": [
+      642,
+      135
+    ],
+    "modelEye": [
+      0.02112,
+      1.57872,
+      0.108958
+    ],
+    "height": 1.76,
+    "faces": 11670
+  },
+  "timurtas": {
+    "id": "timurtas",
+    "name": "Timurtaş Paşa",
+    "code": "K15",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K15.png",
+    "mesh": "GLB/Cesit/timurtas-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      394,
+      25,
+      862,
+      1209
+    ],
+    "sourceEye": [
+      630,
+      141
+    ],
+    "modelEye": [
+      -0.00364,
+      1.60797,
+      0.116413
+    ],
+    "height": 1.82,
+    "faces": 11540
+  },
+  "candarli-ali": {
+    "id": "candarli-ali",
+    "name": "Çandarlı Ali Paşa",
+    "code": "K16",
+    "bg": [
+      243,
+      243,
+      243
+    ],
+    "art": "Kadro/Tekil/K16.png",
+    "mesh": "GLB/Cesit/candarli-ali-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      378,
+      24,
+      872,
+      1218
+    ],
+    "sourceEye": [
+      631,
+      136
+    ],
+    "modelEye": [
+      0.00183,
+      1.63968,
+      0.150435
+    ],
+    "height": 1.83,
+    "faces": 11232
+  },
+  "bayezid-pasa": {
+    "id": "bayezid-pasa",
+    "name": "Bayezid Paşa",
+    "code": "K17",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K17.png",
+    "mesh": "GLB/Cesit/bayezid-pasa-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      376,
+      35,
+      884,
+      1215
+    ],
+    "sourceEye": [
+      635,
+      141
+    ],
+    "modelEye": [
+      0.004425,
+      1.593,
+      0.120297
+    ],
+    "height": 1.77,
+    "faces": 11550
+  },
+  "haci-ivaz": {
+    "id": "haci-ivaz",
+    "name": "Hacı İvaz Paşa",
+    "code": "K18",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K18.png",
+    "mesh": "GLB/Cesit/haci-ivaz-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      356,
+      30,
+      888,
+      1222
+    ],
+    "sourceEye": [
+      639,
+      140
+    ],
+    "modelEye": [
+      -0.0035,
+      1.56275,
+      0.099331
+    ],
+    "height": 1.75,
+    "faces": 11722
+  },
+  "turahan": {
+    "id": "turahan",
+    "name": "Turahan Bey",
+    "code": "K19",
+    "bg": [
+      243,
+      243,
+      243
+    ],
+    "art": "Kadro/Tekil/K19.png",
+    "mesh": "GLB/Cesit/turahan-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      378,
+      21,
+      858,
+      1221
+    ],
+    "sourceEye": [
+      628,
+      143
+    ],
+    "modelEye": [
+      0.00925,
+      1.6428,
+      0.108401
+    ],
+    "height": 1.85,
+    "faces": 11872
+  },
+  "candarli-halil": {
+    "id": "candarli-halil",
+    "name": "Çandarlı Halil Paşa",
+    "code": "K20",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K20.png",
+    "mesh": "GLB/Cesit/candarli-halil-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      356,
+      64,
+      890,
+      1221
+    ],
+    "sourceEye": [
+      637,
+      131
+    ],
+    "modelEye": [
+      0.01472,
+      1.64864,
+      0.084231
+    ],
+    "height": 1.84,
+    "faces": 11782
+  },
+  "zaganos": {
+    "id": "zaganos",
+    "name": "Zağanos Paşa",
+    "code": "K21",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K21.png",
+    "mesh": "GLB/Cesit/zaganos-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      385,
+      27,
+      867,
+      1208
+    ],
+    "sourceEye": [
+      630,
+      130
+    ],
+    "modelEye": [
+      -0.002805,
+      1.66617,
+      0.088718
+    ],
+    "height": 1.87,
+    "faces": 11664
+  },
+  "ali-kuscu": {
+    "id": "ali-kuscu",
+    "name": "Ali Kuşçu",
+    "code": "K22",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K22.png",
+    "mesh": "GLB/Cesit/ali-kuscu-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      385,
+      62,
+      868,
+      1216
+    ],
+    "sourceEye": [
+      633,
+      146
+    ],
+    "modelEye": [
+      0.007875,
+      1.57675,
+      0.099009
+    ],
+    "height": 1.75,
+    "faces": 11524
+  },
+  "gedik-ahmed": {
+    "id": "gedik-ahmed",
+    "name": "Gedik Ahmed Paşa",
+    "code": "K23",
+    "bg": [
+      242,
+      242,
+      242
+    ],
+    "art": "Kadro/Tekil/K23.png",
+    "mesh": "GLB/Cesit/gedik-ahmed-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      377,
+      31,
+      875,
+      1219
+    ],
+    "sourceEye": [
+      633,
+      169
+    ],
+    "modelEye": [
+      -0.00187,
+      1.6082,
+      0.12903
+    ],
+    "height": 1.87,
+    "faces": 11356
+  },
+  "kemal-reis": {
+    "id": "kemal-reis",
+    "name": "Kemal Reis",
+    "code": "K24",
+    "bg": [
+      243,
+      242,
+      243
+    ],
+    "art": "Kadro/Tekil/K24.png",
+    "mesh": "GLB/Cesit/kemal-reis-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      376,
+      40,
+      851,
+      1203
+    ],
+    "sourceEye": [
+      626,
+      126
+    ],
+    "modelEye": [
+      -0.00176,
+      1.6016,
+      0.090552
+    ],
+    "height": 1.76,
+    "faces": 11774
+  },
+  "piri-reis": {
+    "id": "piri-reis",
+    "name": "Pîrî Reis",
+    "code": "K25",
+    "bg": [
+      232,
+      231,
+      231
+    ],
+    "art": "Kadro/Tekil/K25.png",
+    "mesh": "GLB/Cesit/piri-reis-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      389,
+      8,
+      844,
+      1229
+    ],
+    "sourceEye": [
+      641,
+      106
+    ],
+    "modelEye": [
+      0.01335,
+      1.61357,
+      0.081959
+    ],
+    "height": 1.78,
+    "faces": 11752
+  },
+  "hadim-sinan": {
+    "id": "hadim-sinan",
+    "name": "Hadım Sinan Paşa",
+    "code": "K26",
+    "bg": [
+      233,
+      232,
+      233
+    ],
+    "art": "Kadro/Tekil/K26.png",
+    "mesh": "GLB/Cesit/hadim-sinan-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      372,
+      18,
+      872,
+      1226
+    ],
+    "sourceEye": [
+      644,
+      126
+    ],
+    "modelEye": [
+      -0.00186,
+      1.65726,
+      0.132269
+    ],
+    "height": 1.86,
+    "faces": 11616
+  },
+  "idris": {
+    "id": "idris",
+    "name": "İdrîs-i Bitlisî",
+    "code": "K27",
+    "bg": [
+      229,
+      229,
+      229
+    ],
+    "art": "Kadro/Tekil/K27.png",
+    "mesh": "GLB/Cesit/idris-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      349,
+      20,
+      840,
+      1234
+    ],
+    "sourceEye": [
+      642,
+      149
+    ],
+    "modelEye": [
+      0.00736,
+      1.6238,
+      0.162063
+    ],
+    "height": 1.84,
+    "faces": 11446
+  },
+  "barbaros": {
+    "id": "barbaros",
+    "name": "Barbaros Hayreddin Paşa",
+    "code": "K28",
+    "bg": [
+      231,
+      230,
+      230
+    ],
+    "art": "Kadro/Tekil/K28.png",
+    "mesh": "GLB/Cesit/barbaros-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      295,
+      15,
+      910,
+      1233
+    ],
+    "sourceEye": [
+      649,
+      132
+    ],
+    "modelEye": [
+      -0.00282,
+      1.67508,
+      0.132679
+    ],
+    "height": 1.88,
+    "faces": 11902
+  },
+  "hurrem": {
+    "id": "hurrem",
+    "name": "Hürrem Sultan",
+    "code": "K29",
+    "bg": [
+      229,
+      229,
+      229
+    ],
+    "art": "Kadro/Tekil/K29.png",
+    "mesh": "GLB/Cesit/hurrem-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      351,
+      15,
+      878,
+      1234
+    ],
+    "sourceEye": [
+      648,
+      106
+    ],
+    "modelEye": [
+      -0.00171,
+      1.56807,
+      0.137008
+    ],
+    "height": 1.71,
+    "faces": 11774
+  },
+  "mimar-sinan": {
+    "id": "mimar-sinan",
+    "name": "Mimar Sinan",
+    "code": "K30",
+    "bg": [
+      231,
+      231,
+      232
+    ],
+    "art": "Kadro/Tekil/K30.png",
+    "mesh": "GLB/Cesit/mimar-sinan-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      376,
+      17,
+      864,
+      1235
+    ],
+    "sourceEye": [
+      649,
+      132
+    ],
+    "modelEye": [
+      -0.00528,
+      1.58488,
+      0.094849
+    ],
+    "height": 1.76,
+    "faces": 11828
+  },
+  "ayse": {
+    "id": "ayse",
+    "name": "Ayşe Hatun",
+    "code": "K31",
+    "bg": [
+      232,
+      232,
+      232
+    ],
+    "art": "Kadro/Tekil/K31.png",
+    "mesh": "GLB/Cesit/ayse-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      362,
+      23,
+      847,
+      1225
+    ],
+    "sourceEye": [
+      656,
+      103
+    ],
+    "modelEye": [
+      0.04342,
+      1.535565,
+      0.136015
+    ],
+    "height": 1.67,
+    "faces": 11886
+  },
+  "selma": {
+    "id": "selma",
+    "name": "Selma Ana",
+    "code": "K33",
+    "bg": [
+      231,
+      231,
+      231
+    ],
+    "art": "Kadro/Tekil/K33.png",
+    "mesh": "GLB/Cesit/selma-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      368,
+      29,
+      879,
+      1223
+    ],
+    "sourceEye": [
+      641,
+      114
+    ],
+    "modelEye": [
+      0.000795,
+      1.462005,
+      0.132081
+    ],
+    "height": 1.59,
+    "faces": 11758
+  },
+  "sinan": {
+    "id": "sinan",
+    "name": "Kervancı Sinan",
+    "code": "K34",
+    "bg": [
+      234,
+      234,
+      234
+    ],
+    "art": "Kadro/Tekil/K34.png",
+    "mesh": "GLB/Cesit/sinan-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      390,
+      16,
+      862,
+      1236
+    ],
+    "sourceEye": [
+      644,
+      108
+    ],
+    "modelEye": [
+      -0.0054,
+      1.6488,
+      0.129479
+    ],
+    "height": 1.8,
+    "faces": 11468
+  },
+  "eleni": {
+    "id": "eleni",
+    "name": "Eleni Usta",
+    "code": "K35",
+    "bg": [
+      232,
+      232,
+      232
+    ],
+    "art": "Kadro/Tekil/K35.png",
+    "mesh": "GLB/Cesit/eleni-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      386,
+      20,
+      868,
+      1235
+    ],
+    "sourceEye": [
+      640,
+      104
+    ],
+    "modelEye": [
+      -0.01992,
+      1.52554,
+      0.102719
+    ],
+    "height": 1.66,
+    "faces": 11740
+  },
+  "yusuf": {
+    "id": "yusuf",
+    "name": "Yusuf Reis",
+    "code": "K36",
+    "bg": [
+      231,
+      231,
+      231
+    ],
+    "art": "Kadro/Tekil/K36.png",
+    "mesh": "GLB/Cesit/yusuf-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      388,
+      14,
+      866,
+      1228
+    ],
+    "sourceEye": [
+      632,
+      93
+    ],
+    "modelEye": [
+      -0.00792,
+      1.63328,
+      0.071397
+    ],
+    "height": 1.76,
+    "faces": 11902
+  },
+  "marko": {
+    "id": "marko",
+    "name": "Marko Usta",
+    "code": "K37",
+    "bg": [
+      230,
+      230,
+      230
+    ],
+    "art": "Kadro/Tekil/K37.png",
+    "mesh": "GLB/Cesit/marko-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      361,
+      21,
+      838,
+      1227
+    ],
+    "sourceEye": [
+      636,
+      100
+    ],
+    "modelEye": [
+      0.02478,
+      1.62663,
+      0.087754
+    ],
+    "height": 1.77,
+    "faces": 11928
+  },
+  "zehra": {
+    "id": "zehra",
+    "name": "Zehra",
+    "code": "K38",
+    "bg": [
+      233,
+      233,
+      233
+    ],
+    "art": "Kadro/Tekil/K38.png",
+    "mesh": "GLB/Cesit/zehra-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      382,
+      18,
+      844,
+      1224
+    ],
+    "sourceEye": [
+      641,
+      109
+    ],
+    "modelEye": [
+      0.00332,
+      1.52554,
+      0.101313
+    ],
+    "height": 1.66,
+    "faces": 11698
+  },
+  "ester": {
+    "id": "ester",
+    "name": "Ester",
+    "code": "K39",
+    "bg": [
+      228,
+      228,
+      228
+    ],
+    "art": "Kadro/Tekil/K39.png",
+    "mesh": "GLB/Cesit/ester-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      372,
+      17,
+      858,
+      1232
+    ],
+    "sourceEye": [
+      649,
+      112
+    ],
+    "modelEye": [
+      0.00498,
+      1.51558,
+      0.124353
+    ],
+    "height": 1.66,
+    "faces": 11320
+  },
+  "niko": {
+    "id": "niko",
+    "name": "Niko",
+    "code": "K40",
+    "bg": [
+      232,
+      232,
+      232
+    ],
+    "art": "Kadro/Tekil/K40.png",
+    "mesh": "GLB/Cesit/niko-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      383,
+      22,
+      842,
+      1230
+    ],
+    "sourceEye": [
+      635,
+      99
+    ],
+    "modelEye": [
+      0.006335,
+      1.684205,
+      0.089735
+    ],
+    "height": 1.81,
+    "faces": 11942
+  },
+  "meryem": {
+    "id": "meryem",
+    "name": "Meryem",
+    "code": "K41",
+    "bg": [
+      231,
+      231,
+      231
+    ],
+    "art": "Kadro/Tekil/K41.png",
+    "mesh": "GLB/Cesit/meryem-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      372,
+      29,
+      913,
+      1229
+    ],
+    "sourceEye": [
+      651,
+      108
+    ],
+    "modelEye": [
+      0.0205,
+      1.5129,
+      0.128126
+    ],
+    "height": 1.64,
+    "faces": 11558
+  },
+  "hasan": {
+    "id": "hasan",
+    "name": "Hasan",
+    "code": "K42",
+    "bg": [
+      228,
+      228,
+      228
+    ],
+    "art": "Kadro/Tekil/K42.png",
+    "mesh": "GLB/Cesit/hasan-tripo.glb",
+    "artSize": [
+      1254,
+      1254
+    ],
+    "bounds": [
+      384,
+      18,
+      963,
+      1226
+    ],
+    "sourceEye": [
+      649,
+      106
+    ],
+    "modelEye": [
+      -0.03471,
+      1.63582,
+      0.097917
+    ],
+    "height": 1.78,
+    "faces": 11952
+  }
+}

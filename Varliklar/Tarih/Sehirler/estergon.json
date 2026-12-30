@@ -1,0 +1,484 @@
+{
+  "id": "estergon",
+  "name": "Estergon",
+  "center": [47.79852, 18.73644],
+  "epochs": [
+    {
+      "year": 1543,
+      "label": "Kale Tepesi kuşatması",
+      "focus": "katedral",
+      "scene": "estergon"
+    },
+    {
+      "year": 1543.5,
+      "label": "Budin Kapısı’nın tahkimi",
+      "focus": "burc",
+      "scene": "estergon"
+    }
+  ],
+  "note": "Kale Tepesi ve batı eteğindeki Víziváros 1543 kuşatması ile aynı yılın Osmanlı idaresi döneminde gösteriliyor. Edit Tari 9 Ağustos’u, TDV 10 Ağustos’u verir. İkinci görünüm o yıl içindeki tahkimatı da kapsar. XIX. yüzyılda tepenin üstü yaklaşık 10 m indirildi. Bugünkü yükseklikler, kıyılar, kayıp yapılar ve yönler bu yüzden yaklaşık okunmalı. 1280 daha eski alanlar için oyun başlangıcıdır.",
+  "sources": [
+    {
+      "id": "fetih",
+      "title": "TDV İslâm Ansiklopedisi • Estergon",
+      "url": "https://islamansiklopedisi.org.tr/estergon",
+      "note": "1543 seferi, yaklaşık iki buçuk haftalık kuşatma, 10 Ağustos’ta teslim ve Budin eyaletine bağlı sancak merkezi."
+    },
+    {
+      "id": "gravur",
+      "title": "Esztergom régi látképei • 1543 kuşatmasının ağaç baskısı",
+      "url": "https://www.jamk.hu/ek/public/09042201/esztergom_latkepei.pdf",
+      "note": "Katalog 1, Gründliche und warhafftige Anzeygung. Batıdan bakışta ada üzerindeki toplar, Küçük Tuna, su kapısı, Veprech Kulesi ve eski başpiskoposluk sarayı seçilir. Tasvirin önemli bölümü hayalîdir."
+    },
+    {
+      "id": "plan",
+      "title": "Péter Rabb • Orta Çağ’da Estergon Kale Tepesi",
+      "url": "https://real.mtak.hu/46365/1/eptud.32.2004.1-2.3.pdf",
+      "note": "s. 88, şekil 1. Horváth’ın 1979 tarihli yerleşim önerisinde kale girişi, sur, saray, iki kilise ve su sistemi bulunur. Metinde batı kapısı Porta Speciosa anlatılır."
+    },
+    {
+      "id": "arkeoloji",
+      "title": "Archaeology of the Ottoman Period in Hungary • Estergon tahkimatı",
+      "url": "https://real-eod.mtak.hu/9947/1/archaeology_of_the_ottoman_period_in_hungary.pdf",
+      "note": "Budin Kapısı burcu fetih sonrasında katedralin koro taşlarıyla inşa edildi. Değirmeni ve su kaldırma düzenini koruyan kuzeybatı tabyası ise Başpiskopos Pál Várdai döneminde kuşatmadan önce yapıldı."
+    },
+    {
+      "id": "kiyi",
+      "title": "Edit Tari • Esztergom-Víziváros kazısı",
+      "url": "https://real.mtak.hu/43015/1/0208.2016.141.10.pdf",
+      "note": "Şekil 1–4, askerî harita, 1756 planı, 1595 görünümü ve kazı alanı. Tuna ile Küçük Tuna arasında kalan dar kıyı şeridi, sıcak kaynak ve 9 Ağustos 1543 tarihlemesi."
+    },
+    {
+      "id": "su",
+      "title": "Budapeşte Teknik Üniversitesi • Víziváros ve Kale Tepesi planı",
+      "url": "https://edu.epitesz.bme.hu/local/coursepublicity/mod/resource/view.php?id=3582",
+      "note": "2b, 2d, 2f ve 2m–n ile Verpech Kulesi, Budin Kapısı, burç, değirmen tabyası ve su tesisini ayırır. Miklós Oláh kaynak suyunun değirmeni çalıştırdığını anlatır."
+    },
+    {
+      "id": "arsiv",
+      "title": "Macaristan Ulusal Arşivi • 1595 tarihli Estergon planları",
+      "url": "https://mnl.gov.hu/mnl/ol/esztergom_0",
+      "note": "Modena Devlet Arşivi, Mappario Estense, Militare 131/1–5. Daha geç kuşatmanın ardından hazırlanan planlar saray ve Bakócz Şapeli için karşılaştırma sağlar."
+    },
+    {
+      "id": "tepe",
+      "title": "Macaristan Ulusal Anıtlar Kurulu • Várhegy és Víziváros",
+      "url": "https://nekb.gov.hu/nemzeti-emlekhelyek/esztergom/varhegy-es-vizivaros",
+      "note": "Orta Çağ katedrali, 1594–1595 tahribatı, XVIII–XIX. yüzyıl yıkımları ve bazilika için tepenin yaklaşık on metre alçaltılması."
+    },
+    {
+      "id": "kilise",
+      "title": "Visit Esztergom • Kale Tepesi kiliseleri",
+      "url": "https://visitesztergom.hu/en/sights/basilica-of-esztergom",
+      "note": "Eski katedralin bugünkü bazilika çevresindeki konumu, kuzeydeki Aziz İstefanos Kilisesi, kale şapeli ve 1823’te Bakócz Şapeli’nin sökülüp taşınması."
+    },
+    {
+      "id": "mimari",
+      "title": "Die Kathedrale Esztergom II • Aziz Adalbert Katedrali",
+      "url": "https://real.mtak.hu/91502/1/170.2018.59.1.3.pdf",
+      "note": "XII. yüzyıl yapı evreleri, nefler, doğu ucu ve koro. Orta Çağ katedralinin yerleşimi için mimari araştırma."
+    },
+    {
+      "id": "sapel",
+      "title": "Magyar Kurír • Bakócz Şapeli’nin beş yüz yılı",
+      "url": "https://www.magyarkurir.hu/hirek/oetszaz-eves-bakocz-kapolna-az-egyik-legnagyszerubb-magyar-reneszansz-epiteszeti-emlek",
+      "note": "1506–1511 arasında başpiskopos için yaptırılan Rönesans şapeli, 1543’te katedralin hasar görmesi, camiye dönüşmesi ve ayakta kalan şapelin mescit olarak kullanılması."
+    },
+    {
+      "id": "saray",
+      "title": "Macaristan Ulusal Müzesi • Estergon Kale Müzesi",
+      "url": "https://www.ace.hu/MNM/MA/eszter.html",
+      "note": "III. Béla devri konut kulesi ve şapel, 1256’da sarayın başpiskoposluğa bırakılması, 1450–1453 ve 1465–1472’deki değişiklikler, 1543’te Osmanlıların eline geçmesi."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "WGS84 konumları, kalıntılar ve akarsu izleri güncel haritadan alındı. Adlar, kullanım tarihleri ve eksik kesimler tarihî kaynaklara göre yorumlandı."
+    }
+  ],
+  "places": [
+    {
+      "id": "saray",
+      "name": "Başpiskoposluk Sarayı",
+      "point": [47.797986, 18.73693],
+      "model": "esztergom-palace",
+      "from": 1280,
+      "to": 1543.5,
+      "accuracy": "yaklaşık",
+      "note": "Kale Tepesi’nin güney ucunda III. Béla’nın konut kulesi ve şapelini içeren eski kraliyet sarayı. Başpiskoposlar XV. yüzyılda sarayı genişletti. Konum kale müzesi çevresindedir.",
+      "sources": [ "saray", "plan", "arsiv", "gravur", "osm" ],
+      "yaw": 3.02,
+      "osm": "relation/5931125"
+    },
+    {
+      "id": "eski-saray",
+      "name": "Osmanlı idaresindeki eski saray",
+      "point": [47.797986, 18.73693],
+      "model": "esztergom-palace",
+      "from": 1543.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Teslimle birlikte eski başpiskoposluk sarayı da Osmanlıların eline geçti. Simge, kuşatmada oluşan hasarları tek tek göstermeden eski yapının yerini belirtir.",
+      "sources": [ "saray", "plan", "arsiv", "fetih", "osm" ],
+      "yaw": 3.02,
+      "osm": "relation/5931125"
+    },
+    {
+      "id": "katedral",
+      "name": "Aziz Adalbert Katedrali",
+      "point": [47.799133, 18.736484],
+      "model": "esztergom-adalbert",
+      "from": 1280,
+      "to": 1543.5,
+      "accuracy": "yaklaşık",
+      "note": "Batıda Porta Speciosa, doğuda koro, güneyde 1506–1511 tarihli Bakócz Şapeli. İşaret eski kilisenin yerini bugünkü bazilika üzerinden yaklaşık gösterir. Büyük kubbeli yeni bazilika XIX. yüzyıla aittir.",
+      "sources": [ "plan", "tepe", "kilise", "mimari", "sapel", "osm" ],
+      "yaw": -1.57,
+      "osm": "way/77102132"
+    },
+    {
+      "id": "cami",
+      "name": "Eski katedral • cami ve Bakócz Şapeli",
+      "point": [47.799133, 18.736484],
+      "model": "esztergom-ruin",
+      "from": 1543.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuşatmada ağır hasar gören katedral camiye çevrildi. Sağlam kalan şapel mescit olarak kullanıldı. Şapel 1823’te sökülerek yeni bazilika için taşındı.",
+      "sources": [ "sapel", "tepe", "kilise", "arkeoloji", "osm" ],
+      "yaw": -1.57,
+      "osm": "way/77102132"
+    },
+    {
+      "id": "istefanos",
+      "name": "Aziz İstefanos Kilisesi",
+      "point": [47.799709, 18.736713],
+      "model": "stephen-chapel",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İlk şehit İstefanos’a adanan kilisenin yaklaşık yeri, eski katedralin kuzeyinde bugünkü bazilikanın kuzey kulesi yakınındadır. Kuşatmadan sonra yapının durumu belirsizdir.",
+      "sources": [ "kilise", "plan", "tepe", "osm" ],
+      "yaw": -1.57
+    },
+    {
+      "id": "su-kulesi",
+      "name": "Verpec Kulesi ve Tuna Kapısı",
+      "point": [47.799825, 18.733833],
+      "model": "esztergom-water",
+      "from": 1543,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kulenin yanında sıcak suyla çalışan değirmen ve kaleye su çıkaran düzen vardı. İşaret kuzeybatıdaki Değirmen Tabyası kalıntısındadır. Simge komşu kule ve geçidi birlikte gösterir.",
+      "sources": [ "su", "arkeoloji", "gravur", "kiyi", "osm" ],
+      "yaw": -1.33,
+      "osm": "node/4323307170"
+    },
+    {
+      "id": "burc",
+      "name": "Budin Kapısı Burcu",
+      "point": [47.797422, 18.737669],
+      "model": "esztergom-buda",
+      "from": 1543.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kanûnî’nin fetihten sonra tepenin güneyine yaptırdığı yuvarlak burç, Budin yolundaki kapıyı koruyordu. İnşaatta Aziz Adalbert’in yıkılan koro bölümünden taşlar kullanıldı.",
+      "sources": [ "arkeoloji", "su", "plan", "osm" ],
+      "yaw": 0.28,
+      "osm": "node/4321668293"
+    },
+    {
+      "id": "asagi",
+      "name": "Víziváros • Su Şehri",
+      "point": [47.797021, 18.735458],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kalenin altındaki yerleşimin batı ve güney duvarlarına Tuna’nın iki kolu ulaşıyordu. İşaret mahalleyi gösterir.",
+      "sources": [ "kiyi", "su", "gravur", "osm" ],
+      "yaw": 0,
+      "osm": "node/4070801484"
+    },
+    {
+      "id": "kapi",
+      "name": "Yukarı kale girişi",
+      "point": [47.798167, 18.737762],
+      "model": "esztergom-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yamaçtan saray ile katedral arasındaki avluya açılan giriş. Kayıp geçidin yeri plan ve mevcut doğu duvarına göre yaklaşık işaretlendi.",
+      "sources": [ "plan", "arsiv", "osm" ],
+      "yaw": 1.18
+    },
+    {
+      "id": "ada",
+      "name": "Adadaki kuşatma topları",
+      "point": [47.79532, 18.73337],
+      "model": "sziget-battery",
+      "from": 1543,
+      "to": 1543.5,
+      "accuracy": "temsili",
+      "note": "1543 tarihli ağaç baskıda Küçük Tuna’nın karşısındaki adada askerler ve toplar görünür. Mevzi ve donanım temsilîdir. Aynı topçu siperi tipi Zigetvar’da da kullanılır.",
+      "sources": [ "gravur", "kiyi", "fetih", "osm" ],
+      "yaw": 2.62
+    },
+    {
+      "id": "kaynak",
+      "name": "Doğudaki sıcak su kaynağı",
+      "point": [47.796142, 18.737596],
+      "model": null,
+      "from": 1543,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Víziváros’un doğu kenarındaki kaynak alanı. Yer için sonradan tahkim edilen Hévíz çevresi esas alındı. Daha geç savunma yapıları gösterilmez.",
+      "sources": [ "kiyi", "su", "osm" ],
+      "yaw": 0,
+      "osm": "node/4321668295"
+    }
+  ],
+  "water": [
+    [
+      [47.8095, 18.72935],
+      [47.808472, 18.72899],
+      [47.801023, 18.727561],
+      [47.796146, 18.727158],
+      [47.791881, 18.725265],
+      [47.789, 18.72333],
+      [47.789, 18.73124],
+      [47.792466, 18.731517],
+      [47.794941, 18.732677],
+      [47.796899, 18.733086],
+      [47.796073, 18.734344],
+      [47.795605, 18.737267],
+      [47.794953, 18.738707],
+      [47.79417, 18.738927],
+      [47.793604, 18.738643],
+      [47.790593, 18.736722],
+      [47.789, 18.73521],
+      [47.789, 18.73574],
+      [47.791062, 18.737454],
+      [47.794324, 18.739306],
+      [47.79516, 18.73893],
+      [47.795595, 18.738163],
+      [47.796202, 18.73481],
+      [47.796544, 18.734005],
+      [47.797312, 18.733361],
+      [47.800178, 18.733373],
+      [47.803635, 18.733951],
+      [47.805728, 18.734472],
+      [47.807601, 18.735421],
+      [47.8095, 18.73716],
+      [47.8095, 18.72935]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Tuna",
+      "point": [47.79845, 18.73056]
+    },
+    {
+      "name": "Küçük Tuna",
+      "point": [47.79599, 18.735561]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Kıyı mahallesi ve su tesisine geçiş",
+      "points": [
+        [47.796872, 18.736847],
+        [47.79707, 18.735831],
+        [47.797205, 18.735332],
+        [47.797723, 18.734936],
+        [47.798137, 18.734722],
+        [47.79873, 18.734538],
+        [47.799786, 18.734233],
+        [47.799825, 18.733833]
+      ],
+      "sources": [ "su", "kiyi", "gravur", "osm" ],
+      "from": 1543,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Mevcut sokakların doğrultusu izlenerek aşağı şehrin iki ucunu bağlayan yaklaşık yol."
+    },
+    {
+      "name": "Budin yolundan aşağı şehre",
+      "points": [
+        [47.796736, 18.741254],
+        [47.796786, 18.738725],
+        [47.796814, 18.737527],
+        [47.796872, 18.736847]
+      ],
+      "sources": [ "su", "plan", "kiyi", "osm" ],
+      "from": 1543,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yolun doğudan geldiği koridor. Kapının tam geçiş noktası belirsizdir."
+    },
+    {
+      "name": "Kaleye doğu yaklaşımı",
+      "points": [
+        [47.796814, 18.737527],
+        [47.797068, 18.738093],
+        [47.797616, 18.738239],
+        [47.798007, 18.73811],
+        [47.798167, 18.737762],
+        [47.798551, 18.736754]
+      ],
+      "sources": [ "plan", "su", "arsiv", "osm" ],
+      "from": 1543,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Budin yolundan eski kale girişine uzanan olası tırmanış."
+    },
+    {
+      "name": "Kale avlusu • saraydan batı kapısına",
+      "points": [
+        [47.797986, 18.73693],
+        [47.798551, 18.736754],
+        [47.798803, 18.736092],
+        [47.799109, 18.735849],
+        [47.799511, 18.736059],
+        [47.799709, 18.736713]
+      ],
+      "sources": [ "plan", "kilise", "saray", "osm" ],
+      "from": 1543,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Saray, Porta Speciosa ve kuzeydeki kilisenin konumlarından önerilen avlu bağlantısı. Geç dönem bazilika düzeni kullanılmadı."
+    },
+    {
+      "name": "Tuna kıyı kapısı yolu",
+      "points": [
+        [47.798515, 18.73419],
+        [47.798581, 18.734568]
+      ],
+      "sources": [ "gravur", "su", "osm" ],
+      "from": 1543,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Nehir yönünden kıyı mahallesine erişim. Baskı tek başına kesin bir kapı konumu vermez."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Yukarı kale • batı yamacı",
+      "points": [
+        [47.799934, 18.735016],
+        [47.798388, 18.736009],
+        [47.79832, 18.735872],
+        [47.797802, 18.736501],
+        [47.797474, 18.736584],
+        [47.797375, 18.736833]
+      ],
+      "sources": [ "plan", "tepe", "arsiv", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Tuna tarafındaki sarp yamaç boyunca korunan duvar izleri genelleştirildi."
+    },
+    {
+      "name": "Sarayın güney savunması",
+      "points": [
+        [47.797375, 18.736833],
+        [47.797435, 18.737173],
+        [47.797656, 18.737249]
+      ],
+      "sources": [ "plan", "arkeoloji", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yukarı kalenin güney ucu. Osmanlı burcunun çıkıntısı yalnız ikinci evrede eklenir."
+    },
+    {
+      "name": "Yukarı kale • doğu girişi ve kuzey hattı",
+      "points": [
+        [47.797656, 18.737249],
+        [47.798102, 18.737893],
+        [47.798167, 18.737762],
+        [47.798251, 18.737609],
+        [47.798575, 18.737989],
+        [47.798636, 18.737886],
+        [47.799107, 18.737933],
+        [47.799327, 18.738348],
+        [47.799477, 18.738384],
+        [47.799943, 18.738097],
+        [47.800325, 18.736424],
+        [47.799934, 18.735016]
+      ],
+      "sources": [ "plan", "tepe", "arsiv", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Sonraki kuşatmalar ve arazi tesviyesiyle değişen kesimler varsayımsal olarak birleştirildi."
+    },
+    {
+      "name": "Víziváros • Tuna kıyısı",
+      "points": [
+        [47.799934, 18.735016],
+        [47.800171, 18.734045],
+        [47.80017, 18.733817],
+        [47.799825, 18.733833],
+        [47.799244, 18.734194],
+        [47.798515, 18.73419],
+        [47.79847, 18.73404],
+        [47.798032, 18.734211],
+        [47.797896, 18.733897],
+        [47.797457, 18.733945],
+        [47.796858, 18.734476],
+        [47.796447, 18.735091]
+      ],
+      "sources": [ "kiyi", "arkeoloji", "su", "gravur", "osm" ],
+      "from": 1543,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Verpec ve Değirmen Tabyası’nın önünden güneydeki nehir koluna inen hattın yaklaşık izi."
+    },
+    {
+      "name": "Víziváros • Küçük Tuna kıyısı",
+      "points": [
+        [47.796447, 18.735091],
+        [47.796411, 18.735353],
+        [47.796293, 18.736299],
+        [47.796165, 18.736767],
+        [47.796036, 18.737703],
+        [47.796189, 18.737741],
+        [47.796638, 18.737547],
+        [47.797132, 18.73742],
+        [47.797435, 18.737173]
+      ],
+      "sources": [ "kiyi", "arkeoloji", "su", "osm" ],
+      "from": 1543,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Eski şehir duvarı ile tepe savunmasının bağlantısı. Daha sonraki ayrıntılı tabya düzeni eklenmedi."
+    },
+    {
+      "name": "Budin Kapısı • yuvarlak burç",
+      "points": [
+        [47.797435, 18.737173],
+        [47.797292, 18.737568],
+        [47.797323, 18.737743],
+        [47.797423, 18.73781],
+        [47.797524, 18.737732],
+        [47.797533, 18.737574],
+        [47.797656, 18.737249]
+      ],
+      "sources": [ "arkeoloji", "su", "osm" ],
+      "from": 1543.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yeni burcun güney yamacındaki yaklaşık çıkıntısı."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "kiyi", "gravur", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Tuna, adanın kuzey burnu ve Víziváros’un güneyinden dolaşan Küçük Tuna kolu. Kıyıların ana doğrultusu ve ada güncel haritadan alındı. Kıyı duvarları ve nehir genişliği 1543’te farklı olabilirdi."
+    }
+  ]
+}

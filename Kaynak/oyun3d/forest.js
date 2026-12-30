@@ -64,6 +64,7 @@ function vegetation(){
  }
  for(let j=0;j<2500;j++){
  const x=rndf(-5,942),y=rndf(30,792);
+ if(Math.abs(x-cargoStop[0])<67&&Math.abs(y-cargoStop[1])<26)continue;
  if(Math.abs(y-river(x))<28||[...plots,home,muster].some(([a,b])=>((x-a)/62)**2+((y-b)/32)**2<1))continue;
  let p=position(x,y,-.04);
  if(j%14===0)b.rock(p.x,p.y,p.z,.42,.33,.42,choose([0x81953b,0x608236,0x92924d,0x566c31]),0);

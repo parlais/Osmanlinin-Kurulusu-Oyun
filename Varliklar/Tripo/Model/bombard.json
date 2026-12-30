@@ -1,0 +1,15 @@
+{
+  "asset": "bombard",
+  "source_model_id": "01a2c5b9-698c-7ca4-a488-63fee1d44c4c",
+  "export_id": "01a2c5b9-84f5-79fb-8f30-64a401a4d6bf",
+  "task_id": "01a2c5b9-84ed-703a-bce5-43ddd290202b",
+  "bytes": 6178932,
+  "sha256": "4d7c329587823f1945d22b944770571010d858da92d682862744bce0082d19f6",
+  "triangles": 11146,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

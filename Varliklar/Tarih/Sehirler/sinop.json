@@ -1,0 +1,359 @@
+{
+  "id": "sinop",
+  "name": "Sinop",
+  "center": [42.02623, 35.14555],
+  "epochs": [
+    {
+      "year": 1495,
+      "label": "1495 sonrası • Göke hazırlıkları",
+      "focus": "kizak",
+      "scene": "tersane"
+    }
+  ],
+  "note": "Karadeniz’de çift limanlı yarımadanın en dar yerini surlar çevreliyordu. İzzeddin Keykâvus’un yaptırdığı iç kale batıda, ticaret ve ibadet yapıları doğudaydı. 1495, Kemal Reis’in Osmanlı hizmetine girdiği yıl. Burak Reis ile üstlendiği gökenin inşa sahnesi bu tarihin ardından gelen hazırlıkları gösterir. Bugünkü cezaevi ve dalgakıranlar gösterilmez.",
+  "sources": [
+    {
+      "id": "tersane",
+      "title": "TDV İslâm Ansiklopedisi • Kemal Reis",
+      "url": "https://islamansiklopedisi.org.tr/kemal-reis",
+      "note": "Osmanlı hizmetine girdiği tarih, Burak Reis ve Sinop’taki göke inşası."
+    },
+    {
+      "id": "kale",
+      "title": "Sinop’ta Selçuklu Mirası • İçkale ve Tersane",
+      "url": "https://unis.sinop.edu.tr/app_files/2025/12/Yayin_Pdf_21507_32914484.pdf",
+      "note": "İç kalenin güneyinde tersane, kuzeyinde depo ve Kale Camii. Kızakların yeri kesin bilinmiyor."
+    },
+    {
+      "id": "goz",
+      "title": "Kültür Portalı • Sinop İçkalesi",
+      "url": "https://www.kulturportali.gov.tr/turkiye/sinop/gezilecekyer/tarihi-cezaevi",
+      "note": "1214 sonrası iç surlar, on bir burç, güney bedeninde sonradan kapatılmış iki tersane kemeri."
+    },
+    {
+      "id": "sur",
+      "title": "Sinop İl Kültür ve Turizm Müdürlüğü • Kaleler",
+      "url": "https://sinop.ktb.gov.tr/TR-74872/kaleler.html",
+      "note": "Kıstak boyunca uzanan çevre surları ile kuzey, güney, doğu ve batı duvarları."
+    },
+    {
+      "id": "kent",
+      "title": "TDV İslâm Ansiklopedisi • Sinop",
+      "url": "https://islamansiklopedisi.org.tr/sinop",
+      "note": "Kent ve limanın dönemleri. Kapı adlarının bir bölümü daha sonraki anlatılarda yer alır."
+    },
+    {
+      "id": "cami",
+      "title": "Sinop İl Kültür ve Turizm Müdürlüğü • Camiler ve medreseler",
+      "url": "https://sinop.ktb.gov.tr/TR-74905/camiler-ve-medreseler.html",
+      "note": "Alâeddin Camii, avlu ve kubbeler ile 1375 kitabeli Saray Camii."
+    },
+    {
+      "id": "onarim",
+      "title": "TDV İslâm Ansiklopedisi • Alâeddin Camii ve Medresesi",
+      "url": "https://islamansiklopedisi.org.tr/alaeddin-camii-ve-medresesi",
+      "note": "1385 onarımı, kuzeydeki bölümler ve avlu köşesindeki Candaroğulları Türbesi."
+    },
+    {
+      "id": "medrese",
+      "title": "Kültür Portalı • Pervane Medresesi",
+      "url": "https://www.kulturportali.gov.tr/turkiye/sinop/gezilecekyer/pervane-medresesi",
+      "note": "Caminin kuzey girişinin karşısındaki medresenin açık avlu, iki eyvan ve revak düzeni."
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap katkıcıları • ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Yapı, sur ve kıyı izleri. İç kale 860055721, kıyı surları 888427366–370, kuzey surları 888489529–530. Modern liman dolguları sadeleştirildi. Temsili bağlantıda yararlanılan güncel yol izleri 114939086, 229858777, 777256913 ve 114980534."
+    }
+  ],
+  "places": [
+    {
+      "id": "kizak",
+      "name": "İçkale • Göke kızağı",
+      "point": [42.024249, 35.143312],
+      "model": "sinop-slip",
+      "from": 1495,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kızak, iç kalenin güneydeki tarihî tersane alanında temsilî olarak durur. Omurgası kurulmuş büyük gövde, çekek ve keresteler hazırlık aşamasını anlatır.",
+      "sources": [ "tersane", "kale", "goz", "osm" ],
+      "yaw": 0.108
+    },
+    {
+      "id": "kemer",
+      "name": "Tersane kemerleri",
+      "point": [42.023928, 35.143463],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İç kalenin güney surunda sonradan örülen iki kemer tersane ile deniz arasındaki bağlantıyı işaretler. İki gözün ayrı ayrı konumu bilinmiyor.",
+      "sources": [ "goz", "kale", "osm" ],
+      "yaw": 0.11
+    },
+    {
+      "id": "depo",
+      "name": "Kuzey avlusu • askerî depo",
+      "point": [42.025196, 35.142892],
+      "model": "warehouse",
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Araştırmalarda kuzey avlusunda anlatılan depoyu gösterir. Bu nokta belirli bir bina temeline bağlanamadı.",
+      "sources": [ "kale", "osm" ],
+      "yaw": 0.021
+    },
+    {
+      "id": "burc",
+      "name": "İç kale • kuzeybatı burcu",
+      "point": [42.0258655, 35.141424],
+      "model": "tower",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İç kalenin kuzeybatısındaki korunmuş burç izinde dönem tipi kule. Zindan ve cezaevi eklentileri sonraki dönemlere aittir.",
+      "sources": [ "goz", "kale", "osm" ],
+      "yaw": -0.43,
+      "osm": "way/860055719"
+    },
+    {
+      "id": "alaeddin",
+      "name": "Alâeddin Camii ve avlusu",
+      "point": [42.0264956, 35.1482812],
+      "model": "sinop-alaeddin",
+      "from": 1385,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Selçuklu camisinin Candaroğulları onarımı sonrasındaki görünüşü. Kuzeyde geniş avlu, köşede türbe, güneyde enine harim bulunur.",
+      "sources": [ "onarim", "cami", "osm" ],
+      "yaw": -2.961,
+      "osm": "way/229858778"
+    },
+    {
+      "id": "pervane",
+      "name": "Pervane Medresesi",
+      "point": [42.0270352, 35.148169],
+      "model": "sinop-pervane",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1262’deki ikinci fethi anmak için kurulan medrese Alâeddin Camii’nin kuzey kapısına bakar. İki eyvan, mermer taçkapı ve açık avlu korunmuştur.",
+      "sources": [ "medrese", "onarim", "osm" ],
+      "yaw": 0.15,
+      "osm": "relation/3322529"
+    },
+    {
+      "id": "saray",
+      "name": "Saray Mescidi",
+      "point": [42.025036, 35.1494579],
+      "model": "mosque",
+      "from": 1375,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kapı kitabesi yapıyı Candaroğlu Celâleddin Bayezid dönemine tarihler. Tek kubbeli kesme taş mescit, dönem tipi simgeyle gösterilir.",
+      "sources": [ "cami", "osm" ],
+      "yaw": -3.09,
+      "osm": "way/889455110"
+    },
+    {
+      "id": "dogu",
+      "name": "Doğu suru • liman köşesi",
+      "point": [42.024386, 35.150781],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Güney surunun yarımada tarafındaki kuzey–güney duvarına kavuştuğu kesim. Liman önündeki uzun bedenin tamamı tek bir kule gibi çizilmedi.",
+      "sources": [ "sur", "kent", "osm" ],
+      "yaw": -0.068
+    },
+    {
+      "id": "iskele",
+      "name": "İç liman • yükleme yeri",
+      "point": [42.02432, 35.147547],
+      "model": "dock",
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Korunaklı güney limanında yükleme işlevi. Ahşap iskelenin biçimi ve bağlantı noktası yaklaşık. Sonraki mendirekler gösterilmez.",
+      "sources": [ "kent", "sur", "osm" ],
+      "yaw": 0.112
+    }
+  ],
+  "water": [
+    [
+      [42.017118, 35.134488],
+      [42.018715, 35.135735],
+      [42.021676, 35.138204],
+      [42.022255, 35.138831],
+      [42.023677, 35.141063],
+      [42.02364, 35.141551],
+      [42.023666, 35.142192],
+      [42.023618, 35.142996],
+      [42.023743, 35.143791],
+      [42.023823, 35.14498],
+      [42.023975, 35.146539],
+      [42.024123, 35.147183],
+      [42.024236, 35.148155],
+      [42.024082, 35.148584],
+      [42.024077, 35.148756],
+      [42.023732, 35.150558],
+      [42.023528, 35.151951],
+      [42.021532, 35.155205],
+      [42.021321, 35.155764],
+      [42.020879, 35.157617],
+      [42.020136, 35.159832],
+      [42.017525, 35.169429],
+      [42.012, 35.174],
+      [42.012, 35.129]
+    ],
+    [
+      [42.02359, 35.125271],
+      [42.024349, 35.13216],
+      [42.025192, 35.137088],
+      [42.025633, 35.139256],
+      [42.026344, 35.140066],
+      [42.026522, 35.14097],
+      [42.026542, 35.142864],
+      [42.026768, 35.144413],
+      [42.027209, 35.145137],
+      [42.027654, 35.145711],
+      [42.02779, 35.146042],
+      [42.028255, 35.146151],
+      [42.028644, 35.146521],
+      [42.029192, 35.146906],
+      [42.029575, 35.148216],
+      [42.029848, 35.149516],
+      [42.030964, 35.151999],
+      [42.030796, 35.15337],
+      [42.03118, 35.154941],
+      [42.032801, 35.157577],
+      [42.03691, 35.164],
+      [42.0395, 35.165],
+      [42.0395, 35.121]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "İç liman",
+      "point": [42.022489, 35.146421]
+    },
+    {
+      "name": "Dış liman",
+      "point": [42.028199, 35.14258]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Cami ve medrese kapıları",
+      "points": [
+        [42.026722, 35.148216],
+        [42.026799, 35.148184],
+        [42.026886, 35.148164]
+      ],
+      "sources": [ "medrese", "cami", "osm" ],
+      "from": 1385,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Medrese girişi ile avlunun kuzey kapısı karşı karşıya. Kısa bağlantının izlediği çizgi yaklaşıktır."
+    },
+    {
+      "name": "Alâeddin’den Saray Mescidi’ne",
+      "points": [
+        [42.026799, 35.148184],
+        [42.0268915, 35.1486212],
+        [42.0265437, 35.1487075],
+        [42.0261934, 35.1487733],
+        [42.0262143, 35.1489088],
+        [42.0258806, 35.1490547],
+        [42.0257871, 35.1492475],
+        [42.0254157, 35.149451],
+        [42.0251499, 35.149517]
+      ],
+      "sources": [ "kent", "cami", "medrese", "osm" ],
+      "from": 1495,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Avlu kapılarının karşısından doğuya, oradan Saray Mescidi’ne inen bir bağlantı. Bugünkü Batur, İncendayı ve Yokuşbaşı doğrultuları izlendi. 1495’teki sokak dönüşlerini ve ev yerlerini bilmiyoruz."
+    }
+  ],
+  "walls": [
+    {
+      "name": "İç kale • güney avlusu",
+      "points": [
+        [42.025123, 35.143509],
+        [42.025305, 35.143597],
+        [42.025266, 35.142065],
+        [42.025195, 35.141887],
+        [42.024946, 35.142002],
+        [42.024694, 35.142248],
+        [42.024314, 35.142735],
+        [42.023737, 35.143023],
+        [42.023928, 35.143463],
+        [42.024227, 35.143758],
+        [42.024696, 35.143911],
+        [42.025123, 35.143509]
+      ],
+      "sources": [ "kale", "goz", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "860055721 numaralı duvarın ana kırıkları. Kemerler günümüzde kapalı."
+    },
+    {
+      "name": "Kuzey bedeni",
+      "points": [
+        [42.026329, 35.140693],
+        [42.026426, 35.14108],
+        [42.026191, 35.141915],
+        [42.026269, 35.142923],
+        [42.02635, 35.143449],
+        [42.026535, 35.144404],
+        [42.026919, 35.145217],
+        [42.027591, 35.14577],
+        [42.027807, 35.146135],
+        [42.028317, 35.146295],
+        [42.028565, 35.146551],
+        [42.028911, 35.146785],
+        [42.029238, 35.147499],
+        [42.029625, 35.148939]
+      ],
+      "sources": [ "sur", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "888427370, 234532612 ve 888489529–530 numaralı izler arasındaki kısa kesintiler yaklaşık tamamlandı."
+    },
+    {
+      "name": "Güney bedeni ve doğu duvarı",
+      "points": [
+        [42.024361, 35.14412],
+        [42.024466, 35.144484],
+        [42.024803, 35.145746],
+        [42.024453, 35.146348],
+        [42.024518, 35.146883],
+        [42.02456, 35.147005],
+        [42.024699, 35.14744],
+        [42.024874, 35.148188],
+        [42.024803, 35.149969],
+        [42.024647, 35.150348],
+        [42.024386, 35.150781],
+        [42.025047, 35.150845],
+        [42.025749, 35.151016],
+        [42.026467, 35.150637]
+      ],
+      "sources": [ "sur", "kent", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "888427366–368, 229855105 ve 889455119 numaralı duvar kesimleri. Açıklıkların ve kayıp kesimlerin güzergâhı yaklaşık."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "kent", "sur", "goz", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Kuzey ve güney kıyılarında yeni mendirekler, marina ve açık deniz dolgu uçları çıkarıldı. İki koyun XV. yüzyıldaki su sınırı yaklaşık."
+    }
+  ]
+}

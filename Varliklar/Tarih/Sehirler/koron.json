@@ -1,0 +1,258 @@
+{
+  "id": "koron",
+  "name": "Koron",
+  "center": [36.795173, 21.961962],
+  "epochs": [
+    {
+      "year": 1500,
+      "label": "Ağustos 1500 • Modon’un ardından teslim",
+      "focus": "kuzey",
+      "scene": "modon-koron"
+    }
+  ],
+  "note": "Koron, Mora’dan doğuya giden gemilerin uğradığı Venedik limanlarından biriydi. Modon’un düşmesinden sonra kent halkı teslim oldu. Kesit, kuzey kapısı ile zeytinyağı ticaretinin yapıldığı dış mahalleyi gösterir.",
+  "sources": [
+    {
+      "id": "plan",
+      "title": "Yunanistan Kültür Bakanlığı • Koroni, The Castle, The Gates, The Interior",
+      "url": "https://castleroute.culture.gov.gr/en/koroni",
+      "note": "Birinci Venedik döneminin liman mahallesi ve Meryem Ana Katedrali, iki çevrili alan, Livadia, ana giriş ve 1500 teslimi."
+    },
+    {
+      "id": "efor",
+      "title": "Messinia Eski Eserler Müdürlüğü • Kastro Koronis",
+      "url": "https://www.efamess.gr/en/pois/kastro-koronis",
+      "note": "Erken üç nefli piskoposluk bazilikasının inşa ve onarım evreleri."
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap katkıcıları • ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Kuzey ile doğu geçitleri ve surların yaşayan izleri, Agia Sophia çevresindeki kalıntılar ve yarımadanın kıyısı. Dış mahallenin parselleri bilinmiyor. Temsili bağlantıda yararlanılan güncel yol izleri 450188358, 230340064, 26594579, 26594578, 30092675, 450226912 ve 1533557636."
+    }
+  ],
+  "places": [
+    {
+      "id": "kuzey",
+      "name": "Kuzey Kapısı",
+      "point": [36.7956199, 21.9623422],
+      "model": "koroni-gate",
+      "from": 1500,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Liman tarafından çıkılan kuleli giriş. Özenle işlenmiş kireç taşı kemer ilk Venedik devrine atfedilir. Önündeki muhtemel Osmanlı eklentisi gösterilmedi.",
+      "sources": [ "plan", "osm" ],
+      "yaw": -2.689,
+      "osm": "node/4469986595"
+    },
+    {
+      "id": "meryem",
+      "name": "Meryem Ana Katedrali",
+      "point": [36.79429, 21.961807],
+      "model": "koroni-mary",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Eski üç nefli bazilika, Venedik döneminin Latin katedraliydi. Teslimden sonra camiye çevrildi. Küçük Agia Sophia Kilisesi büyük bazilikanın kuzeydoğu köşesinde kalır.",
+      "sources": [ "plan", "efor", "osm" ],
+      "yaw": -1.52,
+      "osm": "node/7189032833"
+    },
+    {
+      "id": "borgo",
+      "name": "Liman mahallesi • Borgo",
+      "point": [36.79731, 21.958912],
+      "model": "koroni-borgo",
+      "from": 1500,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Sur dışındaki mahalle limana uzanıyordu. Zeytinyağı ihracı ve hacı taşıyan gemiler bu iskeleleri canlı tutuyordu. Tek tek depoların yerleri bilinmiyor.",
+      "sources": [ "plan", "osm" ],
+      "yaw": 3.131
+    },
+    {
+      "id": "dogu",
+      "name": "Livadia Kapısı",
+      "point": [36.7949347, 21.9635284],
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğu duvarından ekili araziye çıkan geçit. Duvarın sonraki evrelerinden önceki eşik aynı kesimde aranır.",
+      "sources": [ "plan", "osm" ],
+      "yaw": 1.33,
+      "osm": "node/5663844151"
+    },
+    {
+      "id": "ic",
+      "name": "Batı iç kalesi",
+      "point": [36.794963, 21.960688],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yarımadanın yüksek batı kesimindeki küçük çevrili alan, olasılıkla Bizans kalesinin çekirdeğiydi. Sonraki sekizgen kule henüz yoktu.",
+      "sources": [ "plan", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "livadia",
+      "name": "Livadia tarlaları",
+      "point": [36.794021, 21.965252],
+      "from": 1500,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Surların dışında kalan yarımada ucunda halkın ekip biçtiği alan. İşaret tek bir tarlayı değil tarım bölgesini gösterir.",
+      "sources": [ "plan", "osm" ],
+      "yaw": 0
+    }
+  ],
+  "water": [
+    [
+      [36.786, 21.948],
+      [36.791412, 21.954735],
+      [36.793649, 21.960246],
+      [36.793482, 21.960775],
+      [36.793171, 21.961092],
+      [36.793059, 21.960938],
+      [36.793136, 21.961271],
+      [36.79292, 21.96128],
+      [36.79295, 21.961892],
+      [36.792787, 21.962033],
+      [36.793218, 21.963097],
+      [36.793156, 21.963397],
+      [36.79347, 21.963379],
+      [36.793586, 21.963668],
+      [36.792811, 21.96502],
+      [36.792685, 21.964874],
+      [36.792696, 21.966569],
+      [36.793416, 21.966998],
+      [36.794618, 21.966936],
+      [36.795127, 21.965768],
+      [36.794783, 21.965038],
+      [36.794967, 21.96438],
+      [36.795341, 21.963854],
+      [36.795614, 21.964023],
+      [36.796468, 21.96359],
+      [36.79656, 21.963123],
+      [36.796156, 21.961946],
+      [36.796191, 21.961219],
+      [36.79696, 21.960457],
+      [36.797426, 21.960614],
+      [36.797416, 21.95796],
+      [36.797362, 21.955108],
+      [36.79777, 21.954097],
+      [36.804, 21.948],
+      [36.805, 21.977],
+      [36.786, 21.977]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Messinia Körfezi",
+      "point": [36.79696, 21.96445]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Borgo’dan Kuzey Kapısı’na",
+      "points": [
+        [36.7969089, 21.9590008],
+        [36.7966724, 21.9595776],
+        [36.7964799, 21.9600279],
+        [36.7962609, 21.9605648],
+        [36.7960606, 21.9604611],
+        [36.7958624, 21.9608483],
+        [36.7958738, 21.961201],
+        [36.7957271, 21.96157],
+        [36.7956428, 21.9618738],
+        [36.7956739, 21.9622151],
+        [36.7956199, 21.9623422]
+      ],
+      "sources": [ "plan", "osm" ],
+      "from": 1500,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Liman mahallesinden surun kuzey girişine yaklaşımı gösterir. Bugünkü yokuş ve basamaklı geçitler topografyaya dayanak sağlar. 1500’deki yol kırıkları, merdivenler ve ev parselleri bilinmiyor."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Venedik çevre duvarı",
+      "points": [
+        [36.794128, 21.961351],
+        [36.793997, 21.961503],
+        [36.793944, 21.961447],
+        [36.793742, 21.961626],
+        [36.793612, 21.961902],
+        [36.793536, 21.961886],
+        [36.793394, 21.962039],
+        [36.793318, 21.962415],
+        [36.793342, 21.962737],
+        [36.793447, 21.962814],
+        [36.793458, 21.963084],
+        [36.793534, 21.963101],
+        [36.793785, 21.963521],
+        [36.794125, 21.963533],
+        [36.794655, 21.963405],
+        [36.795245, 21.963609],
+        [36.795664, 21.963631],
+        [36.795784, 21.963447],
+        [36.796171, 21.963359],
+        [36.79587, 21.963018],
+        [36.79562, 21.962342],
+        [36.795453, 21.961746],
+        [36.795475, 21.961561],
+        [36.795521, 21.961555],
+        [36.795434, 21.961205]
+      ],
+      "sources": [ "plan", "osm" ],
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "82632518 ve 616573961 çizgileri üzerinden doğu mahallesinin kara ve deniz cepheleri. Daha geç tarihli büyük top burçları ayrıntılandırılmadı."
+    },
+    {
+      "name": "Batı iç kalesinin suru",
+      "points": [
+        [36.794164, 21.961343],
+        [36.794311, 21.961092],
+        [36.794347, 21.961026],
+        [36.794518, 21.960676],
+        [36.794551, 21.960607],
+        [36.794937, 21.959888],
+        [36.795161, 21.959835],
+        [36.79525, 21.960576],
+        [36.795434, 21.961205]
+      ],
+      "sources": [ "plan", "osm" ],
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "616573953, 616573956 ve 616573955 üzerinden batı duvarının çok evreli izi. Venedik dönemindeki dış hat kesin değil."
+    },
+    {
+      "name": "İki avlu arasındaki duvar",
+      "points": [
+        [36.795434, 21.961205],
+        [36.795315, 21.961473],
+        [36.794928, 21.961509],
+        [36.794871, 21.961524],
+        [36.7945, 21.9616],
+        [36.794448, 21.961586],
+        [36.794283, 21.961467]
+      ],
+      "sources": [ "plan", "osm" ],
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "616573953, 616573954 ve 616578083 boyunca daha eski iç bölüm ile doğudaki Venedik genişlemesini ayıran hat. Küçük geçidin tam yeri bilinmiyor."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "plan", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Yarımadanın denizle çevrili üç yüzü 75395403 kıyı hattından genelleştirildi. Kuzey limanının modern mendireği çıkarıldı. 1500 kıyısının ayrıntısı belirsiz."
+    }
+  ]
+}

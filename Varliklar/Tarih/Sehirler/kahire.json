@@ -1,0 +1,460 @@
+{
+  "id": "kahire",
+  "name": "Kahire",
+  "center": [30.0425, 31.25707],
+  "epochs": [
+    {
+      "year": 1517,
+      "label": "Ridâniye günleri",
+      "focus": "kale",
+      "scene": "ridaniye"
+    },
+    {
+      "year": 1517.5,
+      "label": "Osmanlı idaresi",
+      "focus": "zuveyle",
+      "scene": "kahire"
+    }
+  ],
+  "note": "Kuzeydeki Bâbülfütûh ile güneydeki Bâbüzüveyle arasındaki çarşı omurgası, Ezher çevresi ve güneydoğudaki kale bir arada. Memlüklerin şehri eski Fâtımî surlarını çoktan aşmıştı. Nil’in kolları ve surlardaki boşluklar yaklaşık çizildi. Bugünkü Muhammed Ali Camii bu dönemde yoktur.",
+  "sources": [
+    {
+      "id": "kent",
+      "title": "UNESCO · Tarihî Kahire",
+      "url": "https://whc.unesco.org/en/list/89/",
+      "note": "Fâtımî şehrinin Eyyûbî ve Memlük dönemlerindeki genişlemesi."
+    },
+    {
+      "id": "harita",
+      "title": "IFAO · Kahire harita koleksiyonu",
+      "url": "https://www.ifao.egnet.net/archives-scientifiques/inventaires/cartotheque/cartes-du-caire",
+      "note": "Enstitünün tanımladığı tarihî şehir haritası değişik asırlardaki mahalleleri bir arada ele alır."
+    },
+    {
+      "id": "eksen",
+      "title": "Mısır Turizm ve Eski Eserler Bakanlığı · El-Muiz Caddesi",
+      "url": "https://egymonuments.gov.eg/en/archaeological-sites/al-muizz-street",
+      "note": "Fâtımî kuzey ve güney kapıları arasındaki ana yol."
+    },
+    {
+      "id": "kapilar",
+      "title": "Archnet · Bâbülfütûh",
+      "url": "http://archnet.org/sites/2180",
+      "note": "Bedr el-Cemâlî’nin surları ve üç kapısı."
+    },
+    {
+      "id": "burclar",
+      "title": "Ahmet Ali Bayhan · Eyyubiler Devrinden Günümüze Kahire Kalesi’nin Mimari Gelişimi ve Önemi",
+      "url": "https://dergipark.org.tr/tr/download/article-file/322631",
+      "note": "Ordu Üniversitesi Sosyal Bilimler Araştırmaları Dergisi, 7/2, 2017, s. 123, şekil 2. William Lyster’den aktarılan planda Eyyûbî çekirdeğinin surları ve daha geç yapılar aynı paftadadır. Burç adları ve biçimleri için s. 124–126."
+    },
+    {
+      "id": "kale",
+      "title": "Mısır Turizm ve Eski Eserler Bakanlığı · Kahire Kalesi",
+      "url": "https://egymonuments.gov.eg/en/archaeological-sites/cairo-citadel",
+      "note": "Selâhaddin’in kalesinin Mukattam sırtlarındaki yeri."
+    },
+    {
+      "id": "zuveyle",
+      "title": "Mısır Turizm ve Eski Eserler Bakanlığı · Bâbüzüveyle",
+      "url": "https://egymonuments.gov.eg/en/monuments/bab-zuweila",
+      "note": "1092 tarihli kapı ve 15. yüzyıl minareleri."
+    },
+    {
+      "id": "tom",
+      "title": "TDV · Tomanbay",
+      "url": "https://islamansiklopedisi.org.tr/tomanbay",
+      "note": "1517’de şehirdeki mücadeleler ve Bâbüzüveyle."
+    },
+    {
+      "id": "ezher",
+      "title": "Discover Islamic Art · Ezher Camii",
+      "url": "https://islamicart.museumwnf.org/database_item.php?id=monuments;ISL;eg;Mon01;3;en",
+      "note": "Kayıtbay’ın ve Gûrî’nin minareleri ile sonraki ekler."
+    },
+    {
+      "id": "hasan",
+      "title": "Mısır Turizm ve Eski Eserler Bakanlığı · Sultan Hasan",
+      "url": "https://egymonuments.gov.eg/en/monuments/mosque-and-madrasa-of-sultan-hasan",
+      "note": "Cami ve medrese avlusunun düzeni."
+    },
+    {
+      "id": "kubbe",
+      "title": "Doris Behrens-Abouseif · Islamic Architecture in Cairo",
+      "url": "https://archive.org/stream/islamicarchitectureincairo/Islamic%20Architecture%20In%20Cairo_djvu.txt",
+      "note": "1661’de çöken eski ahşap kubbenin tasviri."
+    },
+    {
+      "id": "tulun",
+      "title": "Archnet · Tolunoğlu Ahmed Camii",
+      "url": "https://www.archnet.org/sites/1522?media_content_id=33466",
+      "note": "Dış avlu ve Memlük döneminde yenilenen sarmal minare."
+    },
+    {
+      "id": "kalavun",
+      "title": "Archnet · Kalavun Külliyesi",
+      "url": "https://next.archnet.org/sites/1551",
+      "note": "Külliyenin 1284–1285 tarihli kuruluşu ve türbe kubbesinin değişmesi."
+    },
+    {
+      "id": "han",
+      "title": "Mısır Turizm ve Eski Eserler Bakanlığı · Gûrî Hanı",
+      "url": "https://egymonuments.gov.eg/monuments/al-ghuri-s-wikala",
+      "note": "1503–1504 yıllarında kurulan ticaret yapısı."
+    },
+    {
+      "id": "nasr-kapi",
+      "title": "Mısır Turizm ve Eski Eserler Bakanlığı · Bâbünnasr",
+      "url": "https://egymonuments.gov.eg/monuments/bab-al-nasr",
+      "note": "Köşeli burçlar ve kalkan kabartmaları kapının kuzey cephesini ayırt eder."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "kale",
+      "name": "Kal‘atülcebel",
+      "point": [30.029326, 31.262115],
+      "model": "cairo-citadel",
+      "from": 1400,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Mukattam sırtlarındaki hükümet merkezi. Kale içindeki Nâsır Muhammed Camii ve Memlük saray çevresi tek simgede toparlandı. 19. yüzyılın yüksek kubbeleri burada yer almıyor.",
+      "sources": [ "burclar", "kent", "kale", "osm" ],
+      "yaw": -2.21,
+      "osm": "way/24908286"
+    },
+    {
+      "id": "ezher",
+      "name": "Ezher Camii",
+      "point": [30.045734, 31.262676],
+      "model": "cairo-azhar",
+      "from": 1510,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Fâtımî devrinden gelen yapıyı Kayıtbay ve Gûrî çağlarının minareleriyle gösteriyoruz. 1753 ekleri bu kesitte görünmüyor.",
+      "sources": [ "ezher", "kent", "osm" ],
+      "yaw": -2.45,
+      "osm": "way/24749059"
+    },
+    {
+      "id": "zuveyle",
+      "name": "Bâbüzüveyle",
+      "point": [30.042821, 31.25785],
+      "model": "cairo-zuweila",
+      "from": 1421,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1092’de inşa edilen güney kapısının iki yuvarlak kulesine Müeyyed Şeyh Camii’nin minareleri oturur. Tomanbay 13 Nisan 1517’de bu kapıda idam edildi.",
+      "sources": [ "zuveyle", "tom", "eksen", "osm" ],
+      "yaw": -0.55,
+      "osm": "way/775853319"
+    },
+    {
+      "id": "hasan",
+      "name": "Sultan Hasan Medresesi",
+      "point": [30.032255, 31.256313],
+      "model": "cairo-hasan",
+      "from": 1370,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kalenin altındaki meydanda dört eyvanlı külliye. Türbenin 1661’de kaybolan yüksek ahşap kubbesi kaynaklardaki tasvire göre yorumlandı.",
+      "sources": [ "hasan", "kubbe", "osm" ],
+      "yaw": -1.72,
+      "osm": "way/24908268"
+    },
+    {
+      "id": "tulun",
+      "name": "Tolunoğlu Ahmed Camii",
+      "point": [30.028657, 31.249609],
+      "model": "cairo-tulun",
+      "from": 1296,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Şehrin güneybatısındaki geniş avlu ve sarmal minare. 9. yüzyıl camisinin minaresi Memlük Sultanı Lâçin dönemindeki biçimiyle gösteriliyor.",
+      "sources": [ "tulun", "osm" ],
+      "yaw": -2.31,
+      "osm": "relation/74081"
+    },
+    {
+      "id": "kalavun",
+      "name": "Kalavun Külliyesi",
+      "point": [30.049417, 31.260772],
+      "model": "cairo-qalawun",
+      "from": 1285,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Ana çarşı yolu üzerindeki 1284–1285 tarihli türbe, medrese ve hastane. Türbenin sonraki yüzyıllarda değişen örtüsü için erken biçime yakın bir yorum kullandık.",
+      "sources": [ "kalavun", "eksen", "osm" ],
+      "yaw": 1.23,
+      "osm": "relation/16842646"
+    },
+    {
+      "id": "futuh",
+      "name": "Bâbülfütûh",
+      "point": [30.055476, 31.263361],
+      "model": "cairo-futuh-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kuzey surunun yuvarlak kuleli kapısı. Şehrin ticaret omurgası buradan başlayarak güneye iner.",
+      "sources": [ "kapilar", "eksen", "osm" ],
+      "yaw": 2.43,
+      "osm": "way/34204554"
+    },
+    {
+      "id": "nasr",
+      "name": "Bâbünnasr",
+      "point": [30.054215, 31.265018],
+      "model": "cairo-nasr-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kuzeydoğudaki ikinci büyük kapı. Fâtımî kuzey savunmasının Bâbülfütûh ile birlikte ayakta kalan bölümlerinden. Köşeli burçların üzerindeki kabartmalarda kalkanlar seçiliyor.",
+      "sources": [ "nasr-kapi", "kapilar", "zuveyle", "osm" ],
+      "yaw": 2.43,
+      "osm": "way/1253190280"
+    },
+    {
+      "id": "han",
+      "name": "Gûrî Hanı",
+      "point": [30.045673, 31.260874],
+      "model": "inn",
+      "from": 1504,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kansu Gavri’nin 1503–1504’te yaptırdığı ticaret yapısı. Konumun üzerinde avlu işlevini anlatan temsili han modeli var.",
+      "sources": [ "han", "eksen", "osm" ],
+      "yaw": -2.18,
+      "osm": "way/29973724"
+    },
+    {
+      "id": "meydan",
+      "name": "Kale meydanı",
+      "point": [30.03155, 31.25755],
+      "model": null,
+      "from": 1400,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kaleye çıkan yolun Sultan Hasan yapılarıyla buluştuğu geniş alan. 1517’deki meydanın kenar çizgisi tam olarak bilinmiyor.",
+      "sources": [ "kale", "hasan", "tom" ],
+      "yaw": 0
+    }
+  ],
+  "water": [
+    [
+      [30.125, 31.232],
+      [30.077, 31.2295],
+      [30.0607, 31.2288],
+      [30.0493, 31.23075],
+      [30.04372, 31.23139],
+      [30.03704, 31.23043],
+      [30.0298, 31.23219],
+      [30.01866, 31.23124],
+      [30.0022, 31.22918],
+      [29.9828, 31.22158],
+      [29.9674, 31.22252],
+      [29.9674, 31.2166],
+      [29.9942, 31.22172],
+      [30.01602, 31.22584],
+      [30.03045, 31.22613],
+      [30.03757, 31.2259],
+      [30.04652, 31.22657],
+      [30.06843, 31.22222],
+      [30.1014, 31.22525],
+      [30.125, 31.2278]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Nil",
+      "point": [30.043, 31.22926]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Kasaba · büyük çarşı yolu",
+      "points": [
+        [30.055476, 31.263361],
+        [30.05411, 31.26275],
+        [30.05257, 31.26191],
+        [30.05043, 31.26143],
+        [30.04948, 31.26106],
+        [30.04789, 31.26077],
+        [30.04659, 31.26038],
+        [30.04541, 31.25958],
+        [30.04426, 31.25884],
+        [30.042821, 31.25785]
+      ],
+      "sources": [ "eksen", "kapilar", "kalavun", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Ezher kolu",
+      "points": [
+        [30.04659, 31.26038],
+        [30.04639, 31.26166],
+        [30.045734, 31.262676]
+      ],
+      "sources": [ "ezher", "han", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kapıdan kaleye",
+      "points": [
+        [30.042821, 31.25785],
+        [30.0419, 31.25723],
+        [30.0402, 31.25615],
+        [30.0389, 31.25551],
+        [30.03581, 31.25592],
+        [30.03316, 31.25705],
+        [30.03155, 31.25755],
+        [30.03098, 31.2581]
+      ],
+      "sources": [ "kale", "kent", "tom", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Güney mahalleleri",
+      "points": [
+        [30.03155, 31.25755],
+        [30.03172, 31.25545],
+        [30.032048, 31.253416],
+        [30.03074, 31.25186],
+        [30.02949, 31.25097],
+        [30.028657, 31.249609]
+      ],
+      "sources": [ "kent", "hasan", "tulun", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kuzey kapıları",
+      "points": [
+        [30.054215, 31.265018],
+        [30.0536, 31.26434],
+        [30.05257, 31.26191]
+      ],
+      "sources": [ "eksen", "kapilar", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Kuzey ve doğu surları",
+      "points": [
+        [30.056128, 31.260613],
+        [30.056456, 31.261394],
+        [30.05582, 31.262803],
+        [30.055476, 31.263361],
+        [30.054215, 31.265018],
+        [30.053772, 31.264841],
+        [30.052492, 31.267978],
+        [30.052059, 31.269622],
+        [30.051775, 31.270726],
+        [30.049649, 31.269812],
+        [30.048368, 31.2692],
+        [30.047119, 31.268452],
+        [30.046318, 31.268106],
+        [30.044789, 31.267196],
+        [30.043325, 31.265078],
+        [30.042136, 31.264039],
+        [30.040396, 31.262509],
+        [30.038584, 31.2615],
+        [30.035282, 31.260654],
+        [30.03209, 31.25964]
+      ],
+      "sources": [ "kent", "kapilar", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "method": {
+    "note": "Lyster’in kale planındaki yedi burç ve geçit güncel yapı izleriyle eşlendi. Hesaba katılmayan altı burçta fark 1,8–14,8 m arasında. Bu değerler yalnız kalenin kuzeydoğu bölümünü kapsar. Plandaki sonraki yapılar 1517’ye taşınmadı. Kale dışındaki mahallelere ve meydana bu dönüşüm uygulanmadı.",
+    "sources": [
+      "burclar",
+      "harita",
+      "osm"
+    ],
+    "controls": [
+      "way/1238606988",
+      "way/1238606987",
+      "way/1230328825",
+      "way/1238606996",
+      "way/1238606994",
+      "way/1238606992",
+      "way/1238606991"
+    ]
+  },
+  "registration": {
+    "source": "burclar",
+    "page": 123,
+    "figure": 2,
+    "frame": "961 × 590 px, PDF 3. sayfa, gömülü görüntü 38 0, sol üst (0,0)",
+    "method": "affine",
+    "meters": [110853, 96445],
+    "unit": "px",
+    "anchors": [
+      {
+        "name": "Mukattam Burcu",
+        "pixel": [180, 410],
+        "point": [30.0291962, 31.2616557],
+        "osm": "way/1238606988"
+      },
+      {
+        "name": "Kırk Yılan Burcu",
+        "pixel": [331, 433],
+        "point": [30.0291935, 31.2628292],
+        "osm": "way/1238606987"
+      },
+      {
+        "name": "Turfa Burcu",
+        "pixel": [429, 469],
+        "point": [30.0291479, 31.2636172],
+        "osm": "way/1230328825"
+      },
+      {
+        "name": "Muballat Burcu",
+        "pixel": [575, 547],
+        "point": [30.0288695, 31.2648421],
+        "osm": "way/1238606996"
+      },
+      {
+        "name": "Doğu geçidi · İmam Burcu",
+        "pixel": [717, 358],
+        "point": [30.030322, 31.2655735],
+        "osm": "way/1238606994"
+      },
+      {
+        "name": "Haddad Burcu",
+        "pixel": [824, 202],
+        "point": [30.0315917, 31.2660405],
+        "osm": "way/1238606992"
+      },
+      {
+        "name": "Sahrâ Burcu",
+        "pixel": [679, 151],
+        "point": [30.0316543, 31.2648668],
+        "osm": "way/1238606991"
+      }
+    ],
+    "rms": 3.4,
+    "points": {}
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "asset": "rug",
+  "source_model_id": "01a2c585-3a08-7b75-ac0a-5baeec01300c",
+  "export_id": "01a2c585-66d1-78c8-b6c4-218dffc5e22d",
+  "task_id": "01a2c585-66c6-7ccb-b882-af5b341abe58",
+  "bytes": 7162468,
+  "sha256": "18b822360dbf7a5fba3f9fbc7f4c2047ad65aaee905db3008d41260f1f345e71",
+  "triangles": 11254,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

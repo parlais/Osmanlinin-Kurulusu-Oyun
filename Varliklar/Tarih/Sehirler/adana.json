@@ -1,0 +1,442 @@
+{
+  "id": "adana",
+  "name": "Adana",
+  "center": [36.98595, 35.33126],
+  "epochs": [
+    {
+      "year": 1488,
+      "label": "Çukurova cephesi · Köprü başı",
+      "focus": "kopru",
+      "scene": "cukurova"
+    },
+    {
+      "year": 1501,
+      "label": "Ramazanoğulları ve Eskicami’nin ilk evresi",
+      "focus": "konak",
+      "scene": "cukurova"
+    },
+    {
+      "year": 1541,
+      "label": "Ulu Cami ve medresenin tamamlanması",
+      "focus": "ulu",
+      "scene": "cukurova"
+    },
+    {
+      "year": 1558,
+      "label": "Yağ Camii’nin genişletilmesi",
+      "focus": "yag",
+      "scene": "cukurova"
+    }
+  ],
+  "note": "Taşköprü batıda kale kapısına açılıyordu. 1488’de kent Osmanlılarla Memlükler arasında yeniden el değiştirdi. Ramazanoğulları’nın konak, medrese ve camileri sonraki yıllarda köprü başının güneybatısında bir merkez oluşturdu.",
+  "method": {
+    "note": "Korunan yapılarda güncel envanter ve Archnet noktaları temel alındı. Kayıp kale ve kapı yaklaşık yerlerdir. Seyhan’ın modern kıyı izini kullandık. Eski yatağın genişliği ve taşkın sınırı bilinmiyor. Ağaçayırı muharebesinin hatları veya eski sur çevrimi için yeterli veri yok."
+  },
+  "sources": [
+    {
+      "id": "seyhan",
+      "title": "Seyhan Nehri · OpenStreetMap 4554068",
+      "url": "https://www.openstreetmap.org/way/4554068",
+      "note": "© OpenStreetMap katkıcıları · ODbL 1.0. Bugünkü su alanının Taşköprü çevresindeki kıyı çizgisi."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel kıyı verisi için kaynak ve kullanım koşulları."
+    },
+    {
+      "id": "adana",
+      "title": "TDV İslâm Ansiklopedisi · Adana",
+      "url": "https://islamansiklopedisi.org.tr/adana",
+      "note": "Tarihî kale, Seyhan ve Taşköprü çevresinin anlatımı."
+    },
+    {
+      "id": "savas",
+      "title": "TDV İslâm Ansiklopedisi · Kayıtbay",
+      "url": "https://islamansiklopedisi.org.tr/kayitbay",
+      "note": "16 Ağustos 1488’deki Ağaçayırı savaşı ve kentin yeniden Memlüklerin eline geçişi."
+    },
+    {
+      "id": "ramazan",
+      "title": "TDV İslâm Ansiklopedisi · Ramazanoğulları",
+      "url": "https://islamansiklopedisi.org.tr/ramazanogullari",
+      "note": "Adana’daki küçük mescit, üç katlı konak, medrese, Yağ Camii ve hamamların yapı evreleri."
+    },
+    {
+      "id": "kopru",
+      "title": "Adana İl Kültür ve Turizm Müdürlüğü · Taş Köprü",
+      "url": "https://adana.ktb.gov.tr/TR-231180/adana-tas-kopru.html",
+      "note": "Bugünkü köprünün ölçüleri ve kemerleri."
+    },
+    {
+      "id": "goz",
+      "title": "Adana’da Roma Dönemi Köprüsü · Taşköprü",
+      "url": "https://dergipark.org.tr/tr/download/article-file/50513",
+      "note": "Büyük kemerlerle tahliye gözlerinin ayrımı, kaynaklardaki sayı farkları ve onarımlar."
+    },
+    {
+      "id": "kopru-yer",
+      "title": "Kültür Envanteri · Taş Köprü",
+      "url": "https://kulturenvanteri.com/yer/tas-kopru-adana",
+      "note": "Seyhan üzerindeki geçişin bugünkü orta noktası."
+    },
+    {
+      "id": "kale",
+      "title": "Türkiye Turizm Ansiklopedisi · Adana Kalesi",
+      "url": "http://turkiyeturizmansiklopedisi.com/adana-kalesi",
+      "note": "Kare iç kale, dış sur ve batı köprü başındaki kapı."
+    },
+    {
+      "id": "kale-yer",
+      "title": "Kayalıbağ · Adana Kalesi yer kaydı",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJKcwD1sWPKBURMS4AaJf7fcQ",
+      "note": "Bugünkü kaydın işaret ettiği kesim. Sur planını veya iç kalenin merkezini belgelemiyor."
+    },
+    {
+      "id": "kapi",
+      "title": "Kültür Envanteri · Adana Kale Kapısı",
+      "url": "https://kulturenvanteri.com/yer/kale-kapisi-adana",
+      "note": "Köprünün kente uzandığı yakanın yaklaşık dayanağı."
+    },
+    {
+      "id": "akca",
+      "title": "TDV İslâm Ansiklopedisi · Akça Mescid",
+      "url": "https://islamansiklopedisi.org.tr/akca-mescid",
+      "note": "1409 önerisinin belirsizliği, 1540–41 vakfiyesi ve kare harimle sundurmanın dış ölçüleri."
+    },
+    {
+      "id": "akca-yer",
+      "title": "Kültür Envanteri · Akça Mescit",
+      "url": "https://kulturenvanteri.com/en/asset/akca-mescit",
+      "note": "Kuzeybatıdaki küçük mescidin konumu."
+    },
+    {
+      "id": "yag-yer",
+      "title": "Kültür Envanteri · Yağ Camii",
+      "url": "https://kulturenvanteri.com/yer/yag-camii",
+      "note": "Kilise ve sonraki eklerin oluşturduğu yapının bugünkü yeri."
+    },
+    {
+      "id": "yag",
+      "title": "Adana İl Kültür ve Turizm Müdürlüğü · Yağ Cami",
+      "url": "https://adana.ktb.gov.tr/TR-231187/yag-cami.html",
+      "note": "Saint Jacques kilisesi ve yağ pazarıyla ad ilişkisi."
+    },
+    {
+      "id": "konak-yer",
+      "title": "Kültür Envanteri · Ramazanoğulları Konağı",
+      "url": "https://kulturenvanteri.com/en/asset/ramazanogullari-konagi",
+      "note": "1495 tarihli harem bölümünün yeri."
+    },
+    {
+      "id": "kucuk-yer",
+      "title": "Kültür Envanteri · Küçük Mescit",
+      "url": "https://kulturenvanteri.com/asset/kucuk-mescit-adana",
+      "note": "Medreseye bitişik Halil Bey Mescidi."
+    },
+    {
+      "id": "ulu",
+      "title": "TDV İslâm Ansiklopedisi · Adana Ulucamii",
+      "url": "https://islamansiklopedisi.org.tr/ulucami",
+      "note": "Çifte taçkapı, Memlük minaresi, iki yüksek kubbe ve 1541’de tamamlanan külliye."
+    },
+    {
+      "id": "ulu-yer",
+      "title": "Archnet · Ramazanoglu Camii",
+      "url": "https://www.archnet.org/sites/4021",
+      "note": "Avlulu Ulu Cami ve bitişik türbenin ana kütlesi."
+    },
+    {
+      "id": "medrese-yer",
+      "title": "Kültür Envanteri · Ramazanoğlu Medresesi",
+      "url": "https://kulturenvanteri.com/asset/ramazanoglu-medresesi",
+      "note": "Caminin doğusundaki avlulu medresenin yeri."
+    },
+    {
+      "id": "hamam-yer",
+      "title": "Kültür Envanteri · Adana Çarşı Hamamı",
+      "url": "https://kulturenvanteri.com/en/asset/carsi-hamami-adana",
+      "note": "Çarşının batı tarafındaki tarihî hamamın yeri."
+    }
+  ],
+  "places": [
+    {
+      "id": "kopru",
+      "name": "Seyhan Taşköprü",
+      "point": [36.986297, 35.335121],
+      "model": "adana-kopru",
+      "from": null,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Çukurova yolunun tarihî geçişi. İlk yapım tarihi ve onarımları tartışmalıdır. On altı büyük, beş küçük göz Evliya Çelebi’nin daha geç sayımına dayanan bir yorumdur.",
+      "sources": [ "kopru-yer", "kopru", "goz", "savas" ],
+      "yaw": 0.116
+    },
+    {
+      "id": "kapi",
+      "name": "Kale Kapısı",
+      "point": [36.986116, 35.333175],
+      "model": "gate",
+      "from": null,
+      "to": 1836,
+      "accuracy": "yaklaşık",
+      "note": "Büyük taş köprünün kent tarafında Burç Kapısı da denen giriş vardı. Kayıp yapının yeri yaklaşık, model genel bir kapı simgesidir.",
+      "sources": [ "kapi", "kale" ],
+      "yaw": 1.69
+    },
+    {
+      "id": "kale",
+      "name": "Kayalıbağ · İç kale çevresi",
+      "point": [36.988558, 35.33165],
+      "model": "fort",
+      "from": null,
+      "to": 1836,
+      "accuracy": "yaklaşık",
+      "note": "Seyhan’a bakan yükseltideki iç kale köprü geçişini denetlerdi. Bugünkü yer kaydı yalnız çevreyi tanımlar. 1836’daki yıkımdan önceki yapı bir kale simgesiyle gösterildi.",
+      "sources": [ "kale-yer", "kale", "adana", "savas" ],
+      "yaw": 0.2
+    },
+    {
+      "id": "akca",
+      "name": "Akça Ahmed Mescidi",
+      "point": [36.985425, 35.33036],
+      "model": "adana-akca",
+      "from": 1409,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kitâbesiz yapı için 1409 tarihi kayıp kuş motifleri üzerinden önerilir. Bu erken tarih kesin değildir. Akça Ahmed adı 1540–41 vakfiyesinde geçer.",
+      "sources": [ "akca-yer", "akca", "ramazan" ],
+      "yaw": -3.02
+    },
+    {
+      "id": "kilise",
+      "name": "Saint Jacques Kilisesi",
+      "point": [36.983636, 35.32727],
+      "model": null,
+      "from": null,
+      "to": 1501,
+      "accuracy": "yaklaşık",
+      "note": "Sonraki Yağ Camii içinde kalan erken kilise. İşaret bugünkü yapının konumuna bağlıdır. İlk kilisenin sınırları belirlenmedi.",
+      "sources": [ "yag-yer", "yag", "ramazan" ],
+      "yaw": 0
+    },
+    {
+      "id": "eski",
+      "name": "Eskicami · İlk dönüşüm",
+      "point": [36.983636, 35.32727],
+      "model": null,
+      "from": 1501,
+      "to": 1558,
+      "accuracy": "konum",
+      "note": "Halil Bey’in 1501’de camiye çevirdiği yapı ilk minaresini 1525’te aldı. 1558’deki genişlemeye kadar haritada yalnız yeri gösteriliyor.",
+      "sources": [ "yag-yer", "ramazan" ],
+      "yaw": 0
+    },
+    {
+      "id": "yag",
+      "name": "Yağ Camii",
+      "point": [36.983636, 35.32727],
+      "model": "adana-yag",
+      "from": 1558,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Beş tonozlu harim orta nefi daha geniş olacak biçimde düzenlendi. Adı önündeki yağ pazarından gelir.",
+      "sources": [ "yag-yer", "yag", "ramazan" ],
+      "yaw": -2.97
+    },
+    {
+      "id": "kucuk",
+      "name": "Halil Bey Mescidi",
+      "point": [36.984823, 35.331314],
+      "model": null,
+      "from": 1493,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1493 tarihli Küçük Mescit, sonradan eklenen medreseye komşudur. Dıştan düz toprak damlı, içten çapraz tonozludur.",
+      "sources": [ "kucuk-yer", "ramazan" ],
+      "yaw": 0
+    },
+    {
+      "id": "konak",
+      "name": "Ramazanoğlu Konağı",
+      "point": [36.98423, 35.331026],
+      "model": "adana-konak",
+      "from": 1495,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Mayıs 1495 tarihli üç katlı harem dairesi. Kesme taş zemin katın üzerine iki tuğla kat yükselir. Sonradan Tuz Hanı denen selâmlık bu yapıdan ayrıdır.",
+      "sources": [ "konak-yer", "ramazan", "ulu" ],
+      "yaw": -0.24
+    },
+    {
+      "id": "medrese",
+      "name": "Ramazanoğlu Medresesi",
+      "point": [36.984824, 35.331568],
+      "model": "adana-medrese",
+      "from": 1540,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kitâbesi 1540 tarihini verir. Üç yanda on altı tonozlu oda ve kuzeyde iki kubbeli dershane vardır. XIX. yüzyılda eklenen şadırvan bu kesitte yoktur.",
+      "sources": [ "medrese-yer", "ramazan", "ulu" ],
+      "yaw": 0.15
+    },
+    {
+      "id": "ulu",
+      "name": "Adana Ulu Camii ve türbe",
+      "point": [36.984857, 35.330976],
+      "model": "adana-ulu",
+      "from": 1541,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Halil Bey’in başlattığı yapıyı Pîrî Mehmed Paşa 1541’de tamamladı. Siyah ve açık renk taş kemerler ile mihrap önündeki sivri kubbenin doğu yanında benzer örtülü türbe seçilir.",
+      "sources": [ "ulu-yer", "ulu", "ramazan" ],
+      "yaw": 0.15
+    },
+    {
+      "id": "hamam",
+      "name": "Çarşı Hamamı",
+      "point": [36.984035, 35.330007],
+      "model": "bath",
+      "from": 1540,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Pîrî Paşa’nın hamamı için 1529–30 ve 1540 tarihleri verilir. İki tarihten de sonraki kesitlerde soyunmalık ve sıcaklığı simgeleyen ortak model kullanıldı.",
+      "sources": [ "hamam-yer", "ramazan", "ulu" ],
+      "yaw": -0.32
+    }
+  ],
+  "roads": [
+    {
+      "name": "Taşköprü geçişi",
+      "points": [
+        [36.986116, 35.333175],
+        [36.986297, 35.335121],
+        [36.98646, 35.336875]
+      ],
+      "accuracy": "yaklaşık",
+      "note": "Kapı başından nehir üzerindeki köprü aksı boyunca. Doğu yaklaşımı için bugünkü açıklık esas alındı. Şehir dışı sefer güzergâhı çizilmedi.",
+      "sources": [ "kapi", "kopru-yer", "kopru", "goz" ]
+    },
+    {
+      "name": "Batı kıyısındaki yerleşim",
+      "points": [
+        [36.986116, 35.333175],
+        [36.986081, 35.332536],
+        [36.985892, 35.331841],
+        [36.985818, 35.331006],
+        [36.985846, 35.330224],
+        [36.98557, 35.329682],
+        [36.985186, 35.329237],
+        [36.984762, 35.328375],
+        [36.984116, 35.327547]
+      ],
+      "accuracy": "temsili",
+      "note": "Köprü başındaki kapıdan Akça Mescid’in kuzeyine, oradan Yağ Camii’nin bulunduğu mahalleye yönelir. Anıtlar arası bağlantı temsili. Tarihî güzergâh saptanmadı.",
+      "sources": [ "adana", "kapi", "akca-yer", "yag-yer" ]
+    },
+    {
+      "name": "Ramazanoğlu çevresi",
+      "points": [
+        [36.985892, 35.331841],
+        [36.985579, 35.332029],
+        [36.98512, 35.332108],
+        [36.984793, 35.332116],
+        [36.98433, 35.331937],
+        [36.983861, 35.331512],
+        [36.983793, 35.330869],
+        [36.983618, 35.330185]
+      ],
+      "accuracy": "temsili",
+      "note": "Konak ile sonraki külliye yapılarının doğu ve güneyindeki meskenler için yorumlanan bağlantı. Bugünkü parseller 16. yüzyıl sınırı sayılmadı.",
+      "sources": [ "ramazan", "konak-yer", "kucuk-yer" ],
+      "from": 1495
+    }
+  ],
+  "rivers": [],
+  "water": [
+    [
+      [36.9867694, 35.3366229],
+      [36.9865123, 35.3365954],
+      [36.9858176, 35.3363318],
+      [36.985228, 35.3361652],
+      [36.9850616, 35.3361353],
+      [36.9841233, 35.3359489],
+      [36.9835609, 35.3359236],
+      [36.9827986, 35.3358225],
+      [36.982239, 35.3356862],
+      [36.9816327, 35.3358581],
+      [36.9802384, 35.3363038],
+      [36.9798338, 35.336278],
+      [36.979515, 35.336226],
+      [36.9795733, 35.3346473],
+      [36.9804043, 35.3345833],
+      [36.9798134, 35.334549],
+      [36.9798224, 35.3342652],
+      [36.980505, 35.3343054],
+      [36.9807212, 35.3344115],
+      [36.9807726, 35.334494],
+      [36.9808113, 35.334592],
+      [36.980869, 35.3346313],
+      [36.9827135, 35.3346558],
+      [36.9830221, 35.3345786],
+      [36.984436, 35.3341718],
+      [36.9853189, 35.3338662],
+      [36.9857302, 35.3336602],
+      [36.9858194, 35.3336945],
+      [36.9862336, 35.3335039],
+      [36.9872012, 35.3335551],
+      [36.9886684, 35.3337525],
+      [36.9887027, 35.3338555],
+      [36.9887575, 35.3339499],
+      [36.9888466, 35.3339671],
+      [36.9889152, 35.3339241],
+      [36.9889563, 35.3338297],
+      [36.9902795, 35.3344477],
+      [36.9904802, 35.3345696],
+      [36.9907433, 35.3347638],
+      [36.9910623, 35.3350359],
+      [36.9913242, 35.335287],
+      [36.9915764, 35.3355381],
+      [36.9921797, 35.3361258],
+      [36.9926448, 35.3365992],
+      [36.9929598, 35.3369254],
+      [36.993351, 35.3373103],
+      [36.9938686, 35.3375551],
+      [36.9947111, 35.3376319],
+      [36.9946081, 35.3389689],
+      [36.9937203, 35.3390186],
+      [36.9934622, 35.3389224],
+      [36.9930899, 35.3387204],
+      [36.9922959, 35.3381252],
+      [36.9919282, 35.3378131],
+      [36.9916002, 35.3374919],
+      [36.9909937, 35.3368446],
+      [36.9904842, 35.3363539],
+      [36.9901797, 35.3360892],
+      [36.9900563, 35.3360291],
+      [36.9899534, 35.3360034],
+      [36.989357, 35.3360377],
+      [36.988512, 35.335861],
+      [36.987228, 35.335821],
+      [36.9866753, 35.3359633],
+      [36.9866489, 35.3359948],
+      [36.9866875, 35.3363859],
+      [36.9867583, 35.3364542]
+    ]
+  ],
+  "waterNotes": [
+    {
+      "note": "Modern kıyılar arasındaki mesafe Taşköprü ekseninde yaklaşık 270 m. Akarsuyun 15. ve 16. yüzyıllardaki kıyısını ve su yüksekliğini bu ölçüyle belirleyemeyiz.",
+      "accuracy": "yaklaşık",
+      "sources": [ "seyhan", "osm", "kopru", "kopru-yer" ]
+    }
+  ],
+  "waterLabels": [
+    {
+      "name": "Seyhan",
+      "point": [36.984304, 35.335118]
+    }
+  ],
+  "walls": []
+}

@@ -1,0 +1,15 @@
+{
+  "asset": "basket",
+  "source_model_id": "01a2c562-fdba-759c-b0de-1718807e5960",
+  "export_id": "01a2c563-1ac9-722b-bddf-e48928d9be74",
+  "task_id": "01a2c563-1abe-7c75-81bf-b6f7157a7883",
+  "bytes": 6243756,
+  "sha256": "e215a52a2bfe0a09631a39af84d9f65b7da431f96c45094a14df183e1418181b",
+  "triangles": 11854,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

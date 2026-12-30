@@ -1,0 +1,15 @@
+{
+  "asset": "yusuf",
+  "source_model_id": "01a2c5ed-d6d2-73ef-abc0-372c9061ba19",
+  "export_id": "01a2c5ee-184d-7b4d-9c66-d120a023ed12",
+  "task_id": "01a2c5ee-1842-7444-b1f1-65ac796e52db",
+  "bytes": 5533324,
+  "sha256": "4480ddaff156bb1185a25349dcff9203fc422efd59f53fbfbc7af8f850deb463",
+  "triangles": 11902,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

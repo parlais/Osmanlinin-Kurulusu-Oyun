@@ -1,0 +1,27 @@
+{
+  "id": "niko",
+  "source": "01a2c5f3-e289-7e80-9f38-5e26185826c1",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6fc-79ac-71e5-bece-c37866a92154"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6fc-8a13-79f4-983d-c1baddf63a55"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6fc-a5ec-7a56-84df-ba5d1eae5044"
+    },
+    {
+      "name": "wait",
+      "task": "01a2c6fc-b6cf-7ede-b165-28f23827cf48"
+    }
+  ],
+  "model": "01a2c6fc-6d9e-7645-8f60-c297d25fdce8",
+  "rig": "01a2c6fc-3de5-7757-a42c-5ee9dbab6fc4",
+  "task": "01a2c6fc-c9ee-753d-8297-938253e09cb3",
+  "export": "01a2c6fc-ea34-7586-af97-02e9f49227b8",
+  "sha256": "11a4a3435151b04efe67d9ef957c9ee9f2e163f1e5fc66071edfb9691990195a"
+}

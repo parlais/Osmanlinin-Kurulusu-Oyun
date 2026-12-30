@@ -1,0 +1,15 @@
+{
+  "asset": "boulder",
+  "source_model_id": "01a2c5e9-9b48-7489-a510-6cc9d4bb0d83",
+  "export_id": "01a2c5e9-e71a-76c6-9dc8-7a6063c6ea46",
+  "task_id": "01a2c5e9-e70e-7a4d-a319-be67709a101b",
+  "bytes": 6262840,
+  "sha256": "6259852b58992172c8d23dfe7ab901ca1d844a0d6ffdb67319325e2f555e8f7d",
+  "triangles": 11842,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

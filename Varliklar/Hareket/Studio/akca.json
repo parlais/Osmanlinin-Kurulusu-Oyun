@@ -1,0 +1,15 @@
+{
+  "asset": "akca",
+  "source_model_id": "01a2c700-1dec-7273-9106-a99287fb7a25",
+  "export_id": "01a2c700-c57e-7a69-b945-51f1cac08f67",
+  "task_id": "01a2c700-a246-7375-8040-27b4dbbe2c64",
+  "bytes": 2709288,
+  "sha256": "63a9c119f0699f7270743fa5897e7cbf39583b9e1f82ff45306b966d6a8fbff2",
+  "triangles": 11956,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

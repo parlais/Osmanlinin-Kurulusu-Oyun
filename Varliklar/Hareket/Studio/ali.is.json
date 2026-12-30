@@ -1,0 +1,27 @@
+{
+  "id": "ali",
+  "source": "01a2b3ed-f437-70e5-a1dc-646d9cc6705a",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6f6-07cd-7a2b-9744-fa02ac84bffc"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6f6-2657-74e0-afb1-8b6e0b935583"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6f6-373f-710f-b51c-32ca76b2d9f3"
+    },
+    {
+      "name": "agree",
+      "task": "01a2c6f6-47e2-7346-a048-607741032d9b"
+    }
+  ],
+  "model": "01a2c6f5-ffc6-77ac-8d4b-15cfd3cbb15b",
+  "rig": "01a2c6f5-ccef-7b9f-b739-4e2dcb0b064b",
+  "task": "01a2c6f6-6344-7b7b-bebc-bc28617428a1",
+  "export": "01a2c6f6-84c2-715b-83dd-d30ddf0e1010",
+  "sha256": "653e8754e1450655f10a53c4a34e79dec3a868117fbc0d22da4303915894dba9"
+}

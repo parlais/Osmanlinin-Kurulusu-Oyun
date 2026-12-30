@@ -1,0 +1,15 @@
+{
+  "asset": "mimar-sinan",
+  "source_model_id": "01a2c715-1867-7e4c-9a17-212e5c8fc4f7",
+  "export_id": "01a2c715-baf7-7c9e-ab83-aea39737baea",
+  "task_id": "01a2c715-91e1-7b49-92d7-f7c1c47b4941",
+  "bytes": 2820240,
+  "sha256": "5c5f8481a8ef3661525ac0b845278a2ea3835af286224893b3446c8c33e8703e",
+  "triangles": 11828,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

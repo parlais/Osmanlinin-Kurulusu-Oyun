@@ -1,0 +1,15 @@
+{
+  "asset": "zaganos",
+  "source_model_id": "01a2c70d-167f-7759-9435-8c77c0e1d963",
+  "export_id": "01a2c70d-9627-7000-824d-02a568f3ab43",
+  "task_id": "01a2c70d-785c-71b2-8b06-fc050e680e64",
+  "bytes": 2864576,
+  "sha256": "c2ef39373408b5b935a126d12a20e7515e541d4a91e9a042d015c99563541cc3",
+  "triangles": 11664,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

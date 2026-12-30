@@ -1,0 +1,173 @@
+{
+  "id": "cirmen",
+  "name": "Çirmen • Meriç boyu",
+  "center": [41.7444, 26.2272],
+  "epochs": [
+    {
+      "year": 1371,
+      "label": "26 Eylül 1371 • Meriç boyu",
+      "focus": "cirmen",
+      "scene": "cirmen"
+    }
+  ],
+  "note": "Meriç kıyısında Osmanlı ve Sırp kuvvetleri karşılaştı. Çirmen Kalesi bu yöreye adını verdi. Köyün, karşı kıyının ve yukarı çığırın farklı anlatılarda nasıl öne çıktığını karşılaştır.",
+  "sources": [
+    {
+      "id": "kale",
+      "title": "Yusuf Halaçoğlu · TDV İslâm Ansiklopedisi · Çirmen",
+      "url": "https://islamansiklopedisi.org.tr/cirmen",
+      "note": "Meriç boyunda müstahkem bir kale bulunması ve yer adının 1371 savaşıyla ilişkisi."
+    },
+    {
+      "id": "savas",
+      "title": "İstanbul Üniversitesi · Çirmen Savaşı’nın Balkan Tarihindeki Yeri",
+      "url": "https://iupress.istanbul.edu.tr/journal/jses/article/cirmen-savasinin-balkan-tarihindeki-yeri",
+      "note": "26 Eylül 1371’deki karşılaşma ile sonuçlarının tarihî çerçevesi."
+    },
+    {
+      "id": "yer",
+      "title": "Sabancı Üniversitesi · Meriç savaşının hafızası · Şekil 7 ve not 208",
+      "url": "https://research.sabanciuniv.edu/id/eprint/8505/1/3021800000030.pdf",
+      "note": "Ormenio ile Svilengrad’ın konumu, XIX. yüzyıl yer tarifleri, Novaković’in aktardığı sol kıyı görüşü ve Sarayakpınar’ın Meriç’e uzaklığı."
+    },
+    {
+      "id": "kopru",
+      "title": "Svilengrad Belediyesi · Kentin tarihçesi",
+      "url": "https://www.svilengrad.bg/bg/istoricheska-spravka",
+      "note": "Meriç üzerindeki taş köprü 1529’da yapıldı. Köprü çevresindeki Mustafa Paşa kasabası 1371’den çok sonraya aittir."
+    },
+    {
+      "id": "nehir",
+      "title": "Encyclopaedia Britannica · Battle of the Maritsa River",
+      "url": "https://www.britannica.com/event/Battle-of-the-Maritsa-River",
+      "note": "Filibe ile Edirne arasındaki yer ve nehrin mücadeledeki rolü."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yapı, yer adı ve su çizgileri coğrafi dayanak sağlar. Ortaçağ konumlarının belirsizliği her kayıtta ayrıca belirtilir."
+    }
+  ],
+  "places": [
+    {
+      "id": "cirmen",
+      "name": "Çirmen • Ormenio çevresi",
+      "point": [41.7206399, 26.2114331],
+      "model": "cirmen-castle",
+      "from": 1371,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Meriç boyundaki kalenin adı kaynaklarda geçiyor. Duvarların bugünkü yeri saptanamadığı için kale modeli Ormenio köyünü işaretler. Kuleler ve avlu örnek bir düzen sunar.",
+      "sources": [ "kale", "yer", "osm" ],
+      "yaw": 0.39,
+      "osm": "node/1806255159"
+    },
+    {
+      "id": "ust",
+      "name": "Meriç’in yukarı kesimi",
+      "point": [41.7681668, 26.1978704],
+      "model": null,
+      "from": 1371,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Bugünkü Svilengrad, Çirmen’in yaklaşık altı kilometre kuzeybatısındadır. Sonraki anlatılarda görülen Cisr-i Mustafa Paşa adı burayla ilgilidir. Taş köprü 1371’de henüz yoktu.",
+      "sources": [ "yer", "kopru", "osm" ],
+      "yaw": 0,
+      "osm": "node/457344427"
+    },
+    {
+      "id": "sol-yaka",
+      "name": "Sol yaka • eski yer tarifi",
+      "point": [41.751, 26.212],
+      "model": null,
+      "from": 1371,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Novaković’in çok sonra aktardığı bir tarifte, Çirmen’in kuzeyinde ve Meriç’in sol yakasındaki düzlük anlatılır. Yerini göstermek için bu kıyıda bir alan seçtik. Burada bir çatışma yaşandığı kesinleşmedi.",
+      "sources": [ "yer", "savas", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "dirsek",
+      "name": "Meriç kıvrımı",
+      "point": [41.7401514, 26.2311584],
+      "model": null,
+      "from": 1371,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Meriç burada doğudan güneydoğuya döner. Savaşla ilgili anlatılarda nehir öne çıkar. Günümüzde görülen kıvrımın 1371’deki yeri değişmiş olabilir.",
+      "sources": [ "nehir", "yer", "osm" ],
+      "yaw": 0,
+      "osm": "way/298017284"
+    }
+  ],
+  "roads": [],
+  "walls": [],
+  "rivers": [
+    {
+      "name": "Meriç",
+      "points": [
+        [41.79046, 26.1585],
+        [41.78254, 26.16256],
+        [41.7813, 26.16649],
+        [41.7812, 26.17019],
+        [41.78056, 26.17321],
+        [41.78052, 26.18],
+        [41.77894, 26.18269],
+        [41.77784, 26.18687],
+        [41.77581, 26.1897],
+        [41.76954, 26.1924],
+        [41.76677, 26.19279],
+        [41.76595, 26.1938],
+        [41.76366, 26.19384],
+        [41.76023, 26.19543],
+        [41.75574, 26.19491],
+        [41.75418, 26.19519],
+        [41.75299, 26.19705],
+        [41.74892, 26.19868],
+        [41.74753, 26.20005],
+        [41.74689, 26.20163],
+        [41.74549, 26.21056],
+        [41.74438, 26.21187],
+        [41.7438, 26.21366],
+        [41.74342, 26.21924],
+        [41.74049, 26.22441],
+        [41.73997, 26.22831],
+        [41.74015, 26.23116],
+        [41.73962, 26.23282],
+        [41.73758, 26.23553],
+        [41.73402, 26.23733],
+        [41.72813, 26.24407],
+        [41.72413, 26.24783],
+        [41.72311, 26.24956],
+        [41.72289, 26.25269],
+        [41.72038, 26.25839],
+        [41.71916, 26.25954],
+        [41.7166, 26.26743],
+        [41.71613, 26.27088],
+        [41.71331, 26.27711],
+        [41.71276, 26.27959],
+        [41.71272, 26.28224],
+        [41.71147, 26.28486],
+        [41.71106, 26.28705],
+        [41.71017, 26.29379],
+        [41.7106, 26.2947]
+      ],
+      "sources": [ "kale", "yer", "nehir", "osm" ],
+      "from": 1371,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Svilengrad’dan Ormenio’nun doğusuna uzanan güncel akış. XIV. yüzyılın yatak ve genişlik bilgisi yaklaşık.",
+      "width": 115
+    }
+  ],
+  "water": [],
+  "waterNotes": [],
+  "waterLabels": [],
+  "method": {
+    "note": "TDV kalenin varlığını bildiriyor. Kapıların ve surların yeri bilinmediği için kale simgesini bugünkü Ormenio’ya yerleştirdik. Yalnız doğrulanabilen Meriç kesimi çizildi. XIX. yüzyılda derlenen yer tarifinin işareti temsilî. Edirne yakınındaki Sarayakpınar’a ait daha geç anma geleneğini savaşın yerine kanıt saymadık.",
+    "sources": [ "kale", "savas", "yer", "kopru", "nehir", "osm" ],
+    "controls": [ "way/927047966", "way/298017284", "way/96718498", "node/1806255159", "node/457344427" ]
+  }
+}

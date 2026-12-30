@@ -1,0 +1,27 @@
+{
+  "id": "zaganos",
+  "source": "01a2c5b3-baa1-769a-81cd-24bb9cdad165",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c70d-1a3b-77c9-ade1-5000e48118f3"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c70d-4382-71aa-a8a6-7d19bf3c3cbb"
+    },
+    {
+      "name": "run",
+      "task": "01a2c70d-5562-71ba-bc42-ca45aa3b9ad4"
+    },
+    {
+      "name": "greet_04",
+      "task": "01a2c70d-670a-7a83-a088-ca7182fed0ec"
+    }
+  ],
+  "model": "01a2c70d-167f-7759-9435-8c77c0e1d963",
+  "rig": "01a2c70c-f20d-7cbd-949c-aeaea2547e5c",
+  "task": "01a2c70d-785c-71b2-8b06-fc050e680e64",
+  "export": "01a2c70d-9627-7000-824d-02a568f3ab43",
+  "sha256": "c2ef39373408b5b935a126d12a20e7515e541d4a91e9a042d015c99563541cc3"
+}

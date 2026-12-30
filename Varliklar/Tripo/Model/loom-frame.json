@@ -1,0 +1,15 @@
+{
+  "asset": "loom-frame",
+  "source_model_id": "01a2c571-7986-75ae-b085-afc767695dfc",
+  "export_id": "01a2c571-9333-7927-8d96-e27b5bf5c581",
+  "task_id": "01a2c571-9329-735c-ba4e-a06105886c4a",
+  "bytes": 5894168,
+  "sha256": "69483f02a5b2c5feeaecf91a1ae913da918fe0159d75173f97410b79d4d64fcb",
+  "triangles": 10974,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

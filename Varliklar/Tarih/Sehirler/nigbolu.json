@@ -1,0 +1,363 @@
+{
+  "id": "nigbolu",
+  "name": "Niğbolu",
+  "center": [43.687, 24.885],
+  "epochs": [
+    {
+      "year": 1396,
+      "label": "Tuna kıyısında kuşatma",
+      "focus": "kale",
+      "scene": "nigbolu"
+    }
+  ],
+  "note": "Tuna’nın güneyindeki Niğbolu ile karşı kıyıdaki Küçük Niğbolu ayrı kalelerdir. Eylül 1396’da kuşatılan kale güneydeydi. Şehrin gerisinde yükselen arazi, 25 Eylül’deki muharebenin olası çevresini gösterir. Ordugâhların sınırları ve kazıkların tam yeri bilinmiyor.",
+  "sources": [
+    {
+      "id": "savas",
+      "title": "TDV • Niğbolu Savaşı",
+      "url": "https://islamansiklopedisi.org.tr/nigbolu-savasi",
+      "note": "10 Eylül’de başlayan kuşatma, 24 Eylül’de Tuna’ya dört mil uzaklıktaki Osmanlı ordugâhı ve sivri kazıklar. Hazine 1523, 108b’deki minyatür olayın sonraki tasviridir."
+    },
+    {
+      "id": "kent",
+      "title": "Machiel Kiel • TDV, Niğbolu",
+      "url": "https://islamansiklopedisi.org.tr/nigbolu",
+      "note": "Kasabanın çekirdeği olan yaklaşık 200 × 220 metrelik üçgen kale, kale eteğindeki yerleşim ve 1395’te el değiştirmesi."
+    },
+    {
+      "id": "sefer",
+      "title": "Križarski pohod i bitka kod Nikopola 1396. godine",
+      "url": "https://hrcak.srce.hr/file/75817",
+      "note": "Osam ve Olt vadileri, kalenin karşısındaki kuvvetler ile Tuna kıyısında ayrı tutulan ordugâh."
+    },
+    {
+      "id": "yuzey",
+      "title": "The Battle of Nicopolis • Disaster in Bulgaria",
+      "url": "https://warfarehistorynetwork.com/article/disaster-at-nicopolis",
+      "note": "Kentin güneyinde yükselen tepeler, kuru dere yatağı ve Tuna’daki filo için ikincil anlatım."
+    },
+    {
+      "id": "kilise",
+      "title": "Nikopol Belediyesi • Aziz Petrus ve Pavlus Kilisesi",
+      "url": "http://nikopol-bg.com/section-461-content.html",
+      "note": "XIII–XIV. yüzyıla tarihlenen küçük manastır kilisesinin dış ölçüleri, apsisi ve girişleri."
+    },
+    {
+      "id": "turnu",
+      "title": "Romanya Ulusal Arkeoloji Envanteri • RAN 151692.01",
+      "url": "https://ran.cimec.ro/sel.asp?codran=151692.01",
+      "note": "Turnu Kalesi, Olt ağzından yaklaşık bir kilometre doğuda ve Tuna’nın kuzeyinde yer alır."
+    },
+    {
+      "id": "donjon",
+      "title": "Turnu Kalesi • Kazı ve koruma çalışmaları",
+      "url": "https://credodesign.ro/archives/2852",
+      "note": "Merkez kule 17,40 metre çapındadır. Yaklaşık 6 metre genişliğindeki hendeğin ilk evresiyle daha geç çevre duvarları ayrılır."
+    },
+    {
+      "id": "yol",
+      "title": "Revista Construcțiilor • Cetatea Turnu",
+      "url": "https://www.revistaconstructiilor.eu/index.php/2020/12/01/cetatea-turnu-intre-cercetare-restaurare-conservare-si-executie",
+      "note": "XIV. yüzyıl sonu, Küçük Niğbolu adı, Olt ve Osam üzerindeki tarihî ulaşım ekseni."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yapı, yer adı ve su çizgileri coğrafi dayanak sağlar. Ortaçağ konumlarının belirsizliği her kayıtta ayrıca belirtilir."
+    }
+  ],
+  "places": [
+    {
+      "id": "kale",
+      "name": "Niğbolu Kalesi • Şişman’ın hisarı",
+      "point": [43.7031573, 24.8926909],
+      "model": "nikopol-castle",
+      "from": 1396,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İvan Şişman’ın son merkezlerinden biri olan tepe kalesi 1395’te Osmanlılara geçti. Ertesi yıl garnizon Tuna’ya bakan sarp yamaçlardan yararlandı. Bugünkü duvarların bir bölümü daha geçtir.",
+      "sources": [ "kent", "savas", "sefer", "osm" ],
+      "yaw": -0.25,
+      "osm": "way/374100429"
+    },
+    {
+      "id": "kilise",
+      "name": "Aziz Petrus ve Pavlus Kilisesi",
+      "point": [43.7043606, 24.8959485],
+      "model": "nikopol-peter",
+      "from": 1396,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kalenin kuzeydoğu eteğindeki manastırdan kalan haç kubbeli kilise yaklaşık 10 × 7 metredir. Doğuda tek apsis, batıda bir giriş bölümü bulunur.",
+      "sources": [ "kilise", "osm" ],
+      "yaw": -1.57,
+      "osm": "way/1435035671"
+    },
+    {
+      "id": "turnu",
+      "name": "Küçük Niğbolu • Turnu",
+      "point": [43.7193628, 24.8613306],
+      "model": "turnu-tower",
+      "from": 1396,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Tuna’nın kuzeyinde Olt vadisine açılan tahkimatın dairesel kulesi. Mevcut temelin yaklaşık 18 metrelik çapı, yayında verilen 17,40 metrelik ölçüye yakındır. Sonraki dış surlar gösterilmedi.",
+      "sources": [ "turnu", "donjon", "yol", "savas", "osm" ],
+      "yaw": 0.05,
+      "osm": "way/1065098817"
+    },
+    {
+      "id": "osam",
+      "name": "Osam’ın Tuna’ya kavuştuğu yer",
+      "point": [43.7013, 24.8549],
+      "model": null,
+      "from": 1396,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bu vadi Tuna boyunu Bulgaristan’ın içlerine bağlar. İşaret bugünkü nehir ağzına yakındır. Kıyının ve kumlukların 1396’daki sınırı bilinmiyor.",
+      "sources": [ "sefer", "yol", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "iskele",
+      "name": "Tuna’daki filo",
+      "point": [43.7082, 24.9012],
+      "model": "boat",
+      "from": 1396,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kuşatma sırasında Tuna’da müttefik gemileri bulunuyordu. Tekneler için ayrılmış rıhtımın yeri saptanamadığından kıyıya yakın bir nokta seçildi.",
+      "sources": [ "savas", "yuzey", "osm" ],
+      "yaw": 1.36
+    },
+    {
+      "id": "karsi",
+      "name": "Kalenin karşısındaki kuşatma alanı",
+      "point": [43.6978, 24.8852],
+      "model": "tent",
+      "from": 1396,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Fransız ve Burgonya kuvvetlerinin kalenin karşısında konakladığı aktarılır. Simge tepeye bakan bir yaklaşımı gösterir. Çadırların hangi yamaçta olduğu bilinmiyor.",
+      "sources": [ "sefer", "savas", "osm" ],
+      "yaw": 0.26
+    },
+    {
+      "id": "kiyi",
+      "name": "Tuna kıyısındaki ordugâh",
+      "point": [43.7065, 24.9108],
+      "model": "camp",
+      "from": 1396,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Macar ve Alman kuvvetlerinin nehir kenarında ayrı bir ordugâhta kaldığı anlatılır. İşaret kıyıdaki düzlüklerden birine kondu.",
+      "sources": [ "sefer", "savas", "osm" ],
+      "yaw": -0.38
+    },
+    {
+      "id": "kazik",
+      "name": "Kazıklı savunma alanı",
+      "point": [43.669, 24.897],
+      "model": "nikopol-stakes",
+      "from": 1396,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Öncülerin gerisindeki sivri kazıklar ağır süvarileri yavaşlattı. Şehrin güneyindeki tepelerden bir kesim seçildi. Kazık sıralarının yeri ve yönü bilinmiyor.",
+      "sources": [ "savas", "yuzey", "osm" ],
+      "yaw": 0.06
+    },
+    {
+      "id": "ordugah",
+      "name": "Osmanlı ordugâhı • güney sırtları",
+      "point": [43.654, 24.894],
+      "model": "camp",
+      "from": 1396,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "24 Eylül’deki konak yerinin Tuna’dan dört mil uzakta olduğu aktarılır. İşaret bugünkü Văbel çevresinde, nehirden yaklaşık altı kilometre içeridedir. Çadırların yerleşimi bilinmiyor.",
+      "sources": [ "savas", "yuzey", "osm" ],
+      "yaw": -0.22
+    }
+  ],
+  "water": [
+    [
+      [43.7121, 24.96076],
+      [43.71054, 24.95874],
+      [43.70993, 24.94162],
+      [43.71271, 24.93416],
+      [43.7131, 24.92635],
+      [43.71225, 24.92051],
+      [43.70942, 24.90977],
+      [43.70898, 24.90205],
+      [43.70776, 24.8969],
+      [43.70775, 24.8949],
+      [43.7056, 24.89183],
+      [43.7048, 24.88815],
+      [43.70528, 24.88783],
+      [43.70442, 24.88617],
+      [43.7035, 24.87941],
+      [43.70359, 24.87527],
+      [43.70282, 24.86728],
+      [43.70126, 24.85919],
+      [43.70152, 24.855],
+      [43.70412, 24.84448],
+      [43.7094, 24.83221],
+      [43.71069, 24.82705],
+      [43.7101, 24.81871],
+      [43.70843, 24.80909],
+      [43.71418, 24.80902],
+      [43.71679, 24.82784],
+      [43.71707, 24.83912],
+      [43.71554, 24.84807],
+      [43.71224, 24.85732],
+      [43.71143, 24.85841],
+      [43.71026, 24.86538],
+      [43.71046, 24.87333],
+      [43.71192, 24.88429],
+      [43.71143, 24.88569],
+      [43.71192, 24.88585],
+      [43.71271, 24.89163],
+      [43.71426, 24.89668],
+      [43.71487, 24.90274],
+      [43.71771, 24.90938],
+      [43.71869, 24.9132],
+      [43.71969, 24.9142],
+      [43.72084, 24.91839],
+      [43.72285, 24.92268],
+      [43.72528, 24.9313],
+      [43.72606, 24.93278],
+      [43.72676, 24.93296],
+      [43.72823, 24.93659],
+      [43.72825, 24.93917],
+      [43.72988, 24.9466],
+      [43.73128, 24.9605]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Tuna",
+      "point": [43.711, 24.902]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Osam",
+      "points": [
+        [43.65127, 24.85252],
+        [43.65432, 24.85536],
+        [43.65687, 24.85565],
+        [43.67844, 24.84498],
+        [43.6919, 24.84728],
+        [43.69467, 24.84846],
+        [43.69888, 24.85224],
+        [43.70029, 24.8544],
+        [43.7015, 24.8549]
+      ],
+      "sources": [ "sefer", "yol", "osm" ],
+      "from": 1396,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Güncel Osam yatağı vadiyi gösterir. XIV. yüzyılın kıvrımları ve nehir ağzı yaklaşık alındı.",
+      "width": 37
+    }
+  ],
+  "roads": [
+    {
+      "name": "Kale eteği ve kıyı",
+      "points": [
+        [43.7031573, 24.8926909],
+        [43.70294, 24.89485],
+        [43.7043606, 24.8959485],
+        [43.70516, 24.8973],
+        [43.70655, 24.9012]
+      ],
+      "sources": [ "kent", "kilise", "osm" ],
+      "from": 1396,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kale, kilise ve liman çevresi arasındaki bağlantı bir yorumdur. Dönemin sokakları bilinmiyor."
+    },
+    {
+      "name": "Tuna boyu ve Osam vadisi",
+      "points": [
+        [43.697, 24.8529],
+        [43.7001, 24.8594],
+        [43.7019, 24.871],
+        [43.7032, 24.8834],
+        [43.705, 24.8919],
+        [43.70516, 24.8973],
+        [43.7063, 24.906]
+      ],
+      "sources": [ "sefer", "yol", "osm" ],
+      "from": 1396,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Nehir ağzıyla kent arasında uzanan kıyı yolu için arazinin genel doğrultusu kullanıldı."
+    },
+    {
+      "name": "Güney tepelerine açılan vadi",
+      "points": [
+        [43.7018, 24.8948],
+        [43.6979, 24.8932],
+        [43.6883, 24.898],
+        [43.6808, 24.8937],
+        [43.6704, 24.8947],
+        [43.657, 24.8996]
+      ],
+      "sources": [ "savas", "yuzey", "osm" ],
+      "from": 1396,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Bugünkü Văbel çevresine açılan vadi, güneydeki savaş alanına yön verir. Birliklerin izlediği güzergâh bilinmiyor."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Niğbolu tepe kalesi",
+      "points": [
+        [43.7022, 24.89356],
+        [43.70218, 24.89282],
+        [43.70298, 24.8918],
+        [43.70266, 24.89133],
+        [43.70315, 24.8908],
+        [43.70335, 24.89126],
+        [43.7039, 24.89168],
+        [43.70414, 24.89243],
+        [43.70336, 24.89393],
+        [43.7034, 24.89426],
+        [43.70369, 24.89458],
+        [43.70261, 24.89432],
+        [43.7022, 24.89356]
+      ],
+      "sources": [ "kent", "sefer", "osm" ],
+      "from": 1396,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü kale sınırının sadeleştirilmiş izi. Sonraki onarımların eklediği burçlar 1396’ya tarihlenmedi."
+    }
+  ],
+  "method": {
+    "note": "Kalenin güncel çevresini ve Aziz Petrus ile Pavlus Kilisesi’ni yerinde korunan izlere göre işaretledik. Kuzeydeki Turnu, Olt ağzının doğusundaki kazı alanıdır. Savaş tasvirlerindeki mesafeler yaklaşık alındı. Güneydeki işaretler birer arazi örneğidir. Kesin savaş düzeni çizilmedi.",
+    "sources": [ "savas", "kent", "sefer", "yuzey", "kilise", "turnu", "donjon", "yol", "osm" ],
+    "controls": [
+      "way/302098079",
+      "way/186667050",
+      "node/597134611",
+      "node/2612295595",
+      "way/374100429",
+      "way/1435035671",
+      "node/3202498662",
+      "way/182932733",
+      "way/707656427",
+      "way/1065098817"
+    ]
+  },
+  "waterNotes": [
+    {
+      "note": "Sağ ve sol kıyıda güncel Tuna yatağının 182932733 ve 707656427 numaralı OSM izleri sadeleştirildi. Küçük adalar ile kum setlerinin 1396’daki konumu belirsiz.",
+      "accuracy": "yaklaşık",
+      "sources": [ "osm", "turnu", "sefer" ]
+    }
+  ]
+}

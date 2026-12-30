@@ -1,0 +1,15 @@
+{
+  "asset": "niko",
+  "source_model_id": "01a2c5f3-e289-7e80-9f38-5e26185826c1",
+  "export_id": "01a2c5f3-f05e-7a4b-b40f-5ba947bb06c9",
+  "task_id": "01a2c5f3-f055-7444-a99a-bc864859d535",
+  "bytes": 5632012,
+  "sha256": "6bb4dd9bf56accfd6e512fa577ea556e3f41bc14402afcbec0a47fe6cf3c259a",
+  "triangles": 11942,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

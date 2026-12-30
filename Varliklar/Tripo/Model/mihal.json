@@ -1,0 +1,15 @@
+{
+  "asset": "mihal",
+  "source_model_id": "01a2c559-b25f-7d47-85cf-790b77953dbb",
+  "export_id": "01a2c55a-0a99-71f2-aa9a-dcd2c05e0ce4",
+  "task_id": "01a2c55a-0a8e-71db-9c64-a3a248cecdee",
+  "bytes": 5924536,
+  "sha256": "6e3759963955f07e3ce438369c9e403e2550a765d841df524b4bda1356661aa3",
+  "triangles": 11438,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

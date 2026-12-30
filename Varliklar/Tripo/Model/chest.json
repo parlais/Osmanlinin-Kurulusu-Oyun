@@ -1,0 +1,15 @@
+{
+  "asset": "chest",
+  "source_model_id": "01a2c556-93c0-7d37-8e35-d6e6c08cc0c4",
+  "export_id": "01a2c556-a8fa-7adc-85b6-80849c8f5fcc",
+  "task_id": "01a2c556-a8ee-7b7b-9409-9b6cac95a97e",
+  "bytes": 7332180,
+  "sha256": "f9b60e67e9e20103b59a89f0720467147c7729aa91d86f2e1087ce9565b9c013",
+  "triangles": 11050,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

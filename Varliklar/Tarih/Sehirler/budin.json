@@ -1,0 +1,639 @@
+{
+  "id": "budin",
+  "name": "Budin",
+  "center": [47.49974, 19.03496],
+  "epochs": [
+    {
+      "year": 1541,
+      "label": "Budin kuşatması",
+      "focus": "saray",
+      "scene": "budin"
+    },
+    {
+      "year": 1541.5,
+      "label": "Osmanlı yönetimi",
+      "focus": "suleyman",
+      "scene": "budin"
+    }
+  ],
+  "note": "1541’de Budin’in kale tepesi ve Tuna’ya bakan yamaçları. İlk görünüm Habsburg kuşatmasını, ikincisi Osmanlı yönetiminin başlangıcını gösterir. Yıkılan kapılar ve kıyılar tarihî tariflerle yaklaşık yerleştirildi. Yapıların yönleri tahminidir. 1280 daha eski yerlerin oyun başlangıcıdır.",
+  "sources": [
+    {
+      "id": "plan",
+      "title": "Macar Tarihî Kentler Atlası • Budin I, topografya",
+      "url": "https://varosatlasz.hu/images/pdf/atlaszok/budaI/03_Helyrajz_Topography_Buda1.pdf",
+      "note": "S. 13, iki pazar yeri ve tepeden inen yolları denetleyen sur kapıları. Kral János’un döneminde eklenen yuvarlak topçu burçları ayrıca listelenir."
+    },
+    {
+      "id": "dizin",
+      "title": "Macar Tarihî Kentler Atlası • Yer adları dizini",
+      "url": "https://varosatlasz.hu/images/pdf/atlaszok/budaI/04_Adattar_Gazetteer_Buda1.pdf",
+      "note": "Szombat Kapısı’nın yazılı ilk kayıtları, Várfok bağlantısı ve 1530–1541 arasında inşa edilen kuzeybatıdaki Estergon tabyası."
+    },
+    {
+      "id": "levha",
+      "title": "Macar Tarihî Kentler Atlası • Görünüş levhaları",
+      "url": "https://www.varosatlasz.hu/images/pdf/atlaszok/budaI/06_Contents-of-plates_Buda1.pdf",
+      "note": "C.3.1, Erhard Schön’ün batıdan 1541 kuşatması. C.3.2, Virgil Solis’in 1542 Peşte kuşatmasında doğudan Budin görünüşü."
+    },
+    {
+      "id": "schon",
+      "title": "Erhard Schön • 1541 Budin kuşatması",
+      "url": "https://commons.wikimedia.org/wiki/File:Buda_in_1541-by_Erhardt_Sch%C3%B6n_from_1542.jpg",
+      "note": "Batıdan bakışı gösteren ahşap baskının sayısal kopyası. Kataloglarda 1541 ve 1542 tarihleri geçer. Perspektifli tasvirden doğrudan mesafe ölçülmedi."
+    },
+    {
+      "id": "tarih",
+      "title": "Budavár • 1541’e kadar Budin",
+      "url": "https://budavar.abtk.hu/en/the-history-of-the-site/the-history-of-buda-to-1541.html",
+      "note": "Kale tepesinde sur, parsel ve sokakların kuruluşu. Kuzeydoğudaki Kammerhof ve güneydeki kraliyet sarayı birbirinden ayrılır."
+    },
+    {
+      "id": "kusatma",
+      "title": "Budavár • Budin’in Osmanlı dönemine girişi",
+      "url": "https://budavar.abtk.hu/en/the-history-of-the-site/buda-in-the-turkish-era.html",
+      "note": "Roggendorff komutasındaki 1541 Habsburg seferi ve Budin’in Osmanlı yönetimine geçişi."
+    },
+    {
+      "id": "budin",
+      "title": "TDV İslâm Ansiklopedisi • Budin",
+      "url": "https://islamansiklopedisi.org.tr/budin",
+      "note": "Budin ve Peşte’nin Tuna’nın iki kıyısındaki konumu. Kiliselerin camiye çevrilmesi ve minarelerin daha sonra eklenmesi."
+    },
+    {
+      "id": "sur",
+      "title": "Budavár • Ortaçağ tahkimatı",
+      "url": "https://budavar.abtk.hu/en/art-monuments/medieval-fortresses.html",
+      "note": "Aziz György pazarının doğu ve batısındaki iki kapı, kuzey kapısı ve Estergon yolu. Yıkılan geçitlerin kesin sınırları bilinmiyor."
+    },
+    {
+      "id": "saray",
+      "title": "Budavár • Kraliyet Sarayı",
+      "url": "https://budavar.abtk.hu/en/art-monuments/the-royal-palace-of-buda.html?start=1",
+      "note": "Schön’ün 1541 görünüşünde sarayın kuzey dış avlusuyla genişlemesi. Osmanlı dönemindeki kışla, depo ve hapishane işlevleri."
+    },
+    {
+      "id": "matyas",
+      "title": "Budavár • Meryem Ana Kilisesi",
+      "url": "https://budavar.abtk.hu/en/streets-squares-buildings/holy-trinity-square/matthias-church.html",
+      "note": "XV. yüzyıl düzeni, 1470’te güney kulesine yerleştirilen arma ve 1541’de kılınan cuma namazı."
+    },
+    {
+      "id": "cami",
+      "title": "Mátyás Kilisesi • Yapının tarihçesi",
+      "url": "https://matyas-templom.hu/en/history-of-the-church",
+      "note": "Kilise tarihçesinde Kanûnî Sultan Süleyman ve yapının 1541’de camiye çevrilmesi."
+    },
+    {
+      "id": "magdalena",
+      "title": "A. Végh • Mecdelli Meryem Kilisesi",
+      "url": "https://budavar.abtk.hu/en/streets-squares-buildings/kapisztran-square/magdalene-tower.html",
+      "note": "Üç nefli geç Gotik kilise ve XV. yüzyıl sonunda batı cephesindeki beş katlı kule. Osmanlı döneminde süren Hıristiyan ibadeti."
+    },
+    {
+      "id": "dominiken",
+      "title": "Budavár • Aziz Nikolaos Dominiken Manastırı",
+      "url": "https://budavar.abtk.hu/en/streets-squares-buildings/hess-andras-square/the-dominican-monastery-of-saint-nicholas.html",
+      "note": "XIII. yüzyıl kuruluşu, XV. yüzyıl kulesi ve 1529–1541 kuşatmalarında hasar gören manastır yapıları."
+    },
+    {
+      "id": "islev",
+      "title": "Budavár • Osmanlı döneminde kiliselerin kullanımı",
+      "url": "https://budavar.abtk.hu/en/the-history-of-the-site/buda-in-the-turkish-era.html?start=1",
+      "note": "Aziz Nikolaos önce silah deposu olarak kullanıldı, sonra Hüsrev Paşa Camii oldu. Mecdelli Meryem 1541’den çok sonra camiye dönüştürüldü."
+    },
+    {
+      "id": "szombat",
+      "title": "Budavár • Ortaçağ Cumartesi Kapısı",
+      "url": "https://budavar.abtk.hu/en/streets-squares-buildings/becsi-kapu-vienna-gate/vienna-gate.html",
+      "note": "Porta Sabbati’nin kule altında açılan geçidi. Eski biçimi geç Osmanlı ve Barok dönem planlarından yaklaşık bilinir. 1723’te yeni kapı yapıldı."
+    },
+    {
+      "id": "sinagog",
+      "title": "Budavár • Táncsics Mihály Sokağı 21–23",
+      "url": "https://budavar.abtk.hu/en/streets-squares-buildings/tancsics-mihaly-street/tancsics-mihaly-street-21-23.html",
+      "note": "1964–1965 kazısında açığa çıkarılan iki nefli Gotik sinagogun bulunduğu kuzey parselleri."
+    },
+    {
+      "id": "sinagog-tarih",
+      "title": "Macar Yahudi Kültür Derneği • Büyük Sinagog",
+      "url": "https://mazsike.hu/emlektabla-avatasa-az-eltemetett-zsinagoga-emlekere-budai-varban",
+      "note": "1461 tarihli yapının 1530 kuşatmasında hasar görmesi, 1541’de kısmen onarılıp yeniden kullanılması ve 1686’daki yıkım."
+    },
+    {
+      "id": "tavan",
+      "title": "PestBuda • Kale içindeki Büyük Sinagog kazısı",
+      "url": "https://pestbuda.hu/en/cikk/20201102_excavation_of_the_great_synagogue_in_buda_castle_to_begin",
+      "note": "1541’de geri dönen cemaatin çökmüş tonoz yerine daha basit bir ahşap tavan yaptığı aktarılır."
+    },
+    {
+      "id": "rondela",
+      "title": "Buda Castle • Güneydeki büyük yuvarlak burç",
+      "url": "https://www.budacastle.hu/what-to-see/deli-rondella",
+      "note": "Tepenin güney ucundaki tabya, Ortaçağ duvarlarının kazılması ve XX. yüzyıldaki kısmi tamamlama."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "WGS84 konumları, kalıntılar ve akarsu izleri güncel haritadan alındı. Adlar, kullanım tarihleri ve eksik kesimler tarihî kaynaklara göre yorumlandı."
+    }
+  ],
+  "places": [
+    {
+      "id": "saray",
+      "name": "Budin Kraliyet Sarayı",
+      "point": [47.495077, 19.040264],
+      "model": "buda-palace",
+      "from": 1408,
+      "to": 1541.5,
+      "accuracy": "yaklaşık",
+      "note": "Güneydeki Ortaçağ sarayı, İstván Kulesi ve kuzeye açılan avlularla birlikte gösterildi. İşaret sarayın eski güney çekirdeğindedir. Bugünkü kubbeli saray daha geçtir.",
+      "sources": [ "saray", "tarih", "schon", "levha", "osm" ],
+      "yaw": 3
+    },
+    {
+      "id": "saray-sonra",
+      "name": "Budin iç kalesi • eski saray",
+      "point": [47.495077, 19.040264],
+      "model": "buda-palace",
+      "from": 1541.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Osmanlı yönetimiyle kraliyet ikametgâhı işlevi sona erdi. Saray bölümleri zamanla kışla, ambar ve hapishane olarak kullanıldı.",
+      "sources": [ "kusatma", "saray", "tarih", "osm" ],
+      "yaw": 3
+    },
+    {
+      "id": "meryem",
+      "name": "Meryem Ana Kilisesi • Mátyás",
+      "point": [47.502011, 19.034262],
+      "model": "buda-matthias",
+      "from": 1280,
+      "to": 1541.5,
+      "accuracy": "konum",
+      "note": "Şehrin ana kilisesi. XV. yüzyılda yeniden düzenlendi. Kral Mátyás’ın arması 1470’te güney kulesine yerleştirildi.",
+      "sources": [ "matyas", "cami", "tarih", "osm" ],
+      "yaw": -1.19,
+      "osm": "way/37135081"
+    },
+    {
+      "id": "suleyman",
+      "name": "Sultan Süleyman Camii",
+      "point": [47.502011, 19.034262],
+      "model": "buda-matthias",
+      "from": 1541.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1541’de Meryem Ana Kilisesi camiye çevrildi ve Kanûnî burada cuma namazı kıldı. Daha geç minareler ilk görünümde yer almaz.",
+      "sources": [ "matyas", "cami", "budin", "osm" ],
+      "yaw": -1.19,
+      "osm": "way/37135081",
+      "level": 2
+    },
+    {
+      "id": "magdalena",
+      "name": "Mecdelli Meryem Kilisesi",
+      "point": [47.503924, 19.029056],
+      "model": "buda-magdalene",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Üç nefli geç Gotik kilisenin batı cephesinde beş katlı bir çan kulesi yükseliyordu. 1541’den sonra Hıristiyan ibadetine açık kaldı.",
+      "sources": [ "magdalena", "islev", "tarih", "osm" ],
+      "yaw": -0.68,
+      "osm": "way/1234562712"
+    },
+    {
+      "id": "nikolaos",
+      "name": "Aziz Nikolaos Dominiken Manastırı",
+      "point": [47.502913, 19.033734],
+      "model": "buda-dominican",
+      "from": 1280,
+      "to": 1541.5,
+      "accuracy": "konum",
+      "note": "Manastırın ek yapıları 1529–1541 çatışmalarında ağır hasar gördü. Kilise ile XV. yüzyıla ait kulesi büyük ölçüde ayakta kaldı. Avlu biçimi yaklaşıktır.",
+      "sources": [ "dominiken", "tarih", "kusatma", "osm" ],
+      "yaw": -1.14,
+      "osm": "way/439377979"
+    },
+    {
+      "id": "cephanelik",
+      "name": "Aziz Nikolaos • eski manastır kilisesi",
+      "point": [47.502913, 19.033734],
+      "model": "buda-dominican",
+      "from": 1541.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Osmanlı döneminin başında silah deposu olarak kullanıldı. Hüsrev Paşa Camii’ne dönüşümü sonraki bir evredir.",
+      "sources": [ "dominiken", "islev", "osm" ],
+      "yaw": -1.14,
+      "osm": "way/439377979",
+      "level": 2
+    },
+    {
+      "id": "cumartesi",
+      "name": "Cumartesi Kapısı • Porta Sabbati",
+      "point": [47.505032, 19.0306],
+      "model": "buda-saturday-gate",
+      "from": 1332,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Cumartesi pazarından Estergon yoluna açılan kuzey kapısı. Bugünkü Viyana Kapısı’nın yerinde kuleli bir geçit vardı. Ortaçağ planı kayıp olduğundan konum ve biçim yaklaşık.",
+      "sources": [ "szombat", "plan", "sur", "dizin", "osm" ],
+      "yaw": -2.88,
+      "osm": "way/306002212"
+    },
+    {
+      "id": "sinagog-hasar",
+      "name": "Büyük Sinagog • hasarlı yapı",
+      "point": [47.504741, 19.031601],
+      "model": "buda-damaged",
+      "from": 1530,
+      "to": 1541.5,
+      "accuracy": "yaklaşık",
+      "note": "1461’de kurulan iki nefli sinagog 1530’da hasar gördü. 1541’deki kısmi onarımın günü ve kaybın boyutu bilinmiyor. Açılmış çatı ve molozlar, hasarı anlatan bir yorumdur.",
+      "sources": [ "sinagog", "sinagog-tarih", "tavan", "osm" ],
+      "yaw": -1.21
+    },
+    {
+      "id": "sinagog",
+      "name": "Budin Büyük Sinagogu",
+      "point": [47.504741, 19.031601],
+      "model": "buda-synagogue",
+      "from": 1541.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1541’de geri dönen cemaat, çöken tonozu ahşap tavanla örterek yapıyı yeniden kullandı. Táncsics Mihály Sokağı 21–23’ün arka bahçelerindeki konum yaklaşık.",
+      "sources": [ "sinagog", "sinagog-tarih", "tavan", "osm" ],
+      "yaw": -1.21
+    },
+    {
+      "id": "yuhanna",
+      "name": "Aziz Yahya Kapısı • Su Kapısı",
+      "point": [47.49957, 19.036748],
+      "model": "buda-john-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Aziz György pazarının doğu çıkışı Tuna kıyısına iniyordu. Geçidin yeri korunmuş sur hattı ve yokuşun başına göre tahmin edildi.",
+      "sources": [ "sur", "plan", "osm" ],
+      "yaw": 1.09
+    },
+    {
+      "id": "fehervar",
+      "name": "Yahudi Kapısı • Fehérvár yolu",
+      "point": [47.498519, 19.035442],
+      "model": "fehervar-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Pazarın batısından bağlara ve Fehérvár yönüne açılan kapı. Günümüzdeki geçit Ortaçağ kapısının yaklaşık yerini gösterir.",
+      "sources": [ "sur", "plan", "osm" ],
+      "yaw": -2,
+      "osm": "way/306001465"
+    },
+    {
+      "id": "aziz-gyorgy",
+      "name": "Aziz György pazarı",
+      "point": [47.49935, 19.035745],
+      "model": "buda-fair",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kale tepesinin dar kesimindeki ana pazar. Ortaçağ meydanı bugün Dísz tér denen alandaydı. Günümüzdeki Szent György Meydanı daha güneydedir.",
+      "sources": [ "sur", "plan", "tarih", "osm" ],
+      "yaw": -0.4
+    },
+    {
+      "id": "pazar",
+      "name": "Cumartesi pazarı",
+      "point": [47.504644, 19.030392],
+      "model": "buda-fair",
+      "from": 1332,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzey kapısına adını veren pazar, bugünkü Bécsi kapu tér çevresinde yer alıyordu. Sınırları yaklaşık gösterilir.",
+      "sources": [ "sur", "plan", "dizin", "osm" ],
+      "yaw": 0.82
+    },
+    {
+      "id": "guney-burcu",
+      "name": "Sarayın büyük yuvarlak burcu",
+      "point": [47.494143, 19.041334],
+      "model": "buda-rondella",
+      "from": 1541,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kale tepesinin güney ucunda Kral János’un tahkimatı. XX. yüzyılda kısmen yeniden yapıldı. 1541 burada ilk harita evresini gösterir.",
+      "sources": [ "plan", "rondela", "saray", "osm" ],
+      "yaw": 0.08,
+      "osm": "way/306003619"
+    },
+    {
+      "id": "estergon",
+      "name": "Estergon burcu",
+      "point": [47.50436, 19.026595],
+      "model": "buda-northwest",
+      "from": 1541,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeybatı köşesinin savunması 1530 ile 1541 arasında yuvarlak topçu burcuyla güçlendirildi. İlerideki Osmanlı tabyaları bu görünümde yer almaz.",
+      "sources": [ "dizin", "plan", "schon", "osm" ],
+      "yaw": -2.19
+    },
+    {
+      "id": "dis-avlu",
+      "name": "Sarayın dış avlusu",
+      "point": [47.49638, 19.038743],
+      "model": null,
+      "from": 1541,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kraliyet sarayının kuzeye doğru aşamalar halinde genişleyen avlusu. 1541 baskısındaki konumu yaklaşık olarak gösterilir.",
+      "sources": [ "saray", "tarih", "levha", "schon", "osm" ],
+      "yaw": 3
+    }
+  ],
+  "water": [
+    [
+      [47.5201, 19.0403],
+      [47.51155, 19.03975],
+      [47.50545, 19.03981],
+      [47.5024, 19.04017],
+      [47.49999, 19.0408],
+      [47.49749, 19.04205],
+      [47.4948, 19.04349],
+      [47.49111, 19.04649],
+      [47.4858, 19.05138],
+      [47.4793, 19.05884],
+      [47.4758, 19.06434],
+      [47.4758, 19.06944],
+      [47.4793, 19.0641],
+      [47.4858, 19.05652],
+      [47.48906, 19.05303],
+      [47.49062, 19.05147],
+      [47.4955, 19.048],
+      [47.49922, 19.04605],
+      [47.50349, 19.04481],
+      [47.50554, 19.04461],
+      [47.51414, 19.04655],
+      [47.5201, 19.05023],
+      [47.5201, 19.0403]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Tuna",
+      "point": [47.5006, 19.04304]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Tuna kapısıyla bağlar yolu arasındaki pazar",
+      "points": [
+        [47.498519, 19.035442],
+        [47.498966, 19.035277],
+        [47.49935, 19.035745],
+        [47.49957, 19.036748]
+      ],
+      "sources": [ "sur", "plan", "osm" ],
+      "from": 1332,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Ana pazar ve Meryem Ana Kilisesi",
+      "points": [
+        [47.49935, 19.035745],
+        [47.49981, 19.03521],
+        [47.501521, 19.033636],
+        [47.502044, 19.033618],
+        [47.502859, 19.033073]
+      ],
+      "sources": [ "tarih", "plan", "matyas", "sur", "osm" ],
+      "from": 1332,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü Tárnok utca ve Hess András tér doğrultularının yaklaşık karşılığı."
+    },
+    {
+      "name": "Dominikenlerin önünden kuzey pazarına",
+      "points": [
+        [47.502859, 19.033073],
+        [47.50303, 19.03253],
+        [47.50324, 19.03226],
+        [47.50384, 19.03138],
+        [47.50435, 19.03061],
+        [47.504644, 19.030392],
+        [47.504817, 19.030706],
+        [47.505032, 19.0306]
+      ],
+      "sources": [ "plan", "sur", "dominiken", "szombat", "osm" ],
+      "from": 1332,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Eski Yahudi mahallesi",
+      "points": [
+        [47.502859, 19.033073],
+        [47.50317, 19.03283],
+        [47.5037, 19.03228],
+        [47.50441, 19.03168],
+        [47.50444, 19.0316],
+        [47.504817, 19.030706]
+      ],
+      "sources": [ "sinagog", "sinagog-tarih", "plan", "osm" ],
+      "from": 1461,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü Táncsics Mihály Sokağı’nın kavsi boyunca sinagoga ulaşan eski mahalle."
+    },
+    {
+      "name": "Mecdelli Meryem ve batı mahalleleri",
+      "points": [
+        [47.503832, 19.028527],
+        [47.50373, 19.02863],
+        [47.50102, 19.03258],
+        [47.50061, 19.03325],
+        [47.49959, 19.03472],
+        [47.49935, 19.035745]
+      ],
+      "sources": [ "plan", "magdalena", "tarih", "osm" ],
+      "from": 1332,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yolun buradaki ekseni bugünkü Úri utca boyunca yaklaşık izlenir."
+    },
+    {
+      "name": "Kuzey kilisesi ve merkez",
+      "points": [
+        [47.503832, 19.028527],
+        [47.50405, 19.02833],
+        [47.5044, 19.02912],
+        [47.50374, 19.02991],
+        [47.50165, 19.03322],
+        [47.501521, 19.033636]
+      ],
+      "sources": [ "magdalena", "matyas", "tarih", "plan", "osm" ],
+      "from": 1332,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Estergon yoluna çıkış",
+      "points": [
+        [47.505032, 19.0306],
+        [47.50564, 19.02996],
+        [47.50583, 19.02928],
+        [47.50595, 19.02818],
+        [47.50605, 19.02671],
+        [47.50667, 19.02424],
+        [47.50721, 19.02287]
+      ],
+      "sources": [ "szombat", "plan", "dizin", "osm" ],
+      "from": 1332,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeye açılan yolun ilk bölümü Várfok utca üzerinden yaklaşık gösterilir."
+    },
+    {
+      "name": "Ana pazardan kraliyet avlularına",
+      "points": [
+        [47.49935, 19.035745],
+        [47.49884, 19.03641],
+        [47.49856, 19.03642],
+        [47.49808, 19.03677],
+        [47.49742, 19.03728],
+        [47.49698, 19.03777],
+        [47.49638, 19.03874],
+        [47.49583, 19.03928],
+        [47.49546, 19.03974],
+        [47.4953, 19.04018]
+      ],
+      "sources": [ "plan", "tarih", "saray", "levha", "osm" ],
+      "from": 1408,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü Szent György utca ekseninden güneydeki saraya yaklaşım. Avlu içindeki kesin geçişler bilinmiyor."
+    },
+    {
+      "name": "Tuna kıyısına iniş",
+      "points": [
+        [47.49957, 19.036748],
+        [47.49989, 19.03828],
+        [47.49909, 19.03913],
+        [47.49822, 19.03972],
+        [47.49775, 19.04145]
+      ],
+      "sources": [ "plan", "sur", "budin", "osm" ],
+      "from": 1332,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğu kapısından yamaç boyunca nehre iniş yönünü gösterir. Geçişin son kesimi temsilîdir."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Kuzeybatı ve batı kara suru",
+      "points": [
+        [47.505032, 19.0306],
+        [47.50538, 19.02975],
+        [47.50524, 19.02829],
+        [47.50436, 19.026595],
+        [47.50325, 19.02818],
+        [47.50223, 19.02898],
+        [47.50187, 19.02995],
+        [47.50093, 19.03099],
+        [47.5004, 19.03241],
+        [47.49915, 19.03407],
+        [47.498519, 19.035442]
+      ],
+      "sources": [ "plan", "sur", "dizin", "schon", "osm" ],
+      "from": 1541,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeybatıdaki tabya ve batı suru, sonradan eklenen ileri savunma çıkıntıları sadeleştirilerek çizildi."
+    },
+    {
+      "name": "Tuna’ya bakan doğu suru",
+      "points": [
+        [47.49957, 19.036748],
+        [47.4997, 19.03662],
+        [47.5008, 19.03496],
+        [47.50162, 19.035],
+        [47.50236, 19.03466],
+        [47.50286, 19.03423],
+        [47.50349, 19.03343],
+        [47.5044, 19.03356],
+        [47.50469, 19.03284],
+        [47.505032, 19.0306]
+      ],
+      "sources": [ "plan", "sur", "tarih", "szombat", "osm" ],
+      "from": 1541,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğu yamacındaki surun kaybolan kesimleri mevcut tahkimatın genel doğrultusundan türetildi. Modern seyir terasları gösterilmez."
+    },
+    {
+      "name": "Sarayın batı ve güney savunması",
+      "points": [
+        [47.498519, 19.035442],
+        [47.49825, 19.03531],
+        [47.49821, 19.03569],
+        [47.49663, 19.03731],
+        [47.49638, 19.03699],
+        [47.49558, 19.03849],
+        [47.49461, 19.03954],
+        [47.49476, 19.0398],
+        [47.4943, 19.04046],
+        [47.494499, 19.040804],
+        [47.49402, 19.04126],
+        [47.49438, 19.04166],
+        [47.49592, 19.041035]
+      ],
+      "sources": [ "saray", "plan", "rondela", "schon", "osm" ],
+      "from": 1541,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Sarayın Tuna cephesi",
+      "points": [
+        [47.49592, 19.041035],
+        [47.49667, 19.04001],
+        [47.49679, 19.03991],
+        [47.49745, 19.03879],
+        [47.49928, 19.03788],
+        [47.49939, 19.03694],
+        [47.49957, 19.036748]
+      ],
+      "sources": [ "saray", "plan", "sur", "osm" ],
+      "from": 1541,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Dış avlu yönündeki bölme duvarı",
+      "points": [
+        [47.49663, 19.03731],
+        [47.4962, 19.03851],
+        [47.49667, 19.04001]
+      ],
+      "sources": [ "saray", "tarih", "schon", "osm" ],
+      "from": 1541,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Saray içindeki avlu ve tahkimat ilişkisi yaklaşık. Bu çizgi parsel sınırı olarak kullanılmamalıdır."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "budin", "plan", "levha", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Tuna’nın sağ kıyısında Budin, sol kıyısında Peşte yer alır. Kıyıdaki dolgu ve rıhtımların XVI. yüzyıl sınırı kesin bilinmediğinden yatak güncel su kenarlarından yaklaşık geçirildi. Modern köprüler gösterilmez."
+    }
+  ]
+}

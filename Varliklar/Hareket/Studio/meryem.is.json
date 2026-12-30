@@ -1,0 +1,27 @@
+{
+  "id": "meryem",
+  "source": "01a2c5f5-d43a-7a0e-a1f0-f8e23282ee8a",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6fd-63fd-73f7-9000-9cd354802963"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6fd-8d20-7955-a806-ff0bc111c8b7"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6fd-aa4c-7379-a38e-8546966ef92f"
+    },
+    {
+      "name": "agree",
+      "task": "01a2c6fd-ba82-7a70-832d-7a7fea490235"
+    }
+  ],
+  "model": "01a2c6fd-614f-7740-9834-963cf9264ba8",
+  "rig": "01a2c6fd-0f24-7d56-9018-18064d8e9491",
+  "task": "01a2c6fd-d820-784c-aaab-b6a30af6c67e",
+  "export": "01a2c6fd-f3f2-77fc-96e3-350d1ead3476",
+  "sha256": "0d2fa10e0e93348d10bb4a450b68e94f4d80755210516fd80b46a3a2a1281f71"
+}

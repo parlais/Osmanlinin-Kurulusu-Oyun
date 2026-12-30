@@ -1,0 +1,27 @@
+{
+  "id": "hadim-sinan",
+  "source": "01a2c5cf-b6b2-7332-af89-f9c6d0f4b61e",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c711-615f-7adb-b882-7e24f835ba60"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c711-72ca-7774-b980-482bd7913252"
+    },
+    {
+      "name": "run",
+      "task": "01a2c711-86c5-77bd-b787-17cdce12579b"
+    },
+    {
+      "name": "greet_02",
+      "task": "01a2c711-a340-7381-8b31-03842d03c26c"
+    }
+  ],
+  "model": "01a2c711-56a7-7533-9e7b-b24a8f36f4a9",
+  "rig": "01a2c711-24df-7bf9-b5f2-8a4c9a7f71f6",
+  "task": "01a2c711-cc3f-77cb-bc62-64fe7386c358",
+  "export": "01a2c711-efb4-71a7-ae86-99629c92b100",
+  "sha256": "cd34423946046907747ac220eb848b0c0975cffcc90e6fee999e28df24ada3d1"
+}

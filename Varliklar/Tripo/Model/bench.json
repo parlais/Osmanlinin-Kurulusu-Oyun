@@ -1,0 +1,15 @@
+{
+  "asset": "bench",
+  "source_model_id": "01a2c574-e161-7c81-a515-e5125a884a05",
+  "export_id": "01a2c576-aeb9-790e-8f35-6395c1b0d32c",
+  "task_id": "01a2c576-aeaf-7a26-8d2e-05a26eb82790",
+  "bytes": 5579032,
+  "sha256": "dfca20437dd7577ad3c3c8ad50856058d5bde98922180cfc0708f3fece5805ce",
+  "triangles": 11388,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

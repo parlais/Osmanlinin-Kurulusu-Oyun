@@ -1,0 +1,15 @@
+{
+  "asset": "crate",
+  "source_model_id": "01a2c565-4945-7657-9835-a634ceb2a1b9",
+  "export_id": "01a2c565-ff34-7477-b96a-753cfe569a54",
+  "task_id": "01a2c565-ff29-7047-be70-f6136687dca6",
+  "bytes": 7715644,
+  "sha256": "4da99e828767c05e8ec39158440664215baf1ebdceef368e96068d5edcfb18bd",
+  "triangles": 10034,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

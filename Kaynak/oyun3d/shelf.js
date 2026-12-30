@@ -11,7 +11,8 @@ function modelShelf(){
  const cols=(ls,formatter)=>'<div class="modelMenu">'+ls.map(formatter).join('')+'</div>';
  modal('shelf','3B atölye',
  '<p>Modeli döndür, çizimini incele veya GLB olarak indir. Buradaki seçimler şehirdeki ilerlemeni etkilemez.</p>'+
- '<h3>Hanedan</h3><p class="hint">Söğüt’ten Bursa’ya ilerledikçe hükümdarın portresi değişir. Bir padişah seçip yıllar arasında gezerek 32 görünümü inceleyebilirsin.</p>'+
+ '<div class="tourRow">'+bt("openCities('scene')",'Şehirleri keşfet','tour')+bt("openCities('history')",'Tarihî harita','tour')+bt("openCities('horse')",'Tripo atı','tour')+'</div>'+
+ '<h3>Hanedan</h3><p class="hint">Söğüt’ten İzmit’e ilerledikçe hükümdarın portresi değişir. Bir padişah seçip yıllar arasında gezerek 32 görünümü inceleyebilirsin.</p>'+
  dynasty+
  '<h3>Şehir ve sefer</h3>'+cols(Object.keys(bib).slice(0,10),k=>bt("openArtifact('"+k+"',"+(lvl(k)||1)+",true)",bib[k][0],'soft'))+
  '<h3>Kişiler</h3>'+cols(Object.keys(roster),(k,i)=>bt("inspectRole("+i+")",bib[k][0],'soft'))+

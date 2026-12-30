@@ -1,0 +1,15 @@
+{
+  "asset": "ladder",
+  "source_model_id": "01a2c5bf-6a0f-706f-b1cf-f0141ae07ce1",
+  "export_id": "01a2c5bf-b0d2-7918-8df2-a32affac339b",
+  "task_id": "01a2c5bf-b0c7-7a81-b6fd-176880008323",
+  "bytes": 6682924,
+  "sha256": "7d8f8c63fc91fefacf9ac2a3a1c8d2851e4bfc7d065c0cbd585125518adce149",
+  "triangles": 11938,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

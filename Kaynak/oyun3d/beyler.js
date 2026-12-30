@@ -17,7 +17,7 @@ function rulerStudy(k,reveal=false,n=currentStudy(k),keep=false){
  const ref=view=>'<div class="beyStudy '+k+'" style="'+portraitStyle(k,n,view)+'" role="img" aria-label="'+r.name+' · '+stamp[0]+(view==='front'?' önden':' profilden')+'"></div>';
  const gallery=pic?'<div class="studyViews">'+ref('front')+ref('profile')+'</div>':
  '<div id="heroCanvas" class="royalStudio"></div><div class="rotatebar" id="rotatebar"><button aria-label="Sola döndür" onclick="walk3.viewRole(-.45)">↶</button><button type="button" id="magnifyRole" aria-pressed="true" onclick="walk3.focusModel(this.getAttribute(&quot;aria-pressed&quot;)!==&quot;true&quot;)">Tam boy</button><button aria-label="Sağa döndür" onclick="walk3.viewRole(.45)">↷</button></div>';
- const cue=(i>1?'Bu dönem henüz oynanabilir değil. ':'')+(i===1&&n>0?'Örnek sefer 1326’da sona erer. ':'')+(r.note||'');
+ const cue=(i>1||i===1&&n===2?'Bu dönem henüz oynanabilir değil. ':'')+(r.note||'');
  const tools='<div class="artifactTools dynastyTools">'+bt('modelShelf()',backTo,'inspect')+(walk3?saveButton(code):'')+bt("rulerStudy('"+changed+"')",bib[changed][0]+' →','inspect')+'</div>';
  const name=firstReign?'II. Mehmed':r.name;
  const contextText='<b>'+(firstReign?'1444–1446':r.dates)+'</b> · '+portraitScenes[k][n];

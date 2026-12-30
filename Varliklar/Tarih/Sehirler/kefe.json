@@ -1,0 +1,471 @@
+{
+  "id": "kefe",
+  "name": "Kefe",
+  "center": [45.0231, 35.3957],
+  "epochs": [
+    {
+      "year": 1475,
+      "label": "Ceneviz Kefe’si • Haziran kuşatması",
+      "focus": "krisco",
+      "scene": "kefe"
+    },
+    {
+      "year": 1475.5,
+      "label": "6 Haziran’dan sonra • Osmanlı limanı",
+      "focus": "liman-osmanli",
+      "scene": "kefe"
+    }
+  ],
+  "note": "Kefe’de iki sur sırası ayırt edilir. Karantina Tepesi’ndeki iç kale yönetim merkezini, dış surlar limanla mahalleleri çevreliyordu. 1475’te kuşatma kısa sürdü. Dış savunmanın bir bölümü hasar gördü, kale ve iskele yeni yönetimce kullanılmaya devam etti. Sonraki Osmanlı tabyaları bu görünüme alınmadı. Tarihler, yapım tarihi bilinmediğinde belgelenen dönemi belirtir.",
+  "sources": [
+    {
+      "id": "plan",
+      "title": "S. G. Boçarov • Ceneviz Kefe’sinin savunma yapıları",
+      "url": "http://annales.info/blacksea/kafa/kaffa.htm",
+      "note": "Şekil 1–6’da iç kale, 7–20’de dış surlar, tablo 1’de kule adları ve kayıt yılları. Rekonstrüksiyon, arkeoloji ve XVIII. yüzyıl sonu planlarını karşılaştırır."
+    },
+    {
+      "id": "kusatma",
+      "title": "V. L. Mıts • Kefe ve Theodoro, 1475 seferi",
+      "url": "https://krimoved-library.ru/books/kaffa-i-feodoro-kontakti-i-konflikti54.html",
+      "note": "Şekil 273’te iç kale planı, 274–280’de VI. Clemens ve geçitler. 31 Mayıs’ta filonun gelişi, 2 Haziran’da başlayan bombardıman ve 6 Haziran’da teslim."
+    },
+    {
+      "id": "fetih",
+      "title": "TDV İslâm Ansiklopedisi • Kefe",
+      "url": "https://islamansiklopedisi.org.tr/kefe",
+      "note": "Gedik Ahmed Paşa’nın Haziran 1475 seferi ve Kefe’nin bir Osmanlı sancağının merkezi oluşu."
+    },
+    {
+      "id": "osmanli",
+      "title": "S. G. Boçarov • Osmanlı Kefe’sinde savunma, 1475–1774",
+      "url": "http://www.annales.info/blacksea/kafa/kafa.htm",
+      "note": "İlk dönemde iç kalenin Frenk Hisarı olarak kullanılması ve kapıları. XVII. yüzyıldaki inşaat ayrı değerlendirilir."
+    },
+    {
+      "id": "kuleler",
+      "title": "Tavrida yerel tarih koleksiyonu • Kefe Kalesi",
+      "url": "https://tavrida.crimealib.ru/view_page_view.php?id=337",
+      "note": "Krisco, Dok, Thomas, Scaffa ve Konstantin kulelerinin yerleri ve biçimleri. XIX. yüzyılda denizden doldurulan alanın Konstantin Kulesi ile kıyı arasında yaklaşık 100 m oluşturduğu belirtilir."
+    },
+    {
+      "id": "mimari",
+      "title": "Ukrayna mimarlık envanteri • Feodosiya, cilt II, s. 281",
+      "url": "https://ua.vlasenko.net/_pgs/pgs-html/pgs2-281.html",
+      "note": "Kireç taşı duvarlar, kulelerde ahşap döşemeler ve iç kalenin idarî yapıları. Tarihlendirmede Boçarov’un belge tablosu izlendi."
+    },
+    {
+      "id": "sarkis",
+      "title": "Feodosiya Kütüphanesi • Kefe’nin Ortaçağ kiliseleri",
+      "url": "https://feolib.crimealib.ru/publ/pamjatniki_stariny_srednevekovye_khramy_feodosii/1-1-0-51",
+      "note": "Surp Sarkis’in ana pazara yakınlığı, 1330 ve 1366 tarihli yazıtlı ahşap kapılar, sonraki kapsamlı onarımlar."
+    },
+    {
+      "id": "melekler",
+      "title": "Kırım Ermenileri • Mikayel ve Gabriel Kilisesi",
+      "url": "https://armk.info/religion/armyanskie-tserkvi-v-krymu/ne-deystvuyushchie-armyanskie-hramy/feodosiya-hram-arhangelov-mihaila-i-gavriila.html",
+      "note": "1408 yazıtı, daha eski yapının doğusunda korunan üç apsis ve sekizgen kubbe."
+    },
+    {
+      "id": "ticaret",
+      "title": "Bylye Gody • XIV ve XV. yüzyıl gezginlerinin Kefe anlatıları",
+      "url": "https://bg.cherkasgu.press/journals_n/1449043893.pdf",
+      "note": "Ticaret mahalleleri, pazarlar, liman tesisleri ve Karantina Tepesi’nin coğrafyası."
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap katkıcıları • ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel WGS84 yapı merkezleri ve kıyılar Overpass üzerinden alındı. Dönem adları ve işlevler tarihî kaynaklarla denetlendi."
+    }
+  ],
+  "places": [
+    {
+      "id": "krisco",
+      "name": "Krisco • saat kulesi",
+      "point": [45.0223467, 35.4002974],
+      "model": "caffa-crisco",
+      "from": 1375,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İç kalenin doğu yamacındaki üç duvarlı kule. Nöbetçilerin vurduğu saat çanı kapıların açılıp kapanmasını haber verirdi.",
+      "sources": [ "plan", "mimari", "kuleler", "osm" ],
+      "yaw": 2.24,
+      "osm": "way/123336350"
+    },
+    {
+      "id": "clemens",
+      "name": "VI. Clemens Kulesi",
+      "point": [45.0214512, 35.3993667],
+      "model": "caffa-clement",
+      "from": 1352,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İç kalenin güney ucunu ve batısındaki geçitleri koruyan üç katlı kule. Kat döşemeleri ahşaptı.",
+      "sources": [ "plan", "mimari", "kusatma", "osm" ],
+      "yaw": 2.68,
+      "osm": "way/123336351"
+    },
+    {
+      "id": "konstantin",
+      "name": "Aziz Konstantin Kulesi",
+      "point": [45.0286076, 35.3850105],
+      "model": "caffa-constantine",
+      "from": 1449,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kıyı surunun kuzeybatı köşesindeydi. Boçarov 13 m kenar ve 20,8 m yükseklik verir. Sonradan eklenen yarım daire tabya bu tarihte yoktu.",
+      "sources": [ "plan", "kuleler", "osm" ],
+      "yaw": 0.81,
+      "osm": "way/179137881"
+    },
+    {
+      "id": "dok",
+      "name": "Dok Kulesi",
+      "point": [45.0234607, 35.4034815],
+      "model": "caffa-dock",
+      "from": 1400,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İç kalenin doğusundaki deniz surunda, alt katı kent yönüne kemerli bir kapıyla açılan dikdörtgen kule. Dok adı bugünkü yerel adlandırmadır.",
+      "sources": [ "plan", "kuleler", "osm" ],
+      "yaw": -0.21,
+      "osm": "way/182612956"
+    },
+    {
+      "id": "sarkis",
+      "name": "Surp Sarkis Kilisesi",
+      "point": [45.0221265, 35.3898098],
+      "model": "caffa-sarkis",
+      "from": 1330,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Ana pazara yakın Ermeni kilisesi. Beşik çatılı eski salon gösterildi. Daha sonra yapılan yazı atölyesi bu döneme eklenmedi.",
+      "sources": [ "sarkis", "melekler", "osm" ],
+      "yaw": -1.38,
+      "osm": "way/123080694"
+    },
+    {
+      "id": "melekler",
+      "name": "Mikayel ve Gabriel Kilisesi",
+      "point": [45.0215384, 35.3874218],
+      "model": "caffa-angels",
+      "from": 1408,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1408’de daha eski bir kilisenin yerinde yükselen taş kilise. Doğu apsisleri eski yapının izlerini taşır.",
+      "sources": [ "melekler", "osm" ],
+      "yaw": -1.34,
+      "osm": "node/3326436067"
+    },
+    {
+      "id": "thomas",
+      "name": "Aziz Thomas Kulesi",
+      "point": [45.0189873, 35.3894742],
+      "model": "tower",
+      "from": 1373,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Mithridates Tepesi yönündeki yaklaşımı koruyan yuvarlak savunma yapısı. Günümüze temel üstünde duvar parçaları kaldı.",
+      "sources": [ "kuleler", "plan", "osm" ],
+      "yaw": 0.43,
+      "osm": "node/3911258551"
+    },
+    {
+      "id": "scaffa",
+      "name": "Giovanni di Scaffa çevrimi",
+      "point": [45.0178369, 35.3968954],
+      "model": "tower",
+      "from": 1400,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Güneydoğu savunmasının iri taşlı yuvarlak kulesi. Bugünkü kalıntının konumu alındı, üst katlar temsili.",
+      "sources": [ "kuleler", "plan", "osm" ],
+      "yaw": -0.12,
+      "osm": "node/1354177829"
+    },
+    {
+      "id": "gecit",
+      "name": "İç kale • büyük kapı",
+      "point": [45.0217271, 35.3985255],
+      "model": "gate",
+      "from": 1352,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "VI. Clemens’in batısında korunan açıklık ve duvar izlerine göre yerleştirildi. Komşu küçük geçitle karıştırılmamalı.",
+      "sources": [ "mimari", "plan", "kusatma", "osm" ],
+      "yaw": -0.46,
+      "osm": "way/179183706"
+    },
+    {
+      "id": "yonetim",
+      "name": "Karantina Tepesi • konsolosluk",
+      "point": [45.0227, 35.39788],
+      "from": 1352,
+      "to": 1475.5,
+      "accuracy": "temsili",
+      "note": "Konsolosun sarayı, mahkeme ve hazine iç kalede bulunuyordu. İşaret bu idarî alanı gösterir. Sarayın kesin parseli bilinmiyor.",
+      "sources": [ "plan", "mimari", "osm" ],
+      "yaw": -1.2
+    },
+    {
+      "id": "frenk",
+      "name": "Frenk Hisarı • Osmanlı garnizonu",
+      "point": [45.0227, 35.39788],
+      "from": 1475.5,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Teslimden sonra Osmanlı garnizonunun kullandığı iç kale. Frenk Hisarı adı sonraki kayıtlarda geçer. İşaret aynı yönetim alanındadır.",
+      "sources": [ "plan", "osmanli", "fetih", "osm" ],
+      "yaw": -1.2
+    },
+    {
+      "id": "liman",
+      "name": "Caffa • Ceneviz ticaret limanı",
+      "point": [45.02416, 35.39493],
+      "model": "dock",
+      "from": 1352,
+      "to": 1475.5,
+      "accuracy": "yaklaşık",
+      "note": "İç kale ile Konstantin Kulesi arasındaki eski sahil bandı. Çok sayıda geminin yük alıp verdiği limanın tek bir iskelesi temsilen gösterildi.",
+      "sources": [ "plan", "ticaret", "kuleler", "osm" ],
+      "yaw": 3.07
+    },
+    {
+      "id": "liman-osmanli",
+      "name": "Kefe • Osmanlı limanı",
+      "point": [45.02416, 35.39493],
+      "model": "dock",
+      "from": 1475.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Sancak merkezi olan liman, Kırım kıyılarının İstanbul ile bağlantısında önemliydi. Teslimden hemen sonra yeni bir rıhtım yapıldığı varsayılmadı.",
+      "sources": [ "fetih", "ticaret", "plan", "osm" ],
+      "yaw": 3.07
+    }
+  ],
+  "water": [
+    [
+      [45.013277, 35.425449],
+      [45.013756, 35.425329],
+      [45.014589, 35.424231],
+      [45.014356, 35.422899],
+      [45.014915, 35.420536],
+      [45.016407, 35.4182],
+      [45.017022, 35.417755],
+      [45.017681, 35.417913],
+      [45.018705, 35.417524],
+      [45.019354, 35.416746],
+      [45.020191, 35.416329],
+      [45.020503, 35.415703],
+      [45.021396, 35.414877],
+      [45.021854, 35.413778],
+      [45.022694, 35.412894],
+      [45.023118, 35.411386],
+      [45.02335, 35.411337],
+      [45.023549, 35.410813],
+      [45.023565, 35.409675],
+      [45.023256, 35.409398],
+      [45.023199, 35.408836],
+      [45.02346, 35.40724],
+      [45.02364, 35.40501],
+      [45.02366, 35.40333],
+      [45.02358, 35.4027],
+      [45.023774, 35.401972],
+      [45.024048, 35.40046],
+      [45.02427, 35.39907],
+      [45.02453, 35.39749],
+      [45.02438, 35.39496],
+      [45.02445, 35.39204],
+      [45.02522, 35.39008],
+      [45.02618, 35.38874],
+      [45.02748, 35.38654],
+      [45.02866, 35.38528],
+      [45.03051, 35.38466],
+      [45.0318, 35.38418],
+      [45.03262, 35.383725],
+      [45.033612, 35.383636],
+      [45.03382, 35.383289],
+      [45.035086, 35.38302],
+      [45.039815, 35.383069],
+      [45.041839, 35.383677],
+      [45.044669, 35.384998],
+      [45.045857, 35.385005],
+      [45.047678, 35.385698],
+      [45.076, 35.4011],
+      [45.08, 35.5],
+      [45.003, 35.5],
+      [45.009, 35.439]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Kefe Körfezi",
+      "point": [45.03035, 35.401]
+    },
+    {
+      "name": "Karadeniz",
+      "point": [45.02713, 35.4149]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Karantina Tepesi’nin doğusundaki dere",
+      "points": [
+        [45.021305, 35.400446],
+        [45.022089, 35.400938],
+        [45.022172, 35.401029],
+        [45.022477, 35.40167],
+        [45.022817, 35.4016],
+        [45.023027, 35.401316],
+        [45.023082, 35.401326],
+        [45.023774, 35.401972]
+      ],
+      "sources": [ "osm", "plan" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Bugünkü açık ve kapalı dere parçalarının izi eski kıyı hizasında sonlandırıldı. XV. yüzyıl yatağı ve debisi bilinmiyor."
+    }
+  ],
+  "roads": [
+    {
+      "name": "Pazar ve liman yolu",
+      "points": [
+        [45.02169, 35.38751],
+        [45.02203, 35.38833],
+        [45.02231, 35.38954],
+        [45.02258, 35.39066],
+        [45.02333, 35.39238],
+        [45.02373, 35.39416],
+        [45.02416, 35.39493]
+      ],
+      "sources": [ "sarkis", "ticaret", "plan", "osm" ],
+      "from": 1408,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kilisenin komşuluğundaki pazar alanıyla liman arasındaki temsili geçiş."
+    },
+    {
+      "name": "İç kale yaklaşımı",
+      "points": [
+        [45.0202738, 35.3978376],
+        [45.02114, 35.39815],
+        [45.0217271, 35.3985255],
+        [45.0222, 35.39815],
+        [45.0227, 35.39788],
+        [45.02341, 35.39685],
+        [45.02416, 35.39493]
+      ],
+      "sources": [ "plan", "kusatma", "mimari", "osm" ],
+      "from": 1352,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Köprü kalıntısı, büyük kapı ve liman arasındaki bağlantının ara kesimleri yaklaşıktır."
+    },
+    {
+      "name": "Kıyı savunması boyunca",
+      "points": [
+        [45.0286076, 35.3850105],
+        [45.02736, 35.38621],
+        [45.02579, 35.38848],
+        [45.02472, 35.38993],
+        [45.02413, 35.39143],
+        [45.02416, 35.39493]
+      ],
+      "sources": [ "plan", "ticaret", "osm" ],
+      "from": 1449,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Deniz surunun iç yanında şematik geçiş."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Castrum • Karantina Tepesi",
+      "points": [
+        [45.02423, 35.39413],
+        [45.02308, 35.39418],
+        [45.02231, 35.39523],
+        [45.02188, 35.39728],
+        [45.0217271, 35.3985255],
+        [45.0215816, 35.3989747],
+        [45.0214512, 35.3993667],
+        [45.0219013, 35.399812],
+        [45.0223467, 35.4002974],
+        [45.0230906, 35.4005697],
+        [45.02387, 35.40032],
+        [45.02432, 35.39746],
+        [45.02423, 35.39413]
+      ],
+      "sources": [ "plan", "kusatma", "osm" ],
+      "from": 1352,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1340–1352’de örülen iç sur. Güneydoğu kesimi ayakta, batı ve deniz cepheleri yaklaşık tamamlandı."
+    },
+    {
+      "name": "Dış sur • kara cephesi",
+      "points": [
+        [45.0286076, 35.3850105],
+        [45.02728, 35.38431],
+        [45.02516, 35.38394],
+        [45.02388, 35.38412],
+        [45.02226, 35.38545],
+        [45.02035, 35.3874],
+        [45.0189873, 35.3894742],
+        [45.01846, 35.39241],
+        [45.0178369, 35.3968954],
+        [45.01865, 35.39947],
+        [45.01976, 35.40217],
+        [45.0215039, 35.4039051],
+        [45.0219153, 35.4055317],
+        [45.0222412, 35.4062366],
+        [45.0229569, 35.4053621],
+        [45.0234607, 35.4034815]
+      ],
+      "sources": [ "plan", "kuleler", "osm" ],
+      "from": 1474,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Ana savunma hattı, kalıntılar arasında yaklaşık çizildi. Ön surdaki hasarın tam yeri bilinmediği için ana duvarda gedik açılmadı."
+    },
+    {
+      "name": "Dış sur • liman cephesi",
+      "points": [
+        [45.0234607, 35.4034815],
+        [45.02343, 35.40272],
+        [45.02367, 35.40177],
+        [45.02387, 35.40032]
+      ],
+      "sources": [ "plan", "kuleler", "osm" ],
+      "from": 1474,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğudaki deniz duvarının iç kale ile bağlantısı."
+    },
+    {
+      "name": "Dış sur • kuzeybatı kıyısı",
+      "points": [
+        [45.02423, 35.39413],
+        [45.02431, 35.39202],
+        [45.02508, 35.39004],
+        [45.02607, 35.38871],
+        [45.02734, 35.38649],
+        [45.0286076, 35.3850105]
+      ],
+      "sources": [ "plan", "kuleler", "osm" ],
+      "from": 1474,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Modern liman dolgusu gerisindeki kuzeybatı deniz cephesi."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "plan", "kuleler", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Konstantin ve Dok kuleleri eski kıyıya yakın tutuldu. Demiryolu dolgusu, kömür rıhtımları ve modern dış mendirek çıkarıldı. Eski su hattı iki kulenin arasında yaklaşık izlenir."
+    }
+  ]
+}

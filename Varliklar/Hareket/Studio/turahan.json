@@ -1,0 +1,15 @@
+{
+  "asset": "turahan",
+  "source_model_id": "01a2c70a-2d59-71e1-b0ae-ccf65bec0ea1",
+  "export_id": "01a2c70a-ad6f-7eb0-b860-54c26d3b9b46",
+  "task_id": "01a2c70a-850b-7783-a14a-a53ca3fcc7de",
+  "bytes": 2897404,
+  "sha256": "e07433e341e658aaf4368e55d7aa865c4c9653a3adb3795c01429416c2ff3513",
+  "triangles": 11872,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

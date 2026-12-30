@@ -1,0 +1,15 @@
+{
+  "asset": "cog",
+  "source_model_id": "01a2c5a8-6397-70e0-b1ba-17454487db1a",
+  "export_id": "01a2c5a8-6724-7e09-b764-d7b389df8030",
+  "task_id": "01a2c5a8-6719-7094-9d0e-d85a867d27f3",
+  "bytes": 6108608,
+  "sha256": "a85a91df1d91bc0804db30f472a80fdf8217771e935934773928fe74870a16c9",
+  "triangles": 11524,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

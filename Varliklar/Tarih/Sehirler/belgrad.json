@@ -1,0 +1,722 @@
+{
+  "id": "belgrad",
+  "name": "Belgrad",
+  "center": [44.8249, 20.4492],
+  "epochs": [
+    {
+      "year": 1456,
+      "label": "Fatih’in kuşatması",
+      "focus": "zindan",
+      "scene": "belgrad-1456"
+    },
+    {
+      "year": 1521,
+      "label": "Kanûnî’nin kuşatması",
+      "focus": "liman-kule",
+      "scene": "belgrad-1521"
+    },
+    {
+      "year": 1521.5,
+      "label": "Fetih sonrası",
+      "focus": "kilise-cami",
+      "scene": "belgrad-1521"
+    }
+  ],
+  "note": "Sava ile Tuna kavşağında Yukarı Şehir, Aşağı Şehir ve nehir limanı. 1456 ve 1521 kuşatma evreleridir. 1521’in ikinci görünümü teslimden hemen sonrasıdır. Geç dönem tabyaları ayıklandı. Kıyı, yok olmuş sur ve sokaklar ile model yönleri yaklaşık olarak yorumlandı.",
+  "sources": [
+    {
+      "id": "plan",
+      "title": "Marko Popović • Beogradska tvrđava",
+      "url": "https://www.serbianmedievalcoins.com/resources/Marko%20Popovic%20Beogradska%20Tvrdjava.pdf",
+      "note": "Basılı s. 145, şekil 78 ve s. 158, şekil 88 kalenin 1456 ve 1521 planlarını verir. Metropolitlik için s. 119, şekil 62 ile kuşatma tasvirleri için s. 163 ve 166, şekil 91–92 de karşılaştırıldı."
+    },
+    {
+      "id": "plan1456",
+      "title": "Belgrad 1456 • şekil 78",
+      "url": "https://www.serbianmedievalcoins.com/resources/Marko%20Popovic%20Beogradska%20Tvrdjava.pdf#page=147",
+      "note": "M. Popović, Beogradska tvrđava, s. 145. Yukarı Şehir’in doğu girişinde Zindan ön savunması var. Liman top kulesi ve doğu bağlantı suru henüz yok."
+    },
+    {
+      "id": "plan1521",
+      "title": "Belgrad 1521 • şekil 88",
+      "url": "https://www.serbianmedievalcoins.com/resources/Marko%20Popovic%20Beogradska%20Tvrdjava.pdf#page=160",
+      "note": "M. Popović, Beogradska tvrđava, s. 158–159. Ek tahkimat, liman ağzı, batı mahallesi, kalenin arazi eğimi ve iki ayrı yerleşme düzeyi."
+    },
+    {
+      "id": "baski",
+      "title": "Avusturya Millî Kütüphanesi • 1521 Belgrad kuşatması",
+      "url": "https://ausstellung.onb.ac.at/online-ausstellungen/von-der-reformation-zur-revolution/444/23/Die%20%E2%80%9ET%C3%BCrkenkriege%E2%80%9C",
+      "note": "Resch’in Nürnberg baskısı, F 000010-B ALT FLUG. Kütüphane 1521’e, Popović 1522’ye tarihler. Sava’dan bakış, aşağı ve yukarı savunma hatlarının ilişkisi için kullanıldı."
+    },
+    {
+      "id": "tdv",
+      "title": "TDV • Belgrad",
+      "url": "https://islamansiklopedisi.org.tr/belgrad",
+      "note": "Ortaçağ yerleşimi ve Osmanlı kuşatmaları."
+    },
+    {
+      "id": "sefer",
+      "title": "Selim Aslantaş • Belgrad-ı Dârü’l-Cihâd",
+      "url": "https://dergipark.org.tr/en/download/article-file/3736221",
+      "note": "1456 ve 1521 seferlerinde nehirlerin, ikmalin ve karşı kıyının rolü."
+    },
+    {
+      "id": "saray",
+      "title": "Belgrad Kalesi • Despot Stefan’ın iç kalesi",
+      "url": "https://www.beogradskatvrdjava.co.rs/%D0%BE%D1%81%D1%82%D0%B0%D1%86%D0%B8-%D0%B7%D0%B0%D0%BC%D0%BA%D0%B0-%D0%B4%D0%B5%D1%81%D0%BF%D0%BE%D1%82%D0%B0-%D1%81%D1%82%D0%B5%D1%84%D0%B0%D0%BD%D0%B0-%D0%BB%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2?lang=en",
+      "note": "1404–1427 yenilemesi, kuzeydoğuda taş yol ve asma köprü izleri. XVII. yüzyıl sonunda yıkılmıştır."
+    },
+    {
+      "id": "dogu",
+      "title": "Belgrad Kalesi • Despot Kapısı ve Dizdar Kulesi",
+      "url": "https://www.beogradskatvrdjava.co.rs/%D0%B4%D0%B5%D1%81%D0%BF%D0%BE%D1%82%D0%BE%D0%B2%D0%B0-%D0%BA%D0%B0%D0%BF%D0%B8%D1%98%D0%B0-%D1%81%D0%B0-%D0%B4%D0%B8%D0%B7%D0%B4%D0%B0%D1%80%D0%B5%D0%B2%D0%BE%D0%BC-%D0%BA%D1%83%D0%BB%D0%BE%D0%BC?lang=en",
+      "note": "XV. yüzyılın ilk yarısından çift giriş, iki duvar ve kare kule. Dizdar adı çok daha geçtir."
+    },
+    {
+      "id": "guney",
+      "title": "Belgrad Kalesi • Stefan Lazarević’in Güney Kapısı",
+      "url": "https://www.beogradskatvrdjava.co.rs/%D1%98%D1%83%D0%B6%D0%BD%D0%B0-%D0%BA%D0%B0%D0%BF%D0%B8%D1%98%D0%B0-%D0%B4%D0%B5%D1%81%D0%BF%D0%BE%D1%82%D0%B0-%D1%81%D1%82%D0%B5%D1%84%D0%B0%D0%BD%D0%B0-%D0%BB%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2?lang=en",
+      "note": "1404–1427 arasındaki güneydoğu duvarı ve arkeolojik araştırmalarla belirlenen kapı."
+    },
+    {
+      "id": "zindan",
+      "title": "Belgrad Kalesi • Zindan Kapısı",
+      "url": "https://www.beogradskatvrdjava.co.rs/%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81-%D0%B7%D0%B8%D0%BD%D0%B4%D0%B0%D0%BD-%D0%BA%D0%B0%D0%BF%D0%B8%D1%98%D0%B5?lang=en",
+      "note": "Yarım daire planlı iki kuleyle ön savunma. 1456’da kullanımına dair kayıt ve XVIII. yüzyıldaki değişiklikler."
+    },
+    {
+      "id": "asagi",
+      "title": "Belgrad Kalesi • Aşağı Şehir",
+      "url": "https://www.beogradskatvrdjava.co.rs/%D0%B4%D0%BE%D1%9A%D0%B8-%D0%B3%D1%80%D0%B0%D0%B4?lang=en",
+      "note": "Nehir kıyısı kapıları, batıdaki askeri liman, dinî ve ticari işlevler ile 1521 sonrasındaki değişim."
+    },
+    {
+      "id": "metropolit",
+      "title": "Belgrad Kalesi • Metropolitlik kalıntıları",
+      "url": "https://www.beogradskatvrdjava.co.rs/%D0%BE%D1%81%D1%82%D0%B0%D1%86%D0%B8-%D0%BC%D0%B8%D1%82%D1%80%D0%BE%D0%BF%D0%BE%D0%BB%D0%B8%D1%82%D1%81%D0%BA%D0%BE%D0%B3-%D0%B4%D0%B2%D0%BE%D1%80%D0%B0?lang=en",
+      "note": "1315’te varlığı belgelenen kilisenin tam temeli bulunamadı. Yakınındaki metropolitlik yapısı kazılarla belirlendi ve 1521 yangınıyla ilişkilendirildi."
+    },
+    {
+      "id": "asagi-kapi",
+      "title": "Belgrad Kalesi • Aşağı Şehir Doğu Kapısı",
+      "url": "https://www.beogradskatvrdjava.co.rs/%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81-%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%B5-%D0%BA%D0%B0%D0%BF%D0%B8%D1%98%D0%B5-%D0%B4%D0%BE%D1%9A%D0%B5%D0%B3-%D0%B3%D1%80%D0%B0%D0%B4%D0%B0?lang=en",
+      "note": "XV. yüzyılın kare kuleli iç kapısı ile çok daha sonra eklenen ikinci geçit ayrıldı."
+    },
+    {
+      "id": "iskele",
+      "title": "Belgrad Kalesi • Ortaçağ rıhtımı",
+      "url": "https://www.beogradskatvrdjava.co.rs/%D1%81%D1%80%D0%B5%D0%B4%D1%9A%D0%BE%D0%B2%D0%B5%D0%BA%D0%BE%D0%B2%D0%BD%D0%BE-%D0%BF%D1%80%D0%B8%D1%81%D1%82%D0%B0%D0%BD%D0%B8%D1%88%D1%82%D0%B5?lang=en",
+      "note": "Kuzeydoğu surunun dışındaki liman, gümrük ve balık pazarı. Avusturya döneminin kapalı havuzu ve kanalı bu görünümden çıkarıldı."
+    },
+    {
+      "id": "kule",
+      "title": "Belgrad Kalesi • Nebojša Kulesi",
+      "url": "https://www.beogradskatvrdjava.co.rs/%D0%BA%D1%83%D0%BB%D0%B0-%D0%BD%D0%B5%D0%B1%D0%BE%D1%98%D1%88%D0%B0?lang=en",
+      "note": "Yaklaşık 1460’ta yapılan sekizgen top kulesi, tepedeki özgün Nebojša adı ve 1521’de limanın savunması."
+    },
+    {
+      "id": "ek",
+      "title": "Belgrad Kalesi • Doğu tahkimatı",
+      "url": "https://www.beogradskatvrdjava.co.rs/%D0%B8%D1%81%D1%82%D0%BE%D1%87%D0%BD%D0%BE-%D0%BF%D0%BE%D0%B4%D0%B3%D1%80%D0%B0%D1%92%D0%B5?lang=en",
+      "note": "Matthias Corvinus devrinin başlarında iki doğu girişini birleştiren savunma duvarları."
+    },
+    {
+      "id": "jaksic",
+      "title": "Belgrad Kalesi • Jakšić Kulesi",
+      "url": "https://www.beogradskatvrdjava.co.rs/%D1%98%D0%B0%D0%BA%D1%88%D0%B8%D1%9B%D0%B5%D0%B2%D0%B0-%D0%BA%D1%83%D0%BB%D0%B0?lang=en",
+      "note": "XV. yüzyılın ikinci yarısı başındaki doğu top kulesi ile 1936 sonrası rekonstrüksiyonun ayrımı."
+    },
+    {
+      "id": "jak-olcu",
+      "title": "Marko Popović • Beogradska tvrđava",
+      "url": "https://www.serbianmedievalcoins.com/resources/Marko%20Popovic%20Beogradska%20Tvrdjava.pdf",
+      "note": "Jakšić Kulesi’nin sekizgen planı, iç çapı, duvarları ve tahminî kat düzeni."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "WGS84 konumları, kalıntılar ve akarsu izleri güncel haritadan alındı. Adlar, kullanım tarihleri ve eksik kesimler tarihî kaynaklara göre yorumlandı."
+    }
+  ],
+  "places": [
+    {
+      "id": "ic",
+      "name": "Despot Stefan’ın iç kalesi",
+      "point": [44.823584, 20.448225],
+      "model": "despot-castle",
+      "from": 1427,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "XII. yüzyıl iç kalesi 1404–1427’de yenilendi. Ortaçağda Nebojša adı bu kaledeki başkuleye aitti. Yerleşim kalıntılardan, üst yapı ise yorum yoluyla verildi.",
+      "sources": [ "saray", "plan", "kule", "osm" ],
+      "yaw": 2.15,
+      "osmRefs": [
+        "node/625723393",
+        "way/51070077"
+      ]
+    },
+    {
+      "id": "despot",
+      "name": "Despot Kapısı",
+      "point": [44.824988, 20.450894],
+      "model": "despot-gate",
+      "from": 1427,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Yukarı Şehir’in doğu tarafında çift duvarlı ana geçit. Bitişiğindeki kare kule sonradan Dizdar Kulesi adını aldı. 1427, despotluk imar evresinin sonudur.",
+      "sources": [ "dogu", "plan", "osm" ],
+      "yaw": 2.38,
+      "osm": "way/967193830"
+    },
+    {
+      "id": "zindan",
+      "name": "Doğu ön kapısı • Zindan",
+      "point": [44.825147, 20.451403],
+      "model": "zindan-gate",
+      "from": 1456,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Doğu girişini iki yarım daire kule ve hareketli köprüyle savunan geçit 1456’da kullanıldı. Zindan adı sonradan verildi.",
+      "sources": [ "zindan", "plan1456", "osm" ],
+      "yaw": 1.33,
+      "osm": "way/50058019"
+    },
+    {
+      "id": "guney",
+      "name": "Güney Kapısı",
+      "point": [44.822919, 20.450239],
+      "model": "belgrade-south-gate",
+      "from": 1427,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Despotun yaptırdığı güneydoğu duvarındaki arkeolojik geçit. Yakınında bugün görülen Saat Kapısı bu döneme ait değildir.",
+      "sources": [ "guney", "plan", "osm" ],
+      "yaw": -0.72,
+      "osm": "node/7887700668"
+    },
+    {
+      "id": "asagi-dogu",
+      "name": "Aşağı Şehir Doğu Kapısı",
+      "point": [44.825613, 20.450015],
+      "model": "belgrade-east-gate",
+      "from": 1456,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Tuna yönündeki kare kuleli giriş. XV. yüzyıl evresi gösterilir. XVIII. yüzyılın ikinci kapısı ve tabyaları henüz yoktur.",
+      "sources": [ "asagi-kapi", "asagi", "plan", "osm" ],
+      "yaw": 1,
+      "osm": "way/536686287"
+    },
+    {
+      "id": "metropolit",
+      "name": "Metropolitlik Sarayı",
+      "point": [44.824603, 20.449153],
+      "model": "metropolitan-house",
+      "from": 1427,
+      "to": 1521.5,
+      "accuracy": "konum",
+      "note": "Stefan Lazarević döneminin metropolitlik yapısı. Arkeolojik kazılarla belirlenen bu bina 1521 kuşatmasında yandı.",
+      "sources": [ "metropolit", "osm" ],
+      "yaw": -0.96,
+      "osm": "way/50989875"
+    },
+    {
+      "id": "kilise",
+      "name": "Meryem Ana • Metropolit Kilisesi",
+      "point": [44.82491, 20.44872],
+      "model": "belgrade-church",
+      "from": 1315,
+      "to": 1521.5,
+      "accuracy": "temsili",
+      "note": "Varlığı 1315’te belgelidir. Sarayın yakınında olduğu bilinir, temel izi saptanamadı. Üç nefli kubbeli biçim kale müzesinin önerisidir. Yeri ve planı varsayımsaldır.",
+      "sources": [ "metropolit", "asagi", "plan", "osm" ],
+      "yaw": -1.57,
+      "osmRefs": [
+        "way/50989875"
+      ]
+    },
+    {
+      "id": "kilise-cami",
+      "name": "Sultan Süleyman Camii",
+      "point": [44.82491, 20.44872],
+      "model": "belgrade-church",
+      "from": 1521.5,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Fetihten hemen sonra metropolitlik kilisesi camiye dönüştürüldü. Yer tahminîdir. Önceki binanın gövdesi korunarak erken evre gösterildi. Bu sırada minareye ilişkin yeterli veri yoktur.",
+      "sources": [ "metropolit", "asagi", "osm" ],
+      "yaw": -1.57,
+      "osmRefs": [
+        "way/50989875"
+      ],
+      "level": 2
+    },
+    {
+      "id": "rihtim",
+      "name": "Tuna limanı • dış rıhtım",
+      "point": [44.826741, 20.44879],
+      "model": "danube-port",
+      "from": 1427,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeydoğu duvarı önünde despotluk döneminden beri kullanılan açık iskele. Bugün dolmuş kıyıda liman girişine yakın yaklaşık bir konum seçildi.",
+      "sources": [ "iskele", "asagi", "plan", "osm" ],
+      "yaw": 2.28
+    },
+    {
+      "id": "pazar",
+      "name": "Balık pazarı ve gümrük",
+      "point": [44.825937, 20.449606],
+      "model": "fish-customs",
+      "from": 1427,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Rıhtım yakınındaki iki ticari işlev. İşaret yer tarifinden türetilmiştir. Tek bir binanın konumu bilinmiyor.",
+      "sources": [ "iskele", "asagi", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "mahalle",
+      "name": "Tüccar ve zanaatkâr mahallesi",
+      "point": [44.82544, 20.44821],
+      "model": null,
+      "from": 1427,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Aşağı Şehir’in kalabalık yerleşim alanında Sırp, Macar ve Dubrovnikli tüccarlar yaşardı. İşaret genel mahalle konumunu gösterir.",
+      "sources": [ "asagi", "tdv", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "bati",
+      "name": "Batı mahallesi • askerî iskele",
+      "point": [44.823407, 20.446493],
+      "model": "military-quay",
+      "from": 1427,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Yukarıdaki iç kalenin savunmasıyla bağlantılı batı iskelesi. Ticari rıhtımdan ayrı olan bu küçük savaş gemisi barınağının sınırı kesin değildir.",
+      "sources": [ "asagi", "plan", "baski", "osm" ],
+      "yaw": -1.958
+    },
+    {
+      "id": "liman-kule",
+      "name": "Liman top kulesi • bugünkü Nebojša",
+      "point": [44.827343, 20.447885],
+      "model": "nebojsa",
+      "from": 1460,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1456’dan sonra, yaklaşık 1460’ta inşa edildi. Sekizgen kule 1521’de liman yaklaşımını ateş altında tuttu. Bugünkü adı XVII. yüzyıl sonrasından gelir.",
+      "sources": [ "kule", "ek", "plan1521", "osm" ],
+      "yaw": -0.06,
+      "osm": "way/89571511"
+    },
+    {
+      "id": "jaksic",
+      "name": "Doğu top kulesi • Jakšić",
+      "point": [44.82594, 20.451556],
+      "model": "jaksic",
+      "from": 1460,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzey yaklaşımını savunan sekizgen top kulesi yaklaşık 1460’taki genişlemeye aittir. Beş kat ve on beş top mevzisi yorumlandı. İlk yüksekliği ve çatı biçimi bilinmiyor.",
+      "sources": [ "jak-olcu", "jaksic", "ek", "osm" ],
+      "yaw": 2.487,
+      "osm": "way/89571917"
+    }
+  ],
+  "water": [
+    [
+      [44.816, 20.44985],
+      [44.81858, 20.44881],
+      [44.82032, 20.44783],
+      [44.821679, 20.447477],
+      [44.822627, 20.446171],
+      [44.822841, 20.446011],
+      [44.823145, 20.446074],
+      [44.823566, 20.446319],
+      [44.823826, 20.446243],
+      [44.823758, 20.44572],
+      [44.824443, 20.445518],
+      [44.825616, 20.445494],
+      [44.826311, 20.446075],
+      [44.826919, 20.446955],
+      [44.82749, 20.447848],
+      [44.827441, 20.448122],
+      [44.827169, 20.447689],
+      [44.826995, 20.447534],
+      [44.826901, 20.447682],
+      [44.827129, 20.447963],
+      [44.827181, 20.448211],
+      [44.82688, 20.448738],
+      [44.826591, 20.449005],
+      [44.826133, 20.44946],
+      [44.826121, 20.449679],
+      [44.826285, 20.449876],
+      [44.826657, 20.44968],
+      [44.827069, 20.449155],
+      [44.827437, 20.448424],
+      [44.827807, 20.448419],
+      [44.82809, 20.448688],
+      [44.8298, 20.45391],
+      [44.8305, 20.45839],
+      [44.83, 20.4663],
+      [44.83525, 20.4663],
+      [44.83712, 20.45821],
+      [44.83591, 20.45128],
+      [44.83661, 20.44346],
+      [44.8409, 20.42873],
+      [44.83425, 20.42621],
+      [44.8296, 20.44185],
+      [44.8273, 20.44095],
+      [44.82612, 20.43791],
+      [44.82672, 20.4296],
+      [44.82321, 20.42922],
+      [44.82282, 20.43577],
+      [44.82293, 20.44136],
+      [44.81971, 20.44395],
+      [44.816, 20.44633],
+      [44.816, 20.44985]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Tuna",
+      "point": [44.83132, 20.4526]
+    },
+    {
+      "name": "Sava",
+      "point": [44.82245, 20.44403]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Despot Kapısı ve kale köprüsü",
+      "points": [
+        [44.82461, 20.45584],
+        [44.82499, 20.45355],
+        [44.825091, 20.451766],
+        [44.825147, 20.451403],
+        [44.824988, 20.450894],
+        [44.824598, 20.450491],
+        [44.824163, 20.449765],
+        [44.823875, 20.449113],
+        [44.823584, 20.448225]
+      ],
+      "sources": [ "dogu", "saray", "zindan", "plan", "osm" ],
+      "from": 1456,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Güney yolu",
+      "points": [
+        [44.82035, 20.45487],
+        [44.82138, 20.45279],
+        [44.82238, 20.45114],
+        [44.822919, 20.450239],
+        [44.823368, 20.449909],
+        [44.823659, 20.449492],
+        [44.823875, 20.449113]
+      ],
+      "sources": [ "guney", "plan", "osm" ],
+      "from": 1427,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Aşağı Şehir • doğu yolu",
+      "points": [
+        [44.82634, 20.45578],
+        [44.82622, 20.45305],
+        [44.8255, 20.451502],
+        [44.825522, 20.450405],
+        [44.825613, 20.450015],
+        [44.82542, 20.44927],
+        [44.82544, 20.44821],
+        [44.82515, 20.44724]
+      ],
+      "sources": [ "asagi", "asagi-kapi", "plan", "osm" ],
+      "from": 1427,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Pazar ve rıhtım",
+      "points": [
+        [44.825613, 20.450015],
+        [44.825767, 20.449958],
+        [44.825937, 20.449606],
+        [44.826294, 20.449066],
+        [44.826741, 20.44879]
+      ],
+      "sources": [ "iskele", "asagi", "plan", "osm" ],
+      "from": 1427,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Metropolitlik bağlantısı",
+      "points": [
+        [44.82542, 20.44927],
+        [44.82504, 20.4491],
+        [44.82491, 20.44872],
+        [44.824603, 20.449153]
+      ],
+      "sources": [ "metropolit", "asagi", "plan", "osm" ],
+      "from": 1427,
+      "to": 1521.5,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Yukarı Şehir",
+      "points": [
+        [44.823129, 20.447405],
+        [44.823188, 20.447887],
+        [44.823597, 20.447637],
+        [44.823723, 20.447915],
+        [44.823903, 20.44829],
+        [44.82398, 20.448855],
+        [44.824406, 20.449511],
+        [44.824832, 20.450236],
+        [44.825046, 20.450748],
+        [44.824988, 20.450894],
+        [44.823864, 20.452302],
+        [44.823553, 20.451438],
+        [44.823256, 20.450812],
+        [44.822919, 20.450239],
+        [44.822624, 20.449561],
+        [44.822341, 20.448858],
+        [44.822982, 20.44817]
+      ],
+      "sources": [ "plan1456", "plan1521", "dogu", "guney", "osm" ],
+      "from": 1427,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "İç kale",
+      "points": [
+        [44.823188, 20.447887],
+        [44.823321, 20.448357],
+        [44.823439, 20.44858],
+        [44.823868, 20.448975],
+        [44.82398, 20.448855]
+      ],
+      "sources": [ "plan1456", "plan1521", "saray", "osm" ],
+      "from": 1427,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Zindan ön savunması",
+      "points": [
+        [44.825046, 20.450748],
+        [44.825248, 20.45096],
+        [44.825302, 20.451099],
+        [44.8253, 20.45125],
+        [44.825242, 20.451454],
+        [44.825147, 20.451403],
+        [44.824985, 20.451338],
+        [44.824913, 20.451144]
+      ],
+      "sources": [ "zindan", "plan", "osm" ],
+      "from": 1456,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Aşağı Şehir • doğu hattı",
+      "points": [
+        [44.824832, 20.450236],
+        [44.825613, 20.450015],
+        [44.826013, 20.449484],
+        [44.82633, 20.44915],
+        [44.826749, 20.448831],
+        [44.827117, 20.448182]
+      ],
+      "sources": [ "plan1456", "plan1521", "asagi", "asagi-kapi", "iskele", "osm" ],
+      "from": 1427,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Aşağı Şehir • kıyı suru",
+      "points": [
+        [44.827343, 20.447885],
+        [44.826726, 20.446895],
+        [44.826281, 20.446238],
+        [44.825642, 20.445659],
+        [44.825052, 20.445589],
+        [44.824432, 20.445696],
+        [44.82383, 20.445914],
+        [44.82387, 20.446368],
+        [44.824007, 20.446536],
+        [44.823871, 20.447081],
+        [44.823739, 20.447394],
+        [44.823723, 20.447915]
+      ],
+      "sources": [ "plan1456", "plan1521", "asagi", "iskele", "osm" ],
+      "from": 1427,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1456’daki açık duvar ucu 1521’de top kulesiyle güçlendirilmiştir."
+    },
+    {
+      "name": "Batı mahallesi",
+      "points": [
+        [44.82387, 20.446368],
+        [44.823575, 20.446387],
+        [44.823052, 20.446099],
+        [44.822802, 20.446161],
+        [44.822863, 20.446492],
+        [44.822984, 20.447196],
+        [44.823129, 20.447405],
+        [44.822982, 20.44817]
+      ],
+      "sources": [ "plan", "asagi", "baski", "osm" ],
+      "from": 1427,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Doğu tahkimatı",
+      "points": [
+        [44.8253, 20.45125],
+        [44.825537, 20.45149],
+        [44.82594, 20.451556],
+        [44.8258, 20.451057],
+        [44.825661, 20.450381],
+        [44.825613, 20.450015]
+      ],
+      "sources": [ "ek", "jaksic", "plan1521", "osm" ],
+      "from": 1460,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "method": {
+    "note": "Yayımlanmış planlar sabit WGS84 konumlarına eşlendi. Kapı ve kulelerin bugünkü izlerine göre planın yönü, ölçeği ve kayması hesaplandı. 1456 planında beş, 1521 planında yedi dayanak var. Aynı olan sur bölümleri iki tarihte aynı çizilir. Dayanak uyumu, kayıp yapıların mutlak konum hatasını ölçmez.",
+    "sources": [ "plan", "osm" ],
+    "controls": [
+      "way/40454866",
+      "way/50058019",
+      "way/536686287",
+      "node/7887700668",
+      "way/50989820"
+    ],
+    "additional1521": [
+      "way/89571511",
+      "way/89571917"
+    ]
+  },
+  "waterNotes": [
+    {
+      "sources": [ "osm", "asagi", "plan1456", "plan1521", "iskele", "sefer" ],
+      "accuracy": "yaklaşık",
+      "note": "Şekil 78 ve 88’e göre kıyı surlarının dibinde nehir, kuzeydoğuda açık liman ve batıda ayrı askerî barınak yer alır. Daha uzaktaki yataklar güncel akıştan sadeleştirildi. Kum setlerinin dönemdeki yeri belirsizdir."
+    }
+  ],
+  "registrations": [
+    {
+      "source": "plan1456",
+      "rms": 2.6,
+      "year": 1456,
+      "page": 145,
+      "figure": 78,
+      "method": "affine",
+      "meters": [111130, 79050],
+      "unit": "px",
+      "frame": "995 × 1170 px, sol üst (0,0)",
+      "anchors": [
+        {
+          "name": "way/40454866",
+          "pixel": [461, 362],
+          "point": [44.825046, 20.450748]
+        },
+        {
+          "name": "way/50058019",
+          "pixel": [500, 353],
+          "point": [44.825147, 20.451403]
+        },
+        {
+          "name": "way/536686287",
+          "pixel": [418, 315],
+          "point": [44.825613, 20.450015]
+        },
+        {
+          "name": "node/7887700668",
+          "pixel": [428, 551],
+          "point": [44.822919, 20.450239]
+        },
+        {
+          "name": "way/50989820",
+          "pixel": [353, 608],
+          "point": [44.822341, 20.448858]
+        }
+      ],
+      "points": {
+        "ic": [314, 497]
+      }
+    },
+    {
+      "source": "plan1521",
+      "rms": 4.6,
+      "year": 1521,
+      "page": 158,
+      "figure": 88,
+      "method": "affine",
+      "meters": [111130, 79050],
+      "unit": "px",
+      "frame": "995 × 1170 px, sol üst (0,0)",
+      "anchors": [
+        {
+          "name": "way/89571511",
+          "pixel": [425, 238],
+          "point": [44.827343, 20.447885]
+        },
+        {
+          "name": "way/89571917",
+          "pixel": [697, 387],
+          "point": [44.82594, 20.451556]
+        },
+        {
+          "name": "way/40454866",
+          "pixel": [639, 481],
+          "point": [44.825046, 20.450748]
+        },
+        {
+          "name": "way/50058019",
+          "pixel": [682, 472],
+          "point": [44.825147, 20.451403]
+        },
+        {
+          "name": "way/536686287",
+          "pixel": [573, 422],
+          "point": [44.825613, 20.450015]
+        },
+        {
+          "name": "node/7887700668",
+          "pixel": [601, 713],
+          "point": [44.822919, 20.450239]
+        },
+        {
+          "name": "way/50989820",
+          "pixel": [506, 780],
+          "point": [44.822341, 20.448858]
+        }
+      ],
+      "points": {
+        "ic": [457, 648],
+        "rihtim": [490, 302],
+        "bati": [329, 666],
+        "pazar": [551, 388]
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "asset": "ali",
+  "source_model_id": "01a2c6f5-ffc6-77ac-8d4b-15cfd3cbb15b",
+  "export_id": "01a2c6f6-84c2-715b-83dd-d30ddf0e1010",
+  "task_id": "01a2c6f6-6344-7b7b-bebc-bc28617428a1",
+  "bytes": 2407092,
+  "sha256": "653e8754e1450655f10a53c4a34e79dec3a868117fbc0d22da4303915894dba9",
+  "triangles": 34468,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

@@ -1,0 +1,294 @@
+{
+  "id": "ayasuluk",
+  "name": "Ayasuluk",
+  "center": [37.94933, 27.326392],
+  "epochs": [
+    {
+      "year": 1416,
+      "label": "1416 dolayları • kara şehri ve iskele",
+      "focus": "iskele",
+      "scene": "ege-ticaret"
+    }
+  ],
+  "note": "Ayasuluk’un tepedeki yerleşmesi ile batıdaki ticaret limanı birbirinden ayrıydı. Küçük Menderes deltası büyüdükçe limanlar Efes’in batısına kaydı. Eski kaynaklarda iskele uzaklığı yaklaşık 5–9 km arasında değişir. Çanakgöl’ün batısındaki geç dönem iskele buluntuları ticaret sahnesine dayanak oldu. 1416, bölümün görünüm yılıdır. Tek bir seferi veya kazıda tarihlenmiş belirli bir rıhtımı tarif etmez.",
+  "sources": [
+    {
+      "id": "kent",
+      "title": "TDV İslâm Ansiklopedisi • Ayasuluk",
+      "url": "https://islamansiklopedisi.org.tr/ayasuluk",
+      "note": "Liman Ayasuluk’u ile kara Ayasuluk’u, ticaret ve kentin batısındaki yaklaşık beş kilometrelik uzaklık."
+    },
+    {
+      "id": "iskele",
+      "title": "XIV–XVI. Yüzyıllarda Ayasuluğ • Belleten 54",
+      "url": "https://belleten.gov.tr/tam-metin/2130/tur",
+      "note": "Panormos’un yeri ve Pamucak doğrultusundaki yaklaşık dokuz kilometre tahmini."
+    },
+    {
+      "id": "delta",
+      "title": "F. Stock ve diğerleri • Efes’in geç dönem limanları",
+      "url": "https://sciencedirect.com/science/article/pii/S1040618213001341",
+      "note": "Çanakgöl çevresindeki sondajlar ve daha batıdaki iskele. İskelenin kullanım dönemi geç Bizans ile Osmanlı arasında değerlendiriliyor."
+    },
+    {
+      "id": "liman",
+      "title": "H. Brückner ve F. Stock • Küçük Menderes deltası",
+      "url": "https://mshbordeaux.hypotheses.org/4624",
+      "note": "Şekil 1 ve metinde Roma limanı 3, Çanakgöl 4 ve batısında yanaşma kalıntıları korunan daha geç liman 5 numarada."
+    },
+    {
+      "id": "kale",
+      "title": "Efes Selçuk Belediyesi • Ayasuluk Kalesi",
+      "url": "https://www.selcuk.bel.tr/selcuk-ayasuluk-kalesi",
+      "note": "Kuzeyde tepe kalesi ve on beş kule. Doğu ve batı girişleri dış kaleden bağımsız."
+    },
+    {
+      "id": "kazi",
+      "title": "İzmir İl Kültür ve Turizm Müdürlüğü • Ayasuluk Tepesi Kazısı",
+      "url": "https://izmir.ktb.gov.tr/TR-77162/stjean-kilisesi-ve-ayasuluk-tepesi-kazisi--selcuk.html",
+      "note": "Yuhanna Kilisesi’nin kısa süreli cami kullanımı ve Beylikler dönemi yapıları."
+    },
+    {
+      "id": "cami",
+      "title": "Museum With No Frontiers • İsa Bey Camii",
+      "url": "https://islamicart.museumwnf.org/database_item.php?id=monument;ISL;tr;Mon01;11;en",
+      "note": "1375 tarihli enine harim, kuzey avlusu, batı ve doğu girişlerinde iki minare. Yaklaşık 48,68 × 56,53 m."
+    },
+    {
+      "id": "hamam",
+      "title": "Visit Ephesus • İsa Bey Hamamı",
+      "url": "https://visitephesus.org/ancient-sites/isa-bey-bath",
+      "note": "1364 tarihini taşıyan hamam kitabesi ve yapının bulunduğu yamaç."
+    },
+    {
+      "id": "alan",
+      "title": "UNESCO • Efes Dünya Mirası Alanı dosyası",
+      "url": "https://whc.unesco.org/uploads/nominations/1018rev.pdf",
+      "note": "Ayasuluk Tepesi, Artemision ve Ortaçağ yerleşimi. Antik liman kanalı güncel açık deniz kabul edilmedi."
+    },
+    {
+      "id": "onarim",
+      "title": "Ayasuluk Kalesi Restorasyonları, Plan 1",
+      "url": "https://journals.gen.tr/index.php/joa/article/download/1497/1059/9357",
+      "note": "Doğu ve batı girişleri, güneydoğuda 13 metreye ulaşan, kuzeybatıda 3 metreye inen surlar. Belediyenin verdiği 15 kuleye karşılık bu çalışma 17 destek sayar."
+    },
+    {
+      "id": "bati",
+      "title": "Mustafa Büyükkolancı • Ayasuluk İç Kale restorasyon çalışmaları, Res. 7",
+      "url": "https://isamveri.org/pdfdrg/D220271/2012/2012_BUYUKKOLANCIM.pdf",
+      "note": "Batı duvarı yaklaşık 170 m. Güneyde batı kapısını koruyan kare kule, kuzeyde yuvarlak kule."
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap katkıcıları • ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "186411898 iç kale izi, 1205260211 batı kapısı, 118841165–169 Küçük Menderes’in güncel alt yatağı. Bugünkü nehir kanalının Ortaçağ’da aynı yerde olduğu varsayılmadı. Temsili bağlantıda yararlanılan güncel yol izleri 1067290835, 47154088, 60196899 ve 1067290833."
+    }
+  ],
+  "places": [
+    {
+      "id": "iskele",
+      "name": "Batı iskelesi • yükleme yeri",
+      "point": [37.942406, 27.28504],
+      "model": "ayasuluk-harbor",
+      "from": 1416,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Çanakgöl’ün daha batısındaki yanaşma izlerine dayanan temsilî sahne. Ova ile kıyı arasındaki uzaklık kaynaklardaki aralığa uyar. Panormos’la özdeşliği ve bugünkü arazideki kesin konumu bilinmiyor.",
+      "sources": [ "kent", "iskele", "delta", "liman" ],
+      "yaw": 3.126
+    },
+    {
+      "id": "kale",
+      "name": "Ayasuluk İç Kalesi",
+      "point": [37.955461, 27.3681009],
+      "model": "ayasuluk-castle",
+      "from": 1309,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Taş ve tuğla surlar tepe mescidini ve sarnıçları korur. Modelde belediyenin saydığı 15 kule esas alındı. Restorasyon yayınında sayı 17 olarak verilir.",
+      "sources": [ "kale", "kazi", "osm", "onarim", "bati" ],
+      "yaw": -0.21,
+      "osm": "way/186411898"
+    },
+    {
+      "id": "bati",
+      "name": "İç kale • batı kapısı",
+      "point": [37.9550708, 27.3674338],
+      "from": 1309,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Dış kale kapılarından bağımsız açılan batı girişi. Kale modelindeki iki geçiş yapının genel düzenini anlatır.",
+      "sources": [ "kale", "osm", "bati" ],
+      "yaw": -1.518,
+      "osm": "way/1205260211"
+    },
+    {
+      "id": "isabey",
+      "name": "İsa Bey Camii",
+      "point": [37.9522783, 27.36584],
+      "model": "ayasuluk-isa",
+      "from": 1375,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1375 tarihli caminin hariminde art arda iki kubbe, kuzeyinde üç yönden revaklı avlu vardır. Avlulu yapının merkezi, harim izinden yaklaşık 18 metre kuzeye taşındı.",
+      "sources": [ "cami", "kazi", "osm" ],
+      "yaw": -2.952,
+      "osm": "way/186411899"
+    },
+    {
+      "id": "hamam",
+      "name": "İsa Bey Hamamı",
+      "point": [37.9511031, 27.3654364],
+      "model": "bath",
+      "from": 1364,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Avlulu caminin güneyinde, yamaç üzerindeki hamam. Kitabesi 1364 tarihlidir. Yapının ayakta olduğu dönem, genel hamam modeliyle anlatılır.",
+      "sources": [ "hamam", "osm" ],
+      "yaw": -0.188,
+      "osm": "way/244607496"
+    },
+    {
+      "id": "yuhanna",
+      "name": "Aziz Yuhanna Bazilikası alanı",
+      "point": [37.9525756, 27.3676331],
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "VI. yüzyıl bazilikasının ve ziyaret alanının yeri. Beylikler başında kısa süreli cami kullanımı kaydedilir. 1416 için ayakta bir kilise görünümü varsayılmadı.",
+      "sources": [ "kazi", "alan", "osm" ],
+      "yaw": -1.48,
+      "osm": "way/277610262"
+    },
+    {
+      "id": "takip",
+      "name": "Takip Kapısı",
+      "point": [37.9515602, 27.368039],
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Yuhanna yapılarının güneyindeki kapı. İç kalenin iki girişinden ayrıdır.",
+      "sources": [ "kazi", "alan", "osm" ],
+      "yaw": 0.178,
+      "osm": "way/1410584401"
+    },
+    {
+      "id": "artemision",
+      "name": "Artemision kalıntıları",
+      "point": [37.9497566, 27.3636331],
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Ortaçağ yerleşiminin güneybatısındaki antik kutsal alan. Antik tapınak ve ilk liman bu tarihte etkin gösterilmez.",
+      "sources": [ "alan", "liman", "osm" ],
+      "yaw": 0,
+      "osm": "way/244592660"
+    }
+  ],
+  "water": [
+    [
+      [37.905, 27.238],
+      [37.905, 27.253],
+      [37.927, 27.264],
+      [37.937, 27.278],
+      [37.941397, 27.282794],
+      [37.942475, 27.28472],
+      [37.942475, 27.28539],
+      [37.943119, 27.289647],
+      [37.94437, 27.295091],
+      [37.945542, 27.29585],
+      [37.947875, 27.295098],
+      [37.94906, 27.289426],
+      [37.954338, 27.281056],
+      [37.963241, 27.274161],
+      [37.971648, 27.26985],
+      [37.986, 27.253],
+      [37.99, 27.238]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Efes Körfezi • eski kıyı",
+      "point": [37.951176, 27.274901]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Küçük Menderes • aşağı çığır",
+      "points": [
+        [37.953334, 27.315431],
+        [37.9531, 27.314653],
+        [37.952605, 27.313141],
+        [37.951966, 27.312232],
+        [37.951621, 27.308381],
+        [37.950599, 27.305389],
+        [37.950796, 27.301157],
+        [37.947875, 27.295098]
+      ],
+      "sources": [ "delta", "liman", "osm" ],
+      "from": 1416,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Bugünkü ana yatağın aşağı bölümünden çıkarılan doğrultu. Eski ağız ve yan kolların 1416 konumu belirsiz."
+    }
+  ],
+  "roads": [
+    {
+      "name": "İsa Bey Camii ve hamam yamacı",
+      "points": [
+        [37.9523013, 27.3655059],
+        [37.9520125, 27.3654717],
+        [37.9519629, 27.3657145],
+        [37.9517333, 27.3657773],
+        [37.9512462, 27.3659451],
+        [37.9509956, 27.3659643],
+        [37.9509353, 27.3659839],
+        [37.9509004, 27.3656539]
+      ],
+      "sources": [ "kent", "kazi", "cami", "hamam", "osm" ],
+      "from": 1416,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Caminin batı taçkapısından güneydeki hamam çevresine uzanan temsili geçiş. İki anıtın yeri biliniyor. Aradaki kıvrımlar için bugünkü yamaç yolları esas alındı. Ovadaki limana giden yol belirsiz."
+    }
+  ],
+  "walls": [
+    {
+      "name": "İç kale çevresi",
+      "points": [
+        [37.954917, 27.367346],
+        [37.954703, 27.367645],
+        [37.954731, 27.367909],
+        [37.954723, 27.368276],
+        [37.955174, 27.368728],
+        [37.955385, 27.368856],
+        [37.955608, 27.368796],
+        [37.955865, 27.368673],
+        [37.956026, 27.368547],
+        [37.956198, 27.368437],
+        [37.956224, 27.368205],
+        [37.956182, 27.368162],
+        [37.955989, 27.367915],
+        [37.955898, 27.367803],
+        [37.955612, 27.367653],
+        [37.955444, 27.367466],
+        [37.955215, 27.367454],
+        [37.9550708, 27.3674338],
+        [37.954917, 27.367346]
+      ],
+      "sources": [ "kale", "kazi", "osm" ],
+      "from": 1309,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "186411898 dış duvar kırıkları ve batı kapısı. Sonraki onarımların değiştirdiği hatlar yaklaşık."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "delta", "liman", "iskele", "kent" ],
+      "accuracy": "temsili",
+      "note": "Güncel sahil daha batıdadır. Çizilen körfez, kaynak sıralaması ve 5–9 km arası iskele uzaklıklarından yararlanan temsili bir su yüzeyidir. XV. yüzyılın kesin kıyısı ve nehir ağzı bilinmiyor."
+    }
+  ]
+}

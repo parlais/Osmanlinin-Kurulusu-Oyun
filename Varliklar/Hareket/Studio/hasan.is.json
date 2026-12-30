@@ -1,0 +1,27 @@
+{
+  "id": "hasan",
+  "source": "01a2c5f7-5360-7d81-85f0-10d095d48055",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6fe-5395-7ebe-b3e1-8e586dc0bbb4"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6fe-713f-7825-a3de-beb0fbfa073a"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6fe-8175-721f-9faa-629e9b549c7c"
+    },
+    {
+      "name": "standing_relax",
+      "task": "01a2c6fe-925d-7cfb-8aa4-c64c79b089ad"
+    }
+  ],
+  "model": "01a2c6fe-4a7f-7680-8eb3-1d21e5363616",
+  "rig": "01a2c6fe-12c0-76f8-b041-d4436cf881c2",
+  "task": "01a2c6fe-a3b4-7513-94ef-1ebbc06fe15a",
+  "export": "01a2c6fe-c6c8-7c72-8123-8789b3236ede",
+  "sha256": "dcc7d5210f56c3ab6f32505df26130459f910beb35cd399aecb3c84aba12b1c5"
+}

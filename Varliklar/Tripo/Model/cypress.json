@@ -1,0 +1,15 @@
+{
+  "asset": "cypress",
+  "source_model_id": "01a2c59c-2fc1-7228-9744-31ab36b0b75a",
+  "export_id": "01a2c59c-4d27-7e34-b68f-7dbd5b6e0f20",
+  "task_id": "01a2c59c-4d1b-7e7f-88a8-ee4feaed3728",
+  "bytes": 5977896,
+  "sha256": "9c400df20ecd70b0fd2fc4ceb8780786cbd8e3f13fd3d79d524a1e7c301059d0",
+  "triangles": 11654,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

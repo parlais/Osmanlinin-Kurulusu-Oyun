@@ -1,0 +1,27 @@
+{
+  "id": "timurtas",
+  "source": "01a2c591-f264-795b-ab37-fa7c248f154b",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c706-ef0a-7b7f-9a9b-1c1c233416b0"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c706-ff68-7013-8555-1a160b13cd1e"
+    },
+    {
+      "name": "run",
+      "task": "01a2c707-1bdc-7c38-99ca-4a95c7f56e2c"
+    },
+    {
+      "name": "standing_relax",
+      "task": "01a2c707-2cef-7d01-9ffe-053da2be25ed"
+    }
+  ],
+  "model": "01a2c706-e20e-7c65-95a5-30272d87cb32",
+  "rig": "01a2c706-b2fc-726e-abb9-45f80a7ee272",
+  "task": "01a2c707-489e-7b07-a57d-3b83cd8330e1",
+  "export": "01a2c707-6e83-7517-a9b6-87b5a3e0128b",
+  "sha256": "3b1eeb41163917c7da1d198b3751f8f1692eb0bdfd5228bea22f925926294423"
+}

@@ -1,0 +1,15 @@
+{
+  "asset": "saddle",
+  "source_model_id": "01a2c558-712a-7f36-ad92-1951f9284515",
+  "export_id": "01a2c558-7bc2-7c98-8644-f5b7fc6471bf",
+  "task_id": "01a2c558-7bb6-739d-bcad-edbc241ad6ef",
+  "bytes": 7109192,
+  "sha256": "aee3b80535074c833f735992c08d4190bd491f221d4ae857626c0dbfaee0c7d6",
+  "triangles": 11834,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

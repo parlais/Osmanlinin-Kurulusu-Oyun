@@ -1,0 +1,15 @@
+{
+  "asset": "snow-pine",
+  "source_model_id": "01a2c5e7-f0cd-77a5-8c89-b8295a3de260",
+  "export_id": "01a2c5e7-f842-7395-a269-3cb594feffcf",
+  "task_id": "01a2c5e7-f837-7425-8560-ff233470434a",
+  "bytes": 6564724,
+  "sha256": "69e474774e8f4b6dede25fe751bddbaedb95817100479916c1554757685b37f7",
+  "triangles": 11782,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

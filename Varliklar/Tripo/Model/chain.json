@@ -1,0 +1,15 @@
+{
+  "asset": "chain",
+  "source_model_id": "01a2c5ad-e394-7b8f-abe6-22577a7785e4",
+  "export_id": "01a2c5ae-1250-7b2a-b648-06bf23265d96",
+  "task_id": "01a2c5ae-1244-7cfe-91ed-3eab05139428",
+  "bytes": 6099688,
+  "sha256": "52d898ad890ead6cff0bda4ee503cc1ee7df705bed78076a781d9fa6af1a516f",
+  "triangles": 11946,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

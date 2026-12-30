@@ -1,0 +1,457 @@
+{
+  "id": "vidin",
+  "name": "Vidin • Aşağı Tuna",
+  "center": [44.0047, 22.7798],
+  "epochs": [
+    {
+      "year": 1396,
+      "label": "Baba Vida ve Tuna geçişi",
+      "focus": "babavida",
+      "scene": "tuna-kaleleri"
+    }
+  ],
+  "note": "Vidin, Tuna kıyısındaki kalesi ve batısındaki kaya manastırlarıyla İvan Sratsimir’in merkeziydi. 1396’da Niğbolu seferi sırasında şehrin hâkimi değişti. İç görünümde kale ile eski kilise alanlarını karşılaştırabilirsin.",
+  "sources": [
+    {
+      "id": "kent",
+      "title": "TDV İslâm Ansiklopedisi · Vidin",
+      "url": "https://islamansiklopedisi.org.tr/vidin",
+      "note": "Orta Çağ yerleşmesinin ölçeği, Petka ve Panteleimon kiliseleri ile prenslikteki küçük dinî merkezler."
+    },
+    {
+      "id": "sefer",
+      "title": "Ortaçağ ve Osmanlı Döneminde Vidin",
+      "url": "http://acikerisim.ikcu.edu.tr/dosyalar/bitstream_df0badd3-ccf2-4007-a082-a48437c52f19.pdf",
+      "note": "İvan Sratsimir’in XIV. yüzyılın ikinci yarısındaki yönetimi ve Vidin’in 1396’da Osmanlı hâkimiyetine geçişi."
+    },
+    {
+      "id": "kale",
+      "title": "Vidin Bölge Tarih Müzesi · Baba Vida",
+      "url": "https://rimvidin.bg/%D1%81%D1%80%D0%B5%D0%B4%D0%BD%D0%BE%D0%B2%D0%B5%D0%BA%D0%BE%D0%B2%D0%B5%D0%BD-%D0%B7%D0%B0%D0%BC%D1%8A%D0%BA-%D0%B1%D0%B0%D0%B1%D0%B0-%D0%B2%D0%B8%D0%B4%D0%B0",
+      "note": "Hendekle birlikte yaklaşık 9.500 m², dokuz kuleli iç savunma, dışta ikinci bir evre ve iç avludaki küçük kilise temelleri."
+    },
+    {
+      "id": "kule",
+      "title": "Baba Vida • Kuleler ve giriş düzeni",
+      "url": "http://www.bg-tourinfo.com/baba_vida.htm",
+      "note": "Sratsimir Kulesi’nin kuzeydeki yeri ve 16 m yüksekliği, taş-tuğla kuşaklar ve eski hareketli köprü. Mevcut kalede sonraki inşa evreleri de vardır."
+    },
+    {
+      "id": "petka",
+      "title": "Vidin Belediyesi · Azize Petka Kilisesi",
+      "url": "https://vidin.bg/wps/portal/vidin-municipality/municipality/tourists-inform/vidin.attractions/hram-petka",
+      "note": "Azize Petka’nın emanetlerinin 1393 sonrasında Vidin’de saklanması ile bugünkü taş kilisenin 1636’da inşası ayrı olaylar."
+    },
+    {
+      "id": "emanet",
+      "title": "Bulgar Haber Ajansı · Vidin’de Azize Petka’nın hatırası",
+      "url": "https://www.bta.bg/bg/news/lik/1224512-hram-vav-vidin-pazi-spomena-za-prebivavaneto-na-moshtite-na-sveta-petka",
+      "note": "Yerel kilise anlatısı emanetleri daha önce aynı yerde bulunduğu söylenen Meryem Ana Kilisesi ile ilişkilendiriyor."
+    },
+    {
+      "id": "panteleimon",
+      "title": "Bulgaristan Turizm Bakanlığı · Aziz Panteleimon Kilisesi",
+      "url": "https://www.tourism.government.bg/en/tourist-destinations/2795/5718",
+      "note": "Bugünkü kilisenin eski temeller üzerine 1634’te kurulduğunu bildiren yazıt. Eski evrenin planı belirsiz."
+    },
+    {
+      "id": "kalafat",
+      "title": "Calafat Belediyesi · Tuna geçişinin tarihi",
+      "url": "https://municipiulcalafat.ro/calafat/istorie",
+      "note": "Nehir geçişinin geçmişi ile 1424’teki ilk yazılı gümrük kaydı ayrıldı."
+    },
+    {
+      "id": "manastir",
+      "title": "Neven Iliev · Albotin Kaya Manastırı, s. 114–116",
+      "url": "https://journals.uni-vt.bg/getarticle.aspx?aid=636&type=.pdf",
+      "note": "Vidin’den 21 km uzaklık, kayaya oyulmuş odalar, bir bölümü iki katlı teras ile mağaraların üzerindeki sarp yamaç."
+    },
+    {
+      "id": "bolge",
+      "title": "Vidin Metropolitliği · Albotin Kaya Manastırı",
+      "url": "https://vidinskamitropolia.bg/albotinski-skalen-manastir",
+      "note": "Gradeç’in 10 km, Vidin’in 21 km uzağındaki vadi ve kalker kayadaki hücreler."
+    },
+    {
+      "id": "yer",
+      "title": "Albotin Kaya Manastırı · Coğrafi konum",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJ5dV84weFU0cRnQdxFwHy7uM",
+      "note": "Vidin’e kuş uçuşu yaklaşık 21 km, Gradeç’e yaklaşık 10 km olan konum arazi tarifine uyuyor. Dijital dizinlerde farklı koordinatlar var."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yapı, yer adı ve su çizgileri coğrafi dayanak sağlar. Ortaçağ konumlarının belirsizliği her kayıtta ayrıca belirtilir."
+    }
+  ],
+  "places": [
+    {
+      "id": "babavida",
+      "name": "Baba Vida • Vidin Kalesi",
+      "point": [43.9929721, 22.886369],
+      "model": "vidin-baba-vida",
+      "from": 1396,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Tuna’nın beslediği hendeği hareketli bir köprü aşardı. Dokuz kuleli iç duvar asıl savunmayı kuruyordu. Alçak dış çevrenin gelişimi farklı evrelere yayılır. Geç dönem topçu yapıları eklenmedi.",
+      "sources": [ "kent", "kale", "sefer", "osm" ],
+      "yaw": 2.55,
+      "osm": "relation/1250432"
+    },
+    {
+      "id": "sratsimir",
+      "name": "Sratsimir Kulesi",
+      "point": [43.9933423, 22.8863231],
+      "model": "vidin-sratsimir",
+      "from": 1396,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeydeki yaklaşık 16 metrelik taş kulede tuğla sıraları ve kör kemerler görülür. Oyun işareti kuzey suru üzerindedir. Çatı biçimi temsilîdir.",
+      "sources": [ "kule", "kale", "osm" ],
+      "yaw": 2.56,
+      "osm": "way/27097002"
+    },
+    {
+      "id": "petka",
+      "name": "Meryem Ana Kilisesi çevresi",
+      "point": [43.990737, 22.8808622],
+      "model": null,
+      "from": 1396,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1393’ten sonra Azize Petka’nın emanetleri Vidin’e getirildi. Yerel anlatıya göre burada eski bir Meryem Ana Kilisesi vardı. Bugünkü Petka Kilisesi 1636’da yapıldı.",
+      "sources": [ "kent", "petka", "emanet", "osm" ],
+      "yaw": 0,
+      "osm": "way/1227045707"
+    },
+    {
+      "id": "panteleimon",
+      "name": "Piskoposluk avlusu • eski temel",
+      "point": [43.9885221, 22.8805821],
+      "model": null,
+      "from": 1396,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü Aziz Panteleimon Kilisesi avludaki eski temellere 1634’te oturdu. Önceki yapının görünüşü ve kullanım süresi bilinmiyor.",
+      "sources": [ "kent", "panteleimon", "osm" ],
+      "yaw": 0,
+      "osm": "way/1226343927"
+    },
+    {
+      "id": "kalafat",
+      "name": "Tuna’nın karşı kıyısı • Kalafat yönü",
+      "point": [43.9942983, 22.9337027],
+      "model": null,
+      "from": 1396,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kalafat çevresi karşı kıyıya açılan yönü gösterir. Bilinen ilk gümrük kaydı 1424’e ait olduğu için 1396’da burada bir gümrük binası göstermedik.",
+      "sources": [ "kalafat", "osm" ],
+      "yaw": 0,
+      "osm": "node/1244326406"
+    },
+    {
+      "id": "albotin",
+      "name": "Albotin • kaya manastırı",
+      "point": [44.03021, 22.62898],
+      "model": "vidin-albotin",
+      "from": 1396,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kireçtaşına oyulu hücreler batıdaki vadinin üzerinde sıralanır. Bazı odalar iki katlıydı. Ahşap geçitlerin 1396’daki durumu ve o sırada burada yaşayanların olup olmadığı belirsiz.",
+      "sources": [ "manastir", "bolge", "yer" ],
+      "yaw": 0.05
+    }
+  ],
+  "roads": [
+    {
+      "name": "Vidin eski yerleşmesi • temsilî sokak",
+      "points": [
+        [43.9906089, 22.8813252],
+        [43.9899135, 22.8806475],
+        [43.9896114, 22.8803501],
+        [43.989264, 22.8800118]
+      ],
+      "sources": [
+        "kent",
+        "petka",
+        "emanet",
+        "panteleimon",
+        "osm"
+      ],
+      "from": 1396,
+      "to": null,
+      "accuracy": "temsili",
+      "nearOnly": true,
+      "note": "Azize Petka ve Aziz Panteleimon çevresindeki eski yapı alanları arasında bugünkü Knyaz Boris I sokağının kısa bir bölümü örnek alındı (OSM way/1539095062 ve way/165617504). 1396’daki yolun izi ve evlerin konumu bilinmiyor."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Baba Vida • kale çizgisi",
+      "points": [
+        [43.993261, 22.88614],
+        [43.993023, 22.885886],
+        [43.992966, 22.885853],
+        [43.992907, 22.885854],
+        [43.992842, 22.885883],
+        [43.992775, 22.885991],
+        [43.992616, 22.886319],
+        [43.992602, 22.886452],
+        [43.992649, 22.886558],
+        [43.992975, 22.8868],
+        [43.992959, 22.886835],
+        [43.992964, 22.886867],
+        [43.992988, 22.886885],
+        [43.99301, 22.886884],
+        [43.993032, 22.886858],
+        [43.993058, 22.88687],
+        [43.993106, 22.886862],
+        [43.993156, 22.886833],
+        [43.993183, 22.886792],
+        [43.993215, 22.886826],
+        [43.993283, 22.886701],
+        [43.993212, 22.886623],
+        [43.99333, 22.8864],
+        [43.993342, 22.886323],
+        [43.993323, 22.88623],
+        [43.993261, 22.88614]
+      ],
+      "sources": [ "kale", "kule", "osm" ],
+      "from": 1396,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Günümüzdeki dış sınır farklı inşa evrelerinin ortak izidir. Bütün bölümler 1396’ya mal edilmedi."
+    },
+    {
+      "name": "Baba Vida • iç avlu",
+      "points": [
+        [43.9930012, 22.8864406],
+        [43.9929332, 22.8863772],
+        [43.9929904, 22.8862589],
+        [43.9931248, 22.8863843],
+        [43.993086, 22.8864647],
+        [43.9930677, 22.8865027],
+        [43.9930012, 22.8864406]
+      ],
+      "sources": [ "kale", "osm" ],
+      "from": 1396,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü iç avlunun korunan yaklaşık sınırı. Şapelin yeri ve XIV. yüzyıl iç bölmeleri gösterilmedi."
+    }
+  ],
+  "rivers": [],
+  "water": [
+    [
+      [43.969, 22.871133],
+      [43.971993, 22.871626],
+      [43.972136, 22.871798],
+      [43.972529, 22.871478],
+      [43.974313, 22.871555],
+      [43.975371, 22.872045],
+      [43.977018, 22.872402],
+      [43.98006, 22.874847],
+      [43.982426, 22.877025],
+      [43.990161, 22.88546],
+      [43.993772, 22.888184],
+      [43.994675, 22.889833],
+      [43.996032, 22.893361],
+      [43.996892, 22.896538],
+      [43.998569, 22.905915],
+      [43.999512, 22.90711],
+      [43.999738, 22.907673],
+      [43.999436, 22.90822],
+      [43.99876, 22.907681],
+      [43.998683, 22.907823],
+      [43.999041, 22.90864],
+      [43.999714, 22.909144],
+      [43.999615, 22.909594],
+      [43.999118, 22.909599],
+      [43.999058, 22.9101],
+      [43.999265, 22.911151],
+      [43.999485, 22.911335],
+      [43.999691, 22.912132],
+      [44.000546, 22.917317],
+      [44.000764, 22.917253],
+      [44.001262, 22.918961],
+      [44.001672, 22.921845],
+      [44.002422, 22.923731],
+      [44.002949, 22.924116],
+      [44.003576, 22.925383],
+      [44.003589, 22.925816],
+      [44.003843, 22.926225],
+      [44.004115, 22.927229],
+      [44.004245, 22.928414],
+      [44.003722, 22.928447],
+      [44.002975, 22.927403],
+      [44.002987, 22.927919],
+      [44.003502, 22.929544],
+      [44.004948, 22.933056],
+      [44.006581, 22.935791],
+      [44.007002, 22.935002],
+      [44.006853, 22.933731],
+      [44.006208, 22.932513],
+      [44.004941, 22.93136],
+      [44.004773, 22.930849],
+      [44.004849, 22.930637],
+      [44.005041, 22.930703],
+      [44.005337, 22.931415],
+      [44.006175, 22.93204],
+      [44.007362, 22.934064],
+      [44.007428, 22.934373],
+      [44.007223, 22.934466],
+      [44.0072, 22.935048],
+      [44.006625, 22.935929],
+      [44.00669, 22.936396],
+      [44.006027, 22.935077],
+      [44.005166, 22.934009],
+      [44.004908, 22.933936],
+      [44.004855, 22.93434],
+      [44.006702, 22.937048],
+      [44.007342, 22.93907],
+      [44.008196, 22.940576],
+      [44.008733, 22.941962],
+      [44.00913, 22.944],
+      [43.999806, 22.944],
+      [43.999687, 22.940563],
+      [43.998944, 22.935411],
+      [43.998814, 22.933373],
+      [43.998983, 22.932905],
+      [43.998382, 22.93185],
+      [43.997913, 22.930426],
+      [43.997632, 22.928978],
+      [43.995968, 22.92353],
+      [43.996046, 22.923326],
+      [43.995923, 22.923385],
+      [43.995328, 22.92216],
+      [43.994498, 22.921141],
+      [43.994165, 22.920055],
+      [43.993021, 22.918302],
+      [43.992722, 22.916959],
+      [43.991535, 22.913321],
+      [43.989433, 22.910947],
+      [43.989171, 22.910272],
+      [43.983022, 22.905397],
+      [43.982263, 22.904601],
+      [43.979289, 22.903065],
+      [43.978993, 22.90297],
+      [43.978437, 22.90321],
+      [43.978247, 22.903038],
+      [43.975881, 22.899256],
+      [43.975124, 22.897644],
+      [43.97483, 22.896808],
+      [43.974235, 22.89388],
+      [43.974014, 22.891729],
+      [43.973045, 22.888828],
+      [43.972006, 22.887105],
+      [43.969, 22.884175]
+    ]
+  ],
+  "waterNotes": [
+    {
+      "note": "Tuna’nın geniş kıvrımı modern kıyı çizgisine göre sadeleştirildi. Kum adalarının ve hendeğin XIV. yüzyıldaki sınırları belirsiz. Kent görünümünde aynı kıyı yakından gösterilir.",
+      "accuracy": "yaklaşık",
+      "sources": [ "kale", "kalafat", "osm" ]
+    }
+  ],
+  "waterLabels": [
+    {
+      "name": "Tuna",
+      "point": [43.991, 22.8991]
+    }
+  ],
+  "method": {
+    "note": "Kale ve kentin iki eski kilise alanı bugünkü yapı izlerine bağlandı. Sratsimir Kulesi kuzeydeki savunmayı temsilen yaklaşıktır. Nehir karşısında Kalafat’ın belgelerdeki ilk gümrüğü daha geç tarihlidir. Şehrin batısında Albotin’in yerini Vidin’e ve Gradeç’e verilen mesafelerle karşılaştırdık.",
+    "sources": [
+      "kent",
+      "sefer",
+      "kale",
+      "kule",
+      "petka",
+      "emanet",
+      "panteleimon",
+      "kalafat",
+      "manastir",
+      "bolge",
+      "yer",
+      "osm"
+    ],
+    "controls": [
+      "way/27097002",
+      "way/27097060",
+      "way/1531696472",
+      "way/1531696474",
+      "way/28270350",
+      "way/186997635",
+      "way/186997642",
+      "way/186997645",
+      "relation/1250432",
+      "way/1227045707",
+      "way/1226343927",
+      "node/1244326406"
+    ]
+  },
+  "inset": {
+    "center": [43.99097, 22.8836],
+    "places": [ "babavida", "sratsimir", "petka", "panteleimon" ],
+    "focus": "babavida",
+    "label": "Vidin Kalesi ve eski yerleşme",
+    "show": "Vidin Kalesi’ne yaklaş",
+    "hide": "Kalafat ve Albotin’e dön",
+    "width": 787,
+    "height": 716,
+    "interval": 10,
+    "note": "Kıyıdaki Baba Vida, kuzeydeki Sratsimir Kulesi ve güneybatıdaki eski kilise alanları burada daha yakından görülebilir. Kalafat ile Albotin geniş görünümde yer alır.",
+    "water": [
+      [
+        [43.9825, 22.895],
+        [43.9825, 22.877102],
+        [43.985622, 22.880443],
+        [43.986421, 22.881361],
+        [43.987566, 22.882614],
+        [43.987818, 22.882919],
+        [43.98778, 22.882998],
+        [43.988136, 22.883255],
+        [43.988523, 22.883667],
+        [43.988599, 22.883787],
+        [43.988684, 22.883842],
+        [43.989149, 22.884409],
+        [43.990161, 22.88546],
+        [43.990253, 22.885483],
+        [43.990966, 22.886089],
+        [43.991043, 22.886087],
+        [43.991245, 22.886198],
+        [43.991796, 22.886748],
+        [43.992674, 22.887356],
+        [43.993052, 22.887546],
+        [43.993636, 22.887997],
+        [43.993692, 22.888152],
+        [43.993772, 22.888184],
+        [43.994355, 22.889305],
+        [43.994675, 22.889833],
+        [43.995383, 22.891661],
+        [43.995446, 22.891792],
+        [43.995535, 22.891853],
+        [43.995508, 22.891943],
+        [43.99566, 22.892246],
+        [43.996032, 22.893361],
+        [43.996502, 22.895]
+      ]
+    ],
+    "waterLabels": [
+      {
+        "name": "Tuna",
+        "point": [43.9898, 22.8883]
+      }
+    ],
+    "waterNotes": [
+      {
+        "note": "Tuna’nın geniş kıvrımı modern kıyı çizgisine göre sadeleştirildi. Kum adalarının ve hendeğin XIV. yüzyıldaki sınırları belirsiz. Kent görünümünde aynı kıyı yakından gösterilir.",
+        "accuracy": "yaklaşık",
+        "sources": [ "kale", "kalafat", "osm" ]
+      }
+    ]
+  }
+}

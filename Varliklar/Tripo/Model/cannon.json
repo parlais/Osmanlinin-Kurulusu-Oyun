@@ -1,0 +1,15 @@
+{
+  "asset": "cannon",
+  "source_model_id": "01a2c5ba-e594-7654-b892-d5d29ff5424f",
+  "export_id": "01a2c5bb-1960-7996-8df3-f8d30d35d34a",
+  "task_id": "01a2c5bb-1954-7dd0-9f04-c4bcf19936b2",
+  "bytes": 5493228,
+  "sha256": "b1a824bac6bf55ed63292ef71d0c0855d0334327578453400fa9e807b0afab11",
+  "triangles": 11498,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

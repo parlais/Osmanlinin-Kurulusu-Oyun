@@ -1,0 +1,15 @@
+{
+  "asset": "raft",
+  "source_model_id": "01a2c5aa-ba20-7947-9748-7342a09c305c",
+  "export_id": "01a2c5ab-6cd8-7976-85f7-bbfccef452b1",
+  "task_id": "01a2c5ab-6ccd-7cee-8a6a-2d784081867a",
+  "bytes": 7220304,
+  "sha256": "683d12df03e2164624a8c267283afb910cc8292bc5a61d14005937565cd5fa08",
+  "triangles": 11890,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

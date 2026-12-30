@@ -1,0 +1,27 @@
+{
+  "id": "yusuf",
+  "source": "01a2c5ed-d6d2-73ef-abc0-372c9061ba19",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6f9-4497-70a0-a32a-935a4853e9a0"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6f9-65ba-71ff-a3a9-914daafaaada"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6f9-8dee-79f4-ab63-2d3a06acda5b"
+    },
+    {
+      "name": "greet_03",
+      "task": "01a2c6f9-9e32-7022-8890-7d23692b59bc"
+    }
+  ],
+  "model": "01a2c6f9-416e-71ee-a166-22efeedb331f",
+  "rig": "01a2c6f9-1bab-7bca-90ef-d24b1333734a",
+  "task": "01a2c6f9-b9fc-7d55-a881-4832fc3836ce",
+  "export": "01a2c6f9-df6b-7649-99c7-3620e70b9cab",
+  "sha256": "5d3a23e94d0eb01266cede041210a2b575660313fb0156b896d6bd694d5bbec3"
+}

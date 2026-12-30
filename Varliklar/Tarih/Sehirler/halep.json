@@ -1,0 +1,311 @@
+{
+  "id": "halep",
+  "name": "Halep",
+  "center": [36.1996, 37.1584],
+  "epochs": [
+    {
+      "year": 1516,
+      "label": "Ağustos • Kale, çarşı ve kapılar",
+      "focus": "kale",
+      "scene": "mercidabik"
+    },
+    {
+      "year": 1553,
+      "label": "Kasım • Kanûnî’nin kış menzili",
+      "focus": "husrev",
+      "scene": "dogu-kisi"
+    }
+  ],
+  "note": "Kalenin güneybatı girişinden çarşıya ve Antakya Kapısı’na uzanan eksen şehrin iki merkezini bağlar. Kentin batısındaki Kuveyk’in güncel yatağı gösterilir. Sur ve çarşı bağlantıları yaklaşık, han içleri ve çatı ayrıntıları temsili olarak tamamlandı.",
+  "sources": [
+    {
+      "id": "sehir",
+      "title": "TDV • Halep",
+      "url": "https://islamansiklopedisi.org.tr/halep",
+      "note": "Şehrin tarihî gelişimi, ticaret yolları ve sur çevresi."
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO • Halep Eski Şehri",
+      "url": "https://whc.unesco.org/en/list/21",
+      "note": "Kale, çarşılar, medreseler ve hamamların dönemleri."
+    },
+    {
+      "id": "suleyman",
+      "title": "TDV • Süleyman I",
+      "url": "https://islamansiklopedisi.org.tr/suleyman-i",
+      "note": "Kanûnî’nin 1553–1554’te kışı Halep’te geçirmesi."
+    },
+    {
+      "id": "selim",
+      "title": "TDV • Selim I",
+      "url": "https://islamansiklopedisi.org.tr/selim-i",
+      "note": "Mercidâbık sonrasında Halep üzerinden Şam’a geçiş."
+    },
+    {
+      "id": "kale",
+      "title": "Archnet • Halep Kalesi",
+      "url": "https://www.archnet.org/sites/2812",
+      "note": "Eğimli yedi kemerli taş köprü, alt kapı ve kale girişi."
+    },
+    {
+      "id": "ulu",
+      "title": "TDV • Halep Ulucamii",
+      "url": "https://islamansiklopedisi.org.tr/halep-ulucamii",
+      "note": "Selçuklu minaresi ve yangınlar sonrasındaki gelişim."
+    },
+    {
+      "id": "sabun",
+      "title": "Archnet • Sabun Hanı",
+      "url": "https://www.archnet.org/sites/2153",
+      "note": "Memlük döneminde inşa edilen ticaret hanının cephe bezemesi."
+    },
+    {
+      "id": "antakya",
+      "title": "Archnet • Bâbüantâkıyye",
+      "url": "https://www.archnet.org/sites/2870?media_content_id=75533",
+      "note": "Batı girişinin iki savunma kulesi ve geç ortaçağ onarımları."
+    },
+    {
+      "id": "hamam",
+      "title": "Archnet • Yelboğa en-Nâsırî Hamamı",
+      "url": "https://www.archnet.org/sites/17305",
+      "note": "Kubbeli hamam bölümleri ve almaşık taşlı giriş."
+    },
+    {
+      "id": "husrev",
+      "title": "Archnet • Hüsreviye Külliyesi",
+      "url": "https://www.archnet.org/sites/1809",
+      "note": "Cami, iki yan tabhâne ve beş gözlü son cemaat yeri. Erken Osmanlı dönemi Halep görünümünde bu yapı yer almıyor."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "kale",
+      "name": "Halep Kalesi",
+      "point": [36.1994168, 37.1629257],
+      "model": "aleppo-citadel",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Üstte taht salonunun gözettiği eğimli köprüyü yedi kemer taşır. Yamaç eteğindeki ikiz kapı kulesiyle üst kapı arasında birkaç kez yön değiştirilir.",
+      "sources": [ "kale", "sehir", "osm" ],
+      "yaw": -0.53,
+      "osm": "way/311591335"
+    },
+    {
+      "id": "ulu",
+      "name": "Halep Ulucamii",
+      "point": [36.1993089, 37.1569072],
+      "model": "aleppo-umayyad",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Çarşının kuzeyinde, geniş avlunun köşesindeki kare kesitli minare Selçuklu devrindendir. Erken Osmanlı dönemindeki silueti gösterildi.",
+      "sources": [ "ulu", "sehir", "osm" ],
+      "yaw": 3.01,
+      "osm": "relation/71855"
+    },
+    {
+      "id": "sabun",
+      "name": "Sabun Hanı",
+      "point": [36.1999835, 37.1580872],
+      "model": "aleppo-sabun",
+      "from": 1499,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Memlük emirlerinden İzdemir’in 15. yüzyıl sonlarında yaptırdığı han. Kapı üzerindeki işlenmiş taş pencere, ticaret yapısının öne çıkan motifidir.",
+      "sources": [ "sabun", "sehir", "osm" ],
+      "yaw": 0.16,
+      "osm": "node/10060357439"
+    },
+    {
+      "id": "antakya",
+      "name": "Antakya Kapısı",
+      "point": [36.198858, 37.1516134],
+      "model": "aleppo-antakya",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kalın duvarlı iki Eyyûbî kulesi, Akdeniz yönündeki batı girişini korur. Kervanların çarşıya ulaştığı ana ekseni buradan izleyebilirsin.",
+      "sources": [ "antakya", "sehir", "osm" ],
+      "yaw": -1.51,
+      "osm": "node/540424192"
+    },
+    {
+      "id": "hamam",
+      "name": "Yelboğa en-Nâsırî Hamamı",
+      "point": [36.1976857, 37.1640406],
+      "model": "aleppo-hammam",
+      "from": 1400,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Hendek yakınındaki Memlük hamamında kubbeler farklı sıcaklıktaki odalara ışık verir. Yapım ve yenileme evreleri tek siluette yorumlandı.",
+      "sources": [ "hamam", "unesco", "osm" ],
+      "yaw": -2.94,
+      "osm": "way/1095630280"
+    },
+    {
+      "id": "husrev",
+      "name": "Hüsreviye Camii",
+      "point": [36.1973792, 37.1604969],
+      "model": "aleppo-husrev",
+      "from": 1546,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kalenin karşısındaki Hüsrev Paşa Külliyesi’nin camisi, kubbeli iki yan tabhânesi ve beş gözlü revakıyla 1553 kışının görünümüne eklendi.",
+      "sources": [ "husrev", "suleyman", "osm" ],
+      "yaw": 2.96,
+      "osm": "node/338917163"
+    },
+    {
+      "id": "nasr",
+      "name": "Nasr Kapısı",
+      "point": [36.2040312, 37.1606421],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kuzeydeki sur kapısı. Geçişin konumu araziye oturur, dönem görünümü için yeterli veri bulunmadığından yalnız yer imi kullanıldı.",
+      "sources": [ "sehir", "osm" ],
+      "yaw": 3.07,
+      "osm": "node/540425675"
+    },
+    {
+      "id": "hadid",
+      "name": "Demir Kapı",
+      "point": [36.2033462, 37.167286],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kalenin kuzeydoğusuna açılan sur kapısı. Kuzeyden gelen yolun tek güzergâhı olarak değerlendirilmemelidir.",
+      "sources": [ "sehir", "osm" ],
+      "yaw": 2.36,
+      "osm": "node/540422105"
+    },
+    {
+      "id": "carsi",
+      "name": "Medine çarşıları",
+      "point": [36.198589, 37.15783],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Ulucami, hanlar ve batı kapısı arasındaki ticaret bölgesi. İşaret tek bir esnaf dükkânına tarihlenmez.",
+      "sources": [ "sehir", "unesco", "sabun" ],
+      "yaw": 0
+    },
+    {
+      "id": "kis",
+      "name": "Kışlık ordugâh • Halep",
+      "point": [36.20208, 37.14814],
+      "model": "camp",
+      "from": 1553,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kanûnî’nin kışı Halep’te geçirdiği biliniyor. Buradaki çadır işareti sahnenin kış hazırlığını gösterir. Saray veya ordugâhın kesin yeri bilinmiyor.",
+      "sources": [ "suleyman", "sehir" ],
+      "yaw": 0.86
+    }
+  ],
+  "water": [],
+  "waterLabels": [],
+  "rivers": [
+    {
+      "name": "Kuveyk • batı kolu",
+      "points": [
+        [36.214556, 37.152563],
+        [36.211567, 37.151609],
+        [36.211429, 37.15146],
+        [36.211361, 37.151087],
+        [36.21161, 37.149835],
+        [36.207706, 37.147464],
+        [36.203906, 37.147565],
+        [36.20028, 37.148734],
+        [36.199669, 37.148632],
+        [36.199173, 37.148333],
+        [36.198937, 37.148058],
+        [36.19869, 37.147393],
+        [36.197746, 37.13677],
+        [36.197633, 37.136526],
+        [36.197405, 37.136403],
+        [36.195268, 37.136211],
+        [36.19341, 37.136388],
+        [36.190681, 37.137858],
+        [36.189762, 37.138614],
+        [36.188467, 37.138858],
+        [36.18791, 37.139467],
+        [36.187131, 37.141715],
+        [36.186904, 37.142126],
+        [36.186703, 37.142264],
+        [36.184937, 37.142856],
+        [36.184729, 37.143174],
+        [36.184514, 37.1438],
+        [36.182969, 37.145617]
+      ],
+      "sources": [ "sehir", "osm" ],
+      "from": 1280,
+      "to": null,
+      "width": 12,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Antakya Kapısı ve çarşı ekseni",
+      "points": [
+        [36.198858, 37.1516134],
+        [36.19869, 37.15313],
+        [36.19855, 37.15488],
+        [36.19856, 37.15656],
+        [36.198589, 37.15783],
+        [36.19842, 37.15947],
+        [36.19826, 37.16024],
+        [36.19808, 37.16122]
+      ],
+      "sources": [ "sehir", "antakya", "kale", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Ulucami ile hanların bağlantısı",
+      "points": [
+        [36.198589, 37.15783],
+        [36.19912, 37.15781],
+        [36.19963, 37.15775],
+        [36.20025, 37.15768],
+        [36.20039, 37.15882]
+      ],
+      "sources": [ "ulu", "sabun", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Batı ve kuzey sur kesimi",
+      "points": [
+        [36.1944882, 37.1558994],
+        [36.19527, 37.15208],
+        [36.198858, 37.1516134],
+        [36.20168, 37.15256],
+        [36.20354, 37.15531],
+        [36.2040312, 37.1606421],
+        [36.2033462, 37.167286]
+      ],
+      "sources": [ "sehir", "unesco", "antakya", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ]
+}

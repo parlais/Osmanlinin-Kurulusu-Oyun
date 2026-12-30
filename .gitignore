@@ -4,3 +4,12 @@ __pycache__/
 *.log
 .DS_Store
 ~$*
+.venv/
+.kadro-arac/
+KadroOnbellek/
+Inceleme/
+Disari/
+.env
+.env.*
+!.env.example
+/Teslim/

@@ -1,0 +1,15 @@
+{
+  "asset": "ayse",
+  "source_model_id": "01a2c56a-a253-79d8-9d7d-0c6207b4cc81",
+  "export_id": "01a2c56a-f99a-7081-b25f-105ba700ea9e",
+  "task_id": "01a2c56a-f98e-7aa6-95be-609fb0ddefbc",
+  "bytes": 6857348,
+  "sha256": "ebca7a7c643c1ea2fae0e903838c0aff90113671b255a8859251bbf5668f95f8",
+  "triangles": 11886,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

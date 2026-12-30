@@ -36,6 +36,11 @@ label.slider{display:flex;justify-content:space-between;font-size:14px;gap:5px;f
 #eraMobile{display:none}.inner{padding:25px 28px}.inner h2,.inner h3{margin:8px 0 10px}.era .intro{max-width:660px}.era p{font-size:16px}.era p.person{font-size:14px;color:var(--forest);margin:13px 0 0}
 .row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
 .eraTools{padding:14px 0 9px;margin-top:15px;border-top:1px solid var(--line)}
+.visit{display:flex;gap:9px;flex-wrap:wrap;margin:4px 0 16px 52px}
+.visit a{display:inline-flex;align-items:center;min-height:38px;border:1px solid var(--forest);border-radius:6px;padding:7px 12px;background:var(--forest);color:#fffdf6;text-decoration:none;font-size:14px}
+.visit a+a{color:var(--forest);background:transparent}
+.visit a:hover,.visit a:focus-visible{background:var(--night);color:#fff}
+@media(max-width:720px){.visit{margin-left:0}}
 summary{list-style:none}summary::-webkit-details-marker{display:none}
 details.mission{border-top:1px solid #e5dfd0}details.mission summary{display:grid;grid-template-columns:47px auto 19px;gap:6px;align-items:center;font-size:16px;padding:13px 0;font-weight:600}
 details.mission summary:hover{color:var(--red)}details.mission summary span:first-child{font:italic 17px var(--serif);color:var(--red)}
@@ -348,8 +353,8 @@ const sultans={
  },
  orhan:{
   name:'Orhan Gazi',file:'Orhan-Gazi',dates:'1320’ler–1362',
-  brief:'Bursa’nın 1326’da teslimi için ablukayı sürdür. Osman Gazi döneminden kalan şehri, erzağı ve orduyu yönet.',
-  note:'Bursa’nın tesliminden sonra bu sefer sona erer. Şehirde devam edebilirsin. İznik ve İzmit ilerideki bölümler için planlandı.'
+  brief:'Bursa’yı teslim al. Şehrin erzağını ve çarşısını yönet. Pelekanon’dan İznik’e ve İzmit’e uzanan yolları aç.',
+  note:'Oynanabilir sefer İzmit’teki ilk yükle sona erer. Şehir yatırımları ve yan oyunlar açık kalır.'
  },
  murad1:{
   name:'I. Murad',file:'Murad-I',dates:'1362–1389',
@@ -471,13 +476,18 @@ const codeName=e=>e.id==='F'?'Ara bölüm':'Seviye '+e.id;
 function titleSlug(s){const special={'osman-i':'Osman I','murad-i':'Murad I','murad-ii':'Murad II','mehmed-i':'Mehmed I','mehmed-ii':'Mehmed II','bayezid-i':'Bayezid I','bayezid-ii':'Bayezid II','selim-i':'Selim I','suleyman-i':'Süleyman I','kose-mihal':'Köse Mihal','sogut':'Söğüt','akca-koca':'Akça Koca','suleyman-pasa':'Süleyman Paşa','evrenosogullari':'Evrenosoğulları','kosova-savaslari':'Kosova Savaşları','nigbolu-savasi':'Niğbolu Savaşı','ankara-savasi':'Ankara Savaşı','osmanlilar':'Osmanlılar','varna-muharebesi':'Varna Muharebesi','bucuktepe-vakasi':'Buçuktepe Vakası','otlukbeli-savasi':'Otlukbeli Savaşı','gedik-ahmed-pasa':'Gedik Ahmed Paşa','sahkulu-baba-tekeli':'Şahkulu Baba Tekeli','ridaniye-savasi':'Ridâniye Savaşı','caldiran-savasi':'Çaldıran Savaşı','hadim-sinan-pasa':'Hadım Sinan Paşa','mercidabik-muharebesi':'Mercidâbık Muharebesi','preveze-deniz-muharebesi':'Preveze Deniz Muharebesi','irakeyn-seferi':'Irakeyn Seferi','sigetvar':'Sigetvar','suleymaniye-camii-ve-kulliyesi':'Süleymaniye Camii ve Külliyesi','amasya-antlasmasi':'Amasya Antlaşması','germiyanogullari':'Germiyanoğulları','hamidogullari':'Hamîdoğulları','egriboz':'Eğriboz','istanbul':'İstanbul'};return special[s]||s.split('-').map(a=>a[0].toLocaleUpperCase('tr')+a.slice(1)).join(' ')}
 $('eraList').innerHTML=eras.map((e,i)=>'<button data-idx="'+i+'" class="'+(e.id==='F'?'bridge':'')+'"><span class="num">'+(e.id==='F'?'✦':e.id.padStart(2,'0'))+'</span><b>'+e.name+'</b><small>'+e.list.length+'</small></button>').join('');
 $('eraMobile').innerHTML=eras.map((e,i)=>'<option value="'+i+'">'+codeName(e)+' · '+e.name+'</option>').join('');
+function visitMission(number){
+ const start='../../Varliklar/Sehirler.html#bolum='+encodeURIComponent(number);
+ const link=(view,text)=>'<a href="'+start+'&amp;bak='+view+'" target="_blank" rel="noopener">'+text+' ↗</a>';
+ return '<div class="visit" role="group" aria-label="'+number+' bölümü">'+link('sahne','3B sahne')+link('harita','Tarihî harita')+link('sefer','Sefer durakları')+'</div>'
+}
 function renderEra(i,key,scroll){
  const e=eras[i]; $('eraMobile').value=i;
  for(const a of $all('[data-idx]'))a.setAttribute('aria-pressed',String(+a.dataset.idx===i));
  const banner=e.id==='6'?'1444–1446 arasında II. Mehmed ilk kez tahta çıkar. Varna’da orduya II. Murad komuta eder. 1446’da II. Murad yeniden tahta geçer.':e.id==='10'?'10. seviye son basamaktır. Hikâyenin ardından dört haftalık ticaret, ikmal ve talim sezonları açılır. Hanedan kaydı korunur.':e.id==='1'?'1299, geleneksel kuruluş tarihidir. Bafeus (1302), Osman Bey’in nüfuzunun yükseldiği dönüm noktasıdır.':e.id==='4'?'Ankara’daki yenilgi değişmez. Kurtardığın kayıtlar ve birlikler Fetret Devri’nin ilk görevini değiştirir.':'';
  $('era').innerHTML='<span class="cap">'+codeName(e)+' · '+e.dates+'</span><h2>'+e.name+'</h2><p class="intro">'+e.idea+'</p><p class="person"><b>'+e.feature+'</b> · '+e.heroes+'</p>'+(banner?'<div class="note">'+banner+'</div>':'')+
  eraStrip(e)+'<div class="row eraTools"><small><b>'+e.list.length+' alt seviye</b> · '+(e.list.length*4)+' görev</small><button class="link" id="unfold">Tümünü aç</button></div>'+
- e.list.map((q,j)=>'<details class="mission" id="q'+j+'" '+((key?key===q[0]:j===0)?'open':'')+'><summary><span>'+q[0]+'</span>'+q[1]+'</summary>'+periodLine(q[0])+'<ol class="tasks">'+q.slice(2).map((x,t)=>'<li><i>'+(t+1)+'</i>'+x+'</li>').join('')+'</ol></details>').join('')+
+ e.list.map((q,j)=>'<details class="mission" id="q'+j+'" '+((key?key===q[0]:j===0)?'open':'')+'><summary><span>'+q[0]+'</span>'+q[1]+'</summary>'+periodLine(q[0])+'<ol class="tasks">'+q.slice(2).map((x,t)=>'<li><i>'+(t+1)+'</i>'+x+'</li>').join('')+'</ol>'+visitMission(q[0])+'</details>').join('')+
  '<div class="row endrow"><button class="ghost" id="prev" '+(i===0?'disabled':'')+'>← Önceki</button><button class="solid" id="next">'+(i===eras.length-1?'Mirası hesapla':'Sonraki dönem →')+'</button></div><div class="src"><b>Dönem kaynakları</b> · TDV İslâm Ansiklopedisi<br>'+e.sources.map(z=>'<a href="https://islamansiklopedisi.org.tr/'+z+'" target="_blank" rel="noreferrer">'+titleSlug(z)+'</a>').join(' ')+'</div>';
  const all=$all('.mission'), sync=()=>$('unfold').textContent=all.every(d=>d.open)?'Tümünü kapat':'Tümünü aç';
  all.forEach(d=>d.ontoggle=sync);$('unfold').onclick=()=>{const to=!all.every(d=>d.open);all.forEach(d=>d.open=to);sync()};

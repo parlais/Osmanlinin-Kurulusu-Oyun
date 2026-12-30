@@ -1,0 +1,15 @@
+{
+  "asset": "scaffold",
+  "source_model_id": "01a2c5dc-3031-73a5-b471-5f3897cc9e32",
+  "export_id": "01a2c5dc-5329-79b8-aeb2-e4750b0d144c",
+  "task_id": "01a2c5dc-5320-75f9-8b2f-51f4d39224e7",
+  "bytes": 5828840,
+  "sha256": "1019148a206ffdbf8a4bde7423d6d9ec510c27a5f8dfe41f1b77b43dcd359290",
+  "triangles": 11486,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

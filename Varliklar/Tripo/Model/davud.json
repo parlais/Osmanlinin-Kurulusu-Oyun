@@ -1,0 +1,15 @@
+{
+  "asset": "davud",
+  "source_model_id": "01a2c57a-9d9b-74f4-9821-46d645a3a629",
+  "export_id": "01a2c57a-e35b-7770-a676-596f105168ea",
+  "task_id": "01a2c57a-e353-785c-879e-5cc3c6ff537d",
+  "bytes": 5774552,
+  "sha256": "92de325c0d69b7de3324c9c038827a572e7231be2ac1ab3daca11f354433be17",
+  "triangles": 11366,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

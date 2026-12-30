@@ -1,0 +1,15 @@
+{
+  "asset": "rock",
+  "source_model_id": "01a2c59d-ef5b-7e42-97aa-d0d3c3ba12c8",
+  "export_id": "01a2c59d-f3d0-7036-93c3-d10099107717",
+  "task_id": "01a2c59d-f3c5-74b5-8dd3-aeeba4470268",
+  "bytes": 6956068,
+  "sha256": "5c3f07e2f92b01180e5bd986b0777bb1e282bf8dd195a2a21e8fa0e8a7faaa6a",
+  "triangles": 11848,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

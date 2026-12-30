@@ -1,0 +1,15 @@
+{
+  "asset": "hasan",
+  "source_model_id": "01a2c5f7-5360-7d81-85f0-10d095d48055",
+  "export_id": "01a2c5f7-5736-7b65-ad8a-572be52cc123",
+  "task_id": "01a2c5f7-572d-7414-99bb-cd25bd2ee8c0",
+  "bytes": 5444632,
+  "sha256": "5faf3e4fd3874857f63de002ded9dba5c391449d1797db718bd39a983ef5772b",
+  "triangles": 11952,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

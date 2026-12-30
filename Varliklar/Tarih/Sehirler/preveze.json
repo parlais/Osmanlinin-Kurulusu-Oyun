@@ -1,0 +1,322 @@
+{
+  "id": "preveze",
+  "name": "Preveze",
+  "center": [38.945, 20.731],
+  "epochs": [
+    {
+      "year": 1538,
+      "label": "27–28 Eylül • Narda Körfezi çıkışı",
+      "focus": "buca",
+      "scene": "preveze"
+    }
+  ],
+  "note": "Kuzeyde Preveze, güneyde Aktium ve aralarında sığ körfez geçidi. Kıyıdaki işaretler Eylül 1538 hazırlıklarını, açık sudaki üç gemi 27–28 Eylül’deki karşılaşmanın düzenini anlatır. Bu olaylar farklı saatlerde yaşandı. Gemi işaretleri taktik konum veya seyir mesafesi ölçmek için kullanılamaz. 1701’den sonra kurulan kaleler kıyıya eklenmedi.",
+  "sources": [
+    {
+      "id": "plan",
+      "title": "Preveze Bölge Arşivi • Antonio Salamanca, yaklaşık 1540",
+      "url": "https://preveza.gr/charaktika-schedia-chartes",
+      "note": "La dimostratione del luogo adlı baskıda Preveze, Narda Körfezi, Apollon Tapınağı ve filolar adlarıyla gösterilir. Sanatçının tasviri ölçekli değildir."
+    },
+    {
+      "id": "baski",
+      "title": "Royal Collection Trust • RCIN 721009",
+      "url": "https://militarymaps.rct.uk/ottoman-habsburg-wars-1521-1791/the-battle-of-preveza1538-preveza-epirus-greece-38deg5700n-20deg4500e-ambracian-gulf-gulf-of-actium",
+      "note": "27–28 Eylül 1538 karşılaşmasını yüksekten eğik açıyla gösteren anonim gravür. Koleksiyon kaydı ölçek bulunmadığını belirtir."
+    },
+    {
+      "id": "savas",
+      "title": "TDV İslâm Ansiklopedisi • Preveze Deniz Muharebesi",
+      "url": "https://islamansiklopedisi.org.tr/preveze-deniz-muharebesi",
+      "note": "Preveze Kalesi’nin kuşatılması, 24 Eylül’de tahkimi, sığlıkların ağır gemilere etkisi ve iki donanmanın dizilişi."
+    },
+    {
+      "id": "filo",
+      "title": "S. Mercieca • Preveze Savaşı’na Malta şövalyelerinin bakışı",
+      "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/11501/1/The_Battle_of_Preveza_1538_the_knight_of.pdf",
+      "note": "Özellikle s. 112–114. Bosio’nun aktardığı komuta kadırgası, gerideki fusta ve küçük kürekli tekneler, Venedik kalyonunun hareketleri. Kaynakların tekne sayıları farklıdır."
+    },
+    {
+      "id": "karar",
+      "title": "EBSCO • Préveza Muharebesi",
+      "url": "https://www.ebsco.com/research-starters/history/battle-preveza",
+      "note": "Aktium’da geçici mevzi kurmanın müttefiklerce tartışılması ve sığ kıyının manevraya etkisi."
+    },
+    {
+      "id": "mevzi",
+      "title": "S. Lane-Poole • The Story of the Barbary Corsairs, IX",
+      "url": "https://www.gutenberg.org/files/22169/22169-h/22169-h.htm",
+      "note": "S. 101–102’de kıyıda siper kurma girişiminin gemi ateşiyle durduğu aktarılır. Başlıktaki yıl hatalı olduğundan takvim için TDV ve baskı kataloğu izlendi."
+    },
+    {
+      "id": "buca",
+      "title": "Preveze Belediyesi • Buca Kalesi",
+      "url": "http://discoverpreveza.gr/frourio-tis-mpoukas",
+      "note": "Paliosaraga mevkii, 1478 Osmanlı inşası, 1684’teki Venedik ekleri ve 1701’deki yıkım. Dörtgen gövde ile köşe kulelerinin sayısı ve biçimi dönemlere göre değişti."
+    },
+    {
+      "id": "kale",
+      "title": "Preveze’de 1702 Osmanlı tahkimatı",
+      "url": "https://dergipark.org.tr/en/download/article-file/113969",
+      "note": "Eski Buca Kalesi ile yıkımdan sonra yaklaşık 1 km kuzeyde yapılan Aziz Andreas Kalesi’nin birbirinden ayrılması."
+    },
+    {
+      "id": "konum",
+      "title": "Buca Kalesi • Paliosaraga konum kaydı",
+      "url": "https://el.wikipedia.org/wiki/%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF_%CF%84%CE%B7%CF%82_%CE%9C%CF%80%CE%BF%CF%8D%CE%BA%CE%B1%CF%82",
+      "note": "Yunanca kayıttaki 38°57′04″ K, 20°45′22″ D konumu, belediyenin eski saray ve kaplıcalar tarifiyle uyumludur. Başka konum kayıtları farklı olduğu için yer yaklaşık gösterilir."
+    },
+    {
+      "id": "kazi",
+      "title": "École française d’Athènes • Aktium, 2008 kazısı",
+      "url": "https://chronique.efa.gr/?id=796&r=report",
+      "note": "Apollon Tapınağı’na ait antik kalıntıların araştırılması. 1538’de ayakta bir tapınak bulunduğu varsayılmadı."
+    },
+    {
+      "id": "aktio",
+      "title": "ToposText • Apollo Aktios",
+      "url": "https://topostext.org/place/390208SAkt",
+      "note": "Aktium kutsal alanına verilen konum ile güncel arkeoloji kaydının karşılaştırılması."
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap katkıcıları • ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel WGS84 yapı merkezleri ve kıyılar Overpass üzerinden alındı. Dönem adları ve işlevler tarihî kaynaklarla denetlendi."
+    }
+  ],
+  "places": [
+    {
+      "id": "buca",
+      "name": "Buca Kalesi • kuzey kıyısı",
+      "point": [38.95111, 20.75611],
+      "model": "preveza-bouka",
+      "from": 1478,
+      "to": 1701,
+      "accuracy": "yaklaşık",
+      "note": "Girişin kuzeyinde Osmanlı kalesi. Denizden zarar gören savunma 24 Eylül’de onarıldı. Köşe kuleleri ve iç avlunun 1538 biçimi yaklaşık.",
+      "sources": [ "buca", "konum", "kale", "savas", "osm" ],
+      "yaw": 1.55
+    },
+    {
+      "id": "batarya",
+      "name": "Aktium • kıyı topu önerisi",
+      "point": [38.94611, 20.76155],
+      "model": "preveza-battery",
+      "from": 1538,
+      "to": 1539,
+      "accuracy": "temsili",
+      "note": "İki taraf da karaya birlik ve top çıkarmayı tartıştı. Bazı anlatılarda siper açma girişimi gemi ateşiyle durur. Maket önerilen mevziyi gösterir. Burada tamamlanmış bir tabya bulunduğu kesin değildir.",
+      "sources": [ "savas", "karar", "mevzi", "osm" ],
+      "yaw": -1.89
+    },
+    {
+      "id": "iskele",
+      "name": "Preveze • limanın iç yüzü",
+      "point": [38.95406, 20.75496],
+      "model": "preveza-quay",
+      "from": 1538,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kalenin koruduğu kıyıda yük ve insan aktarımını gösteren temsili ahşap iskele. Eski ayakların yeri bilinmiyor.",
+      "sources": [ "buca", "plan", "savas", "osm" ],
+      "yaw": 1.93
+    },
+    {
+      "id": "bastarda",
+      "name": "Osmanlı merkezi • komuta kadırgası",
+      "point": [38.9349, 20.7016],
+      "model": "preveza-bastarda",
+      "from": 1538,
+      "to": 1539,
+      "accuracy": "temsili",
+      "note": "Barbaros Hayreddin Paşa’nın merkezde yer aldığı düzen. Bosio büyük bir kırmızı sancak taşıyan komuta gemisini aktarır. Baştarda, bu gemi türünün temsili bir örneğidir.",
+      "sources": [ "savas", "filo", "baski", "osm" ],
+      "yaw": -1.72
+    },
+    {
+      "id": "fusta",
+      "name": "Artçıdaki hafif kürekli tekneler",
+      "point": [38.938, 20.7115],
+      "model": "preveza-fusta",
+      "from": 1538,
+      "to": 1539,
+      "accuracy": "temsili",
+      "note": "Bosio artçıda fustalar, kalyatalar ve küçük kürekli tekneler sayar. Tek bir fusta bu hareketli grubu temsil ediyor.",
+      "sources": [ "filo", "savas", "baski", "osm" ],
+      "yaw": -1.33
+    },
+    {
+      "id": "kalyon",
+      "name": "Ön saftaki Venedik kalyonu",
+      "point": [38.938, 20.677],
+      "model": "preveza-galleon",
+      "from": 1538,
+      "to": 1539,
+      "accuracy": "temsili",
+      "note": "Bondulmier’in yüksek bordalı Venedik kalyonu müttefiklerin önündeydi. Körfez dışındaki işaret, sefer haritasında da kullanılan temsili açık su konumudur.",
+      "sources": [ "savas", "filo", "baski", "osm" ],
+      "yaw": 1.35
+    },
+    {
+      "id": "apollon",
+      "name": "Aktium • Apollon Tapınağı’nın yeri",
+      "point": [38.950871, 20.7683163],
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Salamanca’nın baskısındaki antik ayrıntı. Kazılarda belirlenen alana yerleştirildi. 1538’de tapınak yapısı canlandırılmadı.",
+      "sources": [ "plan", "kazi", "aktio", "osm" ],
+      "yaw": 0,
+      "osm": "node/8258117359"
+    },
+    {
+      "id": "burun",
+      "name": "Aktium’un kuzey ucu",
+      "point": [38.9578424, 20.7643317],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Boğazın körfeze açıldığı burun. Bugünkü kıyı ucunun izi, yüzyıllar içinde değişebilen kum setlerinin yaklaşık konumunu verir.",
+      "sources": [ "plan", "karar", "osm" ],
+      "yaw": 0,
+      "osm": "node/6859030145"
+    },
+    {
+      "id": "bekleme",
+      "name": "Narda Körfezi • korunaklı iç sular",
+      "point": [38.965, 20.77117],
+      "from": 1538,
+      "to": 1539,
+      "accuracy": "temsili",
+      "note": "Donanma açık suya çıkmadan önce körfezde bekledi. İşaret iç suların genel yönünü verir, gemilerin belirli bir demirleme noktasını göstermez.",
+      "sources": [ "savas", "baski", "filo", "osm" ],
+      "yaw": 0
+    }
+  ],
+  "water": [
+    [
+      [39.025, 20.688],
+      [38.984122, 20.706591],
+      [38.981607, 20.708142],
+      [38.979133, 20.708823],
+      [38.974689, 20.712477],
+      [38.967075, 20.716244],
+      [38.962593, 20.719867],
+      [38.957417, 20.722549],
+      [38.955018, 20.722863],
+      [38.949935, 20.726756],
+      [38.949671, 20.729041],
+      [38.949765, 20.730622],
+      [38.944672, 20.738349],
+      [38.945453, 20.740089],
+      [38.944508, 20.745172],
+      [38.945805, 20.745974],
+      [38.946103, 20.748421],
+      [38.947132, 20.749489],
+      [38.94731, 20.75056],
+      [38.94782, 20.75282],
+      [38.94906, 20.7536],
+      [38.94993, 20.75544],
+      [38.95057, 20.75665],
+      [38.9513, 20.75683],
+      [38.952165, 20.756299],
+      [38.952903, 20.755719],
+      [38.953022, 20.755654],
+      [38.954441, 20.755137],
+      [38.95691, 20.75517],
+      [38.96042, 20.75553],
+      [38.958864, 20.759073],
+      [38.961332, 20.758913],
+      [38.963915, 20.755199],
+      [38.96708, 20.756661],
+      [38.970841, 20.756933],
+      [38.973188, 20.751783],
+      [38.974742, 20.752194],
+      [38.971849, 20.758462],
+      [38.972456, 20.761969],
+      [38.969792, 20.773808],
+      [38.972461, 20.784514],
+      [38.971042, 20.78911],
+      [38.969455, 20.792045],
+      [38.965058, 20.79504],
+      [38.964554, 20.798251],
+      [38.9618, 20.80189],
+      [38.9604, 20.835],
+      [38.9317, 20.852],
+      [38.918866, 20.800955],
+      [38.920001, 20.797045],
+      [38.919662, 20.795564],
+      [38.921857, 20.79057],
+      [38.927303, 20.784473],
+      [38.940116, 20.77639],
+      [38.953209, 20.771127],
+      [38.955216, 20.76827],
+      [38.957088, 20.767114],
+      [38.957999, 20.764258],
+      [38.95664, 20.765049],
+      [38.955125, 20.765493],
+      [38.952028, 20.766575],
+      [38.9503, 20.7649],
+      [38.94905, 20.7636],
+      [38.947721, 20.76238],
+      [38.945735, 20.760671],
+      [38.941344, 20.761333],
+      [38.932007, 20.759775],
+      [38.929381, 20.758088],
+      [38.927346, 20.752467],
+      [38.924808, 20.748142],
+      [38.920612, 20.749104],
+      [38.9198, 20.7482],
+      [38.919217, 20.749727],
+      [38.908234, 20.75376],
+      [38.905849, 20.753742],
+      [38.904208, 20.757029],
+      [38.901923, 20.758454],
+      [38.8827, 20.7514],
+      [38.86, 20.7175],
+      [38.84, 20.615],
+      [39.025, 20.604]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "İyon Denizi",
+      "point": [38.926, 20.6912]
+    },
+    {
+      "name": "Narda Körfezi",
+      "point": [38.9631, 20.785]
+    },
+    {
+      "name": "Preveze Boğazı",
+      "point": [38.953, 20.7608]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Kale ve iç liman arasındaki kıyı yolu",
+      "points": [
+        [38.95112, 20.7555],
+        [38.95163, 20.75547],
+        [38.95264, 20.75511],
+        [38.95338, 20.75481],
+        [38.95406, 20.75496]
+      ],
+      "sources": [ "plan", "buca", "konum", "osm" ],
+      "from": 1538,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kale ile kıyı arasındaki bağlantı. XVI. yüzyıl sokak çizgisi bilinmiyor."
+    }
+  ],
+  "walls": [],
+  "waterNotes": [
+    {
+      "sources": [ "osm", "plan", "baski", "savas" ],
+      "accuracy": "yaklaşık",
+      "note": "İki kıyı OSM yarımada ve burunlarının ana çizgilerine göre sadeleştirildi. Modern yat limanı ile rıhtımlar çıkarıldı. Yüzyıllar içinde yer değiştiren kıyı kumları, derinlikler ve seyir kanalı burada ölçülmez."
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "credit": "© OpenStreetMap contributors, ODbL 1.0 · https://www.openstreetmap.org/copyright",
+  "note": "Güncel WGS84 merkezleri, eksenler ve dış duvar izi. Özel yapıların yerleşiminde kullanılan yalınlaştırılmış türev. Kule noktaları 41.084915, 29.056094 çevresinde metre, X doğu ve Z güney. Büyük kule merkezleri güncel duvar yaylarına daire uydurarak, küçük burçlar gözle okunarak yuvarlandı.",
+  "hisar": {
+    "refs": ["relation/7318154","way/866220486","way/866220487","way/866220488"],
+    "towers": [
+      ["Sarıca Paşa", -28.3, -112.3, 23.8, 28],
+      ["Çandarlı Halil Paşa", 52.2, 6.3, 23.3, 22],
+      ["Zağanos Paşa", -49.1, 111.4, 26.7, 21]
+    ],
+    "spurs": [[18.8,-90.7], [34.7,-11.6], [50,45.7], [49.5,81.2], [50.9,114.7], [-32.1,63.8], [-33.9,25.3], [-31.8,-0.4], [-30.5,-32.2], [-25.5,-66]],
+    "curtain": [[-28.3,-112.3],[-8.2,-104],[1,-101],[18.8,-90.7],[16,-32],[34.7,-11.6],[52.2,6.3],[44,24],[50,45.7],[49.5,81.2],[50.9,114.7],[23,110],[-12,101],[-29,100],[-49.1,111.4],[-32.1,63.8],[-28,53],[-33.9,25.3],[-31.8,-0.4],[-30.5,-32.2],[-25.5,-66],[-28.3,-112.3]],
+    "mosque": [41.0848736,29.0560696]
+  },
+  "hippodrome": [
+    {"id":"theodosius","name":"Theodosius Dikilitaşı","point":[41.0059276,28.9754001],"osm":"way/1120852417","height":24.77,"source":"https://dergipark.org.tr/tr/download/article-file/1248450"},
+    {"id":"delphi","name":"Yılanlı Sütun","point":[41.0056649,28.9751101],"osm":"node/415157636","height":8,"source":"https://web.archive.org/web/20071009131330/http://www.ibb.gov.tr/tr-TR/KenteBakis/GunlukYasam/GeziRehberi/SutunlarKuleler"},
+    {"id":"walled","name":"Örme Dikilitaş","point":[41.0054052,28.9748422],"osm":"way/1120852418","height":32,"source":"https://dergipark.org.tr/en/download/article-file/92913"}
+  ],
+  "aqueduct": [
+    {"way": "way/23276526", "meters": 592.4, "axis": [[41.0176939, 28.9522956], [41.0171431, 28.953361], [41.0168745, 28.9538679], [41.0165414, 28.9544989], [41.0160673, 28.9553854], [41.0158326, 28.9558332], [41.0155249, 28.9564204], [41.0153634, 28.9567286], [41.015223, 28.9569965], [41.0151501, 28.9570565], [41.015009, 28.9573167], [41.0146154, 28.9580415]]},
+    {"way": "way/440782193", "meters": 199.28, "axis": [[41.013936, 28.9593312], [41.0135165, 28.9600972], [41.0134274, 28.9602824], [41.0132134, 28.9607215], [41.0130956, 28.9609088], [41.0130155, 28.961036], [41.0129988, 28.9610927], [41.0129957, 28.9611766]]}
+  ]
+}

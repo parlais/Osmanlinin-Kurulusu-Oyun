@@ -1,0 +1,15 @@
+{
+  "asset": "desk",
+  "source_model_id": "01a2c5c3-b5ec-70f2-bc78-6041421e277e",
+  "export_id": "01a2c5c3-bf48-734f-8d8a-c968b2825311",
+  "task_id": "01a2c5c3-bf3c-743e-b597-d27bb0db03c7",
+  "bytes": 6090116,
+  "sha256": "87e8ef25ff9e3a3211db238d2ccb11232d7c694d25144ab954532451faef0489",
+  "triangles": 11318,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

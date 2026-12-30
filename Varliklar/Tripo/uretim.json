@@ -1,0 +1,765 @@
+{
+  "horse": {
+    "input": "Esya/Referanslar/E06.png",
+    "input_sha256": "f9bb56fac72bcd80dedef4584bb312f6d15ed41a1e4a97b0ddefb4dc42bb4744",
+    "generation_task_id": "01a2c304-af7b-75bb-956e-c7372ed6d5b0",
+    "receipt": "Model/horse.json",
+    "output": "GLB/horse.glb"
+  },
+  "camel": {
+    "input": "Esya/Referanslar/E13.png",
+    "input_sha256": "985094c21ecf49b8634f58e7c5de012fb9ce7976ef76f7c9572d1941c92976ef",
+    "generation_task_id": "01a2c4fd-022a-722e-9467-28483a69dfff",
+    "receipt": "Model/camel.json",
+    "output": "GLB/Cesit/camel-tripo.glb"
+  },
+  "ox": {
+    "input": "Esya/Referanslar/E14.png",
+    "input_sha256": "011f8899d4b11879d459f7b91241db30a86244ab99fa3bef8c2def998c89860c",
+    "generation_task_id": "01a2c4fe-8319-770e-a679-4847d3084b91",
+    "receipt": "Model/ox.json",
+    "output": "GLB/Cesit/ox-tripo.glb"
+  },
+  "wagon": {
+    "input": "Esya/Referanslar/E15.png",
+    "input_sha256": "ff1d85608ba0979836e562c5c00945b3da9bdb20ecff827cad2c7ccb260f7ecb",
+    "generation_task_id": "01a2c4ff-eaf6-7948-92c1-9e920484364e",
+    "receipt": "Model/wagon.json",
+    "output": "GLB/Cesit/wagon-tripo.glb"
+  },
+  "sheep": {
+    "input": "Esya/Referanslar/E16.png",
+    "input_sha256": "d89aa0fb44bc047dbbb39307ee5cdb2a082d0ec741c99e766c0374e6f15bf331",
+    "generation_task_id": "01a2c501-feec-72c3-9975-27b89acec553",
+    "receipt": "Model/sheep.json",
+    "output": "GLB/Cesit/sheep-tripo.glb"
+  },
+  "guard": {
+    "input": "Kadro/Tekil/K01.png",
+    "input_sha256": "3f8c805d24abcb1f381baa675cb19c0e2fc17ef3223463ec70147ad3acae7bda",
+    "generation_task_id": "01a2c511-5108-797c-b217-9800a65c3a8c",
+    "receipt": "Model/guard.json",
+    "output": "GLB/Cesit/guard-tripo.glb"
+  },
+  "porter": {
+    "input": "Kadro/Tekil/K02.png",
+    "input_sha256": "2266e5f639321ac5ec4d13ba00d59f836f61575dc54f128ed133183612277a08",
+    "generation_task_id": "01a2c512-8ee2-72df-bc4e-e6c57aade2c5",
+    "receipt": "Model/porter.json",
+    "output": "GLB/Cesit/porter-tripo.glb"
+  },
+  "archer": {
+    "input": "Kadro/Tekil/K03.png",
+    "input_sha256": "25be6931a158f71f5cbe483cc46fbbf9998ce486198ff6baddaf96f9d9617c7a",
+    "generation_task_id": "01a2c514-4aa5-7bab-873e-d2122682f325",
+    "receipt": "Model/archer.json",
+    "output": "GLB/Cesit/archer-tripo.glb"
+  },
+  "sailor": {
+    "input": "Kadro/Tekil/K04.png",
+    "input_sha256": "18c6af84b385448685a0a5a35fb96b2c04d7e0d22e63f9b04046cfb17f4e97c5",
+    "generation_task_id": "01a2c515-9bb3-7dd0-84bb-169ff6c778bf",
+    "receipt": "Model/sailor.json",
+    "output": "GLB/Cesit/sailor-tripo.glb"
+  },
+  "farmer": {
+    "input": "Kadro/Tekil/K05.png",
+    "input_sha256": "410ddae80bf537f0cfe5cb6a8f3afbb3a3166d484f962c6be92dfd9bf35afa3b",
+    "generation_task_id": "01a2c516-ad69-7bde-be32-850bcd4ab3b4",
+    "receipt": "Model/farmer.json",
+    "output": "GLB/Cesit/farmer-tripo.glb"
+  },
+  "student": {
+    "input": "Kadro/Tekil/K06.png",
+    "input_sha256": "b448ee7427ea27f3848f8e18bdf9bdcfc22adaf8eb2b5abcf08c51364b8501e1",
+    "generation_task_id": "01a2c518-2bf0-79a7-92b2-ac20810e0c31",
+    "receipt": "Model/student.json",
+    "output": "GLB/Cesit/student-tripo.glb"
+  },
+  "stall": {
+    "input": "Esya/Referanslar/E17.png",
+    "input_sha256": "08fc66257ac5179912a85e132fe51cf9cd895ea05ea9d6bab5a54d1a9e6948e4",
+    "generation_task_id": "01a2c552-8ac9-712c-a1b9-127f9c2942e0",
+    "receipt": "Model/stall.json",
+    "output": "GLB/Cesit/stall-tripo.glb"
+  },
+  "chest": {
+    "input": "Esya/Referanslar/E18.png",
+    "input_sha256": "da337ce614a326ccb254101ea2eea8967b65bd5cec69f7d9ed967d5562856318",
+    "generation_task_id": "01a2c554-e191-7a5e-ae2b-784c817a7a96",
+    "receipt": "Model/chest.json",
+    "output": "GLB/Cesit/chest-tripo.glb"
+  },
+  "saddle": {
+    "input": "Esya/Referanslar/E19.png",
+    "input_sha256": "8185c6cc1c9543dcd9a9fb52554fe4341bb3fd6431620c600987e38c922666d9",
+    "generation_task_id": "01a2c556-ee78-79be-8acc-02144111e2ff",
+    "receipt": "Model/saddle.json",
+    "output": "GLB/Cesit/saddle-tripo.glb"
+  },
+  "mihal": {
+    "input": "Kadro/Tekil/K07.png",
+    "input_sha256": "0160260d451788c8a8f9921b0373c194f607042b477c90b52b64383a187cbbf1",
+    "generation_task_id": "01a2c558-ba07-7464-a238-7fbbc801eff6",
+    "receipt": "Model/mihal.json",
+    "output": "GLB/Cesit/mihal-tripo.glb"
+  },
+  "akca": {
+    "input": "Kadro/Tekil/K08.png",
+    "input_sha256": "f4625af87fab56267fbad4031c68375788f94ddbd62a185114de9a05fc53a80d",
+    "generation_task_id": "01a2c55a-5241-70c5-a6a4-9718a02486c7",
+    "receipt": "Model/akca.json",
+    "output": "GLB/Cesit/akca-tripo.glb"
+  },
+  "konur": {
+    "input": "Kadro/Tekil/K09.png",
+    "input_sha256": "cbc799c3aa632b1450db18e95e093519932231430ed19484c83b1f0c776de128",
+    "generation_task_id": "01a2c55c-148f-75db-af61-b4ae5e2c75ab",
+    "receipt": "Model/konur.json",
+    "output": "GLB/Cesit/konur-tripo.glb"
+  },
+  "barrel": {
+    "input": "Esya/Referanslar/E20.png",
+    "input_sha256": "cf005da6f1b987c1932fad80d7dd0e674ae3e6349670b9b036424491a2e976f7",
+    "generation_task_id": "01a2c55d-a410-7ace-badb-49dc91a1e427",
+    "receipt": "Model/barrel.json",
+    "output": "GLB/Cesit/barrel-tripo.glb"
+  },
+  "sacks": {
+    "input": "Esya/Referanslar/E21.png",
+    "input_sha256": "f8d20fe85de260c6726cafc018bba2b27af5aebe2560343ab67613cb9014a2ae",
+    "generation_task_id": "01a2c55f-9c69-7234-aa84-b146806badf3",
+    "receipt": "Model/sacks.json",
+    "output": "GLB/Cesit/sacks-tripo.glb"
+  },
+  "basket": {
+    "input": "Esya/Referanslar/E22.png",
+    "input_sha256": "e20481a9d964e06016a46ab85308a6dfbeaafcd2118f522172284d7cceff73cc",
+    "generation_task_id": "01a2c561-81af-7721-8b15-5a60d03711f2",
+    "receipt": "Model/basket.json",
+    "output": "GLB/Cesit/basket-tripo.glb"
+  },
+  "crate": {
+    "input": "Esya/Referanslar/E23.png",
+    "input_sha256": "685784030c6fd85e20b6557eba5a9aab28fd2f35b667eb4fa65c48843389568f",
+    "generation_task_id": "01a2c563-5f13-7557-af58-25fc9bee11db",
+    "receipt": "Model/crate.json",
+    "output": "GLB/Cesit/crate-tripo.glb"
+  },
+  "cloth": {
+    "input": "Esya/Referanslar/E24.png",
+    "input_sha256": "8626d505c4e9f3fc1ebd2f781800129f37d136b1305fe5f2260b696b51f6e4bf",
+    "generation_task_id": "01a2c566-394a-7736-9727-256002e03b83",
+    "receipt": "Model/cloth.json",
+    "output": "GLB/Cesit/cloth-tripo.glb"
+  },
+  "amphora": {
+    "input": "Esya/Referanslar/E25.png",
+    "input_sha256": "a464cf3eb1c7a46d60488b01cd0e51ad56c44cc7cf0728bf0dc6ee548901318d",
+    "generation_task_id": "01a2c568-1568-7ef1-ad70-f224c3e00c88",
+    "receipt": "Model/amphora.json",
+    "output": "GLB/Cesit/amphora-tripo.glb"
+  },
+  "ayse": {
+    "input": "Kadro/Tekil/K31.png",
+    "input_sha256": "abc8353b1437bbfc86772be0eb0163c0b54e62440bd0d1c293847dc11af6b4de",
+    "generation_task_id": "01a2c569-b11d-7e10-92ae-69d4dd6be082",
+    "receipt": "Model/ayse.json",
+    "output": "GLB/Cesit/ayse-tripo.glb"
+  },
+  "selma": {
+    "input": "Kadro/Tekil/K33.png",
+    "input_sha256": "58b9ebdc2161cef777a306e47891345c5b5bc10736f014216509d214f51f2503",
+    "generation_task_id": "01a2c56b-3c48-78ef-b84b-1372223f4326",
+    "receipt": "Model/selma.json",
+    "output": "GLB/Cesit/selma-tripo.glb"
+  },
+  "sinan": {
+    "input": "Kadro/Tekil/K34.png",
+    "input_sha256": "25dd5fd0f7068421e383e01aad580d4fc78991ed5841ce61ed62821348f552f8",
+    "generation_task_id": "01a2c56c-c95b-7e92-ac9b-4f71777ae11f",
+    "receipt": "Model/sinan.json",
+    "output": "GLB/Cesit/sinan-tripo.glb"
+  },
+  "anvil": {
+    "input": "Esya/Referanslar/E26.png",
+    "input_sha256": "124c85d2e284a6fcdc101d54475ebe84c11cce2c3cef0d7eeacc823ed5a2ffb1",
+    "generation_task_id": "01a2c56e-4d92-7432-95bf-ce88e795bdd1",
+    "receipt": "Model/anvil.json",
+    "output": "GLB/Cesit/anvil-tripo.glb"
+  },
+  "loom-frame": {
+    "input": "Esya/Referanslar/E27.png",
+    "input_sha256": "a03203cdde36c152ba10d8cfd09785a534a3ee68f1e231b51e495ecead1e5ff3",
+    "generation_task_id": "01a2c570-3cb2-78ef-a999-ef57012d3b3f",
+    "receipt": "Model/loom-frame.json",
+    "output": "GLB/Cesit/loom-frame-tripo.glb"
+  },
+  "books": {
+    "input": "Esya/Referanslar/E28.png",
+    "input_sha256": "0e95eab323fba6c70dc3f324043e6ce593570c79a0ab512c9f2824b61da16049",
+    "generation_task_id": "01a2c571-d74f-713a-9c1a-39fd9a8313c9",
+    "receipt": "Model/books.json",
+    "output": "GLB/Cesit/books-tripo.glb"
+  },
+  "bench": {
+    "input": "Esya/Referanslar/E29.png",
+    "input_sha256": "68e5fa07db535206204564f35d9ae68137048bd087a0479eeb1c0e690644b8e2",
+    "generation_task_id": "01a2c573-fecc-7217-86b5-57bcd3b52e21",
+    "receipt": "Model/bench.json",
+    "output": "GLB/Cesit/bench-tripo.glb"
+  },
+  "lantern": {
+    "input": "Esya/Referanslar/E30.png",
+    "input_sha256": "14a279f6611a40512e026df82913b3368efa652f697e2ed83801039470810d3b",
+    "generation_task_id": "01a2c576-ebb5-75e6-82ed-7b91f4ef745b",
+    "receipt": "Model/lantern.json",
+    "output": "GLB/Cesit/lantern-tripo.glb"
+  },
+  "nilufer": {
+    "input": "Kadro/Tekil/K10.png",
+    "input_sha256": "86a9d87f096071f3ff2f2710674470036a649b8c48ecd0cac4ae10beeffb6d82",
+    "generation_task_id": "01a2c578-607d-731c-8df5-54bc3cc28cd8",
+    "receipt": "Model/nilufer.json",
+    "output": "GLB/Cesit/nilufer-tripo.glb"
+  },
+  "davud": {
+    "input": "Kadro/Tekil/K11.png",
+    "input_sha256": "17bb45d6d884f0ddd79ba7262ab5c242bd4e2ac94c7710fb58a878e0028ddd4a",
+    "generation_task_id": "01a2c579-bf80-75dc-9b04-f9f6c202baeb",
+    "receipt": "Model/davud.json",
+    "output": "GLB/Cesit/davud-tripo.glb"
+  },
+  "suleyman-pasa": {
+    "input": "Kadro/Tekil/K12.png",
+    "input_sha256": "b2d6bf277747c7351c8ddd566a021517705d39ca0df3778fadba9004379b4222",
+    "generation_task_id": "01a2c57b-244c-7148-8b4a-6f3ab88482bd",
+    "receipt": "Model/suleyman-pasa.json",
+    "output": "GLB/Cesit/suleyman-pasa-tripo.glb"
+  },
+  "cart": {
+    "input": "Esya/Referanslar/E31.png",
+    "input_sha256": "79f7b0b1a7f9a18191beadd25ff2194b91a8b7e552d9067c70f4fce62c410407",
+    "generation_task_id": "01a2c57c-8255-7b66-8315-b665be38be1a",
+    "receipt": "Model/cart.json",
+    "output": "GLB/Cesit/cart-tripo.glb"
+  },
+  "boat": {
+    "input": "Esya/Referanslar/E32.png",
+    "input_sha256": "bef5090cc78579aee54fb5a8010d7970f7f861c26edfac6888d73e0ac136f4b7",
+    "generation_task_id": "01a2c57d-ee7c-7a2e-bec3-a849ec7891e4",
+    "receipt": "Model/boat.json",
+    "output": "GLB/Cesit/boat-tripo.glb"
+  },
+  "rope": {
+    "input": "Esya/Referanslar/E33.png",
+    "input_sha256": "3acc3164f4b931f37b1cd472a30324325ae1874d836ecde0018e772e5602d5a8",
+    "generation_task_id": "01a2c57f-4d8b-7e46-a7c0-d6239637b3ce",
+    "receipt": "Model/rope.json",
+    "output": "GLB/Cesit/rope-tripo.glb"
+  },
+  "anchor": {
+    "input": "Esya/Referanslar/E34.png",
+    "input_sha256": "e3e3b48f1a66081c7d3cbae7ccb7750b69ec285f7ada156265e2eb5ce634f2fb",
+    "generation_task_id": "01a2c580-f32e-7528-9778-5660d57c87bf",
+    "receipt": "Model/anchor.json",
+    "output": "GLB/Cesit/anchor-tripo.glb"
+  },
+  "flag": {
+    "input": "Esya/Referanslar/E35.png",
+    "input_sha256": "9decdacab2d06d5f8fdde7c06d2b4d7c9febcf82fccfccc15d5f0492facd4b00",
+    "generation_task_id": "01a2c582-36e8-7e9d-bc88-3d9c0bf2c6ba",
+    "receipt": "Model/flag.json",
+    "output": "GLB/Cesit/flag-tripo.glb"
+  },
+  "rug": {
+    "input": "Esya/Referanslar/E36.png",
+    "input_sha256": "d1c08641517b614da9327cc05a06d366594338dd9d946088474c957c38e1e8ff",
+    "generation_task_id": "01a2c583-8d04-7a6d-8b7d-c7bb89d88f37",
+    "receipt": "Model/rug.json",
+    "output": "GLB/Cesit/rug-tripo.glb"
+  },
+  "fire": {
+    "input": "Esya/Referanslar/E37.png",
+    "input_sha256": "edc9d0acfc7bb7dac11ed58ae3f91dbf0023389c02fd3af056cfe2f4a4a046ef",
+    "generation_task_id": "01a2c585-bb28-7e45-9e49-61f37c10b391",
+    "receipt": "Model/fire.json",
+    "output": "GLB/Cesit/fire-tripo.glb"
+  },
+  "shield": {
+    "input": "Esya/Referanslar/E38.png",
+    "input_sha256": "881ac91ba15f6b9c3308ebb06e02b09507f82fa5c35ec4ddd44ef63702401a0f",
+    "generation_task_id": "01a2c588-2c2d-7d3b-8c31-c7baf2944d7f",
+    "receipt": "Model/shield.json",
+    "output": "GLB/Cesit/shield-tripo.glb"
+  },
+  "spear": {
+    "input": "Esya/Referanslar/E39.png",
+    "input_sha256": "ddd5f9373c67bb69fb8fa3d12aa2c6f7171cf86ab99e78b1f08c5a6369cc148c",
+    "generation_task_id": "01a2c58a-769e-7a76-bb83-bf7736cac22f",
+    "receipt": "Model/spear.json",
+    "output": "GLB/Cesit/spear-tripo.glb"
+  },
+  "bow": {
+    "input": "Esya/Referanslar/E40.png",
+    "input_sha256": "c0fa329e4c667d25c3299bb4fca901f4f1564ce94ec1fc5abb1a0ff2e4a6fccf",
+    "generation_task_id": "01a2c58b-e03c-71ac-b8a2-0c8351fbb68e",
+    "receipt": "Model/bow.json",
+    "output": "GLB/Cesit/bow-tripo.glb"
+  },
+  "lala-sahin": {
+    "input": "Kadro/Tekil/K13.png",
+    "input_sha256": "76d6f3842628ee431c9c43acf790db05a704c0d94971ae409900e1a6a02972b4",
+    "generation_task_id": "01a2c58e-79fd-75fc-b474-ae53b387c766",
+    "receipt": "Model/lala-sahin.json",
+    "output": "GLB/Cesit/lala-sahin-tripo.glb"
+  },
+  "evrenos": {
+    "input": "Kadro/Tekil/K14.png",
+    "input_sha256": "1ee7c4145634fe0cfa505d6dba97a38455734fb8202af9c9d0185c00620a3bb5",
+    "generation_task_id": "01a2c58f-e3ab-7288-9390-c39362b9532b",
+    "receipt": "Model/evrenos.json",
+    "output": "GLB/Cesit/evrenos-tripo.glb"
+  },
+  "timurtas": {
+    "input": "Kadro/Tekil/K15.png",
+    "input_sha256": "e51cc9bc26d0af53599203a854cf22c89282245441f0addf3b59f2eaa586fddf",
+    "generation_task_id": "01a2c591-313a-7c3d-99f2-53824eba2da1",
+    "receipt": "Model/timurtas.json",
+    "output": "GLB/Cesit/timurtas-tripo.glb"
+  },
+  "candarli-ali": {
+    "input": "Kadro/Tekil/K16.png",
+    "input_sha256": "fa2d8a799542a70091b48f3c196e273fa771f25b84e52580b66f86d40962298d",
+    "generation_task_id": "01a2c592-5f2c-74b0-a75a-ac049d79fe4e",
+    "receipt": "Model/candarli-ali.json",
+    "output": "GLB/Cesit/candarli-ali-tripo.glb"
+  },
+  "bayezid-pasa": {
+    "input": "Kadro/Tekil/K17.png",
+    "input_sha256": "f5027651049bebb7fb6aff9eaaffbda3e927935304c6eb30f53b12669809f04c",
+    "generation_task_id": "01a2c593-cf76-7183-8839-91f3d86b8277",
+    "receipt": "Model/bayezid-pasa.json",
+    "output": "GLB/Cesit/bayezid-pasa-tripo.glb"
+  },
+  "haci-ivaz": {
+    "input": "Kadro/Tekil/K18.png",
+    "input_sha256": "786537e3410c89c63d11993973eb194bba0810852a588d84a2b18a9fb485f71d",
+    "generation_task_id": "01a2c595-4532-77c1-9218-39d1f13dde5f",
+    "receipt": "Model/haci-ivaz.json",
+    "output": "GLB/Cesit/haci-ivaz-tripo.glb"
+  },
+  "oak": {
+    "input": "Esya/Referanslar/E41.png",
+    "input_sha256": "7b79996e8937e9325687b432ea4c444ec359d207b4affa1c403e9f4b99c79204",
+    "generation_task_id": "01a2c596-b1db-7d41-92b2-1ae192196549",
+    "receipt": "Model/oak.json",
+    "output": "GLB/Cesit/oak-tripo.glb"
+  },
+  "pine": {
+    "input": "Esya/Referanslar/E42.png",
+    "input_sha256": "a7384908929e9d94f994e0826e4c34e8feabe0d89196eaaa38742c17d53ff3d0",
+    "generation_task_id": "01a2c598-66ae-7d86-84bf-d77b09d5d48b",
+    "receipt": "Model/pine.json",
+    "output": "GLB/Cesit/pine-tripo.glb"
+  },
+  "cypress": {
+    "input": "Esya/Referanslar/E43.png",
+    "input_sha256": "625385414b8278e2eeb1476cd1fd41016f03b581e2157cb7a66ac15ea53645d9",
+    "generation_task_id": "01a2c599-dab7-718d-9291-42f6184fac6b",
+    "receipt": "Model/cypress.json",
+    "output": "GLB/Cesit/cypress-tripo.glb"
+  },
+  "rock": {
+    "input": "Esya/Referanslar/E44.png",
+    "input_sha256": "94771757224ae0ab581e6733efca39ea340ca928b88eb66af92ccd3ba431d08d",
+    "generation_task_id": "01a2c59c-91f7-730e-a47e-0b10ae2db7e4",
+    "receipt": "Model/rock.json",
+    "output": "GLB/Cesit/rock-tripo.glb"
+  },
+  "wheat": {
+    "input": "Esya/Referanslar/E45.png",
+    "input_sha256": "21864a7466fce8cca9d86148e50f73a48b5edce628ed3d906f674d03e0a3a10f",
+    "generation_task_id": "01a2c59e-410e-715d-98b1-7da4f68ad49e",
+    "receipt": "Model/wheat.json",
+    "output": "GLB/Cesit/wheat-tripo.glb"
+  },
+  "bush": {
+    "input": "Esya/Referanslar/E46.png",
+    "input_sha256": "0cb9a350154ae2fb6c98dad8fffe325a963629cffd97c13adf54a1cc29459478",
+    "generation_task_id": "01a2c5a0-258f-798d-b314-df4efa894c21",
+    "receipt": "Model/bush.json",
+    "output": "GLB/Cesit/bush-tripo.glb"
+  },
+  "hay": {
+    "input": "Esya/Referanslar/E47.png",
+    "input_sha256": "c87c885b2fd6c661f721955cc42fafe4cb5e27617ea7dda66527a3ba2fca01fc",
+    "generation_task_id": "01a2c5a2-9674-7974-a97e-bbecb44e7c18",
+    "receipt": "Model/hay.json",
+    "output": "GLB/Cesit/hay-tripo.glb"
+  },
+  "haystack": {
+    "input": "Esya/Referanslar/E48.png",
+    "input_sha256": "93d43c650cd95dd19836996d6101534bc0ecd38732790bbdbecbbad0ce4509b4",
+    "generation_task_id": "01a2c5a3-d467-7bf0-8fd7-af4951ce0db1",
+    "receipt": "Model/haystack.json",
+    "output": "GLB/Cesit/haystack-tripo.glb"
+  },
+  "galley": {
+    "input": "Esya/Referanslar/E49.png",
+    "input_sha256": "da7ec2010a9e5455aabe3c430142f70a4691b157bcee11bcea71e0da81c0f255",
+    "generation_task_id": "01a2c5a5-a077-7516-aa02-83c29d11a4f4",
+    "receipt": "Model/galley.json",
+    "output": "GLB/Cesit/galley-tripo.glb"
+  },
+  "cog": {
+    "input": "Esya/Referanslar/E50.png",
+    "input_sha256": "4f58ca53f62af37d0cb31496cb5796ee298cff682866fc2cc48d4c331bb62487",
+    "generation_task_id": "01a2c5a6-ee24-74a2-a342-97499189a2dc",
+    "receipt": "Model/cog.json",
+    "output": "GLB/Cesit/cog-tripo.glb"
+  },
+  "raft": {
+    "input": "Esya/Referanslar/E51.png",
+    "input_sha256": "bfdabca7afd5ad32aab099a021225336032d9c468a11effc8405fb67537f6407",
+    "generation_task_id": "01a2c5a8-b02b-7960-9681-c7c2009637ad",
+    "receipt": "Model/raft.json",
+    "output": "GLB/Cesit/raft-tripo.glb"
+  },
+  "gangway": {
+    "input": "Esya/Referanslar/E52.png",
+    "input_sha256": "625ce812b7dfe1aa71041e900a249fd94e7f1a471d22581ab6f7e5a52d1033f7",
+    "generation_task_id": "01a2c5ab-a92e-736d-9564-84406b7b0078",
+    "receipt": "Model/gangway.json",
+    "output": "GLB/Cesit/gangway-tripo.glb"
+  },
+  "chain": {
+    "input": "Esya/Referanslar/E53.png",
+    "input_sha256": "feb45028bd6d6bed03ad6bb08036d743a0ebacf7f3a52700d338c261fb7b52e9",
+    "generation_task_id": "01a2c5ad-1d18-75b8-bde6-c8968498dc74",
+    "receipt": "Model/chain.json",
+    "output": "GLB/Cesit/chain-tripo.glb"
+  },
+  "slipway": {
+    "input": "Esya/Referanslar/E54.png",
+    "input_sha256": "a51259460dd89b29987a0ba2f623b3b1f7ba9e67b2e849bca4bfbc9d5bdcecb9",
+    "generation_task_id": "01a2c5ae-5c0d-7a18-a152-6a496a86eb25",
+    "receipt": "Model/slipway.json",
+    "output": "GLB/Cesit/slipway-tripo.glb"
+  },
+  "turahan": {
+    "input": "Kadro/Tekil/K19.png",
+    "input_sha256": "e0ef210e2549691715326a7dcdcd07fcb01b10f200eaf9a6e00d81b88215ee14",
+    "generation_task_id": "01a2c5af-d8ad-7423-944f-f8e4b79b1467",
+    "receipt": "Model/turahan.json",
+    "output": "GLB/Cesit/turahan-tripo.glb"
+  },
+  "candarli-halil": {
+    "input": "Kadro/Tekil/K20.png",
+    "input_sha256": "77b58edb223dcfc7e9fb10ba7a900876327b409f9bcdccdd497ebf979583ed76",
+    "generation_task_id": "01a2c5b1-665e-7d78-b8ba-82c623f81d5b",
+    "receipt": "Model/candarli-halil.json",
+    "output": "GLB/Cesit/candarli-halil-tripo.glb"
+  },
+  "zaganos": {
+    "input": "Kadro/Tekil/K21.png",
+    "input_sha256": "d11c320177115286cb55dda77d1b6359ed53ae8c2b8989a8affc2996391cdcaa",
+    "generation_task_id": "01a2c5b2-d74d-7b01-b9e8-3c575b08af55",
+    "receipt": "Model/zaganos.json",
+    "output": "GLB/Cesit/zaganos-tripo.glb"
+  },
+  "ali-kuscu": {
+    "input": "Kadro/Tekil/K22.png",
+    "input_sha256": "992ed98668e628e4b8de8a0b69cbe7a18c1176a3533eab58ec88e8249d0930f2",
+    "generation_task_id": "01a2c5b4-0d01-74a5-b7b7-ffb859d51034",
+    "receipt": "Model/ali-kuscu.json",
+    "output": "GLB/Cesit/ali-kuscu-tripo.glb"
+  },
+  "gedik-ahmed": {
+    "input": "Kadro/Tekil/K23.png",
+    "input_sha256": "6dd4d61cf7a6468303f3374c62d7131353619fe7fc6c4e2d1a48b2bb15a96f24",
+    "generation_task_id": "01a2c5b5-7377-7783-977b-ab828627b826",
+    "receipt": "Model/gedik-ahmed.json",
+    "output": "GLB/Cesit/gedik-ahmed-tripo.glb"
+  },
+  "kemal-reis": {
+    "input": "Kadro/Tekil/K24.png",
+    "input_sha256": "77a4dced21cf38aa469449014aa850867e4c51daa859f5d09d13f7d10c732437",
+    "generation_task_id": "01a2c5b6-99c1-7c3c-952e-b52be03ced90",
+    "receipt": "Model/kemal-reis.json",
+    "output": "GLB/Cesit/kemal-reis-tripo.glb"
+  },
+  "bombard": {
+    "input": "Esya/Referanslar/E55.png",
+    "input_sha256": "3075b36aafba2a12caba30376e6f008475fd9bfc3dff3b547af90177fc5add8f",
+    "generation_task_id": "01a2c5b7-ff82-7504-be2a-a95be34e8f3f",
+    "receipt": "Model/bombard.json",
+    "output": "GLB/Cesit/bombard-tripo.glb"
+  },
+  "cannon": {
+    "input": "Esya/Referanslar/E56.png",
+    "input_sha256": "ab68e102c19297b77e6d2006a49542a2b069ebb076c3ad0af342f6eb032a2d20",
+    "generation_task_id": "01a2c5b9-c511-735a-87f7-fa11d8d0c74a",
+    "receipt": "Model/cannon.json",
+    "output": "GLB/Cesit/cannon-tripo.glb"
+  },
+  "cannonballs": {
+    "input": "Esya/Referanslar/E57.png",
+    "input_sha256": "681e63f119ded368561e5c79a23df1c3883a4f36828aa28ff0b0cd6300a7465d",
+    "generation_task_id": "01a2c5bb-57fa-72e9-80d5-a92b8eae7805",
+    "receipt": "Model/cannonballs.json",
+    "output": "GLB/Cesit/cannonballs-tripo.glb"
+  },
+  "mantlet": {
+    "input": "Esya/Referanslar/E58.png",
+    "input_sha256": "1fbd2a6019142920cee874065c6b324710aa649d04389733b3a46e7baffc258e",
+    "generation_task_id": "01a2c5bd-11e4-7752-aae9-cf6d316a378d",
+    "receipt": "Model/mantlet.json",
+    "output": "GLB/Cesit/mantlet-tripo.glb"
+  },
+  "ladder": {
+    "input": "Esya/Referanslar/E59.png",
+    "input_sha256": "e752bd867968636fc7767bce8a667446d51cfe0beda494af01d17b27b41fc470",
+    "generation_task_id": "01a2c5be-d431-7c26-9f06-770d5d53bb7f",
+    "receipt": "Model/ladder.json",
+    "output": "GLB/Cesit/ladder-tripo.glb"
+  },
+  "siege-tower": {
+    "input": "Esya/Referanslar/E60.png",
+    "input_sha256": "10771c2386ad881a977e10b5ba521bd41d455c4c0fca979d08c211e73feef376",
+    "generation_task_id": "01a2c5c0-0ade-7475-ac06-542bc2a3a9a7",
+    "receipt": "Model/siege-tower.json",
+    "output": "GLB/Cesit/siege-tower-tripo.glb"
+  },
+  "desk": {
+    "input": "Esya/Referanslar/E61.png",
+    "input_sha256": "e7e76ed8b7e31099985417d743b102fe4adaa79b9347fd3c2332de8eec19adc8",
+    "generation_task_id": "01a2c5c2-c1c2-74dc-bad3-b617c7691e9d",
+    "receipt": "Model/desk.json",
+    "output": "GLB/Cesit/desk-tripo.glb"
+  },
+  "ledger": {
+    "input": "Esya/Referanslar/E62.png",
+    "input_sha256": "ccc0d5a5206c20789744dfc5e3ea8592b489a52a90e7dc103f44b06ab0361d7c",
+    "generation_task_id": "01a2c5c4-0393-79f5-bb5f-ae4e0d824f6c",
+    "receipt": "Model/ledger.json",
+    "output": "GLB/Cesit/ledger-tripo.glb"
+  },
+  "map": {
+    "input": "Esya/Referanslar/E63.png",
+    "input_sha256": "ac983d3745b78eb432ade51bf4946ca4c69fa8cfa8a19b303cc5e0a612cf5679",
+    "generation_task_id": "01a2c5c5-db27-7a0b-8708-03fff3344ef5",
+    "receipt": "Model/map.json",
+    "output": "GLB/Cesit/map-tripo.glb"
+  },
+  "scroll": {
+    "input": "Esya/Referanslar/E64.png",
+    "input_sha256": "cc21cb05f21cf05890eab2ab83dd9fb5e4bcd209c779662a9de140f29525266f",
+    "generation_task_id": "01a2c5c7-ad52-7efa-bdc7-4fa71b2dda6f",
+    "receipt": "Model/scroll.json",
+    "output": "GLB/Cesit/scroll-tripo.glb"
+  },
+  "seal": {
+    "input": "Esya/Referanslar/E65.png",
+    "input_sha256": "62948cf7fc670705edc702ee5399407ef04489ce9fbfab9282b8805801196f21",
+    "generation_task_id": "01a2c5c8-ed25-76e6-9995-4f48d68eacf3",
+    "receipt": "Model/seal.json",
+    "output": "GLB/Cesit/seal-tripo.glb"
+  },
+  "waterskin": {
+    "input": "Esya/Referanslar/E66.png",
+    "input_sha256": "8d1381ed65f20d302b645d699e34fe4dd0b0f50eed9168d9f023b1c7ffb66aaf",
+    "generation_task_id": "01a2c5ca-6f0b-7ebf-9e7d-d6d78323719d",
+    "receipt": "Model/waterskin.json",
+    "output": "GLB/Cesit/waterskin-tripo.glb"
+  },
+  "stretcher": {
+    "input": "Esya/Referanslar/E67.png",
+    "input_sha256": "92d285f864cf672cffc66cefaa02d5090dcaf2d7d526b86f851bb169b428c37a",
+    "generation_task_id": "01a2c5cc-182d-7b1f-872e-29af023b9d38",
+    "receipt": "Model/stretcher.json",
+    "output": "GLB/Cesit/stretcher-tripo.glb"
+  },
+  "piri-reis": {
+    "input": "Kadro/Tekil/K25.png",
+    "input_sha256": "8683a9b1c16c53de453ac48856176cff7188d96d2bd30531ee7c2f24382ef939",
+    "generation_task_id": "01a2c5cd-4f61-7340-b7db-f266ae432033",
+    "receipt": "Model/piri-reis.json",
+    "output": "GLB/Cesit/piri-reis-tripo.glb"
+  },
+  "hadim-sinan": {
+    "input": "Kadro/Tekil/K26.png",
+    "input_sha256": "6e2065c1dbed765ff59a68167cd7f69c8fe1c703761e527756a66bdfb59bef09",
+    "generation_task_id": "01a2c5ce-9970-7086-b015-ffc181259a04",
+    "receipt": "Model/hadim-sinan.json",
+    "output": "GLB/Cesit/hadim-sinan-tripo.glb"
+  },
+  "idris": {
+    "input": "Kadro/Tekil/K27.png",
+    "input_sha256": "0f060fc180758b86d4bb8464eb225659e5a6acefcb8cc0834127235920e82f60",
+    "generation_task_id": "01a2c5d0-22f5-7933-b571-07712c2d1892",
+    "receipt": "Model/idris.json",
+    "output": "GLB/Cesit/idris-tripo.glb"
+  },
+  "barbaros": {
+    "input": "Kadro/Tekil/K28.png",
+    "input_sha256": "92aab729e485f1b42bded539fa9b7014fc1f53f52cca349b7d61afcb575ff7aa",
+    "generation_task_id": "01a2c5d1-a2c0-7470-bca9-846e238102dd",
+    "receipt": "Model/barbaros.json",
+    "output": "GLB/Cesit/barbaros-tripo.glb"
+  },
+  "hurrem": {
+    "input": "Kadro/Tekil/K29.png",
+    "input_sha256": "c1a4d967ae8e05a191165cd423ec9257eb87e63d6b6aa2800b54437c942d21e0",
+    "generation_task_id": "01a2c5d3-372f-7201-945c-6c6cfa903583",
+    "receipt": "Model/hurrem.json",
+    "output": "GLB/Cesit/hurrem-tripo.glb"
+  },
+  "mimar-sinan": {
+    "input": "Kadro/Tekil/K30.png",
+    "input_sha256": "d2cd4c26431fd5eb04dac5cdea22732071b444c9dd44335abcd1a0d56a2d8524",
+    "generation_task_id": "01a2c5d4-d195-78f0-8ddc-a733c9bebb81",
+    "receipt": "Model/mimar-sinan.json",
+    "output": "GLB/Cesit/mimar-sinan-tripo.glb"
+  },
+  "cut-stone": {
+    "input": "Esya/Referanslar/E68.png",
+    "input_sha256": "f11ff5031b7e391959b83039ccc09ee745d28b410c058712a2a9840c1f190da7",
+    "generation_task_id": "01a2c5d6-0847-7336-8f8d-b500f8dab731",
+    "receipt": "Model/cut-stone.json",
+    "output": "GLB/Cesit/cut-stone-tripo.glb"
+  },
+  "timber": {
+    "input": "Esya/Referanslar/E69.png",
+    "input_sha256": "af954faf2144117013ad17667dc19db7267d290dad1245e858f1078eff291428",
+    "generation_task_id": "01a2c5d7-8ec4-7e37-bee8-f823adab43d3",
+    "receipt": "Model/timber.json",
+    "output": "GLB/Cesit/timber-tripo.glb"
+  },
+  "crane": {
+    "input": "Esya/Referanslar/E70.png",
+    "input_sha256": "126baa0af9e677abe6266f3e9799d893efbd8d644bcb27077069284029435c98",
+    "generation_task_id": "01a2c5d9-2125-769a-aeab-af0f39f481ef",
+    "receipt": "Model/crane.json",
+    "output": "GLB/Cesit/crane-tripo.glb"
+  },
+  "scaffold": {
+    "input": "Esya/Referanslar/E71.png",
+    "input_sha256": "12f1d4a68d46b34e6b853d81a957b8ce31aaa9d0bef390393cb0805852d724c6",
+    "generation_task_id": "01a2c5da-ba95-7dc9-a80e-a96559a8715e",
+    "receipt": "Model/scaffold.json",
+    "output": "GLB/Cesit/scaffold-tripo.glb"
+  },
+  "rubble": {
+    "input": "Esya/Referanslar/E72.png",
+    "input_sha256": "1e2af3ceaeb3e77eb3d0b01dde283232b7a6d8faf52c8e762cb6c8de4b695a0a",
+    "generation_task_id": "01a2c5dc-a273-7938-8c25-c4b51f9ba8b8",
+    "receipt": "Model/rubble.json",
+    "output": "GLB/Cesit/rubble-tripo.glb"
+  },
+  "trough": {
+    "input": "Esya/Referanslar/E73.png",
+    "input_sha256": "734eb8caeb79d5bd367ee966080ca041212b689d694c84a5873de5edfd0c04d3",
+    "generation_task_id": "01a2c5de-c259-7c97-8e66-be9e7a141453",
+    "receipt": "Model/trough.json",
+    "output": "GLB/Cesit/trough-tripo.glb"
+  },
+  "palm": {
+    "input": "Esya/Referanslar/E74.png",
+    "input_sha256": "a06b7efc9657a9c6fa5992d8ca578c8f250eb25dbad4cb339fb37eaac1fcd9cd",
+    "generation_task_id": "01a2c5e1-d5b3-7a66-9b8e-1b792223bfcb",
+    "receipt": "Model/palm.json",
+    "output": "GLB/Cesit/palm-tripo.glb"
+  },
+  "olive": {
+    "input": "Esya/Referanslar/E75.png",
+    "input_sha256": "0ac158317c38a812f415fb7507b6ee0f180b14ce32b15d11970b2c437648e204",
+    "generation_task_id": "01a2c5e3-77de-7226-89d9-de785e2239c6",
+    "receipt": "Model/olive.json",
+    "output": "GLB/Cesit/olive-tripo.glb"
+  },
+  "reed": {
+    "input": "Esya/Referanslar/E76.png",
+    "input_sha256": "202be2b74986c392ec7670e142c4777d467d8588c0de31e25e72d34e3276b828",
+    "generation_task_id": "01a2c5e5-2806-7a63-a94b-79cd71b9b3a5",
+    "receipt": "Model/reed.json",
+    "output": "GLB/Cesit/reed-tripo.glb"
+  },
+  "snow-pine": {
+    "input": "Esya/Referanslar/E77.png",
+    "input_sha256": "390b012794cf2c1bf56e4368e54e01bd14a2b68126ebeb71b6f6997d6a37c048",
+    "generation_task_id": "01a2c5e6-fb37-7b5b-ba97-0f7ff34c3a07",
+    "receipt": "Model/snow-pine.json",
+    "output": "GLB/Cesit/snow-pine-tripo.glb"
+  },
+  "boulder": {
+    "input": "Esya/Referanslar/E78.png",
+    "input_sha256": "f2656fdf5ce5ab083a524c03d5dd9c7cc43a4089b1c1fc9c6aebd4c90cb21d30",
+    "generation_task_id": "01a2c5e8-4ad7-7e32-8e87-b8dc8a6d3763",
+    "receipt": "Model/boulder.json",
+    "output": "GLB/Cesit/boulder-tripo.glb"
+  },
+  "dune": {
+    "input": "Esya/Referanslar/E79.png",
+    "input_sha256": "b3b787ba559c1743db36e78962130bfa545808ee611439e9990f6c848836b237",
+    "generation_task_id": "01a2c5ea-314b-7208-9e62-eaf9bf8a8deb",
+    "receipt": "Model/dune.json",
+    "output": "GLB/Cesit/dune-tripo.glb"
+  },
+  "eleni": {
+    "input": "Kadro/Tekil/K35.png",
+    "input_sha256": "1324564fcf43b1f9d38786b0563d39472a7172ff2c53b852f5b2e3e9484bf39f",
+    "generation_task_id": "01a2c5eb-a9dd-7954-9337-d2929f9c99ad",
+    "receipt": "Model/eleni.json",
+    "output": "GLB/Cesit/eleni-tripo.glb"
+  },
+  "yusuf": {
+    "input": "Kadro/Tekil/K36.png",
+    "input_sha256": "d7ac6f5271d739d36652def548bd2adc20e33590c996d2f792a555f8ee6ef2f7",
+    "generation_task_id": "01a2c5ed-051c-741c-8281-f7bcfb8602f4",
+    "receipt": "Model/yusuf.json",
+    "output": "GLB/Cesit/yusuf-tripo.glb"
+  },
+  "marko": {
+    "input": "Kadro/Tekil/K37.png",
+    "input_sha256": "cee20bdd9700cb27ede7ce3c99fce9d64152e6788b2bcc15a8149d5bf485b932",
+    "generation_task_id": "01a2c5ee-6062-7ce1-b84e-1e6f6e450d34",
+    "receipt": "Model/marko.json",
+    "output": "GLB/Cesit/marko-tripo.glb"
+  },
+  "zehra": {
+    "input": "Kadro/Tekil/K38.png",
+    "input_sha256": "69986a928ae479bcfd8ec18072dd9fe75d006822d2988c86f0d894e2bf10c257",
+    "generation_task_id": "01a2c5ef-d40f-7b39-ac67-786e74891eb1",
+    "receipt": "Model/zehra.json",
+    "output": "GLB/Cesit/zehra-tripo.glb"
+  },
+  "ester": {
+    "input": "Kadro/Tekil/K39.png",
+    "input_sha256": "55ac5a2bd231aaf35288721e0be09706b54a44d3be335ac797b78420a0d52a30",
+    "generation_task_id": "01a2c5f1-5aeb-7b72-b7b6-0cce1761e6b3",
+    "receipt": "Model/ester.json",
+    "output": "GLB/Cesit/ester-tripo.glb"
+  },
+  "niko": {
+    "input": "Kadro/Tekil/K40.png",
+    "input_sha256": "c328b7977197d78c7e319fa8b40a94c547d4dd873e5e2bbf85c8b8aa8ad1082f",
+    "generation_task_id": "01a2c5f2-efee-710b-9d49-bcee4dc75506",
+    "receipt": "Model/niko.json",
+    "output": "GLB/Cesit/niko-tripo.glb"
+  },
+  "meryem": {
+    "input": "Kadro/Tekil/K41.png",
+    "input_sha256": "ef400abdda40e66e083974d8263a8364f4e287af5740d6fc35b2e70629f8b13f",
+    "generation_task_id": "01a2c5f4-3f08-76a2-81b9-bbf56f84a1a0",
+    "receipt": "Model/meryem.json",
+    "output": "GLB/Cesit/meryem-tripo.glb"
+  },
+  "hasan": {
+    "input": "Kadro/Tekil/K42.png",
+    "input_sha256": "b79aec86882e57c99de590c09287fd3f624e3bc70e7c248d32e0ed0ee8ea0958",
+    "generation_task_id": "01a2c5f6-1aba-766a-ae87-bba81e8f3768",
+    "receipt": "Model/hasan.json",
+    "output": "GLB/Cesit/hasan-tripo.glb"
+  }
+}

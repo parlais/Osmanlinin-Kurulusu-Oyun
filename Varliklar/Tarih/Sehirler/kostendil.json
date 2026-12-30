@@ -1,0 +1,222 @@
+{
+  "id": "kostendil",
+  "name": "Köstendil • Velbujd",
+  "center": [42.27848, 22.68758],
+  "epochs": [
+    {
+      "year": 1389,
+      "label": "Kosova öncesinde Velbujd",
+      "focus": "hisarlik",
+      "scene": "balkan-ittifaki"
+    }
+  ],
+  "note": "Hisarlık’ta kale, aşağıdaki ovada sıcak su kaynakları, güneybatıda ise Koluşa köyü vardı. 1389’da bu çevre Konstantin’in ülkesiydi. İttifakın toplandığı yer bilinmiyor.",
+  "sources": [
+    {
+      "id": "kent",
+      "title": "Machiel Kiel · TDV İslâm Ansiklopedisi · Köstendil",
+      "url": "https://islamansiklopedisi.org.tr/kostendil",
+      "note": "Velbujd ve Kostadin-ili adları, ova ile kaplıcalar ve Hisarlık yerleşmesinin 1400 dolayında son bulması."
+    },
+    {
+      "id": "hisar",
+      "title": "Bulgaristan Turizm Bakanlığı · Hisarlık",
+      "url": "https://www.tourism.government.bg/bg/tourist-destinations/2304/6422",
+      "note": "Kalenin tepedeki yeri, Konstantin dönemi ve on dört kuleli savunma düzeni."
+    },
+    {
+      "id": "plan",
+      "title": "Köstendil tanıtım envanteri · Hisarlık Kalesi",
+      "url": "http://kustendil.com/en/landmarks/view/3/29/Late-Ancient-and-Medieval-Fortress-Hissarluka",
+      "note": "117 × 175 metrelik düzensiz çokgen, doğudaki ana giriş ve değişik tiplerde burçlar. Bütün duvarların XIV. yüzyılda aynı anda ayakta olduğu kesin değil."
+    },
+    {
+      "id": "kolusa",
+      "title": "Köstendil Bölge Tarih Müzesi · Aziz Georgios Kilisesi",
+      "url": "http://www.kyustendilmuseum.primasoft.bg/bg/mod.php?menu=380102&mod=userpage&page_id=195",
+      "note": "Koluşa yerleşmesi, kare içinde haç tasarımı ve duvar resimlerine göre XI–XII. yüzyıl tarihlemesi."
+    },
+    {
+      "id": "term",
+      "title": "Köstendil tanıtım envanteri · Pautalia hamamları",
+      "url": "http://kustendil.com/en/landmarks/view/3/2/Roman-Therms",
+      "note": "Kazılan altı mekân ve II. yüzyıla uzanan tesis. Orta Çağ’da kullanımını doğrulamıyor."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yapı, yer adı ve su çizgileri coğrafi dayanak sağlar. Ortaçağ konumlarının belirsizliği her kayıtta ayrıca belirtilir."
+    }
+  ],
+  "places": [
+    {
+      "id": "hisarlik",
+      "name": "Hisarlık Kalesi",
+      "point": [42.2752896, 22.6916113],
+      "model": "kyustendil-hisarlaka",
+      "from": 1389,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Osogovo eteklerindeki bu tepe, Konstantin’in ülkesinde önemli bir savunma noktasıydı. Farklı çağlara ait burçlar oyunda ortak bir görünümde birleşiyor.",
+      "sources": [ "hisar", "kent", "plan", "osm" ],
+      "yaw": -1.12,
+      "osm": "relation/20339741"
+    },
+    {
+      "id": "dogu",
+      "name": "Hisarlık • doğu girişi",
+      "point": [42.275694, 22.6922177],
+      "model": null,
+      "from": 1389,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Ana yola açılan en geniş kapı doğu duvarındaydı. İşaret korunmuş duvarın doğu kesimini gösterir.",
+      "sources": [ "plan", "osm" ],
+      "yaw": 0,
+      "osm": "way/1489599659"
+    },
+    {
+      "id": "kolusa",
+      "name": "Koluşa • Aziz Georgios Kilisesi",
+      "point": [42.2707966, 22.6769593],
+      "model": "kyustendil-george",
+      "from": 1389,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Orta Çağ’da ayrı bir köy olan Koluşa’da, tuğla ve taş sıraları arasında tek kubbe yükselir. Kilisenin eski duvar resimlerine dayanarak müze yapıyı XI–XII. yüzyıllara tarihlendiriyor.",
+      "sources": [ "kolusa", "osm" ],
+      "yaw": -1.12,
+      "osm": "way/412678949"
+    },
+    {
+      "id": "ova",
+      "name": "Velbujd • aşağı ova",
+      "point": [42.2809956, 22.6890196],
+      "model": null,
+      "from": 1389,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kale eteğiyle dere arasındaki verimli düzlük. Kentin bugünkü merkezi yön bulmaya yardım ediyor. XIV. yüzyıldaki mahalle sınırları belirsiz.",
+      "sources": [ "kent", "osm" ],
+      "yaw": 0,
+      "osm": "node/31058178"
+    },
+    {
+      "id": "ilica",
+      "name": "Ilıcalar • Pautalia hamam alanı",
+      "point": [42.281227, 22.6933937],
+      "model": null,
+      "from": 1389,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Ilıca adının kaynağı çevredeki sıcak sulardı. İşaret antik hamamın kazı alanında. Roma havuzlarının 1389’da hâlâ kullanılıp kullanılmadığını bilmiyoruz.",
+      "sources": [ "kent", "term", "osm" ],
+      "yaw": 0,
+      "osm": "relation/21894223"
+    },
+    {
+      "id": "dere",
+      "name": "Banştitsa vadisi",
+      "point": [42.2863322, 22.6945915],
+      "model": null,
+      "from": 1389,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Tepeden kuzeye inince Karasu havzasına açılan dere vadisi görülür. Bu kesitte bugünkü yatak, ovanın kuzeyini bulmaya yarar.",
+      "sources": [ "kent", "osm" ],
+      "yaw": 0,
+      "osm": "way/182984919"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Koluşa köyü • kilisenin kuzeyinde temsilî sokak",
+      "points": [
+        [42.2711467, 22.6768541],
+        [42.2711249, 22.6762075],
+        [42.2710994, 22.6754512]
+      ],
+      "sources": [
+        "kent",
+        "kolusa",
+        "osm"
+      ],
+      "from": 1389,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Aziz Georgios Kilisesi, Orta Çağ’da ayrı bir köy olan Koluşa’nın yerini gösterir. Kuzeyindeki kısa sokak için bugünkü Tintyava’nın yönü esas alındı (OSM way/413125527). Köyün 1389’daki sınırları ve ev yerleri bilinmiyor."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Hisarlık • Batı duvarı",
+      "points": [
+        [42.2757936, 22.6907243],
+        [42.2751709, 22.6904886],
+        [42.2750808, 22.6907388],
+        [42.275018, 22.6908555],
+        [42.2748415, 22.6911486],
+        [42.274777, 22.6911504],
+        [42.2747026, 22.6911935]
+      ],
+      "sources": [ "plan", "hisar", "osm" ],
+      "from": 1389,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü duvarın tek yüzü izlendi. Eksik kesimler tamamlanmadı. Geç Antik Çağ, Orta Çağ ve onarım evreleri iç içe."
+    },
+    {
+      "name": "Hisarlık • Doğu duvarı",
+      "points": [
+        [42.2746018, 22.6913019],
+        [42.2745287, 22.6917697],
+        [42.2748374, 22.6918442],
+        [42.275694, 22.6922177],
+        [42.2757709, 22.6925472],
+        [42.2758426, 22.6928114],
+        [42.2760481, 22.6928364]
+      ],
+      "sources": [ "plan", "hisar", "osm" ],
+      "from": 1389,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü duvarın tek yüzü izlendi. Eksik kesimler tamamlanmadı. Geç Antik Çağ, Orta Çağ ve onarım evreleri iç içe."
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Banştitsa",
+      "points": [
+        [42.28025, 22.673319],
+        [42.280262, 22.673603],
+        [42.284884, 22.68854],
+        [42.286431, 22.694946],
+        [42.290084, 22.702646]
+      ],
+      "sources": [ "kent", "osm" ],
+      "from": 1389,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugün açıkta kalan iki kesim arasında kısa bir boşluk var. Yatak, Orta Çağ için yaklaşık alındı.",
+      "width": 10
+    }
+  ],
+  "water": [],
+  "waterNotes": [],
+  "waterLabels": [],
+  "method": {
+    "note": "Kalenin mevcut iki duvar parçası ile Koluşa Kilisesi ve Roma hamamının kalıntılarını haritadaki yerlerine aldık. Girişin ve aşağı yerleşmenin konumu yaklaşık. Dere yatağı bugünkü ovayı tanıtır. Savaş meclisi ya da ordugâh yeri belirlemedik.",
+    "sources": [ "kent", "hisar", "plan", "kolusa", "term", "osm" ],
+    "controls": [
+      "relation/20339741",
+      "way/1489599660",
+      "way/1489599659",
+      "way/182984919",
+      "way/182984400",
+      "way/412678949",
+      "node/31058178",
+      "relation/21894223"
+    ]
+  }
+}

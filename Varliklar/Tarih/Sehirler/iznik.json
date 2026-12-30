@@ -1,0 +1,539 @@
+{
+  "id": "iznik",
+  "name": "İznik",
+  "center": [40.42966, 29.72023],
+  "epochs": [
+    {
+      "year": 1302,
+      "label": "İznik kuşatmaları",
+      "focus": "istanbul",
+      "scene": "iznik-kesif"
+    },
+    {
+      "year": 1331,
+      "label": "Teslim ve Ayasofya",
+      "focus": "ayasofya",
+      "scene": "iznik-teslim"
+    },
+    {
+      "year": 1336,
+      "label": "Yeni eğitim çevresi",
+      "focus": "medrese",
+      "scene": "iznik"
+    },
+    {
+      "year": 1359,
+      "label": "Ustalar ve öğrenciler",
+      "focus": "suleyman",
+      "scene": "iznik"
+    },
+    {
+      "year": 1388,
+      "label": "Nilüfer Hatun",
+      "focus": "nilufer",
+      "scene": "iznik"
+    },
+    {
+      "year": 1392,
+      "label": "Yeşil Cami",
+      "focus": "yesil",
+      "scene": "iznik"
+    },
+    {
+      "year": 1423,
+      "label": "Küçük Mustafa mücadelesinin ardından",
+      "focus": "istanbul",
+      "scene": "anadolu-gorusme"
+    },
+    {
+      "year": 1510,
+      "label": "Çini atölyeleri",
+      "focus": "firin",
+      "scene": "iznik"
+    }
+  ],
+  "note": "Dört kapı ve kesişen iki ana cadde şehrin iskeletidir. Göl tarafındaki eksik surlar ve su çizgisi tahminidir. İznik’in ilk Osmanlı medresesini, yeri bilinen Süleyman Paşa Medresesi’nden ayrı gösterdik.",
+  "sources": [
+    {
+      "id": "tdv",
+      "title": "TDV • İznik",
+      "url": "https://islamansiklopedisi.org.tr/iznik",
+      "note": "Dört kapı, sokak düzeni ve yerleşimin gelişimi."
+    },
+    {
+      "id": "surlar",
+      "title": "Amisos • Nikaia surlarının mimarisi",
+      "url": "https://dergipark.org.tr/tr/pub/amisos/article/1271016",
+      "note": "Ana savunma hattı, dış duvarlar ve burçlar."
+    },
+    {
+      "id": "kent",
+      "title": "İznik Belediyesi • Kültürel varlıklar",
+      "url": "https://iznik.bel.tr/tr/sayfa/kulturel-varliklar-47",
+      "note": "İmaret, tiyatro ve devşirme malzeme."
+    },
+    {
+      "id": "orhan",
+      "title": "TDV • Ayasofya Camii, İznik",
+      "url": "https://islamansiklopedisi.org.tr/ayasofya-camii--iznik",
+      "note": "1331’de camiye dönüşüm ve Kanuni dönemi onarımı."
+    },
+    {
+      "id": "ozbek",
+      "title": "TDV • Hacı Özbek Camii",
+      "url": "https://islamansiklopedisi.org.tr/haci-ozbek-camii",
+      "note": "Yapı kitabesi ve Lefke Kapısı yönü."
+    },
+    {
+      "id": "ciniler",
+      "title": "Kültür Portalı • İznik çinisi",
+      "url": "https://www.kulturportali.gov.tr/turkiye/bursa/nealinir/znik-cinisi",
+      "note": "14. yüzyıl ortalarından itibaren atölyeler."
+    },
+    {
+      "id": "yesil",
+      "title": "Kültür Portalı • İznik Yeşil Cami",
+      "url": "https://www.kulturportali.gov.tr/turkiye/bursa/gezilecekyer/znik-yesil-cami",
+      "note": "1378–1391/92 dönemi ve kitabe."
+    },
+    {
+      "id": "medrese",
+      "title": "Kültür Portalı • Süleyman Paşa Medresesi",
+      "url": "https://kulturportali.gov.tr/turkiye/bursa/gezilecekyer/suleyman-pasa-medresesi",
+      "note": "1335–1359 arasına tarihlenen açık avlu."
+    },
+    {
+      "id": "ilm",
+      "title": "TDV • Medrese",
+      "url": "https://islamansiklopedisi.org.tr/medrese",
+      "note": "Osmanlı medreselerinin başlangıcı."
+    },
+    {
+      "id": "davut",
+      "title": "TDV • Dâvûd-i Kayserî",
+      "url": "https://islamansiklopedisi.org.tr/davud-i-kayseri",
+      "note": "Orhan Gazi’nin İznik’teki ilk medresesi ve müderrisleri."
+    },
+    {
+      "id": "kazilar",
+      "title": "M. Şahin • Türk Dönemi Öncesi İznik",
+      "url": "https://bebka.org.tr/wp-content/uploads/Turk_Donemi_Oncesi_Iznik_WEB%20%282%29.pdf",
+      "note": "Tiyatro, antik dönem yol izleri ve kıyı topografyası."
+    },
+    {
+      "id": "yalman",
+      "title": "Bedri Yalman • İznik Tiyatro Kazısında Bulunan Seramik Fırını",
+      "url": "https://dergipark.org.tr/tr/download/article-file/405736",
+      "note": "s. 170, Plan 1. Sekiz yapı ve kapı üzerinden denetlenen ilçe planı. Göl Kapısı 30 numarada, Güney Göl Kapısı 3 numarada."
+    },
+    {
+      "id": "unal",
+      "title": "Çiğdem Ünal • İznik İlçesinin Turizm Potansiyeli",
+      "url": "https://dergipark.org.tr/tr/download/article-file/198752",
+      "note": "s. 207, Şekil 2. Sekiz dayanakla ikinci okuma. Göl Kapısı 12 numarada. Ölçekte simgesel sapmalar var."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Ayasofya kavşağının kolları güncel Kılıçaslan ve Atatürk caddelerinin eksenine yaklaştırıldı (33729366, 323204750). Tarihî yerleşim yorumu ayrıca kaynaklandırıldı. Batıda Kılıçaslan Caddesi (97552081) ve sur parçası (839007648) yalnız konum kontrolü için kullanıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "istanbul",
+      "name": "İstanbul Kapı",
+      "point": [40.436759, 29.720551],
+      "model": "iznik-istanbul",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kuzeydeki kapı, şehri İstanbul yönüne çıkan yola bağlar. Zafer takı ve Bizans savunmasının katmanları iç içe geçer.",
+      "sources": [ "surlar", "tdv", "osm" ],
+      "yaw": 3.08,
+      "osm": "way/349838985"
+    },
+    {
+      "id": "lefke",
+      "name": "Lefke Kapı",
+      "point": [40.428914, 29.729098],
+      "model": "iznik-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Doğu kapısı. Şehrin içinden gelen doğu-batı ekseni Lefke yönündeki yol ile buluşur.",
+      "sources": [ "surlar", "tdv", "osm" ],
+      "yaw": 1.52,
+      "osm": "way/349838952"
+    },
+    {
+      "id": "yenisehir",
+      "name": "Yenişehir Kapı",
+      "point": [40.423348, 29.71927],
+      "model": "iznik-yenisehir",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Güneydeki bu kapı Yenişehir ovasına uzanan yola açılıyordu.",
+      "sources": [ "surlar", "tdv", "osm" ],
+      "yaw": -0.078,
+      "osm": "way/349837883"
+    },
+    {
+      "id": "gol",
+      "name": "Göl Kapı",
+      "point": [40.4297964, 29.7138348],
+      "model": "gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Liman önünde, doğu–batı yolunun bitimindeki kayıp kapı. Yalman ve Ünal’ın planlarında işaretlenen iki konumun ortası kullanıldı. Daha güneydeki ikinci göl kapısından ayrıdır. Üst yapısı yorumdur.",
+      "sources": [ "tdv", "kazilar", "surlar", "yalman", "unal", "osm" ],
+      "yaw": -1.742
+    },
+    {
+      "id": "tiyatro",
+      "name": "Roma Tiyatrosu",
+      "point": [40.426642, 29.716907],
+      "model": "iznik-theatre",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Surlar içindeki güneybatı alanda yüzyıllar boyunca yapı taşı kaynağı olarak kullanılan tiyatronun kalıntıları.",
+      "sources": [ "kent", "kazilar", "osm" ],
+      "yaw": 3.05,
+      "osm": "relation/16554896"
+    },
+    {
+      "id": "kilise",
+      "name": "Ayasofya Kilisesi",
+      "point": [40.429191, 29.720192],
+      "model": "iznik-sophia",
+      "from": 1280,
+      "to": 1331,
+      "accuracy": "konum",
+      "note": "Bazilika, ana caddelerin kesiştiği yerde yükseliyordu. Bu görünümde Osmanlı dönemi ekleri yoktur.",
+      "sources": [ "orhan", "tdv", "osm" ],
+      "yaw": -1.49,
+      "osm": "way/192225327"
+    },
+    {
+      "id": "ayasofya",
+      "name": "Ayasofya • Orhan Camii",
+      "point": [40.429191, 29.720192],
+      "model": "iznik-mosque",
+      "from": 1331,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1331’de büyük kilise camiye çevrildi. Model ilk uyarlamayı gösterir. Kanuni devrindeki yangın ve onarım sonrası değişiklikleri kapsamıyor.",
+      "sources": [ "orhan", "osm" ],
+      "yaw": -1.49,
+      "osm": "way/192225327"
+    },
+    {
+      "id": "medrese",
+      "name": "İlk İznik medresesi",
+      "point": [40.4299, 29.72083],
+      "model": "iznik-first",
+      "from": 1331,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kaynaklar Ayasofya çevresini ve Dâvûd-i Kayserî’yi anar. Başlangıç için 1331 ve 1336 tarihleri verilir. İşaret bir çevreyi gösterir, kesin parsel bilinmiyor.",
+      "sources": [ "orhan", "ilm", "davut" ],
+      "yaw": 0
+    },
+    {
+      "id": "ozbek",
+      "name": "Hacı Özbek Camii",
+      "point": [40.429351, 29.723195],
+      "model": "iznik-ozbek",
+      "from": 1334,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Lefke Kapı yolundaki tek kubbeli caminin kitabesi Hicrî 734’e, yani 1333–1334’e tarihlenir.",
+      "sources": [ "ozbek", "osm" ],
+      "yaw": -2.62,
+      "osm": "way/408913212"
+    },
+    {
+      "id": "suleyman",
+      "name": "Süleyman Paşa Medresesi",
+      "point": [40.428099, 29.723104],
+      "model": "iznik-suleyman",
+      "from": 1359,
+      "to": null,
+      "accuracy": "konum",
+      "note": "U biçimli avlunun çevresinde dershane ve on bir öğrenci hücresi yer alır. 1335–1359 arasında yapılmış olabilir.",
+      "sources": [ "medrese", "osm" ],
+      "yaw": 0.1,
+      "osm": "way/310140795"
+    },
+    {
+      "id": "firin",
+      "name": "Çini fırınları",
+      "point": [40.42826, 29.721097],
+      "model": "iznik-kilns",
+      "from": 1350,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kazı alanı İznik’teki seramik üretimini temsil eder. 14. yüzyıl ortası şehirdeki geleneğin yaklaşık başlangıcıdır. Her fırının tarihi ayrı olabilir.",
+      "sources": [ "ciniler", "kent", "osm" ],
+      "yaw": 0.12,
+      "osm": "way/408822809"
+    },
+    {
+      "id": "nilufer",
+      "name": "Nilüfer Hatun İmareti",
+      "point": [40.430268, 29.725795],
+      "model": "iznik-imaret",
+      "from": 1388,
+      "to": null,
+      "accuracy": "konum",
+      "note": "I. Murad’ın annesinin anısına 1388’de yaptırılan imaretin revakı doğuya bakar.",
+      "sources": [ "kent", "osm" ],
+      "yaw": 1.51,
+      "osm": "way/310109772"
+    },
+    {
+      "id": "yesil",
+      "name": "İznik Yeşil Cami",
+      "point": [40.429733, 29.726886],
+      "model": "iznik-yesil",
+      "from": 1392,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1378–1391/92 arasında inşa edilen yapıya sırlı tuğla ve çini kaplı minaresi adını verdi.",
+      "sources": [ "yesil", "tdv", "osm" ],
+      "yaw": -2.62,
+      "osm": "way/310108583"
+    }
+  ],
+  "water": [
+    [
+      [40.462, 29.65],
+      [40.462, 29.706],
+      [40.442, 29.71565],
+      [40.4375, 29.7162],
+      [40.43509, 29.716],
+      [40.43352, 29.715],
+      [40.43319, 29.71348],
+      [40.4325, 29.71301],
+      [40.42972, 29.71268],
+      [40.4276, 29.71191],
+      [40.42445, 29.70967],
+      [40.42176, 29.7074],
+      [40.41, 29.70512],
+      [40.39, 29.684],
+      [40.39, 29.65]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "İznik Gölü",
+      "point": [40.4296, 29.7095]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "İstanbul–Yenişehir doğrultusu",
+      "points": [
+        [40.4395, 29.7207],
+        [40.436759, 29.720551],
+        [40.43178, 29.720146],
+        [40.429444, 29.719936],
+        [40.429169, 29.719764],
+        [40.42429, 29.7196],
+        [40.423348, 29.71927],
+        [40.4201, 29.71897]
+      ],
+      "sources": [ "tdv", "kazilar", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Göl–Lefke yolu",
+      "points": [
+        [40.4297964, 29.7138348],
+        [40.429444, 29.719936],
+        [40.429205, 29.72315],
+        [40.428914, 29.729098],
+        [40.42872, 29.73396]
+      ],
+      "sources": [ "tdv", "kazilar", "osm", "yalman", "unal" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Nikaia ana suru",
+      "points": [
+        [40.436759, 29.720551],
+        [40.43621, 29.72112],
+        [40.43511, 29.72222],
+        [40.4346, 29.72228],
+        [40.43251, 29.72553],
+        [40.43126, 29.72697],
+        [40.428914, 29.729098],
+        [40.4283, 29.72891],
+        [40.42321, 29.7259],
+        [40.42325, 29.72366],
+        [40.42346, 29.7199],
+        [40.423348, 29.71927],
+        [40.4228, 29.71818],
+        [40.42278, 29.71669],
+        [40.42286, 29.71632],
+        [40.42336, 29.7164],
+        [40.42364, 29.7167],
+        [40.42542, 29.71675],
+        [40.42555, 29.71395],
+        [40.42722, 29.71298],
+        [40.4297964, 29.7138348],
+        [40.43294, 29.71433],
+        [40.43382, 29.71587],
+        [40.43627, 29.71975],
+        [40.436759, 29.720551]
+      ],
+      "sources": [ "surlar", "osm", "kazilar", "yalman", "unal" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Dış savunma izi",
+      "points": [
+        [40.43678, 29.72124],
+        [40.43538, 29.72256],
+        [40.4349, 29.72257],
+        [40.43157, 29.7272],
+        [40.42952, 29.7289],
+        [40.42898, 29.72945],
+        [40.42844, 29.7292],
+        [40.42292, 29.72612],
+        [40.42304, 29.71964]
+      ],
+      "sources": [ "surlar", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "registrations": [
+    {
+      "source": "yalman",
+      "page": 170,
+      "figure": "Plan 1",
+      "method": "affine",
+      "meters": [111043, 84873],
+      "unit": "px",
+      "frame": "PDF sayfa 10, uzun kenar 3024 px, sol üst (474,90) başlangıçlı 1089 × 1622 px kesit",
+      "anchors": [
+        {
+          "name": "Roma Tiyatrosu",
+          "point": [40.426642, 29.716907],
+          "pixel": [398, 781]
+        },
+        {
+          "name": "İstanbul Kapı",
+          "point": [40.436759, 29.720551],
+          "pixel": [514, 230]
+        },
+        {
+          "name": "Lefke Kapı",
+          "point": [40.428914, 29.729098],
+          "pixel": [902, 620]
+        },
+        {
+          "name": "Yenişehir Kapı",
+          "point": [40.423348, 29.71927],
+          "pixel": [509, 952]
+        },
+        {
+          "name": "Ayasofya Kilisesi",
+          "point": [40.429191, 29.720192],
+          "pixel": [520, 631]
+        },
+        {
+          "name": "Hacı Özbek Camii",
+          "point": [40.429351, 29.723195],
+          "pixel": [650, 615]
+        },
+        {
+          "name": "Nilüfer Hatun İmareti",
+          "point": [40.430268, 29.725795],
+          "pixel": [757, 558]
+        },
+        {
+          "name": "İznik Yeşil Cami",
+          "point": [40.429733, 29.726886],
+          "pixel": [802, 575]
+        }
+      ],
+      "rms": 7.6,
+      "points": {
+        "gol": [259, 623]
+      }
+    },
+    {
+      "source": "unal",
+      "page": 207,
+      "figure": 2,
+      "method": "affine",
+      "meters": [111043, 84873],
+      "unit": "px",
+      "frame": "PDF sayfa 11, uzun kenar 1530 px, sol üst (238,128) başlangıçlı 916 × 1165 px kesit",
+      "anchors": [
+        {
+          "name": "Roma Tiyatrosu",
+          "point": [40.426642, 29.716907],
+          "pixel": [266, 611]
+        },
+        {
+          "name": "İstanbul Kapı",
+          "point": [40.436759, 29.720551],
+          "pixel": [362, 101]
+        },
+        {
+          "name": "Lefke Kapı",
+          "point": [40.428914, 29.729098],
+          "pixel": [724, 466]
+        },
+        {
+          "name": "Yenişehir Kapı",
+          "point": [40.423348, 29.71927],
+          "pixel": [358, 752]
+        },
+        {
+          "name": "Ayasofya Kilisesi",
+          "point": [40.429191, 29.720192],
+          "pixel": [379, 485]
+        },
+        {
+          "name": "Süleyman Paşa Medresesi",
+          "point": [40.428099, 29.723104],
+          "pixel": [492, 515]
+        },
+        {
+          "name": "Nilüfer Hatun İmareti",
+          "point": [40.430268, 29.725795],
+          "pixel": [573, 408]
+        },
+        {
+          "name": "İznik Yeşil Cami",
+          "point": [40.429733, 29.726886],
+          "pixel": [617, 421]
+        }
+      ],
+      "rms": 21,
+      "points": {
+        "gol": [131, 464]
+      }
+    }
+  ],
+  "method": {
+    "note": "İki araştırma planını ayrı ayrı sekizer noktadan eşleştirdik. Göl Kapısı için iki okumanın arası 14 m. Kapının temsili merkezi bu okumaların ortası. Kapı günümüze ulaşmadığı için tam yeri ve biçimi belirsiz."
+  }
+}

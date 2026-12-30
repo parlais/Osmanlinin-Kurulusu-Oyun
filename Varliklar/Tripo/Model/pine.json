@@ -1,0 +1,15 @@
+{
+  "asset": "pine",
+  "source_model_id": "01a2c599-79b0-796a-a12c-da2a14365a70",
+  "export_id": "01a2c599-8f8a-7b4f-9384-500e56664239",
+  "task_id": "01a2c599-8f7e-7d5c-9f47-4d48353e19b8",
+  "bytes": 7105876,
+  "sha256": "828383ae48e4d28ce5a3d52765f389f960c4a62b7b853e4cc5ab220634efd009",
+  "triangles": 11572,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

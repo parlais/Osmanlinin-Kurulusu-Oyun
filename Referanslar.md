@@ -1,6 +1,16 @@
 # Çizimden 3B modele
 
-Bu proje için Codex ile 25 görsel üretildi. Çizimler, tarihî tariflerden ve dönem araştırmasından hareketle oyun için hazırlandı. Erken Osmanlı yüzleri ve kıyafetleri özellikle yoruma açıktır. WebP dosyaları hem inceleme hem de 3B yüzeyler için kullanılır.
+## Yeni arşiv
+
+[Katalog](index.html#dosyalar) 246 özgün Codex paftasını model ve sahnelerle eşler. Özgün PNG dosyaları ile SHA-256 özetleri [dosya dizininde](Varliklar/Plan/katalog.json) bulunur. Sahne ve modeller tarihî tariflerden hareketle yorumlandı. Özellikle kişilerin yüzleri ve belgelenmeyen yapı ayrıntıları için sanatsal tercihler yapıldı.
+
+- [Eşya ve çevre](Varliklar/Esya/README.md) ile [kadro](Varliklar/Kadro/DEVIR.md) için yerel modeller ve Tripo seçenekleri aynı tabanı kullanır. Her yeni Studio modeli, [üretim kaydındaki](Varliklar/Tripo/uretim.json) tekil çizimden üretildi. Ali Usta'nın daha önce alınan modeli ayrı tutuldu.
+- [Yerleşim atlası](Varliklar/Plan/README.md) hangi modelin hangi görevde kullanıldığını gösterir. [Harita kaynakları](Varliklar/Tarih/README.md) dönem planlarını, güncel taban izlerini, yerleştirme yöntemini ve belirsiz noktaları açıklar.
+- [Yeni hükümdar çizimleri](Varliklar/Hanedan/README.md) 32 dönem görünümünü on paftada toplar. Bunlardan 3B üretim için kullanıcı onayı bekleniyor.
+
+## Önceki atölye
+
+Aşağıdaki 25 WebP görsel önceki atölyenin referanslarıdır. Oyun içindeki mevcut yaş evreleriyle bağlantıları korunur.
 
 ## Şehir ve görevliler
 

@@ -1,0 +1,27 @@
+{
+  "id": "kemal-reis",
+  "source": "01a2c5b7-9bf6-7563-aef0-4dc6289f00d9",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c70f-9f14-749b-920e-ce004ef38bf1"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c70f-c017-7610-820a-2bc0552c3ffb"
+    },
+    {
+      "name": "run",
+      "task": "01a2c70f-d142-71cb-9b2a-3b82c9579617"
+    },
+    {
+      "name": "wave_goodbye_02",
+      "task": "01a2c70f-e1d3-7b83-8973-54eabcf24d18"
+    }
+  ],
+  "model": "01a2c70f-95f8-7a70-9535-277141af2b8b",
+  "rig": "01a2c70f-5f73-770a-bd57-5363f7ca6bf3",
+  "task": "01a2c710-0b05-7abb-8dd8-8e7d084ac174",
+  "export": "01a2c710-27f4-7cce-81d1-9fd048b6bcbb",
+  "sha256": "7db65257a52f4d9c048e9bc154585b28847b7d0558d05ce53709c540ce45df4c"
+}

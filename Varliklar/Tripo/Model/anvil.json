@@ -1,0 +1,15 @@
+{
+  "asset": "anvil",
+  "source_model_id": "01a2c56f-d323-7440-9881-981922d227f0",
+  "export_id": "01a2c56f-f9ab-7026-a410-07f8b33cc74b",
+  "task_id": "01a2c56f-f9a0-73c5-b812-082ce7e8eec6",
+  "bytes": 6496336,
+  "sha256": "8e77e04565fa41186b7b274b1f80ab094973e4b6bbfdcd76b79a91e2b8e88750",
+  "triangles": 11844,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

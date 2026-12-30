@@ -1,0 +1,15 @@
+{
+  "asset": "anchor",
+  "source_model_id": "01a2c581-ee5d-7a63-be0a-7bbd7307655a",
+  "export_id": "01a2c581-f7b0-7032-bc79-711d4cd1eea4",
+  "task_id": "01a2c581-f7a6-725b-9243-8546a6e82704",
+  "bytes": 6605228,
+  "sha256": "df67ab4859ba231a63d35104840b269424fb2b9375cab0f9d3abda8ec4432145",
+  "triangles": 11976,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

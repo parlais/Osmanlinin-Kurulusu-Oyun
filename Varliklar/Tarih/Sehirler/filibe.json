@@ -1,0 +1,455 @@
+{
+  "id": "filibe",
+  "name": "Filibe",
+  "center": [42.15066, 24.74991],
+  "epochs": [
+    {
+      "year": 1363,
+      "label": "Üç Tepeler’de sınır kalesi",
+      "focus": "nebet",
+      "scene": "filibe"
+    },
+    {
+      "year": 1363.5,
+      "label": "Osmanlı garnizonu",
+      "focus": "garnizon",
+      "scene": "filibe"
+    },
+    {
+      "year": 1450,
+      "label": "Cuma Camii ve imaret",
+      "focus": "cuma",
+      "scene": "filibe"
+    }
+  ],
+  "note": "Filibe’nin alınışı için tek bir yıl üzerinde görüş birliği yok. İlk iki görünüm B. Cvetkova’nın 1363–1364 tarihlemesine göre 1363’e yerleştirildi. TDV 1361 rivayetini ve 1360’ların sonu ihtimalini de kaydeder. Son görünüm 1450 dolaylarında köprü başı ve çarşıyı içerir. Kayıp sur, yol, kıyı ve yapı yönleri yaklaşık. 1280 daha eski yerlerin oyun başlangıcıdır.",
+  "sources": [
+    {
+      "id": "fetih",
+      "title": "B. Cvetkova • Encyclopaedia of Islam, Filibe",
+      "url": "https://ottomanplovdiv.org/wp-content/uploads/2024/02/CVETKOVA-B.-Filibe.pdf",
+      "note": "Yaklaşık 1363–1364 ve fethin farklı anlatıları. Kalenin XV. yüzyıl başına kadar kullanılması ve merkezdeki değişim."
+    },
+    {
+      "id": "tdv",
+      "title": "TDV İslâm Ansiklopedisi • Filibe",
+      "url": "https://islamansiklopedisi.org.tr/filibe",
+      "note": "1361 rivayeti ve 1360’ların sonuna tarihleme. XV. yüzyıldaki imar, Muradiye ve 1444–1445’te biten imaret külliyesi."
+    },
+    {
+      "id": "plan",
+      "title": "K. Stanev • Ortaçağ Filibe’sinin savunma sistemi",
+      "url": "https://www.publications.naim.bg/index.php/CBA/article/download/285/212/380",
+      "note": "Şekil 1–2, arkeolojik verilerle kent surlarının planı. Üç Tepeler, iç kale ve Hisar Kapı. Savunmanın son kullanım bilgisi 1410’a aittir."
+    },
+    {
+      "id": "harita",
+      "title": "G. Boykov • Osmanlı Filibe’sinin tarihî haritaları",
+      "url": "https://ottomanplovdiv.org/visualizations/",
+      "note": "Harita 7–8 yerleşme ve sokakları, 9 XV. yüzyıl ortası ticaret merkezini, 10 Şehâbeddin Paşa çevresini ele alır."
+    },
+    {
+      "id": "katman",
+      "title": "G. Boykov • Ottoman Plovdiv Geodataset",
+      "url": "https://zenodo.org/records/10046836",
+      "note": "Dijital coğrafya kaynakçası. 28. katman Ortaçağ surları, 30–32 adalar, Lala Şâhin Köprüsü ve Meriç’in eski yatağı. Buradaki hatlar elle yaklaşık yerleştirildi."
+    },
+    {
+      "id": "kapi",
+      "title": "Plovdiv Belediyesi • Hisar Kapı",
+      "url": "https://visitplovdiv.com/en/node/681",
+      "note": "Ortaçağ kemerinin taş ve tuğla örgüsü, komşu dört köşeli kule, güneydeki yuvarlak kule ve Osmanlı garnizonu."
+    },
+    {
+      "id": "nebet",
+      "title": "Bulgaristan Belediyeler Birliği • Nebet Tepe kazıları",
+      "url": "https://www.namrb.org/bg/obshtinite-dnes/arheologitcheskiyat-kompleks-anebet-tepev-e-otvoren-za-posetiteli-17096",
+      "note": "Surlar, sokak izleri ve XIII–XIV. yüzyıl mezarlığı hakkında kazı başkanının açıklaması."
+    },
+    {
+      "id": "cuma",
+      "title": "TDV İslâm Ansiklopedisi • Hudâvendigâr Camii",
+      "url": "https://islamansiklopedisi.org.tr/hudavendigar-camii--filibe",
+      "note": "İlk kuruluşu I. Murad’a bağlayan rivayetle II. Murad devrine tarihlenen mevcut yapı arasındaki ayrım."
+    },
+    {
+      "id": "boykov",
+      "title": "G. Boykov • XV. yüzyılda Filibe’nin Osmanlı çekirdeği",
+      "url": "https://ottomanplovdiv.org/wp-content/uploads/2024/02/BOYKOV-G.-Anatolian-Emir-in-Rumelia-Isfendiyaroglu-Ismail-Beys-Architectural-Patronage-and-Governorship-of-Filibe-1460s%E2%80%931470s.pdf",
+      "note": "Araştırmacı Muradiye’nin bugünkü büyük yapısını 1433–1436’ya tarihler. II. Murad ve Şehâbeddin Paşa’nın inşaatlarının ticaret merkezindeki rolü."
+    },
+    {
+      "id": "imaret",
+      "title": "F. Sarımeşe • Filibe Şehabeddin Paşa Camii",
+      "url": "https://dergipark.org.tr/tr/download/article-file/4110223",
+      "note": "İmaret Camii’nin mimari özellikleri, tabhâneler ve yapının tarihçesi."
+    },
+    {
+      "id": "kitap",
+      "title": "Avusturya Bilimler Akademisi • Ottoman Plovdiv",
+      "url": "https://verlag.oeaw.ac.at/en/product/ottoman-plovdiv/99200934",
+      "note": "Kent mekânı, yapı tarihi ve nüfusu üzerine monografi. XV. yüzyıl çarşı merkezi ile Meriç geçişi için Boykov’un haritalarıyla birlikte kullanıldı."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "WGS84 konumları, kalıntılar ve akarsu izleri güncel haritadan alındı. Adlar, kullanım tarihleri ve eksik kesimler tarihî kaynaklara göre yorumlandı."
+    }
+  ],
+  "places": [
+    {
+      "id": "nebet",
+      "name": "Nebet Tepe iç kalesi",
+      "point": [42.151235, 24.752],
+      "model": "plovdiv-nebet",
+      "from": 1280,
+      "to": 1363.5,
+      "accuracy": "yaklaşık",
+      "note": "Üç Tepeler’in kuzeyindeki iç kale. XIII–XIV. yüzyıllarda ek bir savunma hattıyla tahkim edildi. İşaret kazı alanının merkezidir.",
+      "sources": [ "plan", "nebet", "fetih", "osm" ],
+      "yaw": 0.56,
+      "osm": "way/205315225"
+    },
+    {
+      "id": "garnizon",
+      "name": "Nebet Tepe • Osmanlı garnizonu",
+      "point": [42.151235, 24.752],
+      "model": "plovdiv-nebet",
+      "from": 1363.5,
+      "to": 1411,
+      "accuracy": "yaklaşık",
+      "note": "Fetih sonrasında eski kale bir süre daha kullanıldı. Savunma hattının son kullanım kaydı 1410’a ait. 1411 burada kayıt aralığının sınırıdır.",
+      "sources": [ "plan", "kapi", "fetih", "osm" ],
+      "yaw": 0.56,
+      "osm": "way/205315225"
+    },
+    {
+      "id": "eski-kale",
+      "name": "Nebet Tepe • eski iç kale",
+      "point": [42.151235, 24.752],
+      "model": "plovdiv-nebet-ruin",
+      "from": 1411,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Fetret Devri çatışmalarında ağır hasar gören surlar bakımsız kaldı. XV. yüzyıl ortasında işler bir iç kale gösterilmez.",
+      "sources": [ "plan", "fetih", "nebet", "osm" ],
+      "yaw": 0.56,
+      "osm": "way/205315225"
+    },
+    {
+      "id": "hisar",
+      "name": "Hisar Kapı",
+      "point": [42.149779, 24.753146],
+      "model": "plovdiv-hisar",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Üç Tepeler’in doğu geçidi. Kemerin taşları arasındaki tuğlalar XI–XIII. yüzyıl düzenlemesine aittir. Yanındaki dörtgen kulenin izleri bugün Aziz Konstantin ve Helena Kilisesi’nin sunağı altındadır.",
+      "sources": [ "kapi", "plan", "osm" ],
+      "yaw": 2.33,
+      "osm": "node/4571565719"
+    },
+    {
+      "id": "taksim",
+      "name": "Taksim Tepe",
+      "point": [42.147232, 24.75012],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Üç Tepeler’in güneybatı yükseltisi. Ortaçağ savunmasının yamaca oturan bölümünü işaretler.",
+      "sources": [ "plan", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "cambaz",
+      "name": "Cambaz Tepe",
+      "point": [42.147955, 24.752848],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Ortaçağ yerleşmesinin güneydoğu yükseltisi. İşaret tepenin genel konumunu belirtir.",
+      "sources": [ "plan", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "kopru",
+      "name": "Lala Şâhin Köprüsü • güney başı",
+      "point": [42.153108, 24.74547],
+      "model": "plovdiv-bridge",
+      "from": 1400,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Erken Osmanlı döneminin Meriç üzerindeki ahşap geçidi. İlk inşa yılı ile onarımlar kesin bilinmiyor. Yalnız güney başı gösterildi. Kazık sıraları ve aralıkları temsilîdir.",
+      "sources": [ "katman", "kitap", "harita", "osm" ],
+      "yaw": -2.92
+    },
+    {
+      "id": "cuma",
+      "name": "Hudâvendigâr Camii • Muradiye",
+      "point": [42.147908, 24.748343],
+      "model": "plovdiv-dzhumaya",
+      "from": 1436,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bugünkü Cuma Camii’ni Boykov 1433–1436’ya, Kiel ise 1425 dolaylarına tarihler. I. Murad’a bağlanan ilk kuruluş rivayeti mevcut yapının tarihinden ayrıdır.",
+      "sources": [ "cuma", "tdv", "boykov", "harita", "osm" ],
+      "yaw": -2.56,
+      "osm": "way/84759938"
+    },
+    {
+      "id": "imaret",
+      "name": "Şehâbeddin Paşa İmaret Camii",
+      "point": [42.152446, 24.746693],
+      "model": "plovdiv-imaret",
+      "from": 1445,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Köprüye yakın ikinci kent merkezindeki külliyenin günümüze ulaşan camisi. Kitabesi 848’i, yani 1444–1445’i verir.",
+      "sources": [ "imaret", "tdv", "boykov", "harita", "osm" ],
+      "yaw": -2.51,
+      "osm": "way/136333730"
+    },
+    {
+      "id": "carsi",
+      "name": "Muradiye çarşısı",
+      "point": [42.14832, 24.74802],
+      "model": "plovdiv-bazaar",
+      "from": 1450,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Yeni ticaret alanı Cuma Camii çevresinde biçimlendi. Dükkân sıraları XV. yüzyıl ortasındaki çarşı bölgesini temsil eder. Tek tek dükkânların konumu bilinmiyor.",
+      "sources": [ "harita", "boykov", "osm" ],
+      "yaw": 0
+    }
+  ],
+  "water": [
+    [
+      [42.15094, 24.71772],
+      [42.15156, 24.72392],
+      [42.15235, 24.73123],
+      [42.15303, 24.73758],
+      [42.15322, 24.74162],
+      [42.1532, 24.74385],
+      [42.15349, 24.74647],
+      [42.15421, 24.74742],
+      [42.15435, 24.74905],
+      [42.15423, 24.75],
+      [42.15449, 24.75175],
+      [42.15459, 24.75332],
+      [42.15476, 24.75546],
+      [42.15523, 24.7573],
+      [42.15518, 24.75865],
+      [42.15474, 24.76089],
+      [42.15383, 24.76264],
+      [42.15289, 24.76461],
+      [42.15238, 24.76657],
+      [42.15213, 24.76944],
+      [42.15253, 24.77385],
+      [42.15352, 24.7779],
+      [42.15514, 24.78065],
+      [42.15637, 24.78157],
+      [42.15497, 24.77774],
+      [42.15392, 24.77329],
+      [42.15373, 24.76919],
+      [42.15432, 24.76513],
+      [42.15521, 24.76261],
+      [42.15632, 24.75874],
+      [42.15607, 24.75593],
+      [42.15549, 24.75458],
+      [42.15533, 24.75251],
+      [42.15552, 24.75032],
+      [42.15536, 24.74824],
+      [42.15493, 24.74649],
+      [42.15477, 24.74508],
+      [42.15452, 24.74379],
+      [42.15431, 24.74086],
+      [42.15412, 24.73611],
+      [42.15382, 24.73079],
+      [42.15324, 24.72564],
+      [42.15288, 24.71864],
+      [42.15094, 24.71772]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Meriç",
+      "point": [42.154817, 24.749659]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Kale içi • Hisar Kapı ve Nebet Tepe",
+      "points": [
+        [42.149779, 24.753146],
+        [42.149949, 24.752721],
+        [42.15014, 24.7528],
+        [42.15068, 24.75271],
+        [42.15094, 24.75276],
+        [42.15119, 24.75225]
+      ],
+      "sources": [ "plan", "kapi", "nebet", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Hisar Kapı’nın doğu yaklaşımı",
+      "points": [
+        [42.149779, 24.753146],
+        [42.15004, 24.75348],
+        [42.15029, 24.75392],
+        [42.15036, 24.7543],
+        [42.15047, 24.75463]
+      ],
+      "sources": [ "plan", "kapi", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Yukarı kente çıkan hat",
+      "points": [
+        [42.14801, 24.749215],
+        [42.1484, 24.75171],
+        [42.14885, 24.75211],
+        [42.149949, 24.752721]
+      ],
+      "sources": [ "plan", "harita", "kapi", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü Saborna Sokağı’nın eğimine göre yaklaşık. Yamaçtaki bağlantının tam Ortaçağ çizgisi bilinmiyor."
+    },
+    {
+      "name": "Muradiye’den köprüye",
+      "points": [
+        [42.14832, 24.74802],
+        [42.15112, 24.7466],
+        [42.15154, 24.74642],
+        [42.15166, 24.74629],
+        [42.15235, 24.74587],
+        [42.1528, 24.7454],
+        [42.153108, 24.74547]
+      ],
+      "sources": [ "harita", "katman", "boykov", "osm" ],
+      "from": 1450,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Meriç geçişi",
+      "points": [
+        [42.153108, 24.74547],
+        [42.155117, 24.744869]
+      ],
+      "sources": [ "katman", "kitap", "osm" ],
+      "from": 1400,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Ahşap köprünün yaklaşık ekseni. Bugünkü yaya köprüsü çevresindeki iki kıyı dayanak alındı.",
+      "kind": "bridge"
+    },
+    {
+      "name": "Çarşı ve eski hisar",
+      "points": [
+        [42.14832, 24.74802],
+        [42.148331, 24.748958],
+        [42.14801, 24.749215]
+      ],
+      "sources": [ "harita", "boykov", "plan", "osm" ],
+      "from": 1450,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "İmaret bağlantısı",
+      "points": [
+        [42.152353, 24.745869],
+        [42.152491, 24.746329],
+        [42.152556, 24.746576]
+      ],
+      "sources": [ "harita", "imaret", "katman", "osm" ],
+      "from": 1445,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Üç Tepeler • ana sur",
+      "points": [
+        [42.15144, 24.75123],
+        [42.15174, 24.75166],
+        [42.15186, 24.75197],
+        [42.1517, 24.75246],
+        [42.15113, 24.75274],
+        [42.15051, 24.75298],
+        [42.149779, 24.753146],
+        [42.1495, 24.75312],
+        [42.14857, 24.75335],
+        [42.14781, 24.7535],
+        [42.1473, 24.75324],
+        [42.14682, 24.75248],
+        [42.14661, 24.75161],
+        [42.14677, 24.75114],
+        [42.14659, 24.75031],
+        [42.14686, 24.74962],
+        [42.1476, 24.74941],
+        [42.14815, 24.74935],
+        [42.14853, 24.74957],
+        [42.14894, 24.74971],
+        [42.14931, 24.75007],
+        [42.14992, 24.75054],
+        [42.15041, 24.75104],
+        [42.15077, 24.75129],
+        [42.15144, 24.75123]
+      ],
+      "sources": [ "plan", "kapi", "nebet", "osm" ],
+      "from": 1280,
+      "to": 1411,
+      "accuracy": "yaklaşık",
+      "note": "Üç tepeyi çevreleyen ana kuşak. Daha erken evrelerde ovaya uzanan bütün surlar XIV. yüzyıla taşınmadı."
+    },
+    {
+      "name": "İç kalenin ikinci hattı",
+      "points": [
+        [42.15144, 24.75123],
+        [42.15105, 24.75154],
+        [42.15073, 24.75183],
+        [42.1506, 24.75217],
+        [42.15067, 24.75261],
+        [42.15088, 24.75283]
+      ],
+      "sources": [ "plan", "nebet", "osm" ],
+      "from": 1280,
+      "to": 1411,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeyde kazı alanının güney eteğine göre yaklaşık birleştirilen bölüm."
+    },
+    {
+      "name": "Hisar Kapı çevresindeki sur kalıntıları",
+      "points": [
+        [42.15019, 24.75307],
+        [42.149779, 24.753146],
+        [42.1495, 24.75312],
+        [42.14913, 24.75319]
+      ],
+      "sources": [ "kapi", "plan", "osm" ],
+      "from": 1411,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Uzun çevre savunması bakımsız kaldıktan sonra doğu kapısı etrafındaki duvar parçaları."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "plan", "katman", "harita", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Meriç’in eski yatağı Schnitter planına dayalı tarihî coğrafya çalışması ve güncel kıyı izlerine göre yaklaşık birleştirildi. Ada ve kumluklar her dönem için bilinmediğinden su tek alan olarak gösterilir."
+    }
+  ]
+}

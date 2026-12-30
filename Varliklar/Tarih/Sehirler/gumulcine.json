@@ -1,0 +1,288 @@
+{
+  "id": "gumulcine",
+  "name": "Gümülcine",
+  "center": [41.1196, 25.40162],
+  "epochs": [
+    {
+      "year": 1365,
+      "label": "Uç merkezinin ilk yılları",
+      "focus": "kale",
+      "scene": "rumeli-ucu"
+    },
+    {
+      "year": 1383,
+      "label": "Evrenos İmareti ve sur dışı",
+      "focus": "imaret",
+      "scene": "rumeli-ucu"
+    }
+  ],
+  "note": "Batıya uzanan eski yol, Gümülcine surlarının önünden geçiyordu. Evrenos Bey döneminde imaret ve cami sur dışında ikinci bir merkez oluşturdu. Derenin eski yatağını bugünkü Orfeos Caddesi’nde arayabilirsin.",
+  "sources": [
+    {
+      "id": "uc",
+      "title": "TDV İslâm Ansiklopedisi · Gümülcine",
+      "url": "http://islamansiklopedisi.org.tr/gumulcine",
+      "note": "Evrenos Bey’e bağlanan imaret, cami ve hamam. İlk Osmanlı iskânının arka planı."
+    },
+    {
+      "id": "sur",
+      "title": "Trakya Demokritos Üniversitesi · Digital Thrace · Gümülcine Kalesi",
+      "url": "https://digitalthrace.he.duth.gr/show/492",
+      "note": "Kalenin çevresi 472 m, duvarı 2,50 m kalınlığında. Doğudaki giriş merdiveni, Grigora ve Sokratus caddelerindeki burçlar ile dereye bakan küçük kapı tarif ediliyor."
+    },
+    {
+      "id": "evrenos",
+      "title": "Princeton Üniversitesi · Mapping Eastern Europe · Gümülcine İmareti",
+      "url": "https://mappingeasterneurope.princeton.edu/item/the-evrenos-bey-imaret-of-komotini.html",
+      "note": "Üç eyvanın düzeni ve kuzeye açılan yüksek kemer. 1364/65–1382/83 aralığı kesin bir bitiş yılı vermediğinden yapıyı 1365 görünümüne eklemedik. 1383 bu aralığın sonudur."
+    },
+    {
+      "id": "dere",
+      "title": "Gümülcine Belediyesi · Şehrin gelişimi",
+      "url": "https://komotini.gr/domimeno-astiko-periballon/poleodomiki-organosi",
+      "note": "Surlardan doğuya doğru büyüme, eski Egnatia doğrultusu ve yatağı değiştirilince yerini Orfeos Caddesi’ne bırakan Bukluca deresi."
+    },
+    {
+      "id": "temel",
+      "title": "Yunanistan Turizm Kurumu · Gümülcine Kalesi",
+      "url": "https://www.visitgreece.gr/el/experiences/culture/fortifications/fortress-of-komotini",
+      "note": "Kale içindeki bugünkü kilisenin altında Bizans dönemi temelleri bulunduğunu bildiriyor. Mevcut kilise daha geç tarihli."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yapı, yer adı ve su çizgileri coğrafi dayanak sağlar. Ortaçağ konumlarının belirsizliği her kayıtta ayrıca belirtilir."
+    }
+  ],
+  "places": [
+    {
+      "id": "kale",
+      "name": "Gümülcine Kalesi",
+      "point": [41.12045, 25.40015],
+      "model": "komotini-fort",
+      "from": 1365,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Neredeyse kare biçimli surlar eski Egnatia yolunu gözetirdi. Köşelerde yuvarlak, duvarlar boyunca dörtgen kuleler vardı. İçerideki evlerin konumları bilinmiyor.",
+      "sources": [ "sur", "dere", "osm" ],
+      "yaw": -0.46
+    },
+    {
+      "id": "kapi",
+      "name": "Doğu kapısı ve taş merdiven",
+      "point": [41.1203256, 25.4009803],
+      "model": "komotini-east",
+      "from": 1365,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Doğu duvarının yanında savunmacıları seyirdime çıkaran merdivenin bir bölümü korunmuş. İşaret bu kesimde, giriş açıklığının kesin yeri belirsiz.",
+      "sources": [ "sur", "osm" ],
+      "yaw": 1.106,
+      "osm": "way/1206341062"
+    },
+    {
+      "id": "sokratus",
+      "name": "Sokratus • köşe burcu",
+      "point": [41.1196666, 25.4005745],
+      "model": null,
+      "from": 1365,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Sokratus Caddesi yakınında duvarın düz hattı kırılır. Kalenin en iyi korunmuş yuvarlak köşe burcu buradadır.",
+      "sources": [ "sur", "osm" ],
+      "yaw": 0,
+      "osm": "way/1206341062"
+    },
+    {
+      "id": "grigora",
+      "name": "Grigora • dörtgen burçlar",
+      "point": [41.1207579, 25.3996054],
+      "model": null,
+      "from": 1365,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Grigora Caddesi yönündeki üç dörtgen çıkıntı bu duvarın burç düzenini gösteriyor. Doğu cephesindeki burç sayısı tartışmalı.",
+      "sources": [ "sur", "osm" ],
+      "yaw": 0,
+      "osm": "way/1206341061"
+    },
+    {
+      "id": "temeller",
+      "name": "Sur içi • kilise temelleri",
+      "point": [41.1199666, 25.4004793],
+      "model": null,
+      "from": 1365,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü Meryem Ana Kilisesi’nin altında Bizans dönemi temelleri bulunur. XIV. yüzyıldaki yapının biçimi bilinmiyor.",
+      "sources": [ "temel", "evrenos", "osm" ],
+      "yaw": 0,
+      "osm": "way/1076877674"
+    },
+    {
+      "id": "dere",
+      "name": "Bukluca’nın eski yatağı",
+      "point": [41.1179082, 25.401425],
+      "model": null,
+      "from": 1365,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bu dere bir zamanlar şehri ikiye ayırıyordu. Küçük bir kale kapısı suya bakan yöne açılırdı. Yatağı bugün yolun altından izliyoruz.",
+      "sources": [ "dere", "sur", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "imaret",
+      "name": "Gazi Evrenos Bey İmareti",
+      "point": [41.1191371, 25.4020971],
+      "model": "komotini-imaret",
+      "from": 1383,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kuzeye bakan kemerin ardındaki orta eyvanın iki yanında ocaklı odalar vardır. Bugün kilise müzesi olarak kullanılan imaret, sur dışındaki Osmanlı yerleşmesini gösterir.",
+      "sources": [ "evrenos", "uc", "osm" ],
+      "yaw": 3.141592653589793,
+      "osm": "way/1078049829"
+    },
+    {
+      "id": "eskicami",
+      "name": "Eskicami çevresi",
+      "point": [41.1198828, 25.4022407],
+      "model": null,
+      "from": 1383,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Evrenos Bey’in camisi, imaretle birlikte anılır. Bugünkü Eskicami konum için dayanak alındı. İlk evresinin dış görünüşü belirsiz.",
+      "sources": [ "uc", "evrenos", "osm" ],
+      "yaw": 0,
+      "osm": "way/1078176903"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Evrenos İmareti ile Eskicami’nin doğusu • temsilî sokak",
+      "points": [
+        [41.1190345, 25.4027486],
+        [41.1195454, 25.4027787],
+        [41.1198719, 25.4026032]
+      ],
+      "sources": [
+        "uc",
+        "evrenos",
+        "dere",
+        "osm"
+      ],
+      "from": 1383,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "İmaret ve cami, sur dışına taşan yerleşmenin iki dayanağıdır. Doğularındaki kısa sokak bugünkü Odyssea Androutsou çizgisine göre yerleştirildi (OSM way/161869212). 1383’teki sokak düzeni bilinmiyor."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Grigora sırası ve köşe dönüşü",
+      "points": [
+        [41.121095, 25.400299],
+        [41.121221, 25.400007],
+        [41.121016, 25.39987],
+        [41.121044, 25.399806],
+        [41.121003, 25.399773],
+        [41.120975, 25.399833],
+        [41.120786, 25.3997],
+        [41.120809, 25.399637],
+        [41.120758, 25.399605],
+        [41.120733, 25.399665],
+        [41.120509, 25.399515],
+        [41.120532, 25.399449],
+        [41.120478, 25.399413],
+        [41.120457, 25.399477],
+        [41.120208, 25.399321],
+        [41.120218, 25.399297],
+        [41.120196, 25.399251],
+        [41.120175, 25.399252],
+        [41.120162, 25.399274],
+        [41.120159, 25.3993],
+        [41.120186, 25.399327],
+        [41.120063, 25.399596],
+        [41.120017, 25.399558],
+        [41.11998, 25.399635],
+        [41.120026, 25.399674],
+        [41.119938, 25.399858]
+      ],
+      "sources": [ "sur", "osm" ],
+      "from": 1365,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Korunmuş duvar çizgisinden alınan kule çıkıntıları. Günümüzdeki açıklıklar kapatılmadı."
+    },
+    {
+      "name": "Güney ve doğu kalıntıları",
+      "points": [
+        [41.119859, 25.400018],
+        [41.119758, 25.400224],
+        [41.119713, 25.400207],
+        [41.119701, 25.400281],
+        [41.119746, 25.400293],
+        [41.119714, 25.400547],
+        [41.119675, 25.400548],
+        [41.119667, 25.400575],
+        [41.119675, 25.400606],
+        [41.119694, 25.400614],
+        [41.119723, 25.40058],
+        [41.120326, 25.40098]
+      ],
+      "sources": [ "sur", "osm" ],
+      "from": 1365,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Sokratus köşe kulesi ile doğu yönündeki duvarın görülebilen kesimi."
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Bukluca",
+      "points": [
+        [41.117826, 25.400543],
+        [41.117744, 25.400663],
+        [41.117775, 25.400977],
+        [41.117875, 25.401347],
+        [41.117993, 25.401577],
+        [41.118422, 25.402077],
+        [41.118535, 25.402259],
+        [41.118698, 25.402711],
+        [41.118792, 25.403207],
+        [41.118733, 25.403652],
+        [41.118563, 25.404185],
+        [41.118097, 25.404812]
+      ],
+      "sources": [ "dere", "sur", "osm" ],
+      "from": 1365,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Şehir merkezinden geçen derenin güzergâhı için belediyenin tarif ettiği bugünkü Orfeos Caddesi izlendi. Kıyı ve genişlik yaklaşık.",
+      "width": 12
+    }
+  ],
+  "water": [],
+  "waterNotes": [],
+  "waterLabels": [],
+  "method": {
+    "note": "Kalenin korunmuş iki sur parçasını günümüzdeki konumlarına aldık. Kapı ve köşe burcu yakın çevreleriyle birlikte okunmalı. 1365, fetih yılı konusunda bir hüküm vermeden ilk uç dönemini gösterir. Evrenos İmareti 1364/65–1382/83 arasına tarihlendiğinden binayı ancak 1383 kesitinde gösterdik.",
+    "sources": [ "uc", "sur", "evrenos", "dere", "temel", "osm" ],
+    "controls": [
+      "way/1206341061",
+      "way/1206341062",
+      "way/293136571",
+      "way/1160298095",
+      "way/1160298093",
+      "way/1160298091",
+      "way/1159788025",
+      "way/1159788024",
+      "way/1159752430",
+      "way/1076877674",
+      "way/1078049829",
+      "way/1078176903"
+    ]
+  }
+}

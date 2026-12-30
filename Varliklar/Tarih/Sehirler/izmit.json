@@ -1,0 +1,267 @@
+{
+  "id": "izmit",
+  "name": "İzmit",
+  "center": [40.76555, 29.92115],
+  "epochs": [
+    {
+      "year": 1329,
+      "label": "Nikomedeia",
+      "focus": "hisar",
+      "scene": "pelekanon"
+    },
+    {
+      "year": 1337,
+      "label": "Kale ve liman",
+      "focus": "orhan",
+      "scene": "izmit"
+    },
+    {
+      "year": 1360,
+      "label": "Yukarı Pazar",
+      "focus": "hamam",
+      "scene": "izmit"
+    },
+    {
+      "year": 1523,
+      "label": "İskele Mahallesi",
+      "focus": "iskele",
+      "scene": "izmit"
+    }
+  ],
+  "note": "İçkale’den körfeze inen bir liman şehri. Kıyı dolgularından önceki hat yaklaşık çizildi. Ticaret, kıyı ve tersane işaretleri birer bölgeyi gösterir. Bugünün sahili ve yolları tarihî güzergâh sayılmadı.",
+  "sources": [
+    {
+      "id": "tdv",
+      "title": "TDV • İzmit",
+      "url": "https://islamansiklopedisi.org.tr/izmit",
+      "note": "1337 sonrasında şehrin yönetimi ve mahalleleri."
+    },
+    {
+      "id": "kale",
+      "title": "TAY • Nikomedeia surları",
+      "url": "http://www.tayproject.org/TAYBizansMar.fm$Retrieve?YerlesmeNo=20194&html=bizansdetailt.html&layout=web",
+      "note": "Günümüze ulaşan hisar ve kıyıda kaybolan duvarlar."
+    },
+    {
+      "id": "orhan",
+      "title": "Kocaeli Ansiklopedisi • Gazi Süleyman Paşa Camii",
+      "url": "https://www.kocaeliansiklopedisi.com/Default/MaddeDetay/493",
+      "note": "İçkale’deki ilk imar, kitabenin okunması ve restorasyon araştırmaları."
+    },
+    {
+      "id": "hamam",
+      "title": "Kocaeli Ansiklopedisi • İzmit hamamları",
+      "url": "https://kocaeliansiklopedisi.com/adan-zye?art=izmit-hamamlari",
+      "note": "Yukarı Pazar Hamamı, XIV. yüzyıl."
+    },
+    {
+      "id": "pazar",
+      "title": "Kocaeli Ansiklopedisi • İzmit çarşıları",
+      "url": "https://www.kocaeliansiklopedisi.com/Default/MaddeDetay/885",
+      "note": "İçkale, geçici pazarlar ve 1523’teki Çarşu kaydı."
+    },
+    {
+      "id": "liman",
+      "title": "Kocaeli Ansiklopedisi • İzmit ve tersane",
+      "url": "https://www.kocaeliansiklopedisi.com/Default/MaddeDetay/783",
+      "note": "1523 tahririnde İskele Mahallesi ve gemi yapımı."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "hisar",
+      "name": "İçkale",
+      "point": [40.76937, 29.9191],
+      "model": "izmit-castle",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Körfezi gören tepedeki iç surların batı parçası izlenebiliyor. Bu işaret yönetim alanının yaklaşık merkezidir.",
+      "sources": [ "kale", "pazar", "osm" ],
+      "yaw": 0.05,
+      "osm": "way/1241211465"
+    },
+    {
+      "id": "kapi",
+      "name": "Batı savunması",
+      "point": [40.76862, 29.91803],
+      "model": "tower",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Orhan Mahallesi’nin batısında ayakta kalmış sur parçasının izi. Burcun görünüşü temsilîdir.",
+      "sources": [ "kale", "osm" ],
+      "yaw": -1.36,
+      "osm": "way/1241211465"
+    },
+    {
+      "id": "kiyi",
+      "name": "Yük iskelesi",
+      "point": [40.762, 29.9203],
+      "model": "izmit-wharf",
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Deniz yoluyla iaşenin kıyıya ulaştığı bölge. Limanın güneydeki dolgu altında kalan yapılarından belirli bir iskele planı çıkarmak mümkün değil.",
+      "sources": [ "kale", "pazar" ],
+      "yaw": -0.02
+    },
+    {
+      "id": "pazar",
+      "name": "Kale altı pazarı",
+      "point": [40.76552, 29.92077],
+      "model": "stall",
+      "from": 1280,
+      "to": 1523,
+      "accuracy": "temsili",
+      "note": "Kale altındaki mevsimlik ticareti küçük bir tezgâh simgeler. İlk dönemde kalıcı dükkân dizisi varsayılmadı.",
+      "sources": [ "pazar" ],
+      "yaw": -0.65
+    },
+    {
+      "id": "orhan",
+      "name": "Orhan Gazi Camii",
+      "point": [40.768504, 29.919697],
+      "model": "izmit-orhan",
+      "from": 1337,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İçkale’de Orhan Gazi’nin oğlu Süleyman Paşa’ya bağlanan cami. Tarih katmanı fetihten sonraki imarı anlatır. Yapımın kesin yılı tartışmalıdır.",
+      "sources": [ "orhan", "tdv", "osm" ],
+      "yaw": -2.65,
+      "osm": "way/1081117581"
+    },
+    {
+      "id": "hamam",
+      "name": "Süleyman Paşa Hamamı",
+      "point": [40.766992, 29.920693],
+      "model": "izmit-hamam",
+      "from": 1360,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Yukarı Pazar veya Dere Hamamı olarak da tanınan çifte hamam XIV. yüzyıla tarihlenir. 1360 görünüm için seçilen yaklaşık bir eşiktir.",
+      "sources": [ "hamam", "osm" ],
+      "yaw": 0.064,
+      "osm": "way/1090339941"
+    },
+    {
+      "id": "iskele",
+      "name": "İskele Mahallesi",
+      "point": [40.76273, 29.92113],
+      "model": "house-izmit",
+      "from": 1523,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1523 tahririnde tersane yakınında anılan mahalle. Denizcilik ve liman işlerinin geçtiği kesimi temsil eder.",
+      "sources": [ "liman", "tdv" ],
+      "yaw": 0.08
+    },
+    {
+      "id": "tersane",
+      "name": "Tersane",
+      "point": [40.76222, 29.91809],
+      "model": "shipyard",
+      "from": 1523,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "16. yüzyılın gemi yapım faaliyetleri ile tersanenin onarımları belgelenmiştir. Kızakların yeri ve sayısı şematik.",
+      "sources": [ "liman" ],
+      "yaw": -0.08
+    },
+    {
+      "id": "carsi",
+      "name": "Çarşu",
+      "point": [40.76372, 29.92267],
+      "model": "bazaar",
+      "from": 1523,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Yerleşik pazarın adı 1523 tahririnde görülür. Limana yakın çarşı alanının temsili bir bölümü.",
+      "sources": [ "pazar", "tdv" ],
+      "yaw": 0.11
+    }
+  ],
+  "water": [
+    [
+      [40.7609, 29.881],
+      [40.76229, 29.902],
+      [40.76203, 29.90567],
+      [40.76132, 29.91306],
+      [40.76167, 29.9158],
+      [40.76228, 29.9173],
+      [40.76217, 29.91863],
+      [40.76196, 29.9203],
+      [40.7618, 29.92265],
+      [40.76157, 29.92431],
+      [40.76144, 29.9306],
+      [40.76007, 29.941],
+      [40.7598, 29.96],
+      [40.73, 29.96],
+      [40.73, 29.881]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "İzmit Körfezi",
+      "point": [40.76083, 29.9205]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Hisar–liman inişi",
+      "points": [
+        [40.7688, 29.91935],
+        [40.7679, 29.91964],
+        [40.76692, 29.92049],
+        [40.76552, 29.92077],
+        [40.76456, 29.92001],
+        [40.76334, 29.92031],
+        [40.762, 29.9203]
+      ],
+      "sources": [ "pazar", "kale" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "İskele çarşısı",
+      "points": [
+        [40.76241, 29.91809],
+        [40.76262, 29.9203],
+        [40.76273, 29.92113],
+        [40.76372, 29.92267],
+        [40.76352, 29.92703]
+      ],
+      "sources": [ "liman", "pazar" ],
+      "from": 1523,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "İçkale çevresi",
+      "points": [
+        [40.76934, 29.91815],
+        [40.76862, 29.91803],
+        [40.76802, 29.91842],
+        [40.76794, 29.91994],
+        [40.76924, 29.92077],
+        [40.7701, 29.92067],
+        [40.77018, 29.91914],
+        [40.76934, 29.91815]
+      ],
+      "sources": [ "kale", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ]
+}

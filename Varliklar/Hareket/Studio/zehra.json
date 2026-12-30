@@ -1,0 +1,15 @@
+{
+  "asset": "zehra",
+  "source_model_id": "01a2c6fa-e5d5-71ad-8c33-b57cfefd141a",
+  "export_id": "01a2c6fb-5da0-74e7-b528-8194711cea42",
+  "task_id": "01a2c6fb-3d29-7f15-a9f3-79bbffe944e1",
+  "bytes": 2468416,
+  "sha256": "6c450daed4963dfc4607e4ad55675d7b09b8c06de3bbb6f7515daa4c86273f5b",
+  "triangles": 11698,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

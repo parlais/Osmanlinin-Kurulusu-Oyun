@@ -1,0 +1,15 @@
+{
+  "asset": "spear",
+  "source_model_id": "01a2c58b-1876-7ce8-95b9-c489b3a1b08f",
+  "export_id": "01a2c58b-9869-70f8-ac9f-8fc545848b47",
+  "task_id": "01a2c58b-985d-7ce7-a9fe-82db5c8dd415",
+  "bytes": 5514132,
+  "sha256": "ffee4e2c52307199769e0b97aef31bee12681204d8fb88134a84d9232149ff4a",
+  "triangles": 11512,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

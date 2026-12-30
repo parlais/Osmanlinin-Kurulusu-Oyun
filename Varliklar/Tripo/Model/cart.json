@@ -1,0 +1,15 @@
+{
+  "asset": "cart",
+  "source_model_id": "01a2c57d-8c66-776b-ac23-150404d01a55",
+  "export_id": "01a2c57d-a9b9-709c-9a83-00391ff121a3",
+  "task_id": "01a2c57d-a9ae-749d-aad0-dbe64e61c625",
+  "bytes": 5377512,
+  "sha256": "35b07aa4778ab83552dc2a04cad9efffeda8335e7ab274ccd70e1adc26f4a55d",
+  "triangles": 11394,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

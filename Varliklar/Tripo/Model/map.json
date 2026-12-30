@@ -1,0 +1,15 @@
+{
+  "asset": "map",
+  "source_model_id": "01a2c5c7-2de5-74fc-9a6e-81d356f51c50",
+  "export_id": "01a2c5c7-6e02-7ef3-ad4e-2c6c9a402d80",
+  "task_id": "01a2c5c7-6df7-7e63-be63-65c37478d61a",
+  "bytes": 6981064,
+  "sha256": "d9c1d0807bd044ef53111be0f435f1a25dbda0b051237dc1d8e8ad181c9276d5",
+  "triangles": 11826,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

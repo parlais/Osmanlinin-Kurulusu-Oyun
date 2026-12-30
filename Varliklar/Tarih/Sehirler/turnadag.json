@@ -1,0 +1,140 @@
+{
+  "id": "turnadag",
+  "name": "Turnadağ ve Göksun",
+  "center": [37.8882, 36.77],
+  "epochs": [
+    {
+      "year": 1515,
+      "label": "13 Haziran · Ördekli ve Turnadağ",
+      "focus": "ordekli",
+      "scene": "turnadag"
+    }
+  ],
+  "note": "13 Haziran 1515’teki Ördekli karşılaşması ve Turnadağ’a çekilme, kaynaklarda farklı yer tarifleriyle anlatılır. Dulkadir beyinin hazinesini taşıttığı dağ ile orduların ilk karşılaştığı yer aynı nokta sayılmadı.",
+  "method": {
+    "note": "Göksun, Elbistan, Andırın ve Çuhadarlı güncel yer dayanaklarıdır. Geçit simgesi Göksun–Andırın tarifini, hazine simgesi sefer haritasındaki Göksun–Elbistan yorumunu gösterir. Çarpışma hattı, kaçış yolu veya gizli deponun kesin yeri belirlenmedi."
+  },
+  "sources": [
+    {
+      "id": "tdv",
+      "title": "TDV İslâm Ansiklopedisi · Dulkadıroğulları",
+      "url": "https://islamansiklopedisi.org.tr/dulkadirogullari",
+      "note": "13 Haziran 1515 tarihli Ördekli karşılaşması için Göksun–Andırın tarifi."
+    },
+    {
+      "id": "tez",
+      "title": "İstanbul Üniversitesi · Dulkadir Beylerbeyliği’nin Teşekkülü",
+      "url": "https://nek.istanbul.edu.tr/ekos/TEZ/26055.pdf",
+      "note": "Hazine ve hane halkının dağa çıkarılması, Göksun–Andırın yorumu, Turnadağ yer adının farklı kullanımı ve Gökçebel’deki mezar rivayeti."
+    },
+    {
+      "id": "maras",
+      "title": "Osmanlı Dönemi Maraş’ın İdarî Tarihinde Dulkadirli ve Bayezidli İdareciler",
+      "url": "https://turuz.com/storage/Turkologi-4-2020/0533_Osmanli_Donemi_Marashin_Idari_Tarixinde_Dulqedirli_Ve_Beyazidli_Idarechiler_-177-1850_2013_320s.pdf",
+      "note": "Göksun–Elbistan arasına yerleştirilen Ördekli anlatısı ve Çuhadarlı görüşü."
+    },
+    {
+      "id": "goksun",
+      "title": "Göksun Belediyesi · Göksun Tarihi",
+      "url": "https://www.goksun.bel.tr/tr/goksun-tarihi",
+      "note": "Ördekli’den Turnadağ’a çekilme anlatısı, Gökçebel ve Çuhadarlı’nın geç yerleşim tarihi."
+    },
+    {
+      "id": "andirin",
+      "title": "Andırın · Coğrafya kaydı",
+      "url": "https://harita.org/kahramanmaras/andirin",
+      "note": "İlçenin bugünkü merkezinin yaklaşık konumu."
+    },
+    {
+      "id": "cuhadar",
+      "title": "Çuhadarlı · Yerleşim kaydı",
+      "url": "https://koyumuz.com.tr/mahalle/kahramanmaras/cuhadarli-andirin",
+      "note": "Çuhadarlı’nın güncel merkezi, Gökçebel yöresi için dayanak."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yerleşim merkezlerinin WGS84 koordinatları Overpass yer kayıtlarından alındı. Tarihî yerleşim sınırları ve yapıları bu noktalardan çıkarılamaz."
+    }
+  ],
+  "places": [
+    {
+      "id": "goksun",
+      "name": "Göksun",
+      "point": [38.021313, 36.494563],
+      "model": "town",
+      "from": null,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kaynakların her iki yer tarifinde de geçen merkez. İlçe merkezindeki ortak yerleşim simgesi dönemin yapılarını ve mahalle sınırlarını belirlemez.",
+      "sources": [ "tdv", "tez", "maras", "osm" ],
+      "yaw": 0,
+      "osm": "node/259835597"
+    },
+    {
+      "id": "elbistan",
+      "name": "Elbistan",
+      "point": [38.202229, 37.190301],
+      "model": "town",
+      "from": null,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Göksun’un doğusunda Dulkadir ülkesinin önemli merkezlerinden biri. Çarpışmayı Göksun ile Elbistan arasına yerleştiren görüşün doğu ucudur.",
+      "sources": [ "tdv", "maras", "osm" ],
+      "yaw": 0,
+      "osm": "node/258386910"
+    },
+    {
+      "id": "andirin",
+      "name": "Andırın çevresi",
+      "point": [37.575017, 36.355248],
+      "model": null,
+      "from": null,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "TDV’nin ve İstanbul Üniversitesi çalışmasının Ördekli’yi tarif ederken kullandığı güney yönü. Bugünkü ilçe merkezi savaş alanı değildir.",
+      "sources": [ "tdv", "tez", "andirin" ],
+      "yaw": 0
+    },
+    {
+      "id": "ordekli",
+      "name": "Ördekli · Güney yönü",
+      "point": [37.798165, 36.424906],
+      "model": "pass",
+      "from": 1515,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Göksun–Andırın tarifi için iki güncel ilçe merkezinin orta yerinde bir simge var. Burası ölçülmüş bir geçit noktası değildir. Ördekli’yi doğuda arayan çalışmalar da bulunur.",
+      "sources": [ "tdv", "tez", "maras", "andirin", "osm" ],
+      "yaw": 0.31
+    },
+    {
+      "id": "hazine",
+      "name": "Turnadağ · Dulkadir hazinesi",
+      "point": [38.108, 36.84],
+      "model": "turnadag-hazine",
+      "from": 1515,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Alâüddevle Bey’in hazinesini ve hane halkını dağa götürttüğü anlatılır. Çadır ve sandıklar, sefer haritasının Göksun–Elbistan aralığındaki temsilî noktasına kondu. Saklama yeri bilinmiyor.",
+      "sources": [ "tez", "maras", "goksun", "osm" ],
+      "yaw": -0.9
+    },
+    {
+      "id": "gokcebel",
+      "name": "Gökçebel · Mezar rivayeti",
+      "point": [37.5611, 36.4571],
+      "model": null,
+      "from": 1515,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Alâüddevle’ye atfedilen mezarlardan biri Gökçebel yamaçlarında aranır. İşaret yakındaki Çuhadarlı yerleşiminin güncel konumudur. Köy daha geç kurulduğu için burada köy veya türbe modeli yoktur.",
+      "sources": [ "tez", "goksun", "cuhadar" ],
+      "yaw": 0
+    }
+  ],
+  "roads": [],
+  "rivers": [],
+  "walls": []
+}

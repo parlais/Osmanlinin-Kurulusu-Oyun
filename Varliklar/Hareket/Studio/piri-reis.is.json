@@ -1,0 +1,27 @@
+{
+  "id": "piri-reis",
+  "source": "01a2c5ce-03f7-799f-b857-8f117fb63ff7",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c710-7c4a-7b49-9d21-b26d2b4ca39a"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c710-9a50-7e65-aad0-29ea96cf6902"
+    },
+    {
+      "name": "run",
+      "task": "01a2c710-aba5-7e33-a483-e1e453c303c1"
+    },
+    {
+      "name": "look_around",
+      "task": "01a2c710-bc33-751d-8361-32f5b12ee2d0"
+    }
+  ],
+  "model": "01a2c710-7983-79a8-b0a7-c8eb72eb7cd0",
+  "rig": "01a2c710-414d-725b-a525-962854f72c2d",
+  "task": "01a2c710-dea6-7beb-a901-c32e8cf6abf3",
+  "export": "01a2c711-01e1-75f1-ae32-43ad39c2d7ea",
+  "sha256": "9e388e0bc8a521504cf8306861d9b9ebc2f0094c0d3ef34e4e4ed24009048a3e"
+}

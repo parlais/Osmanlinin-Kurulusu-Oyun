@@ -1,0 +1,122 @@
+{
+  "id": "dimbos",
+  "name": "Dimbos",
+  "center": [40.2304, 29.4356],
+  "epochs": [
+    {
+      "year": 1303,
+      "label": "Yenişehir–Bursa hattı",
+      "focus": "bogaz",
+      "scene": "dimbos"
+    }
+  ],
+  "note": "Savaşın yeri için Halil İnalcık’ın tarihî coğrafya yorumunu izledik. Haritadaki köyler güncel merkezlerine oturur. Tekfurların izlediği hat, anlatıda adı geçen menzilleri birleştiren yaklaşık bir çizgidir.",
+  "sources": [
+    {
+      "id": "osman",
+      "title": "TDV • Osman I",
+      "url": "https://islamansiklopedisi.org.tr/osman-i",
+      "note": "Koyunhisar, Erdoğan köyü ve Dimbos Boğazı."
+    },
+    {
+      "id": "inalcik",
+      "title": "Halil İnalcık • Osmanlı Beyliği’nin kurucusu Osman Beg",
+      "url": "https://www.belleten.gov.tr/eng/full-text/2716/tur",
+      "note": "İki Koyunhisarı’nın ayrımı, 1303 savaşı ve yörenin topografyası."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "yenisehir",
+      "name": "Yenişehir ovası",
+      "point": [40.262632, 29.652195],
+      "model": "town",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Osman’ın menzili için bugünkü Yenişehir merkezi alındı. Yapıların dağılımı temsilî.",
+      "sources": [ "osman", "inalcik", "osm" ],
+      "yaw": 0.15,
+      "osm": "node/168586664"
+    },
+    {
+      "id": "koyunhisar",
+      "name": "Koyunhisar",
+      "point": [40.259596, 29.488015],
+      "model": "camp",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yenişehir ovasında karşılaşmanın başladığı yer olarak anılan köy. Yalakova’daki Koyunhisar’dan ayrı bir yerdir.",
+      "sources": [ "inalcik", "osm" ],
+      "yaw": 0.1,
+      "osm": "node/2285600170"
+    },
+    {
+      "id": "bogaz",
+      "name": "Dimbos Boğazı",
+      "point": [40.205557, 29.363933],
+      "model": "pass",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Eski adı Dimbos olan Erdoğan köyünün merkezi dayanak alındı. Çarpışmanın dar geçitteki kesin noktası bilinmiyor.",
+      "sources": [ "osman", "inalcik", "osm" ],
+      "yaw": -0.36,
+      "osm": "node/269415283"
+    },
+    {
+      "id": "kestel",
+      "name": "Kestel",
+      "point": [40.200754, 29.21287],
+      "model": "tower",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kestel tekfuru, Osman’a karşı birleşen güçler arasında anılır. Simge Kestel yerleşimini gösterir.",
+      "sources": [ "osman", "osm" ],
+      "yaw": 0.04,
+      "osm": "node/8365595104"
+    }
+  ],
+  "water": [],
+  "waterLabels": [],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Yenişehir’den geçide",
+      "points": [
+        [40.262632, 29.652195],
+        [40.2634, 29.574],
+        [40.259596, 29.488015],
+        [40.237, 29.452],
+        [40.22, 29.401],
+        [40.205557, 29.363933]
+      ],
+      "sources": [ "osman", "inalcik" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Bursa yönü",
+      "points": [
+        [40.205557, 29.363933],
+        [40.21, 29.321],
+        [40.211, 29.2803],
+        [40.200754, 29.21287]
+      ],
+      "sources": [ "osman", "inalcik" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": []
+}

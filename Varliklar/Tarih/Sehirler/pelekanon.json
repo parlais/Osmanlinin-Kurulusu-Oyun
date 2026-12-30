@@ -1,0 +1,150 @@
+{
+  "id": "pelekanon",
+  "name": "Pelekanon",
+  "center": [40.767, 29.409],
+  "epochs": [
+    {
+      "year": 1329,
+      "label": "Körfez kıyısında karşılaşma",
+      "focus": "yamac",
+      "scene": "pelekanon"
+    }
+  ],
+  "note": "Darıca ile Eskihisar arasındaki kıyı, muharebe için önerilen alanlardan biridir. Kaleler sabit dayanaklardır. Savaş işareti ve yaklaşma hattı bölgesel bir yorumdur. Birliklerin bulunduğu kesin noktalar bilinmiyor.",
+  "sources": [
+    {
+      "id": "savas",
+      "title": "Kocaeli Ansiklopedisi • Pelekanon Savaşı",
+      "url": "https://www.kocaeliansiklopedisi.com/Default/MaddeDetay/1239",
+      "note": "Eskihisar’ın yaklaşık iki kilometre batısına ilişkin görüş."
+    },
+    {
+      "id": "kale",
+      "title": "Kocaeli Ansiklopedisi • Eskihisar",
+      "url": "https://kocaeliansiklopedisi.com/Default/MaddeDetay/429",
+      "note": "Bizans kalesi ve körfez kıyısının tarihî coğrafyası."
+    },
+    {
+      "id": "darica",
+      "title": "Kocaeli Ansiklopedisi • Darıca Kalesi",
+      "url": "https://www.kocaeliansiklopedisi.com/Default/MaddeDetay/310",
+      "note": "Komnenoslar dönemi ve sonrasına tarihlendirme."
+    },
+    {
+      "id": "orhan",
+      "title": "TDV • Orhan",
+      "url": "https://islamansiklopedisi.org.tr/orhan",
+      "note": "İznik’in kuşatılması ve savaşın seyri."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "darica",
+      "name": "Darıca Kalesi",
+      "point": [40.75754, 29.384098],
+      "model": "darica-castle",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kale parkının çevresi. Bugün kule parçaları kalan Bizans kalesinin başlangıç tarihi kesin olarak bilinmiyor.",
+      "sources": [ "darica", "osm" ],
+      "yaw": -0.22,
+      "osm": "way/544746445"
+    },
+    {
+      "id": "eskihisar",
+      "name": "Eskihisar Kalesi",
+      "point": [40.771004, 29.432045],
+      "model": "eskihisar",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Körfez kıyısına bakan Bizans kalesi. Savaşın olası yeri için bir coğrafi dayanak.",
+      "sources": [ "kale", "osm" ],
+      "yaw": 0.19,
+      "osm": "way/372680297"
+    },
+    {
+      "id": "yamac",
+      "name": "Pelekanon yamaçları",
+      "point": [40.7719, 29.4086],
+      "model": "camp",
+      "from": 1329,
+      "to": 1330,
+      "accuracy": "temsili",
+      "note": "Bir araştırma görüşü karşılaşmayı Eskihisar’ın yaklaşık 2 km batısındaki yamaçlara koyar. Çadırlar muharebenin simgesidir.",
+      "sources": [ "savas", "orhan", "kale" ],
+      "yaw": -0.35
+    },
+    {
+      "id": "ova",
+      "name": "Kıyı düzlüğü",
+      "point": [40.766, 29.403],
+      "model": "flag",
+      "from": 1329,
+      "to": 1330,
+      "accuracy": "temsili",
+      "note": "Körfez ile sırtlar arasındaki manevra alanı. Kesin ordugâh ve cephe hattı gösterilmiyor.",
+      "sources": [ "savas", "orhan" ],
+      "yaw": 0.05
+    }
+  ],
+  "water": [
+    [
+      [40.751, 29.319],
+      [40.7548, 29.3593],
+      [40.75733, 29.36422],
+      [40.75719, 29.37108],
+      [40.75544, 29.38086],
+      [40.75436, 29.38474],
+      [40.75479, 29.38594],
+      [40.75201, 29.38759],
+      [40.7553, 29.39288],
+      [40.75832, 29.39729],
+      [40.7628, 29.4046],
+      [40.76493, 29.4146],
+      [40.76565, 29.41802],
+      [40.7662, 29.42276],
+      [40.76884, 29.4278],
+      [40.76945, 29.43188],
+      [40.76888, 29.439],
+      [40.76958, 29.44373],
+      [40.7683, 29.44987],
+      [40.7713, 29.472],
+      [40.755, 29.512],
+      [40.7, 29.512],
+      [40.7, 29.319]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "İzmit Körfezi",
+      "point": [40.757, 29.416]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Kıyıdan yaklaşma yönü",
+      "points": [
+        [40.75754, 29.384098],
+        [40.75886, 29.39236],
+        [40.76275, 29.39883],
+        [40.766, 29.403],
+        [40.7683, 29.40638],
+        [40.7719, 29.4086]
+      ],
+      "sources": [ "savas", "orhan" ],
+      "from": 1329,
+      "to": 1330,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": []
+}

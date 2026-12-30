@@ -1,0 +1,580 @@
+{
+  "id": "viyana",
+  "name": "Viyana",
+  "center": [48.20869, 16.37058],
+  "epochs": [
+    {
+      "year": 1529,
+      "label": "Viyana kuşatması",
+      "focus": "karintiya",
+      "scene": "viyana"
+    }
+  ],
+  "note": "1529 kuşatmasında Viyana’nın Ortaçağ suru, kent kapıları ve Tuna’nın kent kolu. Niklas Meldeman’ın 1530 baskısı ile 1547 planlarında görülen farklı evreler ayrıldı. Noktalar güncel izlerden, eksik surlar ve sokaklar tarihî tariflerden türetildi. Simge yönleri yaklaşık. 1280 daha eski yerlerin oyun başlangıcıdır.",
+  "sources": [
+    {
+      "id": "meldeman",
+      "title": "Wien Museum • 1529 kuşatmasının panoraması",
+      "url": "https://sammlung.wienmuseum.at/objekt/125187-der-stadt-wien-belegerung-wie-die-auff-dem-hohen-sant-seffansthurn-allenthalben-gerings-um-die-gantze-stadt-zu-wasser-vnd-landt-mit-allen-dingen-anzusehen-gswest-ist",
+      "note": "Niklas Meldeman’ın 1530 tarihli ahşap baskısı. Stephansdom’dan bakışla kuşatma, kapılar ve nehir cephesi. Müze kaydı 125187. Perspektif ve simgelerden doğrudan mesafe ölçülmedi."
+    },
+    {
+      "id": "plan",
+      "title": "Wien Museum • Viyana planı, 1547–1552",
+      "url": "https://sammlung.wienmuseum.at/objekt/46887-gedruckter-plan-der-inneren-stadt-154752",
+      "note": "Kuşatma sonrasına ait baskı. Kalıcı sokakların yönü ve merkez karşılaştırıldı. Yenilenen istihkâmlar 1529’a taşınmadı."
+    },
+    {
+      "id": "kusatma",
+      "title": "Wien Geschichte Wiki • Birinci Osmanlı Kuşatması",
+      "url": "https://www.geschichtewiki.wien.gv.at/Erste_T%C3%BCrkenbelagerung_(1529)",
+      "note": "27 Eylül–14 Ekim 1529 arasındaki kuşatma, savunma ve Ortaçağ surları."
+    },
+    {
+      "id": "ring",
+      "title": "Wien Geschichte Wiki • Ringmauer",
+      "url": "https://www.geschichtewiki.wien.gv.at/Ringmauer",
+      "note": "Güncel sokaklarla eşleştirilen eski sur hattı. Löwelstraße, Mölker Steig, Salzgries, Stubenbastei, Seilerstätte ve Hofburg yönleri."
+    },
+    {
+      "id": "su",
+      "title": "Water History • XVI. yüzyılda Viyana ve Tuna",
+      "url": "https://link.springer.com/article/10.1007/s12685-013-0077-z",
+      "note": "Tuna’nın kollarındaki kaymalar ve Unterer Werd adasının konumu. Kent kolu bugünkü Donaukanal doğrultusunda yorumlandı."
+    },
+    {
+      "id": "wien",
+      "title": "Wien Geschichte Wiki • Wienfluss",
+      "url": "https://www.geschichtewiki.wien.gv.at/Wienfluss",
+      "note": "Kentin güney ve doğusundaki Wien deresinin tarihsel değişimi. Kıyı düzenlemelerinden önceki yatak yaklaşık gösterilir."
+    },
+    {
+      "id": "katedral",
+      "title": "Wien Geschichte Wiki • Stephansdom",
+      "url": "https://www.geschichtewiki.wien.gv.at/Stephansdom",
+      "note": "Ortaçağ katedrali, kuleler ve XVI. yüzyıl. 1529 görünümü için Meldeman baskısıyla birlikte ele alındı."
+    },
+    {
+      "id": "burg",
+      "title": "Wien Geschichte Wiki • Schweizerhof",
+      "url": "https://www.geschichtewiki.wien.gv.at/Schweizerhof",
+      "note": "Eski iç kalenin dört köşesi. 1490’da hasar alan kuzey kulesinin üstü kesildi, kule 1549’da yeniden yükseltildi."
+    },
+    {
+      "id": "karintiya",
+      "title": "Wien Geschichte Wiki • Kärntnertor",
+      "url": "https://www.geschichtewiki.wien.gv.at/K%C3%A4rntnertor",
+      "note": "Ortaçağ kapısının yeri Kärntner Straße 51 ve Walfischgasse 2 hizasındaydı. 1529’da çarpışmalar burada yoğunlaştı."
+    },
+    {
+      "id": "kule",
+      "title": "Wien Geschichte Wiki • Kärntner Turm",
+      "url": "https://www.geschichtewiki.wien.gv.at/K%C3%A4rntner_Turm",
+      "note": "Kapının yanındaki savunma kulesi ve 1529 kuşatma hasarı."
+    },
+    {
+      "id": "iskoc",
+      "title": "Wien Geschichte Wiki • Schottentor",
+      "url": "https://www.geschichtewiki.wien.gv.at/Schottentor",
+      "note": "İlk kapı bugünkü Schottengasse 2 ile 3A’nın Mölker Steig ve Helferstorferstraße köşeleri arasındaydı."
+    },
+    {
+      "id": "manastir",
+      "title": "Wien Geschichte Wiki • Schottenkirche",
+      "url": "https://www.geschichtewiki.wien.gv.at/Schottenkirche",
+      "note": "Önceki manastır kilisesinin 1317 civarında onarımı, 1443 depremi ve 1638–1648 yeniden yapımı."
+    },
+    {
+      "id": "rupert",
+      "title": "Wien Geschichte Wiki • Ruprechtskirche",
+      "url": "https://www.geschichtewiki.wien.gv.at/Ruprechtskirche",
+      "note": "Romanesk tek nefli yapı, Ortaçağ değişiklikleri ve günümüze gelen duvar parçaları."
+    },
+    {
+      "id": "stuben",
+      "title": "Wien Geschichte Wiki • Stubentor",
+      "url": "https://www.geschichtewiki.wien.gv.at/Stubentor",
+      "note": "Wollzeile sonundaki eski kapının işaretlenmiş izi. Kapı ve kule 1563’te kaldırıldı."
+    },
+    {
+      "id": "widmer",
+      "title": "Wien Geschichte Wiki • Widmertor",
+      "url": "https://www.geschichtewiki.wien.gv.at/Widmertor",
+      "note": "Heldenplatz ile In der Burg arasındaki üçlü geçişte temel ve kapı yan duvarları saptandı. Eski kapının toplam genişliği 26 m."
+    },
+    {
+      "id": "krause",
+      "title": "H. Krause • Viyana’nın Ortaçağ surları ve geçitleri",
+      "url": "https://macau.uni-kiel.de/servlets/MCRFileNodeServlet/macau_derivate_00002516/Krause_Dissertation_Stadtbefestigung_Wien.pdf",
+      "note": "Tezin 5.1 numaralı ekindeki Die mittelalterliche Stadtmauer von Wien (2013), basılı s. 84–86. Widmertor temelleri bugünkü saray geçidinin altında bulunmuştur. Stubentor ve Schottentor için kule ölçüleri ayrıca tartışılır."
+    },
+    {
+      "id": "kirmizi",
+      "title": "Wien Geschichte Wiki • Roter Turm",
+      "url": "https://www.geschichtewiki.wien.gv.at/Rotenturmtor",
+      "note": "1288’de kayda geçen kapı kulesi, Rotenturmstraße ve eski köprü yaklaşımı."
+    },
+    {
+      "id": "kopru",
+      "title": "Wien Geschichte Wiki • Schlagbrücke",
+      "url": "https://www.geschichtewiki.wien.gv.at/Schlagbr%C3%BCcke",
+      "note": "Bugünkü Schwedenbrücke çevresindeki eski nehir geçişi. Tam köprü ekseni ve ayakları yaklaşık."
+    },
+    {
+      "id": "minoriten",
+      "title": "Wien Geschichte Wiki • Minoritenkirche",
+      "url": "https://www.geschichtewiki.wien.gv.at/Minoritenkirche",
+      "note": "XIV. yüzyıl yenilemesi ve 1529’da kaybedilen kule külahı."
+    },
+    {
+      "id": "maria",
+      "title": "Wien Geschichte Wiki • Maria am Gestade",
+      "url": "https://www.geschichtewiki.wien.gv.at/Maria_am_Gestade",
+      "note": "Tuna koluna bakan yamaçtaki kilise ve tarih boyunca değişen adları."
+    },
+    {
+      "id": "pazar",
+      "title": "Wien Geschichte Wiki • Hoher Markt",
+      "url": "https://www.geschichtewiki.wien.gv.at/Hoher_Markt",
+      "note": "Ana pazarın ilk bilinen kaydı 1233."
+    },
+    {
+      "id": "yeni",
+      "title": "Wien Geschichte Wiki • Neuer Markt",
+      "url": "https://www.geschichtewiki.wien.gv.at/Neuer_Markt",
+      "note": "1234’te anılan ikinci pazar alanı."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "WGS84 konumları, kalıntılar ve akarsu izleri güncel haritadan alındı. Adlar, kullanım tarihleri ve eksik kesimler tarihî kaynaklara göre yorumlandı."
+    }
+  ],
+  "places": [
+    {
+      "id": "stefan",
+      "name": "Aziz Stephan Katedrali",
+      "point": [48.208493, 16.373169],
+      "model": "stephansdom",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Stephansdom’un yüksek güney kulesi kuşatma baskısının bakış noktasıdır. Kuzey kulesi 1529’da yarımdı. Geç dönem külahı eklenmedi.",
+      "sources": [ "katedral", "meldeman", "osm" ],
+      "yaw": -2.18,
+      "osm": "way/212496461"
+    },
+    {
+      "id": "burg",
+      "name": "Hofburg • Eski Kale",
+      "point": [48.206891, 16.365827],
+      "model": "hofburg",
+      "from": 1300,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bugünkü Schweizerhof çevresindeki dört köşeli eski saray. Kuzey kulesi 1490’dan sonra kısaltılmış, 1549’da yeniden yükseltilmiştir. Geç dönem saray kanatları yoktur.",
+      "sources": [ "burg", "meldeman", "ring", "osm" ],
+      "yaw": -2.34,
+      "osm": "way/37675402"
+    },
+    {
+      "id": "karintiya",
+      "name": "Kärntnertor • güney kapısı",
+      "point": [48.203478, 16.370281],
+      "model": "karntnertor",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kärntner Straße ile Walfischgasse kesişimindeki eski kapı ve yanındaki kule. 1529’un ağır çarpışmalarından sonra kule onarıldı.",
+      "sources": [ "karintiya", "kule", "meldeman", "kusatma", "osm" ],
+      "yaw": -0.31
+    },
+    {
+      "id": "iskoc",
+      "name": "Schottentor • kuzeybatı kapısı",
+      "point": [48.21291, 16.36349],
+      "model": "schottentor",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İlk kuleli kapı Mölker Steig ile Schottengasse girişindeydi. İşaret eski köşeleri izler. Sonraki çağların aynı adlı kapısı farklı konumdadır.",
+      "sources": [ "iskoc", "krause", "ring", "osm" ],
+      "yaw": -2.66
+    },
+    {
+      "id": "schotten",
+      "name": "Schottenkirche • manastır kilisesi",
+      "point": [48.212014, 16.364985],
+      "model": "schottenkirche",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Freyung’daki eski manastır kilisesinin korosu 1443 depreminde hasar gördü. Barok dönemden önceki görünüm kısmen bilindiği için simge yaklaşık bir yorumdur.",
+      "sources": [ "manastir", "meldeman", "osm" ],
+      "yaw": -1.53,
+      "osm": "way/29469492"
+    },
+    {
+      "id": "rupert",
+      "name": "Aziz Rupert Kilisesi",
+      "point": [48.21199, 16.3744],
+      "model": "ruprechtskirche",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Ruprechtskirche nehir yönündeki yüksek kıyıdadır. Romanesk duvarlar ve sonraki Ortaçağ ekleri birlikte gösterildi.",
+      "sources": [ "rupert", "ring", "osm" ],
+      "yaw": -2.17,
+      "osm": "relation/11846800"
+    },
+    {
+      "id": "stuben",
+      "name": "Stubentor • doğu kapısı",
+      "point": [48.20756, 16.37904],
+      "model": "vienna-stuben-gate",
+      "from": 1300,
+      "to": 1563,
+      "accuracy": "yaklaşık",
+      "note": "Wollzeile’den Macaristan yoluna çıkan kapı. Kazıda kısmen saptanan kule yaklaşık 11,5 × 11,5 m olarak yorumlanır. Üst bölümler ve iki yandaki sur uzunlukları temsili.",
+      "sources": [ "stuben", "krause", "ring", "osm" ],
+      "yaw": 1.25
+    },
+    {
+      "id": "widmer",
+      "name": "Widmertor • kale geçidi",
+      "point": [48.2070074, 16.3650087],
+      "model": "vienna-widmer-gate",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kazılarda eski kapının izleri Heldenplatz ile In der Burg arasındaki geçidin altında bulundu. İşaret, bugünkü orta geçişin merkezindedir. Toplam en 26 m. Ahşap çıkma ile merdiven temsili.",
+      "sources": [ "widmer", "krause", "ring", "meldeman", "osm" ],
+      "yaw": -0.853,
+      "osm": "way/237726306"
+    },
+    {
+      "id": "kirmizi",
+      "name": "Roter Turm • Kızıl Kule",
+      "point": [48.21227, 16.37652],
+      "model": "vienna-roter-gate",
+      "from": 1288,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Tuna geçidinden gelen yolun kente vardığı kapı 1288’de kaydedildi. Dış yüzündeki kırmızı beyaz damalar ve sivri kiremit çatı yaklaşık 1490 tarihli tasvire dayanır.",
+      "sources": [ "kirmizi", "kopru", "osm" ],
+      "yaw": 2.62
+    },
+    {
+      "id": "maria",
+      "name": "Kıyıdaki Meryem Kilisesi",
+      "point": [48.212857, 16.370589],
+      "model": "vienna-maria",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Tuna yamacında, bugünkü adıyla Maria am Gestade. Dar nef ile koro birleşiminde 56 metrelik yedi kenarlı kule yükselir. 1529 hasarının ayrıntıları gösterilmedi.",
+      "sources": [ "maria", "su", "osm" ],
+      "yaw": -1.76,
+      "osm": "way/79614060"
+    },
+    {
+      "id": "minoriten",
+      "name": "Minoritenkirche",
+      "point": [48.209499, 16.363819],
+      "model": "vienna-minoriten",
+      "from": 1400,
+      "to": null,
+      "accuracy": "konum",
+      "note": "XIV. yüzyılda yenilenen manastır kilisesi. Üç batı kapısı ve orta koronun yerinde yükselen kule korunuyor. 1529’da külahı yıkılan kulenin kırık taşıyıcıları temsili.",
+      "sources": [ "minoriten", "kusatma", "osm" ],
+      "yaw": -1.97,
+      "osm": "way/305823756"
+    },
+    {
+      "id": "eski-pazar",
+      "name": "Hoher Markt • ana pazar",
+      "point": [48.210993, 16.372526],
+      "model": "vienna-hoher",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1233’te anılan ana pazar. Balık pazarı ile ekmek tezgâhları Ortaçağ kayıtlarından bilinir. Tezgâhlar meydandaki ticareti temsil eder.",
+      "sources": [ "pazar", "plan", "osm" ],
+      "yaw": -0.57,
+      "osm": "way/4952861"
+    },
+    {
+      "id": "yeni-pazar",
+      "name": "Neuer Markt • yeni pazar",
+      "point": [48.20589, 16.370387],
+      "model": "vienna-neuer",
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1234’te belgelenen ikinci pazar, tahıl ve un ticaretinin merkeziydi. Çuvallar, terazi ve tahıl arabası pazarın bir kesitini temsil eder.",
+      "sources": [ "yeni", "plan", "osm" ],
+      "yaw": 1.52,
+      "osm": "way/26154479"
+    }
+  ],
+  "water": [
+    [
+      [48.222, 16.36869],
+      [48.21991, 16.36923],
+      [48.21729, 16.37307],
+      [48.21389, 16.37583],
+      [48.21297, 16.37702],
+      [48.21228, 16.37914],
+      [48.2121, 16.38186],
+      [48.21253, 16.38438],
+      [48.21374, 16.38851],
+      [48.21362, 16.39271],
+      [48.21308, 16.39603],
+      [48.21224, 16.39585],
+      [48.21288, 16.39229],
+      [48.21294, 16.38845],
+      [48.21181, 16.38489],
+      [48.21153, 16.38193],
+      [48.21163, 16.37905],
+      [48.21255, 16.37665],
+      [48.21356, 16.37502],
+      [48.21664, 16.37243],
+      [48.21975, 16.36851],
+      [48.222, 16.36774],
+      [48.222, 16.36869]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Tuna • kent kolu",
+      "point": [48.21492, 16.37445]
+    },
+    {
+      "name": "Wien",
+      "point": [48.20054, 16.36738]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Wien deresi",
+      "points": [
+        [48.19574, 16.35491],
+        [48.19739, 16.36116],
+        [48.19932, 16.36499],
+        [48.20083, 16.368],
+        [48.20026, 16.37007],
+        [48.19989, 16.37379],
+        [48.20039, 16.37586],
+        [48.20269, 16.37876],
+        [48.20444, 16.38083],
+        [48.20682, 16.38274],
+        [48.20935, 16.38404],
+        [48.21131, 16.38447],
+        [48.21192, 16.38474]
+      ],
+      "sources": [ "su", "wien", "meldeman", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Sonraki kanal ve örtü düzenlemelerinden önceki açık dere için yaklaşık eksen.",
+      "width": 32
+    }
+  ],
+  "roads": [
+    {
+      "name": "Kärntner Straße • katedral yolu",
+      "points": [
+        [48.203478, 16.370281],
+        [48.20598, 16.37138],
+        [48.207951, 16.371854],
+        [48.20842, 16.37211]
+      ],
+      "sources": [ "karintiya", "katedral", "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Graben ve Kohlmarkt",
+      "points": [
+        [48.207951, 16.371854],
+        [48.20852, 16.37026],
+        [48.209419, 16.368503],
+        [48.208145, 16.366749]
+      ],
+      "sources": [ "plan", "meldeman", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Herrengasse ve Freyung",
+      "points": [
+        [48.208145, 16.366749],
+        [48.209368, 16.36597],
+        [48.211607, 16.364477],
+        [48.212054, 16.364162],
+        [48.21291, 16.36349]
+      ],
+      "sources": [ "plan", "iskoc", "manastir", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Eski kale girişi",
+      "points": [
+        [48.2070074, 16.3650087],
+        [48.2070713, 16.3651182],
+        [48.2070465, 16.3654886],
+        [48.207, 16.365556],
+        [48.206891, 16.365827]
+      ],
+      "sources": [ "widmer", "krause", "burg", "meldeman", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Saray ve Kohlmarkt",
+      "points": [
+        [48.208145, 16.366749],
+        [48.20791, 16.36611],
+        [48.2074614, 16.3657499],
+        [48.2070713, 16.3651182]
+      ],
+      "sources": [ "burg", "plan", "widmer", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Tuchlauben ve ana pazar",
+      "points": [
+        [48.209419, 16.368503],
+        [48.21006, 16.36976],
+        [48.21023, 16.37055],
+        [48.211261, 16.372036],
+        [48.21081, 16.37308],
+        [48.21028, 16.37454]
+      ],
+      "sources": [ "pazar", "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kızıl Kule yolu",
+      "points": [
+        [48.20887, 16.37257],
+        [48.209148, 16.372886],
+        [48.21028, 16.37454],
+        [48.210958, 16.375452],
+        [48.21227, 16.37652]
+      ],
+      "sources": [ "kirmizi", "kopru", "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Schlagbrücke • Tuna geçidi",
+      "points": [
+        [48.21227, 16.37652],
+        [48.21161, 16.37833],
+        [48.21157, 16.37871],
+        [48.21248, 16.37916],
+        [48.21409, 16.37984]
+      ],
+      "sources": [ "kopru", "kirmizi", "su", "osm" ],
+      "from": 1450,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Tuna kolunda bugünkü Schwedenbrücke çevresindeki tarihî geçişin şematik ekseni."
+    },
+    {
+      "name": "Wollzeile ve Stubentor",
+      "points": [
+        [48.209148, 16.372886],
+        [48.209647, 16.373491],
+        [48.208768, 16.375254],
+        [48.208029, 16.377449],
+        [48.20756, 16.37904]
+      ],
+      "sources": [ "stuben", "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Neuer Markt bağlantısı",
+      "points": [
+        [48.20598, 16.37138],
+        [48.20608, 16.37069],
+        [48.20551, 16.37042],
+        [48.20474, 16.3705]
+      ],
+      "sources": [ "yeni", "karintiya", "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Ringmauer • Ortaçağ kent suru",
+      "points": [
+        [48.21291, 16.36349],
+        [48.214357, 16.366387],
+        [48.21449, 16.36727],
+        [48.21403, 16.36897],
+        [48.21365, 16.3702],
+        [48.21325, 16.37153],
+        [48.21282, 16.37341],
+        [48.21257, 16.37531],
+        [48.21227, 16.37652],
+        [48.21161, 16.37833],
+        [48.21134, 16.38001],
+        [48.209676, 16.379956],
+        [48.208593, 16.379915],
+        [48.207932, 16.379378],
+        [48.20756, 16.37904],
+        [48.20698, 16.378436],
+        [48.20613, 16.377566],
+        [48.20583, 16.376],
+        [48.20523, 16.37475],
+        [48.20452, 16.37423],
+        [48.20316, 16.37305],
+        [48.20324, 16.37192],
+        [48.203478, 16.370281],
+        [48.20372, 16.36982],
+        [48.20393, 16.36859],
+        [48.20437, 16.36791],
+        [48.20516, 16.36697],
+        [48.20641, 16.36566],
+        [48.2070074, 16.3650087],
+        [48.20842, 16.3632],
+        [48.209325, 16.362405],
+        [48.21075, 16.36202],
+        [48.21122, 16.36149],
+        [48.21167, 16.36206],
+        [48.21208, 16.3627],
+        [48.21254, 16.36269],
+        [48.21291, 16.36349]
+      ],
+      "sources": [ "ring", "meldeman", "kusatma", "karintiya", "iskoc", "stuben", "widmer", "krause", "kirmizi", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yalnızca Ortaçağ çevrimi çizildi. Geçici toprak setler ve 1529 sonrası burçlar bu hattın parçası değildir."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "su", "osm", "meldeman" ],
+      "accuracy": "yaklaşık",
+      "note": "Burada görülen su, Tuna’nın kent ile Unterer Werd adası arasındaki koludur. Yatak bugünkü Donaukanal izinden yaklaşık geçirildi. XVI. yüzyılda yer değiştiren ana akım bu yakın görünümün dışındadır."
+    }
+  ]
+}

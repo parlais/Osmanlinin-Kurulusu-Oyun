@@ -1,0 +1,27 @@
+{
+  "id": "porter",
+  "source": "01a2c514-07d7-7ef9-aa2a-57f168349668",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6f2-7b38-7351-9eca-ea52ea0f1fcf"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6f2-8f6b-74a6-9522-9c489442dd14"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6f2-ad93-771a-8633-87d5b720e31b"
+    },
+    {
+      "name": "wait",
+      "task": "01a2c6f2-caa4-7cc3-b1ca-905e36ad473b"
+    }
+  ],
+  "model": "01a2c6f2-2b04-75b9-be05-bee740a7499d",
+  "rig": "01a2c6f1-207c-7261-ac0e-d9934e140442",
+  "task": "01a2c6f2-f387-7bb2-8554-715a014f496d",
+  "export": "01a2c6f3-1253-787d-adfd-e88bb0ba1678",
+  "sha256": "2432356c890bff033874e8298c378738528e00e3feb67582a84f8660f1f3ebb5"
+}

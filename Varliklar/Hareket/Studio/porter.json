@@ -1,0 +1,15 @@
+{
+  "asset": "porter",
+  "source_model_id": "01a2c6f2-2b04-75b9-be05-bee740a7499d",
+  "export_id": "01a2c6f3-1253-787d-adfd-e88bb0ba1678",
+  "task_id": "01a2c6f2-f387-7bb2-8554-715a014f496d",
+  "bytes": 2645100,
+  "sha256": "2432356c890bff033874e8298c378738528e00e3feb67582a84f8660f1f3ebb5",
+  "triangles": 11810,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

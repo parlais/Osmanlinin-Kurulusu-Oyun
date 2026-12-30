@@ -1,0 +1,27 @@
+{
+  "id": "haci-ivaz",
+  "source": "01a2c596-630b-7bc1-ad64-cbb7728ab417",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c709-40ca-7d3b-b2cf-90c585eeb46b"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c709-5148-7291-97ee-602917a883be"
+    },
+    {
+      "name": "run",
+      "task": "01a2c709-61aa-7236-a91f-58e0c45e9b69"
+    },
+    {
+      "name": "look_around",
+      "task": "01a2c709-7245-7d06-a352-c5c7a895f38a"
+    }
+  ],
+  "model": "01a2c709-2bf2-7cea-841c-5e3bd3c2c838",
+  "rig": "01a2c709-0591-7cb5-8905-92bf28798a6b",
+  "task": "01a2c709-82b9-778e-88a7-8c356ac9b35d",
+  "export": "01a2c709-aa96-79aa-98fc-8486a5c97280",
+  "sha256": "9ed30764bd17696cfdcf7c3342cee13d8862dc98c5d589396ca5107c9be9d5c3"
+}

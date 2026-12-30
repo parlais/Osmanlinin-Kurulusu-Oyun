@@ -1,0 +1,15 @@
+{
+  "asset": "seal",
+  "source_model_id": "01a2c5c9-f7ae-7c59-a068-8657599e86b3",
+  "export_id": "01a2c5ca-247a-7cfb-ac04-7520d4bfd33b",
+  "task_id": "01a2c5ca-2470-7b51-81bf-b76be861ec87",
+  "bytes": 7303840,
+  "sha256": "5e9c781ee2cd20a882f08b417bda420b26534659a1baf02d2285d3a8a346bb72",
+  "triangles": 11958,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

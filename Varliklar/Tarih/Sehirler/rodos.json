@@ -1,0 +1,860 @@
+{
+  "id": "rodos",
+  "name": "Rodos",
+  "center": [36.44528, 28.22735],
+  "epochs": [
+    {
+      "year": 1482,
+      "label": "Cem Sultan Rodos’ta",
+      "focus": "saray",
+      "scene": "rodos-elciler"
+    },
+    {
+      "year": 1522,
+      "label": "Rodos kuşatması",
+      "focus": "nikolaos",
+      "scene": "rodos"
+    },
+    {
+      "year": 1522.5,
+      "label": "Teslim sonrası",
+      "focus": "deniz",
+      "scene": "rodos"
+    }
+  ],
+  "note": "Cem Sultan’ın gelişinden 1522 kuşatmasına, şövalyelerin yukarı mahallesi ile liman çevresindeki aşağı kent. 1522’nin ikinci görünümü 20 Aralık teslimini izleyen geçişi anlatır. Tamiri süren surlar ve eski kıyı çizgisi yaklaşık gösterilir. Yönler girişlere göre tahmin edildi. Erken yapılar için 1280 oyun başlangıcıdır.",
+  "sources": [
+    {
+      "id": "cem",
+      "title": "TDV İslâm Ansiklopedisi • Cem Sultan",
+      "url": "https://islamansiklopedisi.org.tr/cem-sultan",
+      "note": "29 Temmuz 1482’de adaya varış ve Pierre d’Aubusson’un karşılama töreni. Geliş yeri belirli bir kapıyla özdeşleştirilmedi."
+    },
+    {
+      "id": "fetih",
+      "title": "TDV İslâm Ansiklopedisi • Rodos",
+      "url": "https://islamansiklopedisi.org.tr/rodos",
+      "note": "20 Aralık 1522 tarihli teslim, şövalyelerin 1 Ocak 1523’te adadan ayrılışı ve Osmanlı onarımları."
+    },
+    {
+      "id": "plan",
+      "title": "S. Mavroulis • Rodos’un tarihî tahkimatı",
+      "url": "https://ecpfe.oasp.gr/sites/default/files/files/18.Binder_02.EN.pdf",
+      "note": "Şekil 12.4, A. Gabriel’e göre 1480 ve 1522 kuşatmalarında savunma hatlarının gelişimi. Ana caddeler ile mahalle ayrımı s. 49–50."
+    },
+    {
+      "id": "sokak",
+      "title": "K. Manousou-Ntella • Rodos’un kent dokusu",
+      "url": "https://www.fethipasavakfi.com/publications/volume-2/writer/7-katerina-manousou-ntellas-digital-edition.pdf",
+      "note": "Şekil 3, XV. yüzyıl sonunda Ortaçağ kenti. Şekil 4 ile ana caddenin Osmanlı döneminde değişen işlevi karşılaştırılabilir."
+    },
+    {
+      "id": "portre",
+      "title": "BnF • Guillaume Caoursin, Rodos Limanı",
+      "url": "https://essentiels.bnf.fr/fr/image/9bf3d6bc-15c5-46a5-b87e-8fbd2fd36eb8-port-rhodes-menace-par-turcs-reception-compagnons-pres-fortifications",
+      "note": "XV. yüzyıl sonu el yazmasında liman ve savunma yapıları. Resimli anlatım ölçekli bir plan değildir."
+    },
+    {
+      "id": "gravur",
+      "title": "Royal Collection Trust • RCIN 721004",
+      "url": "https://militarymaps.rct.uk/ottoman-habsburg-wars-1521-1791/map-of-rhodes-1522-rodos-south-aegean-greece-36deg2259n-28deg1335e",
+      "note": "1522 kuşatmasını konu alan yaklaşık 1778–1797 tarihli baskı. Kuşatmadan yüzyıllar sonraki bu tasvirden mesafe ölçülmedi."
+    },
+    {
+      "id": "unesco",
+      "title": "UNESCO • Rodos Ortaçağ Kenti",
+      "url": "https://whc.unesco.org/en/list/493",
+      "note": "Şövalyeler Sokağı, tarikat konakları ve 1440–1489 yılları arasında inşa edilen büyük hastane."
+    },
+    {
+      "id": "sur",
+      "title": "Yunanistan Kültür Bakanlığı • Rodos surları",
+      "url": "https://odysseus.culture.gr/h/2/eh251.jsp?obj_id=20464",
+      "note": "1480 sonrasındaki kapatma ve hendek düzenlemeleri ile 1513–1521 arasında genişletilen batı ve güney kara surları."
+    },
+    {
+      "id": "liman",
+      "title": "Byzantine Rhodes • Rodos’un limanları",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/GreeceIslands/RhodesByzantine-Manoussou2021.pdf",
+      "note": "Tarihî kıyı değişimleri ve Naillac mendireğinde bulunan liman zincirinin sabit ucu. Limanda güncel dolgular çıkarıldı."
+    },
+    {
+      "id": "deniz",
+      "title": "Rodos’un erken tahkimatı, 1309–1480",
+      "url": "https://www.researchgate.net/publication/377983813_The_development_of_the_Early_Fortifications_of_the_Hospitaller_Town_of_Rhodes_1309-1480",
+      "note": "Şekil 13A ve metinde 1478’de tamamlanan Deniz Kapısı. Çift kuleli cephenin Avignon yakınlarındaki örneklerle ilişkisi."
+    },
+    {
+      "id": "saray",
+      "title": "Yunanistan Kültür Bakanlığı • Büyük Üstat Sarayı",
+      "url": "https://etickets.tap.gr/webengines/images/places/000000016/Palace_Grand_Master_en.pdf",
+      "note": "Üst katın XIX. yüzyıldaki kaybı ve 1937’den itibaren özgün planı değiştiren yeniden yapım."
+    },
+    {
+      "id": "hisar",
+      "title": "Güney Ege Bölgesi • Aziz Nikolaos Hisarı",
+      "url": "https://www.aegeanislands.gr/pois/rhodes-the-fortress-of-agios-nikolaos-saint-nicholas-en",
+      "note": "Mandraki girişindeki mendirekte XV. yüzyıl kulesi ve kuşatma sonrasında genişletilen savunma yapıları."
+    },
+    {
+      "id": "nikolaos",
+      "title": "Rhodes Reboot • Aziz Nikolaos tabyası",
+      "url": "https://rhodes-reboot.netlify.app/statements/story_30_t3.2.4_fort_st_nicholas_rhodes",
+      "note": "1464–1467 tarihli merkez kulesi ile 1481–1482’de çevresine eklenen tahkimatın ayrımı."
+    },
+    {
+      "id": "katedral",
+      "title": "Rodos Belediyesi • Panagia tou Kastrou",
+      "url": "https://www.rhodes.gr/tourist-guide/religious-monuments",
+      "note": "Bizans çekirdeği, üç nefli Gotik katedral ve Osmanlı dönemindeki Enderun Camii."
+    },
+    {
+      "id": "donusum",
+      "title": "F. Evliyaoğlu • Rodos kentindeki camiler ve mahalleler, Art-Sanat 17 (2022)",
+      "url": "https://dergipark.org.tr/tr/download/article-file/1746262",
+      "note": "San Giovanni ile Santa Maria del Castello ayrı yapılardır. S. 138–139’da Enderun adı, s. 143, G. 13’te A. Gabriel’in Rodos planından işlenen kent ve dönüştürülen kiliseler görülür."
+    },
+    {
+      "id": "amboise",
+      "title": "Rodos • Amboise Kapısı kitabeleri",
+      "url": "https://rhodes.dev.ibserver.gr/en/list1/puli-ampouaz",
+      "note": "Dış kapı kitabesi 1512 tarihini verir. Önündeki tahkimatın çöküp 1514’te onarımı ayrı bir evredir."
+    },
+    {
+      "id": "kopru",
+      "title": "Rhodes Reboot • Emery d’Amboise Kapısı",
+      "url": "https://rhodes-reboot.netlify.app/statements/story_02_t3.2.4_gate_of_emery_damboise_rhodes",
+      "note": "Hendek köprüsü, 1512 tarihli kitabe ve Aziz Antonius yönündeki iç kapılar."
+    },
+    {
+      "id": "melek",
+      "title": "Dodekanes • Melek Kulesi ve yel değirmenleri",
+      "url": "https://imrtreasures.gr/en/sight/angel-tower-and-windmills",
+      "note": "Değirmenler mendireğinin kuzey ucundaki kulenin inşası yaklaşık 1440–1454 arasına tarihlenir."
+    },
+    {
+      "id": "misafir",
+      "title": "Yunanistan Kültür Bakanlığı • Azize Katerina Misafirhanesi",
+      "url": "https://odysseus.culture.gr/h/2/eh251.jsp?obj_id=1749",
+      "note": "1391–1392’de kurulan misafirhane, denize açılan kapı ve 1516 tarihli arma."
+    },
+    {
+      "id": "onarim",
+      "title": "Rhodes Reboot • Azize Katerina Misafirhanesi",
+      "url": "https://rhodes-reboot.netlify.app/statements/story_21_t3.2.4_hospice_of_st_catherine_rhodes",
+      "note": "1480 kuşatmasındaki yıkım ile 1516 tarihli yeniden inşanın ayrımı."
+    },
+    {
+      "id": "merkez",
+      "title": "École française d’Athènes • Rodos Büyük Üstat Sarayı",
+      "url": "https://frankika.efa.gr/index.php/en/node/17275",
+      "note": "Bizans temelleri üzerindeki XIV. yüzyıl ana yapısı ve 1480–1481 hasarı sonrası çalışmalar."
+    },
+    {
+      "id": "kapi",
+      "title": "Rhodes Reboot • Aziz Yahya Kapısı",
+      "url": "https://rhodes-reboot.netlify.app/statements/story_37_t3.2.4_gate_of_st_john_rhodes",
+      "note": "1421–1521 arasında birkaç aşamada gelişen güney kapısı ve 1457 tarihli kitabe."
+    },
+    {
+      "id": "ticaret",
+      "title": "Rhodes Reboot • Şövalyelerin ticaret limanı",
+      "url": "https://rhodes-reboot.netlify.app/statements/story_23_t3.2.4_commercial_harbour_of_the_knights_hospitallers_rhodes",
+      "note": "Naillac, Deniz Kapısı ve Azize Katerina yönündeki ticaret cephesi. Deniz Kapısı’nın 1478’deki inşası ile 1487 kitabesi ayrılır."
+    },
+    {
+      "id": "naillac",
+      "title": "Rhodes Reboot • Naillac Kulesi",
+      "url": "https://rhodes-reboot.netlify.app/statements/story_26_t3.2.4_tower_of_naillac_rhodes",
+      "note": "Yaklaşık 1400 tarihli kule, liman girişinin savunması ve XIX. yüzyılda üst katın kaybı."
+    },
+    {
+      "id": "naillac-bicim",
+      "title": "Via Gallica • Naillac Kulesi",
+      "url": "https://viagallica.com/grece/lang_en/tour_naillac.htm",
+      "note": "Dört köşe kulesi, merkezî sekizgen gözetleme katı ve 46 m yüksekliğindeki bir yorum. Rhodes Reboot ölçülerdeki uyuşmazlığı kaydeder."
+    },
+    {
+      "id": "melek-govde",
+      "title": "Rhodes Reboot • Melek Kulesi",
+      "url": "https://rhodes-reboot.netlify.app/statements/story_25_t3.2.4_tower_of_france_rhodes",
+      "note": "XV. yüzyılın ortasındaki silindirik gövde ve gemi başı gibi öne çıkan savunma platformu."
+    },
+    {
+      "id": "borgo-plan",
+      "title": "Rhodes Reboot • Santa Maria del Borgo",
+      "url": "https://rhodes-reboot.netlify.app/statements/story_20_t3.2.4_our_lady_of_the_burgh_rhodes",
+      "note": "Üç çokgen apsis, çapraz tonozlar ve zamanla yıkıma ilişkin görüş. Belediye kılavuzunda 1522 kuşatma hasarı da olası görülür."
+    },
+    {
+      "id": "borgo-olcu",
+      "title": "Festival European Polyphony • Lady of the Burgum",
+      "url": "https://www.festivaleuropeanpolyphony.com/venues",
+      "note": "Geç XIV. ve erken XV. yüzyıla tarihlenen kilise için yaklaşık 30 × 14 m ölçü verilmiştir."
+    },
+    {
+      "id": "yeldegirmeni",
+      "title": "Rhodes Reboot • Değirmenler Mendireği",
+      "url": "https://rhodes-reboot.netlify.app/statements/story_22_t3.2.4_mole_of_the_mills_rhodes",
+      "note": "1480 tarihli anlatıda on üç değirmen kaydı. Yelken sayısı ve dönen ahşap çatı için yerel değirmen tipi kullanıldı."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "WGS84 konumları, kalıntılar ve akarsu izleri güncel haritadan alındı. Adlar, kullanım tarihleri ve eksik kesimler tarihî kaynaklara göre yorumlandı."
+    }
+  ],
+  "places": [
+    {
+      "id": "saray",
+      "name": "Büyük Üstat Sarayı",
+      "point": [36.445793, 28.224059],
+      "model": "rhodes-palace",
+      "from": 1309,
+      "to": 1522.5,
+      "accuracy": "yaklaşık",
+      "note": "Şövalye tarikatının idare merkezi. 1480 kuşatması ve 1481 depreminden sonra onarım gördü. Cem Sultan’ı karşılayan büyük üstat Pierre d’Aubusson’du.",
+      "sources": [ "cem", "merkez", "saray", "plan", "osm" ],
+      "yaw": -0.09,
+      "osm": "relation/7468393"
+    },
+    {
+      "id": "eski-saray",
+      "name": "Eski Büyük Üstat Sarayı",
+      "point": [36.445793, 28.224059],
+      "model": "rhodes-palace",
+      "from": 1522.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "20 Aralık’taki teslimle tarikatın yönetimi sona erdi. Sarayın XIX. yüzyılda yıkılan üst katının Ortaçağ biçimi yaklaşık gösterilir.",
+      "sources": [ "fetih", "merkez", "saray", "osm" ],
+      "yaw": -0.09,
+      "osm": "relation/7468393"
+    },
+    {
+      "id": "deniz",
+      "name": "Deniz Kapısı",
+      "point": [36.44404, 28.228237],
+      "model": "marine-gate",
+      "from": 1478,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Ticaret limanından aşağı kente açılan iki yuvarlak kuleli kapı 1478’de tamamlandı. 1487 tarihli kitabe daha sonra kondu.",
+      "sources": [ "deniz", "ticaret", "sokak", "osm" ],
+      "yaw": 2.05,
+      "osm": "way/157524050"
+    },
+    {
+      "id": "nikolaos",
+      "name": "Aziz Nikolaos Hisarı",
+      "point": [36.451174, 28.227973],
+      "model": "st-nicholas",
+      "from": 1467,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Mandraki mendireğinin ucundaki 1460’lar kulesi. 1480 kuşatmasının ardından 1481–1482’de dışına yeni bir tabya eklendi. İlk görünümde tabyanın bitiş aşaması yaklaşık.",
+      "sources": [ "hisar", "nikolaos", "portre", "osm" ],
+      "yaw": -0.79,
+      "osm": "relation/20444469"
+    },
+    {
+      "id": "katedral",
+      "name": "Santa Maria del Castello Katedrali",
+      "point": [36.445075, 28.227473],
+      "model": "rhodes-castle-church",
+      "from": 1309,
+      "to": 1522.5,
+      "accuracy": "konum",
+      "note": "Şövalyeler Sokağı’nın liman ucunda, Bizans yapısından dönüştürülen üç nefli Latin katedrali. Yerel adı Panagia tou Kastrou.",
+      "sources": [ "katedral", "donusum", "sokak", "osm" ],
+      "yaw": -1.6,
+      "osm": "way/157523943"
+    },
+    {
+      "id": "eski-katedral",
+      "name": "Eski katedral • Panagia tou Kastrou",
+      "point": [36.445075, 28.227473],
+      "model": "rhodes-castle-church",
+      "from": 1522.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Osmanlı döneminde önce Kanturi, sonra Enderun Camii adıyla anıldı. Dönüşümün günü bilinmediğinden teslim anına yeni bir minare veya cami biçimi eklenmedi.",
+      "sources": [ "donusum", "katedral", "fetih", "osm" ],
+      "yaw": -1.6,
+      "osm": "way/157523943"
+    },
+    {
+      "id": "hastane-insa",
+      "name": "Büyük Hastane inşaatı",
+      "point": [36.444712, 28.226622],
+      "model": "rhodes-hospital-site",
+      "from": 1440,
+      "to": 1489,
+      "accuracy": "konum",
+      "note": "Yapımına 1440’ta başlanan hastane, Cem Sultan 1482’de Rodos’a geldiğinde henüz bitmemişti. Avlu, iskele ve açık çatı makasları bu evreyi temsil eder.",
+      "sources": [ "unesco", "cem", "osm" ],
+      "yaw": 1.57,
+      "osm": "relation/2205969"
+    },
+    {
+      "id": "hastane",
+      "name": "Şövalyelerin Büyük Hastanesi",
+      "point": [36.444712, 28.226622],
+      "model": "rhodes-hospital",
+      "from": 1489,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1489’da biten avlulu hastane, Şövalyeler Sokağı’nın güneyinde yer alır. Günümüzde Arkeoloji Müzesi’dir.",
+      "sources": [ "unesco", "sokak", "osm" ],
+      "yaw": 1.57,
+      "osm": "relation/2205969"
+    },
+    {
+      "id": "amboise",
+      "name": "Amboise Kapısı",
+      "point": [36.445963, 28.222765],
+      "model": "amboise-gate",
+      "from": 1512,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kuru hendeğin uzun köprüsünden ulaşılan batı kapısı 1512 tarihlidir. Çöken toprak set 1514’te yeniden yapıldı.",
+      "sources": [ "amboise", "kopru", "sur", "osm" ],
+      "yaw": 2.98,
+      "osm": "way/422142928"
+    },
+    {
+      "id": "naillac",
+      "name": "Naillac Kulesi",
+      "point": [36.446329, 28.229559],
+      "model": "rhodes-naillac",
+      "from": 1400,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Yaklaşık 1400’de yapılan kule, zincirle kapatılan ticaret limanının batı ucunu koruyordu. Kaynaklar kule biçimi ve yüksekliğinde ayrılır. Burada köşe gözetleme kuleli dörtgen yorum kullanıldı.",
+      "sources": [ "liman", "naillac", "portre", "naillac-bicim", "osm" ],
+      "yaw": -1.62,
+      "osm": "way/266509202"
+    },
+    {
+      "id": "melek",
+      "name": "Melek Kulesi • Fransa Kulesi",
+      "point": [36.446046, 28.232777],
+      "model": "rhodes-angel",
+      "from": 1454,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Değirmenler mendireğinin deniz ucunu koruyan XV. yüzyıl kulesi. Silindirik gövdenin önündeki alçak savunma platformu gemi pruvası biçimindedir.",
+      "sources": [ "melek", "ticaret", "plan", "melek-govde", "osm" ],
+      "yaw": 3.11
+    },
+    {
+      "id": "yuhanna",
+      "name": "Aziz Yahya Kapısı",
+      "point": [36.440017, 28.228432],
+      "model": "rhodes-john-gate",
+      "from": 1457,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Aşağı kentin güney kapısı bugün Kızıl Kapı olarak da bilinir. 1457 tarihli iki kemerli geçit, 1522 öncesinde eklenen dış savunmalarla birlikte yorumlandı.",
+      "sources": [ "kapi", "plan", "sur", "osm" ],
+      "yaw": -0.09,
+      "osm": "way/1179766908"
+    },
+    {
+      "id": "katerina",
+      "name": "Azize Katerina Kapısı",
+      "point": [36.443834, 28.232114],
+      "model": "rhodes-catherine-gate",
+      "from": 1465,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Değirmenler mendireğine çıkan kapı 1465’ten itibaren yakındaki misafirhanenin adıyla kaydedildi. Kemer ve gözetleme çıkması temsili.",
+      "sources": [ "misafir", "melek", "ticaret", "onarim", "osm" ],
+      "yaw": 2.82,
+      "osm": "node/1201703424"
+    },
+    {
+      "id": "konuk-harabe",
+      "name": "Azize Katerina Misafirhanesi kalıntıları",
+      "point": [36.443126, 28.231298],
+      "model": null,
+      "from": 1480,
+      "to": 1516,
+      "accuracy": "yaklaşık",
+      "note": "1391–1392’de kurulan misafirhane 1480 kuşatmasında yıkıldı. İkinci yapının yerine göre işaretlendi.",
+      "sources": [ "misafir", "onarim", "osm" ],
+      "yaw": -1.55,
+      "osm": "way/157523989"
+    },
+    {
+      "id": "konuk",
+      "name": "Azize Katerina Misafirhanesi",
+      "point": [36.443126, 28.231298],
+      "model": "rhodes-hospice",
+      "from": 1516,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Ana caddenin doğu ucunda 1516’da yeniden yapılan misafirhane. Armalar bu inşa evresine aittir. Üst revak ve armaların bezemesi temsili.",
+      "sources": [ "misafir", "onarim", "sokak", "osm" ],
+      "yaw": -1.11,
+      "osm": "way/157523989"
+    },
+    {
+      "id": "borgo",
+      "name": "Santa Maria del Borgo",
+      "point": [36.442806, 28.230762],
+      "model": "rhodes-borgo",
+      "from": 1482,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Aşağı kentin üç nefli, üç apsisli Gotik kilisesi. 1522’de ne kadar zarar gördüğü tartışmalı olduğu için maket, teslim görünümünde de kuşatma öncesi örtüyü korur.",
+      "sources": [ "plan", "sokak", "katedral", "borgo-plan", "borgo-olcu", "osm" ],
+      "yaw": -1.58,
+      "osm": "way/135498592"
+    },
+    {
+      "id": "meydan",
+      "name": "Aziz Sebastian Meydanı",
+      "point": [36.443641, 28.228161],
+      "model": null,
+      "from": 1482,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Deniz Kapısı’nın iç tarafında aşağı kentin ticaret merkezi. Meydanın Ortaçağ’daki sınırları yaklaşık.",
+      "sources": [ "sokak", "ticaret", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "degirmenler",
+      "name": "Değirmenler mendireği",
+      "point": [36.44478, 28.232735],
+      "model": "rhodes-mills",
+      "from": 1482,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Ortaçağda yaklaşık 300 metrelik doğu mendireğinde on üç değirmen kaydedildi. Üç yel değirmeni diziden bir kesiti temsil eder. Tek tek yerleri bilinmiyor.",
+      "sources": [ "melek", "liman", "yeldegirmeni", "osm" ],
+      "yaw": -0.04
+    }
+  ],
+  "water": [
+    [
+      [36.39, 28.227],
+      [36.4258, 28.233],
+      [36.4294, 28.2349],
+      [36.4308, 28.2368],
+      [36.4322, 28.2381],
+      [36.4343, 28.2387],
+      [36.43625, 28.23865],
+      [36.43824, 28.23811],
+      [36.43966, 28.23674],
+      [36.44062, 28.23558],
+      [36.44088, 28.23468],
+      [36.44132, 28.23368],
+      [36.44187, 28.23324],
+      [36.44242, 28.23311],
+      [36.44333, 28.23305],
+      [36.4443, 28.23297],
+      [36.44523, 28.23301],
+      [36.44608, 28.23301],
+      [36.44645, 28.23281],
+      [36.44622, 28.23251],
+      [36.44542, 28.2324],
+      [36.44429, 28.23247],
+      [36.44405, 28.23194],
+      [36.44362, 28.23087],
+      [36.44346, 28.22994],
+      [36.44359, 28.2292],
+      [36.44393, 28.22867],
+      [36.44437, 28.22843],
+      [36.44491, 28.22793],
+      [36.4455, 28.22794],
+      [36.44617, 28.22833],
+      [36.4462, 28.22934],
+      [36.44629, 28.22973],
+      [36.4465, 28.22979],
+      [36.44667, 28.22954],
+      [36.44685, 28.22882],
+      [36.447, 28.22826],
+      [36.44798, 28.22817],
+      [36.44892, 28.22822],
+      [36.45084, 28.22825],
+      [36.45119, 28.22833],
+      [36.45143, 28.22826],
+      [36.45155, 28.22792],
+      [36.4514, 28.22763],
+      [36.45113, 28.22763],
+      [36.45085, 28.2278],
+      [36.44912, 28.22777],
+      [36.44834, 28.2277],
+      [36.44749, 28.22753],
+      [36.44703, 28.22719],
+      [36.44691, 28.22666],
+      [36.44702, 28.22607],
+      [36.44737, 28.22571],
+      [36.44836, 28.22532],
+      [36.44998, 28.22514],
+      [36.45138, 28.22515],
+      [36.45242, 28.22541],
+      [36.4531, 28.22578],
+      [36.45358, 28.22522],
+      [36.45406, 28.22424],
+      [36.45462, 28.22326],
+      [36.4558, 28.22219],
+      [36.4576, 28.22148],
+      [36.45822, 28.22077],
+      [36.45791, 28.21957],
+      [36.45632, 28.2192],
+      [36.45427, 28.21858],
+      [36.4532, 28.21755],
+      [36.45084, 28.21598],
+      [36.44711, 28.21284],
+      [36.4436, 28.20805],
+      [36.43413, 28.20047],
+      [36.4217, 28.1889],
+      [36.40945, 28.17],
+      [36.49, 28.17],
+      [36.49, 28.276],
+      [36.39, 28.276],
+      [36.39, 28.227]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Mandraki",
+      "point": [36.4492, 28.22651]
+    },
+    {
+      "name": "Ticaret limanı",
+      "point": [36.44485, 28.23061]
+    },
+    {
+      "name": "Akandia",
+      "point": [36.44344, 28.23552]
+    },
+    {
+      "name": "Akdeniz",
+      "point": [36.45004, 28.23354]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Şövalyeler Sokağı • saray ve katedral",
+      "points": [
+        [36.445034, 28.22335],
+        [36.44502, 28.224511],
+        [36.445046, 28.22726]
+      ],
+      "sources": [ "unesco", "plan", "merkez", "osm" ],
+      "from": 1440,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Saray kapısına çıkış",
+      "points": [
+        [36.445021, 28.22405],
+        [36.445346, 28.224019]
+      ],
+      "sources": [ "unesco", "merkez", "osm" ],
+      "from": 1440,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Büyük Hastane ve pazar",
+      "points": [
+        [36.445046, 28.22726],
+        [36.443704, 28.22726],
+        [36.443641, 28.228161]
+      ],
+      "sources": [ "unesco", "sokak", "osm" ],
+      "from": 1440,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Magna et Communis Platea • ana çarşı",
+      "points": [
+        [36.445034, 28.22335],
+        [36.44442, 28.22351],
+        [36.44392, 28.22375],
+        [36.4438, 28.2242],
+        [36.44392, 28.22442],
+        [36.44392, 28.22518],
+        [36.4437, 28.22726],
+        [36.443641, 28.228161],
+        [36.44352, 28.22845],
+        [36.44305, 28.2294],
+        [36.44283, 28.22999],
+        [36.44292, 28.23064],
+        [36.44317, 28.23112],
+        [36.44351, 28.23158],
+        [36.443834, 28.232114]
+      ],
+      "sources": [ "sokak", "plan", "misafir", "osm" ],
+      "from": 1465,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Şövalyeler döneminde aşağı kentin geniş ana caddesi. Geçiş noktaları güncel Sokratous, Aristotelous ve Pindarou sokaklarından yaklaşık alındı."
+    },
+    {
+      "name": "Deniz Kapısı ve ticaret meydanı",
+      "points": [
+        [36.44404, 28.228237],
+        [36.443641, 28.228161]
+      ],
+      "sources": [ "sokak", "deniz", "osm" ],
+      "from": 1478,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Güney kapısına iniş",
+      "points": [
+        [36.443641, 28.228161],
+        [36.44331, 28.22834],
+        [36.44286, 28.22839],
+        [36.4426, 28.22849],
+        [36.44212, 28.22831],
+        [36.44153, 28.22825],
+        [36.44079, 28.22833],
+        [36.44042, 28.2285],
+        [36.440017, 28.228432]
+      ],
+      "sources": [ "kapi", "plan", "sokak", "osm" ],
+      "from": 1480,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Aziz Yahya Kapısı’na ulaşımın yaklaşık bağlantısı. Ara sokaklar tek tek belgelenmiş değildir."
+    },
+    {
+      "name": "Amboise köprüsü ve iç geçit",
+      "points": [
+        [36.44656, 28.22173],
+        [36.4462, 28.22234],
+        [36.445963, 28.222765],
+        [36.44562, 28.22285],
+        [36.44533, 28.22326],
+        [36.445034, 28.22335]
+      ],
+      "sources": [ "amboise", "kopru", "sur", "osm" ],
+      "from": 1512,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Kuzey suru ve saray çevresi",
+      "points": [
+        [36.44404, 28.228237],
+        [36.44412, 28.228172],
+        [36.444401, 28.228005],
+        [36.444343, 28.227699],
+        [36.444803, 28.227639],
+        [36.445668, 28.227737],
+        [36.446364, 28.228173],
+        [36.446493, 28.226035],
+        [36.445947, 28.225876],
+        [36.445988, 28.224558],
+        [36.446191, 28.223984],
+        [36.446786, 28.224099],
+        [36.446789, 28.223729],
+        [36.446544, 28.223452],
+        [36.445342, 28.223477]
+      ],
+      "sources": [ "plan", "liman", "sur", "osm" ],
+      "from": 1478,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kara suru • batı ve güney",
+      "points": [
+        [36.445342, 28.223477],
+        [36.44508, 28.22248],
+        [36.44246, 28.22232],
+        [36.44123, 28.224],
+        [36.44076, 28.22408],
+        [36.44057, 28.22438],
+        [36.44068, 28.22706],
+        [36.44052, 28.22771],
+        [36.440017, 28.228432],
+        [36.44053, 28.22953],
+        [36.44082, 28.23045],
+        [36.44097, 28.2314],
+        [36.44131, 28.23194],
+        [36.44206, 28.23213],
+        [36.44221, 28.23279]
+      ],
+      "sources": [ "plan", "kapi", "sur", "gravur", "osm" ],
+      "from": 1480,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1480 ve 1522 savunmalarında ortak ana hat. Sonraki dış setler ayrı gösterilir."
+    },
+    {
+      "name": "Hendek yönündeki ikinci savunma hattı",
+      "points": [
+        [36.44224, 28.23279],
+        [36.442, 28.23228],
+        [36.44138, 28.23211],
+        [36.44108, 28.23234],
+        [36.44078, 28.23208],
+        [36.44049, 28.23045],
+        [36.4403, 28.22956],
+        [36.44014, 28.2293],
+        [36.43996, 28.22838],
+        [36.44021, 28.22752],
+        [36.44045, 28.22761],
+        [36.44051, 28.22681],
+        [36.44041, 28.22381],
+        [36.44119, 28.22387],
+        [36.44194, 28.22212],
+        [36.44515, 28.22235],
+        [36.445963, 28.222765],
+        [36.44663, 28.22302],
+        [36.44658, 28.22346]
+      ],
+      "sources": [ "plan", "amboise", "sur", "osm" ],
+      "from": 1521,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Batı ve güney kesimlerinin son tahkimatı. İkinci çizgi savunma platformunun dış sınırını yaklaşık verir."
+    },
+    {
+      "name": "Ticaret limanı surları",
+      "points": [
+        [36.44221, 28.23279],
+        [36.44349, 28.23276],
+        [36.44391, 28.23276],
+        [36.443834, 28.232114],
+        [36.44378, 28.23141],
+        [36.44328, 28.23075],
+        [36.44322, 28.23023],
+        [36.4434, 28.22944],
+        [36.4436, 28.22888],
+        [36.44404, 28.228237]
+      ],
+      "sources": [ "plan", "liman", "ticaret", "misafir", "osm" ],
+      "from": 1478,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Naillac mendireği",
+      "points": [
+        [36.446493, 28.226035],
+        [36.44635, 28.22902],
+        [36.446329, 28.229559]
+      ],
+      "sources": [ "liman", "naillac", "osm" ],
+      "from": 1400,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Değirmenler mendireği",
+      "points": [
+        [36.443834, 28.232114],
+        [36.44394, 28.23266],
+        [36.44478, 28.23274],
+        [36.446046, 28.232777]
+      ],
+      "sources": [ "melek", "liman", "osm" ],
+      "from": 1454,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "liman", "plan", "portre", "melek", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Rodos’un kuzey ucunda batıdan doğuya Mandraki, ticaret limanı ve Akandia koyu. Güncel geniş rıhtımlar, marina ve beton dalgakıranlar çıkarıldı. Eski mendirekler korunarak sahil kavisleri yaklaşık birleştirildi."
+    }
+  ],
+  "method": {
+    "note": "1522 görünümünde, Gabriel’in Rodos planından işlenen çizim ile güncel yapı izleri karşılaştırıldı. Altı kilise ve dört savunma noktasının yerleri iki kaynakta da seçilebiliyor. Çizimdeki Osmanlı dönemi adları yapı kimliğini denetlemeye yarıyor. Teslim öncesi kullanımları ayrı gösterildi.",
+    "sources": [ "donusum", "katedral", "osm" ],
+    "controls": [
+      "way/266509202",
+      "way/207075733",
+      "way/157523943",
+      "way/243568811",
+      "way/284610443",
+      "way/287491547",
+      "way/272987624",
+      "way/283080436",
+      "way/272786046",
+      "way/266510462"
+    ]
+  },
+  "registration": {
+    "source": "donusum",
+    "year": 1522,
+    "page": 143,
+    "figure": 13,
+    "method": "affine",
+    "meters": [110967, 89654],
+    "unit": "px",
+    "frame": "PDF’nin 13. sayfasındaki alt harita. Özgün 1299 × 919 piksel görüntüde sol üst köşe (0, 0).",
+    "anchors": [
+      {
+        "name": "Naillac Kulesi",
+        "pixel": [822, 119],
+        "point": [36.4463294, 28.229559]
+      },
+      {
+        "name": "Aziz Pavlus burcu • yuvarlak kule",
+        "pixel": [715, 116],
+        "point": [36.4464611, 28.2281029]
+      },
+      {
+        "name": "Panagia tou Kastrou • Enderun",
+        "pixel": [670, 254],
+        "point": [36.4450746, 28.2274726]
+      },
+      {
+        "name": "Agia Triada • Hanzade",
+        "pixel": [520, 250],
+        "point": [36.445098, 28.2255549]
+      },
+      {
+        "name": "Agios Georgios • Hurmalı",
+        "pixel": [328, 362],
+        "point": [36.4440666, 28.222924]
+      },
+      {
+        "name": "İspanya Kulesi",
+        "pixel": [305, 571],
+        "point": [36.4419703, 28.222408]
+      },
+      {
+        "name": "Agia Triada • Dolaplı",
+        "pixel": [819, 627],
+        "point": [36.4411732, 28.2293301]
+      },
+      {
+        "name": "Agia Ekaterini • İlk Mihrap",
+        "pixel": [862, 642],
+        "point": [36.4409375, 28.2298689]
+      },
+      {
+        "name": "Agia Kyriaki • Boruzan",
+        "pixel": [621, 660],
+        "point": [36.440879, 28.2268598]
+      },
+      {
+        "name": "Del Carretto burcu • yuvarlak çekirdek",
+        "pixel": [1039, 612],
+        "point": [36.4411663, 28.2319485]
+      }
+    ],
+    "rms": 10.2,
+    "points": {}
+  }
+}

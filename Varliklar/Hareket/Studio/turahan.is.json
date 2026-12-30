@@ -1,0 +1,27 @@
+{
+  "id": "turahan",
+  "source": "01a2c5b0-cebe-7ac0-8d24-087ecd4079de",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c70a-3567-7b99-8cd9-4df345567efd"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c70a-531e-7ad4-b71f-7aaf84217c5f"
+    },
+    {
+      "name": "run",
+      "task": "01a2c70a-63b9-7a29-85c9-35c0b4348235"
+    },
+    {
+      "name": "standing_relax",
+      "task": "01a2c70a-7448-7456-823a-3a1644b590f3"
+    }
+  ],
+  "model": "01a2c70a-2d59-71e1-b0ae-ccf65bec0ea1",
+  "rig": "01a2c709-f7c5-7374-9473-c88dd30714fe",
+  "task": "01a2c70a-850b-7783-a14a-a53ca3fcc7de",
+  "export": "01a2c70a-ad6f-7eb0-b860-54c26d3b9b46",
+  "sha256": "e07433e341e658aaf4368e55d7aa865c4c9653a3adb3795c01429416c2ff3513"
+}

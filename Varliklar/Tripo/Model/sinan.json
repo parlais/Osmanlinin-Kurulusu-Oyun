@@ -1,0 +1,15 @@
+{
+  "asset": "sinan",
+  "source_model_id": "01a2c56d-ac9a-78a6-b031-e958a7003f54",
+  "export_id": "01a2c56e-0c72-75f3-9dc7-c3e725485258",
+  "task_id": "01a2c56e-0c69-72c8-9e87-bf3e340699ca",
+  "bytes": 6068548,
+  "sha256": "bd13d0cf1dfccf2d28fde80eb1f32e16bf2dfad0d7b101a9d81b2d4b69612b5b",
+  "triangles": 11468,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

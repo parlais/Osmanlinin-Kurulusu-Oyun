@@ -1,0 +1,15 @@
+{
+  "asset": "candarli-ali",
+  "source_model_id": "01a2c707-ae50-7d3d-b3f3-701b22160187",
+  "export_id": "01a2c708-2578-7535-b650-61c35f647623",
+  "task_id": "01a2c708-040b-74aa-a0d5-abdab32266b8",
+  "bytes": 2645224,
+  "sha256": "300db3faa6e66a5d474f0d4c810fe86622ce6ee0097d20dce1c96a6691d791bc",
+  "triangles": 11232,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

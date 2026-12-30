@@ -1,0 +1,27 @@
+{
+  "id": "suleyman-pasa",
+  "source": "01a2c57c-06ea-7151-b398-0514aa26561a",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c703-eb69-7d3d-8a27-7f3be702b1fb"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c704-159e-7084-96c0-cb231b1b99b4"
+    },
+    {
+      "name": "run",
+      "task": "01a2c704-26a6-76f7-8e6a-2cbadfd852da"
+    },
+    {
+      "name": "greet_03",
+      "task": "01a2c704-3731-7c9a-8d48-1f20cef662db"
+    }
+  ],
+  "model": "01a2c703-ddb2-70cf-8812-a333a31dffde",
+  "rig": "01a2c703-abe7-7e7f-b41d-87fc8ac9d177",
+  "task": "01a2c704-4786-7a4d-b5a5-80d49a1a3d5b",
+  "export": "01a2c704-6d86-7155-a8ac-374f71d3fc2a",
+  "sha256": "040ded379f4774833e8733a62a8f66ba387a3d8e972c1af9562a20178e87b736"
+}

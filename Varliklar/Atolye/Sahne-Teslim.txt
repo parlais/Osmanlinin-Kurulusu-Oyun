@@ -1,0 +1,27 @@
+Beylikten Cihana · Düzenlenebilir görev sahneleri
+
+{sahne} GLB dosyasının her biri kendi dokularını taşır. Birim metre, yukarı ekseni Y.
+Sahneyi Blender'da Dosya → İçe Aktar → glTF 2.0 yoluyla aç.
+Karakterler, Eşya, Yapılar ve Çevre arasında gez. Sahne ağacında örneğin
+sogut-archer-1 yaz. Okçunun bütün parçalarını taşımak için bu adı taşıyan üst
+düğümü seç. Masayı taşırsan harita da hareket eder. Haritayı kendi başına da
+taşıyabilirsin. Karakterler statiktir. Hükümdar çizimleri bu grubun dışındadır.
+
+Sahne dosyaları küçük dokularla açılır. Tam çözünürlük için Sahne-Dokulari.html
+dosyasını tarayıcıda aç. Sahneler.zip ile Tripo-Modeller.zip arşivlerini seç.
+İstediğin sahnenin 2K Tripo dokulu GLB dosyasını oluşturabilirsin.
+Bu işlem yereldir, ağ bağlantısı ve Studio kredisi gerektirmez.
+
+Python 3.10 veya üstü yüklü bir bilgisayarda iki arşivi ayrı dizinlere açarak da çalışabilirsin.
+Örneğin Sahneler ve Tripo-Modeller klasörleri yan yanaysa Sahneler içinde şu komutu kullan.
+python3 duzenle.py sahne-sogut.glb Sogut-2K.glb --modeller ../Tripo-Modeller
+
+sahne-konumlari.csv konum, açı, ölçek, katman, dayanak, oyun içi bağlantı ve
+oyun kataloğundaki tekil GLB yolunu verir. Buradaki değerler yerel sahne ölçüsüdür.
+Sahne düzenleme işlemleri CSV veya extras.placements kaydını değiştirmez.
+Sahne kimliği ve sürüm özeti sahne-dizin.json içindedir. sha256 bu arşivdeki bağımsız
+dosyaya, oyun_sha256 aynı yerleşimin oyun için üretilen örnekli dosyasına aittir.
+duzen_test.py iki sürümün geometrisini ve konumlarını karşılaştırır.
+Dönem ve coğrafi konum kaynakları için ATIF.txt dosyasına bak.
+Ana oyun Söğüt’ten 1337 İzmit’e kadar oynanabilir.
+Sonraki bölümler için bu arşiv tasarlanan 3B sahneleri içerir.

@@ -1,0 +1,368 @@
+{
+  "id": "amasya",
+  "name": "Amasya",
+  "center": [40.6538, 35.8281],
+  "epochs": [
+    {
+      "year": 1398,
+      "label": "Şehzade sancağı",
+      "focus": "har",
+      "scene": "sivas-amasya"
+    },
+    {
+      "year": 1402,
+      "label": "Ankara’dan dönüş",
+      "focus": "alcak",
+      "scene": "amasya-yolu"
+    },
+    {
+      "year": 1486,
+      "label": "Nehir kıyısında külliye",
+      "focus": "bayezid",
+      "scene": "amasya"
+    },
+    {
+      "year": 1555,
+      "label": "Amasya Antlaşması",
+      "focus": "konak",
+      "scene": "amasya"
+    }
+  ],
+  "note": "Harşena Kalesi ve kral mezarları Yeşilırmak’ın kuzeyinde yükselir. Medreseler, çarşı ve imaretlerin çoğu karşı kıyıdadır. Irmağın bugünkü yatağı vadi içindeki geçişleri okumaya yardım eder. Köprülerin bugünkü üst yapıları ile dönem biçimleri farklıdır.",
+  "sources": [
+    {
+      "id": "tdv",
+      "title": "TDV · Amasya",
+      "url": "https://islamansiklopedisi.org.tr/amasya",
+      "note": "1398’de Osmanlı idaresi, 1402’de Çelebi Mehmed ve yerleşim."
+    },
+    {
+      "id": "ant",
+      "title": "TDV · Amasya Antlaşması",
+      "url": "https://islamansiklopedisi.org.tr/amasya-antlasmasi",
+      "note": "1555 görüşmeleri ve antlaşma."
+    },
+    {
+      "id": "har",
+      "title": "UNESCO · Harşena ve Pontus Kralları Kaya Mezarları",
+      "url": "https://whc.unesco.org/en/tentativelists/6039",
+      "note": "Kale kesimleri, beş anıt mezar ve teraslar."
+    },
+    {
+      "id": "gok",
+      "title": "TDV · Gökmedrese Camii",
+      "url": "https://islamansiklopedisi.org.tr/gokmedrese-camii",
+      "note": "1266–1267 tarihli vakfiye ve türbe."
+    },
+    {
+      "id": "bimar",
+      "title": "Amasya Kültür ve Turizm Müdürlüğü · Bimarhane",
+      "url": "https://amasya.ktb.gov.tr/TR-59539/bimarhane-darussifa.html",
+      "note": "1308–1309 tarihli İlhanlı darüşşifası."
+    },
+    {
+      "id": "bay",
+      "title": "TDV · II. Bayezid Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/beyazit-ii-camii-ve-kulliyesi--amasya",
+      "note": "Caminin 1486 tarihli kitâbesi ve yerleşim düzeni."
+    },
+    {
+      "id": "cam",
+      "title": "TDV · Burmalı Minare Camii ve Türbesi",
+      "url": "https://islamansiklopedisi.org.tr/burmali-minare-camii-ve-turbesi",
+      "note": "13. yüzyıldaki cami, yangınlar ve sonraki minareler."
+    },
+    {
+      "id": "alcak",
+      "title": "Discover Amasya · Alçak Köprü",
+      "url": "https://discoveramasya.com/icerik/81",
+      "note": "Kale kapısı, köprünün erken kemerleri ve onarımlar."
+    },
+    {
+      "id": "kunc",
+      "title": "Türkiye Kültür Portalı · Künç Köprü",
+      "url": "https://www.kulturportali.gov.tr/turkiye/amasya/gezilecekyer/kunc-kopru",
+      "note": "Kıyıları bağlayan taş ve tuğla kemerler."
+    },
+    {
+      "id": "plan",
+      "title": "Şehzadeler devrinde Amasya şehri",
+      "url": "https://dergipark.org.tr/tr/download/article-file/19685",
+      "note": "Mahalleler, vakıf yapıları ve şehir dokusu."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Günümüzdeki yapı, su ve yerleşim izleri konum dayanağıdır. Tarihî yerleşim yorumu ayrıca kaynaklandırıldı."
+    }
+  ],
+  "places": [
+    {
+      "id": "har",
+      "name": "Harşena Kalesi",
+      "point": [40.655211, 35.827452],
+      "model": "amasya-fort",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Tepenin üstündeki iç kale, Yeşilırmak’a inen savunma hatlarının en yüksek kesimidir. Burçlar farklı devirlerde onarıldı.",
+      "sources": [ "har", "tdv", "osm" ],
+      "yaw": 0.28,
+      "osm": "node/3055260675"
+    },
+    {
+      "id": "mezar",
+      "name": "Kral Kaya Mezarları",
+      "point": [40.653462, 35.830613],
+      "model": "amasya-rock",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Sarp yamaca oyulmuş beş anıtsal Pontus mezarı iki gruba ayrılır. Simge doğudaki üçlüyü temsil eder.",
+      "sources": [ "har", "osm" ],
+      "yaw": 0.12,
+      "osm": "node/2014281227"
+    },
+    {
+      "id": "gok",
+      "name": "Gökmedrese Camii",
+      "point": [40.649443, 35.820079],
+      "model": "amasya-gok",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Yeşilırmak’ın güneyindeki batı mahallesinde cami ve bitişik türbe yer alır. Vakfiye 1266–1267 tarihlidir.",
+      "sources": [ "gok", "plan", "osm" ],
+      "yaw": -2.64,
+      "osm": "way/499102168"
+    },
+    {
+      "id": "bimar",
+      "name": "Darüşşifa",
+      "point": [40.653808, 35.835749],
+      "model": "amasya-bimar",
+      "from": 1309,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İlhanlı döneminin Bimarhanesi. 1308–1309’da yaptırılan yapının taş işçiliği taçkapıda yoğunlaşır.",
+      "sources": [ "bimar", "plan", "osm" ],
+      "yaw": -1.33,
+      "osm": "way/1299696621"
+    },
+    {
+      "id": "bayezid",
+      "name": "II. Bayezid Külliyesi",
+      "point": [40.650294, 35.827037],
+      "model": "amasya-bayezid",
+      "from": 1486,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kitâbesi 1486’yı veren cami kıyıdaki külliyenin merkezindedir. Yanlarda medrese ve imaret yer alır.",
+      "sources": [ "bay", "plan", "osm" ],
+      "yaw": -2.66,
+      "osm": "way/301465779"
+    },
+    {
+      "id": "burmali",
+      "name": "Selçuklu camisi ve türbe",
+      "point": [40.65009, 35.83245],
+      "model": "amasya-burmali",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bugünkü adı Burmalı Minare Camii. 1237–1246 yıllarına tarihlenen yapının günümüzdeki adını veren taş minare 18. yüzyıla ait olduğu için burada görünmüyor.",
+      "sources": [ "cam", "osm" ],
+      "yaw": -2.74,
+      "osm": "way/301465789"
+    },
+    {
+      "id": "alcak",
+      "name": "Alçak Köprü",
+      "point": [40.651915, 35.83061],
+      "model": "amasya-alcak",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kaleye açılan eski geçiş. Taş ayaklar üzerinde alçak kemerlerle karşı kıyıya ulaşılırdı. Geç dönemde üst yapı yükseltildi.",
+      "sources": [ "alcak", "osm" ],
+      "yaw": 0.4,
+      "osm": "way/169706981"
+    },
+    {
+      "id": "kunc",
+      "name": "Künç Köprü",
+      "point": [40.657935, 35.835405],
+      "model": "amasya-kunc",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Şamlar ile Bayezitpaşa mahalleleri arasındaki geniş kemerli geçiş Selçuklu devrine bağlanır.",
+      "sources": [ "kunc", "osm" ],
+      "yaw": 0.8,
+      "osm": "way/37994439"
+    },
+    {
+      "id": "konak",
+      "name": "Elçilik heyetinin kabulü",
+      "point": [40.65297, 35.82808],
+      "model": "tent",
+      "from": 1555,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Osmanlı ve Safevî heyetlerinin 1555 görüşmelerini gösteren oyun işaretidir. Görüşmenin bu noktada ya da bir çadırda yapıldığı iddiası taşımaz.",
+      "sources": [ "ant", "tdv" ],
+      "yaw": 0.3
+    }
+  ],
+  "water": [],
+  "waterLabels": [
+    {
+      "name": "Yeşilırmak",
+      "point": [40.65188, 35.82268]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Yeşilırmak",
+      "points": [
+        [40.62998, 35.81518],
+        [40.63063, 35.81461],
+        [40.63171, 35.81291],
+        [40.63196, 35.81157],
+        [40.63233, 35.8108],
+        [40.63465, 35.81033],
+        [40.63537, 35.80992],
+        [40.6371, 35.80788],
+        [40.6381, 35.80561],
+        [40.64138, 35.80343],
+        [40.64361, 35.80253],
+        [40.64509, 35.80237],
+        [40.64698, 35.80274],
+        [40.64832, 35.80363],
+        [40.64914, 35.80512],
+        [40.64978, 35.80831],
+        [40.65189, 35.81263],
+        [40.65206, 35.81334],
+        [40.65202, 35.81556],
+        [40.65118, 35.81847],
+        [40.65123, 35.81926],
+        [40.65211, 35.8223],
+        [40.65126, 35.82752],
+        [40.65273, 35.83362],
+        [40.65328, 35.83426],
+        [40.65384, 35.8345],
+        [40.65515, 35.83467],
+        [40.65641, 35.83438],
+        [40.65722, 35.83469],
+        [40.65797, 35.83543],
+        [40.66, 35.83839],
+        [40.66179, 35.83968],
+        [40.66573, 35.83987],
+        [40.66858, 35.84029],
+        [40.66931, 35.84054],
+        [40.67016, 35.84131],
+        [40.67118, 35.84335],
+        [40.67154, 35.84492],
+        [40.67156, 35.84602],
+        [40.67088, 35.85073],
+        [40.67098, 35.85395],
+        [40.67205, 35.85555],
+        [40.67395, 35.85923],
+        [40.676, 35.86237],
+        [40.67661, 35.865]
+      ],
+      "sources": [ "osm", "har" ],
+      "from": 1280,
+      "to": null,
+      "width": 46,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Nehir boyunca mahalleler",
+      "points": [
+        [40.64944, 35.82008],
+        [40.65066, 35.82274],
+        [40.65032, 35.82525],
+        [40.65091, 35.82778],
+        [40.65124, 35.83086],
+        [40.65112, 35.83205],
+        [40.65212, 35.83413],
+        [40.65381, 35.83575],
+        [40.65506, 35.8355],
+        [40.6577, 35.83573],
+        [40.65817, 35.83508]
+      ],
+      "sources": [ "plan", "kunc", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kale kapısı ve çarşı",
+      "points": [
+        [40.65305, 35.82948],
+        [40.65217, 35.83045],
+        [40.65166, 35.83077],
+        [40.65124, 35.83086],
+        [40.65009, 35.83245]
+      ],
+      "sources": [ "tdv", "alcak", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kuzey kıyısı",
+      "points": [
+        [40.65299, 35.82695],
+        [40.65217, 35.83045],
+        [40.6531, 35.83307],
+        [40.65517, 35.83383],
+        [40.65661, 35.83391],
+        [40.65817, 35.83508]
+      ],
+      "sources": [ "tdv", "plan", "kunc" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Harşena sırtı",
+      "points": [
+        [40.65497, 35.82656],
+        [40.65528, 35.82663],
+        [40.65559, 35.82691],
+        [40.65572, 35.8278],
+        [40.65564, 35.82805],
+        [40.6554, 35.82885],
+        [40.65509, 35.83019],
+        [40.65436, 35.83078],
+        [40.65422, 35.83086],
+        [40.6539, 35.83139]
+      ],
+      "sources": [ "har", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kıyı suru",
+      "points": [
+        [40.65202, 35.8258],
+        [40.65168, 35.8279],
+        [40.65217, 35.83045],
+        [40.65281, 35.83291],
+        [40.65338, 35.83356]
+      ],
+      "sources": [ "har", "alcak", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ]
+}

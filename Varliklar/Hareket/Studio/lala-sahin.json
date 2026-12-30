@@ -1,0 +1,15 @@
+{
+  "asset": "lala-sahin",
+  "source_model_id": "01a2c704-9fe3-71ef-aaff-a12cf1cc54b8",
+  "export_id": "01a2c705-4cbf-7cb3-94ba-0235a6ad228c",
+  "task_id": "01a2c705-1fa7-7bfa-9730-24b79b3469ba",
+  "bytes": 3461024,
+  "sha256": "5308372cdf9e16a84951aa1ae3ac2dbdfcaae1430ad43c32230d1c6ee06450d1",
+  "triangles": 11920,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

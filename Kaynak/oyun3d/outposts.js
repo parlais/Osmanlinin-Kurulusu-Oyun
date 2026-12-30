@@ -54,6 +54,17 @@ function lot(g,k,lv=0){
  for(let t=0;t<47;t++){let a=t*.162;
  b.rock(6.17*Math.max(-1,Math.min(1,Math.cos(a)*1.19)),.054,4.8*Math.max(-1,Math.min(1,Math.sin(a)*1.26)),.31,rndf(.058,.179),.28,choose([0xaa854b,0xae9764,0x91804a,0xc0a76d]),0)
  }
+ // Galeri ile oynanabilir şehir aynı üç aşamalı yapıları kullanır.
+ // Yeni doku çözülemezse önceki gömülü yapı kullanılabilir.
+ if(textures.building&&Object.hasOwn(buildingSizes,k)){
+  b.add(g);
+  const site=createBuilding(T,k,lv),[w,d]=buildingSizes[k];
+  site.scale.setScalar(Math.min(11.91/w,8.97/d));
+  site.position.y=.131;
+  site.traverse(m=>{if(m.isMesh)m.material.userData.parsel=true});
+  if(parcels.includes(g))populateFront(site,k);
+  g.add(site);return
+ }
  if(k==='market'){
  if(lv===3)house(b,-.58,-2.31,6.63,3.73,2,0xf7d9af,0,true);
  marketStall(b,-2.15,lv===3?2:0,6.28,red);

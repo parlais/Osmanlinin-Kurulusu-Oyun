@@ -1,0 +1,15 @@
+{
+  "asset": "archer",
+  "source_model_id": "01a2c515-40b0-764a-9642-3763fd641075",
+  "export_id": "01a2c515-7c53-7ea9-b1d9-13657de81a34",
+  "task_id": "01a2c515-7c4a-7513-af98-490aa5c1ce77",
+  "bytes": 5685332,
+  "sha256": "e49d13252bf8ec0d4b814470d8aa0b6ccbd4de155a0ef5599ee51465c6ea2169",
+  "triangles": 11630,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "guard",
+  "source": "01a2c512-5925-775f-8cc3-32c3b6ec1628",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6f3-700c-7782-b145-6f68df413668"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6f3-8d27-73f4-9d31-2e55a68dddd2"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6f3-9f27-74f1-91ee-3306fca8879d"
+    },
+    {
+      "name": "standing_relax",
+      "task": "01a2c6f3-b03b-79c1-8f07-e00871b4b135"
+    }
+  ],
+  "model": "01a2c6f3-674e-7362-972e-1cce20b78c1f",
+  "rig": "01a2c6f3-3478-7bdf-8a99-135594a69611",
+  "task": "01a2c6f3-ce9f-743c-a754-b0a1ec2297db",
+  "export": "01a2c6f3-fb1c-7a5b-bc96-24694329be5e",
+  "sha256": "c6c6129c4e8f69ebc216eae023bda37dbf2949c77b527f920601cf3ed51154b0"
+}

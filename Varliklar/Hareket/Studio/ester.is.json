@@ -1,0 +1,27 @@
+{
+  "id": "ester",
+  "source": "01a2c5f2-866a-7b51-b56d-c2e026d90ec4",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6fb-b88a-74dd-83a3-c79a679b2556"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6fb-c8e7-70e4-bfe7-00b1ba382f07"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6fb-d941-7835-9d59-72216368a4b0"
+    },
+    {
+      "name": "wait",
+      "task": "01a2c6fb-f660-7e27-9cab-d872e2dcc9c3"
+    }
+  ],
+  "model": "01a2c6fb-b26c-7608-9352-fc76538a1e76",
+  "rig": "01a2c6fb-7b68-765f-ac7b-291b1428549d",
+  "task": "01a2c6fc-06ae-7e10-aeaf-1d0def9b9a23",
+  "export": "01a2c6fc-24d8-7cbf-a984-11f85e81d0d5",
+  "sha256": "2865cccb2478898d2a0c51c9e337a24a909a2e9371d9e1267ea6030c5094616a"
+}

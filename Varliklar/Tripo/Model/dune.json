@@ -1,0 +1,15 @@
+{
+  "asset": "dune",
+  "source_model_id": "01a2c5eb-16a8-73af-948a-4c8710ed6f5c",
+  "export_id": "01a2c5eb-664a-76c4-9edd-c44ad5beeb51",
+  "task_id": "01a2c5eb-663e-7e34-b355-61c8a1be95e0",
+  "bytes": 4614256,
+  "sha256": "e671ab9dce369cd5b908768d739cc04fede269b475284970c8b918dab4c4a368",
+  "triangles": 11880,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

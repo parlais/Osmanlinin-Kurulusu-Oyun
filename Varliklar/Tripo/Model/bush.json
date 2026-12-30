@@ -1,0 +1,15 @@
+{
+  "asset": "bush",
+  "source_model_id": "01a2c5a2-1f2b-72a0-bf42-953a54e74bdf",
+  "export_id": "01a2c5a2-5a29-7865-b7a3-87b9d7ed2651",
+  "task_id": "01a2c5a2-5a1f-70ac-b8c0-3f896d64b114",
+  "bytes": 5720872,
+  "sha256": "2a094df5c0e5c8a8206d5667e0f40e8980983823d31f37406b039d1f059f1da8",
+  "triangles": 11944,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

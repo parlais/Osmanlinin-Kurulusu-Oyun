@@ -1,0 +1,15 @@
+{
+  "asset": "ledger",
+  "source_model_id": "01a2c5c5-7742-796b-acc7-d3c5a64152ff",
+  "export_id": "01a2c5c5-8ee5-710f-b13c-3351ebe5bf6e",
+  "task_id": "01a2c5c5-8ed8-7d5b-b61b-570575e29cfb",
+  "bytes": 5734512,
+  "sha256": "7a4b7db26af4a97ec1048c70891745e5fa606b486bbd80772335b414bafad18f",
+  "triangles": 11548,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

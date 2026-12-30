@@ -1,0 +1,27 @@
+{
+  "id": "mihal",
+  "source": "01a2c559-b25f-7d47-85cf-790b77953dbb",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6ff-34fe-7c26-abe0-5b9a64f481ac"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6ff-452c-72ee-88ec-c40d8a1a2581"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6ff-55b2-7aed-8cc2-f86e61072a40"
+    },
+    {
+      "name": "look_around",
+      "task": "01a2c6ff-6785-7d13-b66d-5989690ce23b"
+    }
+  ],
+  "model": "01a2c6ff-2ad6-709d-9326-e2978ca17ccf",
+  "rig": "01a2c6fe-f823-7ac3-9e7d-90f9d4cf284c",
+  "task": "01a2c6ff-8447-78e4-b1c7-b36abe75e738",
+  "export": "01a2c6ff-b10d-70bf-93e0-f937f428dee8",
+  "sha256": "9dc90dff6ab8c63c3dfb2aefdc057997d74fe775ce83ddd2ad07fab87d7f9cfd"
+}

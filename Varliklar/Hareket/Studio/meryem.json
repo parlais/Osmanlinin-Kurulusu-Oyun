@@ -1,0 +1,15 @@
+{
+  "asset": "meryem",
+  "source_model_id": "01a2c6fd-614f-7740-9834-963cf9264ba8",
+  "export_id": "01a2c6fd-f3f2-77fc-96e3-350d1ead3476",
+  "task_id": "01a2c6fd-d820-784c-aaab-b6a30af6c67e",
+  "bytes": 2732572,
+  "sha256": "0d2fa10e0e93348d10bb4a450b68e94f4d80755210516fd80b46a3a2a1281f71",
+  "triangles": 11558,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

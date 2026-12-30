@@ -21,7 +21,9 @@ function army(st){
  if(st.hero!==personName){
   personName=st.hero;clear(agentG);
   if(st.hero){
-   let hero=ownModels.has(st.hero)?{root:ownModels.get(st.hero).clone(true)}:personMesh(st.hero,false);agentG.add(hero.root);hero.root.scale.multiplyScalar(1.38);shade(agentG,0,0,3.31,2.7);
+   const hero=officerModel(st.hero)||personMesh(st.hero,false).root;
+   agentG.add(hero);hero.scale.multiplyScalar(1.38);shade(agentG,0,0,3.31,2.7);
+   if(hero.userData.officer&&!ownModels.has(st.hero))registerVillager(st.hero,hero);
    let [x,y]=[425,617];agentG.position.copy(position(x,y,.04));agentG.rotation.y=-.38
   }
  }
@@ -72,7 +74,10 @@ const copyMat=new T.ShaderMaterial({
 const quad=new T.Mesh(new T.PlaneGeometry(2,2),copyMat);quad.frustumCulled=false;bgQuad.add(quad);
 render.autoClear=false;
 function mapCam(){
- cam.position.set(155*cosine*Math.sin(turn),155*sine,155*cosine*Math.cos(turn)).add(pivot);
+ // Yakındaki otağın tepe bayrağı, durağın ön sırasını örtmesin.
+ // Yerleşim koordinatları ve olağan harita izdüşümü sabit kalır.
+ const elevation=atCaravan?.894:ang,span=155*Math.cos(elevation);
+ cam.position.set(span*Math.sin(turn),155*Math.sin(elevation),span*Math.cos(turn)).add(pivot);
  cam.zoom=zoom;cam.updateProjectionMatrix();cam.lookAt(pivot);cam.updateMatrixWorld();
 }
 function drawPins(){
@@ -87,7 +92,7 @@ function drawPins(){
   btn.style.height=(Math.min(27,15*Math.sqrt(zoom)))+'%';
  });
 }
-let latestState=null,latestTime=0,lastSnapshot='',inFlight=0;
+let latestState=null,latestTime=0,lastActorTime=0,lastSnapshot='',inFlight=0;
 function frame(st,t,explicit=false){
  if(!mode)return;
  latestState=st;latestTime=t;
@@ -100,19 +105,26 @@ function frame(st,t,explicit=false){
   army(st);lastSnapshot=snapshot;explicit=true
  }
  if(view.firstElementChild!==renderedFirst){renderedFirst=view.firstElementChild;drawPins()}
- let now=performance.now(),active=!!(st.trip||st.wagon);
+ if(dirty||explicit)syncVillagers();
+ const animateNearby=mapInView&&liveVillagers>0;
+ let now=performance.now(),active=!!(st.trip||st.wagon||animateNearby);
  if(!explicit&&!dirty&&(!active||now-stamp<(softMode?155:narrow?65:44)))return;
- stamp=now;
+ const dt=lim(t-lastActorTime,0,.2);
+ stamp=now;lastActorTime=t;
  if(dirty||!staticFrame){
   mapCam();drawPins();render.setRenderTarget(mapMat);
   render.clear();render.shadowMap.autoUpdate=true;render.render(world,cam);
   render.shadowMap.autoUpdate=false;render.setRenderTarget(null);staticFrame=true;dirty=false;lastFull=now;
  }
  motion(st,t);
+ if(animateNearby)for(const item of villagers)item.live?.advance(dt);
  render.clear();render.render(bgQuad,copyCam);render.render(actors,cam);
  if(softMode&&explicit)render.getContext().flush();
 }
 let renderedFirst=null;
+function queueMapFrame(){
+ if(mode&&!inFlight)inFlight=requestAnimationFrame(()=>{inFlight=0;if(latestState)frame(latestState,latestTime,true)})
+}
 function refreshCam(){
  let capX=44*(1-1/zoom)+3,capY=58*(1-1/zoom)+3;
  pivot.x=lim(pivot.x,-capX,capX);pivot.z=lim(pivot.z,-capY,capY);
@@ -122,15 +134,17 @@ function refreshCam(){
  controls.querySelector('[data-action="less"]').disabled=zoom<=1.001;
  controls.querySelector('[data-action="more"]').disabled=zoom>=3.5;
  el.style.cursor=zoom>1?'grab':'default';el.style.touchAction=zoom>1?'none':'pan-y';
- if(!inFlight)inFlight=requestAnimationFrame(()=>{inFlight=0;if(latestState)frame(latestState,latestTime,true)})
+ queueMapFrame()
 }
-function near(p,k=2.68){
- pivot.set(X(p[0]),1.69,Z(p[1]));turn=0;zoom=k;refreshCam();
+function near(p,k=2.68,caravan=false){
+ setCaravanFocus(caravan);
+ pivot.set(X(p[0]),caravan?1.34:1.69,Z(p[1]));turn=0;zoom=k;refreshCam();
 }
 function zoomMap(a){
- if(a==='restore'){turn=0;zoom=1}
+ if(a==='caravan')return switchCaravan();
+ if(a==='restore'){setCaravanFocus(false);turn=0;zoom=1}
  else if(a==='more')zoom=Math.min(3.5,zoom*1.43);
- else if(a==='less')zoom=Math.max(1,zoom/1.43);
+ else if(a==='less'){if(atCaravan)setCaravanFocus(false);zoom=Math.max(1,Math.min(3.5,zoom/1.43))}
  else if(a==='rotate'){if(zoom<1.52)zoom=1.52;turn+=pi/6;if(turn>pi*2-.001)turn=0}
  refreshCam()
 }
@@ -138,6 +152,7 @@ let drag=null;
 el.addEventListener('pointerdown',e=>{if(zoom<=1)return;el.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY,c:pivot.clone(),id:e.pointerId};el.style.cursor='grabbing'});
 el.addEventListener('pointermove',e=>{
  if(!drag||e.pointerId!==drag.id)return;
+ if(atCaravan&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)>6)setCaravanFocus(false);
  const dx=(e.clientX-drag.x)*90/el.clientWidth/zoom,dz=(e.clientY-drag.y)*75/el.clientHeight/zoom/sine;
  pivot.copy(drag.c).add(V(-Math.cos(turn)*dx-Math.sin(turn)*dz,0,Math.sin(turn)*dx-Math.cos(turn)*dz));
  refreshCam()
@@ -147,6 +162,7 @@ controls.addEventListener('click',e=>{let key=e.target.closest('button')?.datase
 mapCam();
 let studio=null,model=null,modelName='',modelYaw=0;
 function showRole(key,container,pose){
+ endRoleMotion();
  if(!studio){
  let display=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true,powerPreference:'low-power'});
  display.setSize(758,798,false);display.setClearColor(0x000000,0);
@@ -176,13 +192,15 @@ function showRole(key,container,pose){
  studio.display.domElement.setAttribute('aria-label',prop?'Döndürülebilen sahne modeli':'Döndürülebilen karakter modeli');
  if(modelName!==key){
   if(model){studio.room.remove(model);clear(model)}
-  model=royalty?mannequin(royalty.k,royalty.n):prop?propInStudio(key):ownModels.has(key)?ownModels.get(key).clone(true):tailor(key);
+  model=royalty?mannequin(royalty.k,royalty.n):prop?propInStudio(key):officerModel(key,true)||tailor(key);
   modelName=key;
-  if(!prop&&!ownModels.has(key))model.scale.multiplyScalar(1.815);studio.room.add(model);
+  if(!prop&&!ownModels.has(key)&&!model.userData.officer)model.scale.multiplyScalar(1.815);studio.room.add(model);
  }
  container.replaceChildren(studio.display.domElement);
+ container.dataset.model=ownModels.has(key)?'local':model.userData.officer?'tripo':'builtin';
  modelYaw=pose?.angle??(prop?(key==='wagon'?-1.033:-.486):royalty?.217:.264);
- focusModel(pose?.close??(!!royalty||key==='wagon'))
+ focusModel(pose?.close??(!!royalty||key==='wagon'));
+ if(!royalty&&!prop)startRoleMotion(key,container)
 }
 function focusModel(close){
  if(!studio||!model)return;
@@ -197,7 +215,7 @@ function focusModel(close){
  camera.right=bust?2.09*pixels/798:1.99;
  camera.left=-camera.right;
  const unit=model.userData.unit*model.scale.y,span=unit*611;
- const center=bust?model.userData.top*model.scale.y+unit*31-span/2:prop?1.50:close?(ownModels.has(modelName)?2.766:1.608*model.scale.y):royal?1.661:1.562;
+ const center=bust?model.userData.top*model.scale.y+unit*31-span/2:prop?1.50:close?(ownModels.has(modelName)||model.userData.officer?2.766:1.608*model.scale.y):royal?1.661:1.562;
  const lift=bust?.127:prop?(close?(modelName==='wagon'?2.37:2.53):10.35):(close?.671:1.448);
  camera.position.set(0,center+lift,13);
  camera.lookAt(0,center,0);
@@ -211,7 +229,12 @@ function focusModel(close){
  const label=document.getElementById('magnifyRole');if(label){label.setAttribute('aria-pressed',String(close));label.textContent=close?'Tam boy':'Yakın plan'}
  viewRole(0)
 }
-function viewRole(r){if(studio&&model){modelYaw+=r;model.rotation.y=modelYaw;studio.display.render(studio.room,studio.camera)}}
+function viewRole(r){
+ if(!studio||!model)return;
+ modelYaw+=r;model.rotation.y=modelYaw;
+ if(roleMotion?.live)roleMotion.live.holder.rotation.y=modelYaw;
+ studio.display.render(studio.room,studio.camera)
+}
 const studyPose=()=>studio?{angle:modelYaw,close:studio.display.domElement.classList.contains('royalBust')}:null;
-return {frame,near,zoomMap,localModel,removeModel,hasOwn:key=>ownModels.has(key),showRole,viewRole,focusModel,studyPose,exportBuiltIn,softMode,refreshCam,stop:()=>{mode=false}}
+return {frame,near,zoomMap,localModel,removeModel,hasOwn:key=>ownModels.has(key),showRole,viewRole,focusModel,studyPose,exportBuiltIn,softMode,refreshCam,stop:()=>{mode=false;stopMotion()}}
 }

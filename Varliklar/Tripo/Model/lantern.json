@@ -1,0 +1,15 @@
+{
+  "asset": "lantern",
+  "source_model_id": "01a2c577-efe7-7e6c-80b7-482d107a2622",
+  "export_id": "01a2c578-2294-79fc-b27f-3364ebb6218c",
+  "task_id": "01a2c578-2286-7ddb-9909-842bea8609b8",
+  "bytes": 6469432,
+  "sha256": "f0430b9fdc11051f6db448908f21f6cc004da3da68c64fb88441723336427b5f",
+  "triangles": 11624,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

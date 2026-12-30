@@ -1,0 +1,27 @@
+{
+  "id": "farmer",
+  "source": "01a2c517-d33d-7aa5-8405-e1df8c48bac0",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6ec-852e-7719-b915-3d8dd37fa162"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6ec-d13b-71a2-a078-bba0a4ef48be"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6ec-e306-7d4b-805c-0e7d7e6a71ec"
+    },
+    {
+      "name": "look_around",
+      "task": "01a2c6ec-f4a5-7829-bde6-4e0f3a0cf79d"
+    }
+  ],
+  "model": "01a2c6ec-39ad-71ca-b2e7-bbbc73277b5b",
+  "rig": "01a2c6ec-0f82-751e-a5c3-2a7eed3987f6",
+  "task": "01a2c6ed-206f-7ecb-868e-051adb4ada04",
+  "export": "01a2c6ed-4347-76ac-a76b-e01a71cfc6ec",
+  "sha256": "2133c34ebb3cdfaf3ed1def430a9d59623b80cd0635117af4be83bca7d989964"
+}

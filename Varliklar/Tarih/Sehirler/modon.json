@@ -1,0 +1,305 @@
+{
+  "id": "modon",
+  "name": "Modon",
+  "center": [36.81488, 21.704558],
+  "epochs": [
+    {
+      "year": 1500,
+      "label": "Ağustos 1500 • Modon kuşatması",
+      "focus": "bembo",
+      "scene": "modon-koron"
+    }
+  ],
+  "note": "Venedik’in Mora’daki uğrak limanı üç yanı denizle çevrili kayalık bir burundaydı. Kara tarafından iç kaleye, oradan yerleşme alanına geçilirdi. 1500 kuşatması Modon’un Osmanlı hâkimiyetine geçmesiyle sonuçlandı. Sonraki Bourtzi kulesi, Loredan burcu, 1714 ana kapısı ve Fransızların 1828 sonrasında yaptığı taş köprü bu görünümde yok.",
+  "sources": [
+    {
+      "id": "plan",
+      "title": "Yunanistan Kültür Bakanlığı • Methoni",
+      "url": "https://castleroute.culture.gov.gr/en/methoni",
+      "note": "İç kale, enine ayırıcı duvar, meydanlar, ana yol, liman kapıları, eski katedral ve Bourtzi’nin tarihlendirmesi."
+    },
+    {
+      "id": "bembo",
+      "title": "Messinia Eski Eserler Dairesi • Modon Kalesi restorasyon raporu",
+      "url": "https://www.efamess.gr/wp-content/uploads/2023/11/%CE%9A%CE%AC%CF%83%CF%84%CF%81%CE%BF-%CE%9C%CE%B5%CE%B8%CF%8E%CE%BD%CE%B7%CF%82.pdf",
+      "note": "Bembo çokgen burcu XV. yüzyılın ikinci yarısına, Loredan burcu 1714’e tarihlenir."
+    },
+    {
+      "id": "kent",
+      "title": "Messinia Eski Eserler Dairesi • Methoni Kalesi",
+      "url": "https://www.efamess.gr/en/pois/kastro-methonis",
+      "note": "Bizans dönemi çekirdeği ve XIII–XV. yüzyıl Venedik tahkimatları."
+    },
+    {
+      "id": "sefer",
+      "title": "TDV İslâm Ansiklopedisi • Modon",
+      "url": "https://islamansiklopedisi.org.tr/modon",
+      "note": "II. Bayezid devrinde limanın kuşatılması ve alınması."
+    },
+    {
+      "id": "osm",
+      "title": "OpenStreetMap katkıcıları • ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "9505046 ve 295465701 kıyılarının ana kırıkları, 82628784 güney çevresi ve 347965138 ara duvarı. Kapıların korunan izleri ile bugünkü anıt yerleri. Temsili bağlantıda yararlanılan güncel yol izleri 347965165."
+    }
+  ],
+  "places": [
+    {
+      "id": "bembo",
+      "name": "Bembo burcu",
+      "point": [36.817573, 21.704208],
+      "model": "methoni-bembo",
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kara savunmasının en eski çokgen burcu. Kuzey köşesindeki hat sonradan değiştiği için XV. yüzyıl platformu yaklaşık çizilmiştir.",
+      "sources": [ "plan", "bembo", "osm" ],
+      "yaw": -2.816
+    },
+    {
+      "id": "kara",
+      "name": "Porta di Terra Ferma",
+      "point": [36.8163414, 21.7045776],
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeydeki iç kaleden, ara duvarı aşarak şehre geçilen eski kara kapısı. Günümüzde görülen dış ana giriş 1714 tarihini taşır.",
+      "sources": [ "plan", "kent", "osm" ],
+      "yaw": -2.97,
+      "osm": "node/961664098"
+    },
+    {
+      "id": "meydan",
+      "name": "Büyük meydan • granit sütun",
+      "point": [36.8161486, 21.7049639],
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Ana meydanın kenarındaki Roma granit sütunu. Venedik döneminde San Marco aslanını taşıdığı düşünülür. Bugünkü adı Morosini Sütunu’dur.",
+      "sources": [ "plan", "osm" ],
+      "yaw": 0,
+      "osm": "way/501707246"
+    },
+    {
+      "id": "dogu",
+      "name": "Doğu kapısı",
+      "point": [36.8163146, 21.7053855],
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Büyük meydandan doğu rıhtımlarına çıkan kapı kesimi. Eşiğin sonraki onarımlar öncesindeki biçimi belirsiz.",
+      "sources": [ "plan", "osm" ],
+      "yaw": 1.5,
+      "osm": "way/347965147"
+    },
+    {
+      "id": "liman",
+      "name": "Porta del Mandracchio çevresi",
+      "point": [36.814133, 21.7055767],
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Eski katedral yakınında liman yönündeki geçiş. Güncel duvar açıklığıyla ilişkilendirilen yer yaklaşık.",
+      "sources": [ "plan", "kent", "osm" ],
+      "yaw": 1.484,
+      "osm": "way/347965148"
+    },
+    {
+      "id": "yuhanna",
+      "name": "Aziz Yuhanna Katedrali",
+      "point": [36.8137705, 21.7049223],
+      "model": "methoni-john",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bizans döneminin piskoposluk kilisesi, 1209 sonrasında Latin katedrali. Osmanlı devrinde camiye çevrildi. Günümüze alçak kalıntıları ulaştığından çatı ve çan gözü yorumdur.",
+      "sources": [ "plan", "kent", "osm" ],
+      "yaw": -1.49,
+      "osm": "node/13871237395"
+    },
+    {
+      "id": "deniz",
+      "name": "Porta di San Marco",
+      "point": [36.8126423, 21.704726],
+      "model": "methoni-seagate",
+      "from": 1500,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Ana yolun ucunda, güney meydanından kayalıklara açılan Deniz Kapısı. Kemer ve kulelerin 1500 öncesi üst bölümleri tamamlanarak gösterildi.",
+      "sources": [ "plan", "osm" ],
+      "yaw": 0.072,
+      "osm": "way/347965146"
+    },
+    {
+      "id": "kayalik",
+      "name": "Güney kayalığı",
+      "point": [36.8118274, 21.7047771],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Açık denizdeki küçük kayalık. Bourtzi adlı sekizgen hisar, 1500 sonrasındaki ilk Osmanlı dönemine tarihlenir.",
+      "sources": [ "plan", "kent", "osm" ],
+      "yaw": 0
+    }
+  ],
+  "water": [
+    [
+      [36.822, 21.695],
+      [36.822, 21.700591],
+      [36.821593, 21.701422],
+      [36.821141, 21.701452],
+      [36.820836, 21.702059],
+      [36.817644, 21.703239],
+      [36.815394, 21.703245],
+      [36.813423, 21.703529],
+      [36.812642, 21.704004],
+      [36.812272, 21.704613],
+      [36.812099, 21.704446],
+      [36.81188, 21.704282],
+      [36.811567, 21.704356],
+      [36.811245, 21.704553],
+      [36.805, 21.704553],
+      [36.805, 21.695]
+    ],
+    [
+      [36.812547, 21.704589],
+      [36.812272, 21.704613],
+      [36.81219, 21.704828],
+      [36.812001, 21.705091],
+      [36.8116, 21.704879],
+      [36.811464, 21.704799],
+      [36.811245, 21.704553],
+      [36.805, 21.704553],
+      [36.805, 21.714356],
+      [36.818099, 21.714356],
+      [36.817856, 21.709967],
+      [36.817713, 21.709082],
+      [36.817306, 21.708209],
+      [36.816402, 21.706381],
+      [36.815587, 21.705695],
+      [36.815, 21.705527],
+      [36.814329, 21.705791],
+      [36.81373, 21.705496],
+      [36.813685, 21.705475],
+      [36.81327, 21.705498],
+      [36.813005, 21.70534],
+      [36.812618, 21.705087],
+      [36.812512, 21.704834]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Modon limanı",
+      "point": [36.815505, 21.70698]
+    },
+    {
+      "name": "İyon Denizi",
+      "point": [36.81383, 21.702956]
+    }
+  ],
+  "rivers": [],
+  "roads": [
+    {
+      "name": "Büyük meydan • Deniz Kapısı",
+      "points": [
+        [36.8163414, 21.7045776],
+        [36.816127, 21.704682],
+        [36.814138, 21.704719],
+        [36.8126423, 21.704726]
+      ],
+      "sources": [ "plan", "osm" ],
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İki meydanı bağlayan ana caddenin yaklaşık ekseni. Liman yönündeki tek yan kol temsili olarak ayrıca gösterildi."
+    },
+    {
+      "name": "Liman kapısına geçiş",
+      "points": [
+        [36.814138, 21.704719],
+        [36.814129, 21.7052711],
+        [36.8141326, 21.7055534]
+      ],
+      "sources": [ "plan", "kent", "osm" ],
+      "from": 1500,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Aziz Yuhanna Katedrali’nin kuzeyinde ana caddeden liman kapısına ayrılan kısa kol. Eski kapının yönü biliniyor. Hattın kıvrımı için bugünkü yaya geçidi esas alındı. 1500’deki sokak sınırları belirsiz."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Şehir çevresi",
+      "points": [
+        [36.816488, 21.703536],
+        [36.815982, 21.703615],
+        [36.815999, 21.703514],
+        [36.815226, 21.703473],
+        [36.814289, 21.703597],
+        [36.813065, 21.70391],
+        [36.813047, 21.703858],
+        [36.812748, 21.70423],
+        [36.812663, 21.704832],
+        [36.812703, 21.704977],
+        [36.812985, 21.705252],
+        [36.81327, 21.705425],
+        [36.813578, 21.705407],
+        [36.813976, 21.70554],
+        [36.813979, 21.705604],
+        [36.814371, 21.705608],
+        [36.814741, 21.705517],
+        [36.814742, 21.705392],
+        [36.815758, 21.705684],
+        [36.816237, 21.705565],
+        [36.816628, 21.705646]
+      ],
+      "sources": [ "plan", "kent", "osm" ],
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "82628784 sur hattındaki kırıklar. XIII–XV. yüzyıldan kalan güney çevresinde sonraki onarımların kotu yaklaşık."
+    },
+    {
+      "name": "Şehir ile iç kale arasındaki duvar",
+      "points": [
+        [36.816561, 21.705344],
+        [36.816514, 21.705307],
+        [36.816362, 21.705436],
+        [36.816297, 21.704985],
+        [36.816488, 21.703536]
+      ],
+      "sources": [ "plan", "osm" ],
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kara kapısı önündeki enine duvar, 347965138 numaralı korunmuş bölümden izlendi."
+    },
+    {
+      "name": "İç kale • kuzey kesimi",
+      "points": [
+        [36.816561, 21.705344],
+        [36.817312, 21.705055],
+        [36.817486, 21.704426],
+        [36.817588, 21.704423],
+        [36.817667, 21.704335],
+        [36.81764, 21.704159],
+        [36.817581, 21.704096],
+        [36.817428, 21.704157],
+        [36.816764, 21.703684],
+        [36.816488, 21.703536]
+      ],
+      "sources": [ "plan", "bembo", "osm" ],
+      "from": 1500,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "347965128, 347965144 ve 347965141 kesimlerinde Bembo çevresi. Loredan ve batıdaki geç dönem burçları dışarıda tutuldu."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "plan", "kent", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü burun ve liman kıyısından modern mendirekler ile Bourtzi bağlantısı çıkarıldı. İki parçalı su yüzeyi, daha sonraları kale yapılan küçük kayalığın çevresinden geçer."
+    }
+  ]
+}

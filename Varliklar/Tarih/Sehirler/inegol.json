@@ -1,0 +1,306 @@
+{
+  "id": "inegol",
+  "name": "İnegöl",
+  "center": [40.1043, 29.5421],
+  "epochs": [
+    {
+      "year": 1280,
+      "label": "Tekfurlar ve yaylak geçişi",
+      "focus": "kulaca",
+      "scene": "uc-koprusu"
+    },
+    {
+      "year": 1299,
+      "label": "Kulaca baskınından sonra İnegöl’ün alınışı",
+      "focus": "inegol-fetih",
+      "scene": "uc-koprusu"
+    },
+    {
+      "year": 1469,
+      "label": "İshak Paşa’nın tabhâneli camisi",
+      "focus": "ishak",
+      "scene": "uc-koprusu"
+    },
+    {
+      "year": 1487,
+      "label": "Külliye, medrese ve vakıf kayıtları",
+      "focus": "medrese",
+      "scene": "uc-koprusu"
+    }
+  ],
+  "note": "İnegöl ovası, Söğüt ile Domaniç arasındaki geçişin kontrol edildiği yerlerden biriydi. 1285’te baskına uğrayan Kulaca ile 1299’da el değiştiren İnegöl iki ayrı hisardır. Daha sonra ovanın ticaret merkezi İshak Paşa Külliyesi çevresinde gelişti.",
+  "method": {
+    "note": "İnegöl hisarı için Cumatepe olasılığı, Kulaca için yayımlanan envanter noktası kullanıldı. İki kalenin de planı belirsiz. Hamzabey’de anılan kişi ile Ermenibeli’ndeki karşılaşmanın yeri birbirinden ayrıldı. Görevdeki köprü kurgu olduğu için haritada gösterilmedi."
+  },
+  "sources": [
+    {
+      "id": "osman",
+      "title": "TDV İslâm Ansiklopedisi · Osman I",
+      "url": "https://islamansiklopedisi.org.tr/osman-i",
+      "note": "Göç yolu, İnegöl tekfuru ve Kulaca’nın yakılması."
+    },
+    {
+      "id": "hisar",
+      "title": "Sezai Sevim · İnegöl’de Kulaca Kalesi, İnegöl Tarihi ve Kültürü Sempozyumu I",
+      "url": "https://www.inegol.bel.tr/Content/Upload/DijiKitap/Doc/filepath/3053-uluslararasi-inegol-tarihi-ve-kulturu-sempozyumu-i-cilt-1701862431.pdf",
+      "note": "Kulaca köyü, kuzeydoğusundaki höyük ve kale hakkındaki farklı yorumlar. Aynı ciltteki kuruluş kronolojisi 1285 baskınını aktarır."
+    },
+    {
+      "id": "konum",
+      "title": "Kültür Envanteri · Kulaca Kalesi",
+      "url": "https://kulturenvanteri.com/asset/kulaca-kalesi",
+      "note": "Envanterin yaklaşık konumu. Kaydın kendisi de kalenin tam yerinin bilinmediğini belirtir."
+    },
+    {
+      "id": "arkeoloji",
+      "title": "İnegöl Araştırmaları · Tarih",
+      "url": "https://www.inegol.bel.tr/Content/Upload/DijiKitap/Doc/filepath/inegol-arastirmalari-tarih-1767871498.pdf",
+      "note": "Kalenin ovanın ortasındaki Cumatepe üzerinde bulunduğu varsayımı ve belirsizlikleri."
+    },
+    {
+      "id": "hoyuk",
+      "title": "Kültür Envanteri · İnegöl Höyük",
+      "url": "https://kulturenvanteri.com/asset/inegol",
+      "note": "Cumatepe arkeolojik alanının merkezi."
+    },
+    {
+      "id": "sehir",
+      "title": "İnegöl Belediyesi · İnegöl tarihçesi",
+      "url": "https://www.inegol.bel.tr/inegol/inegol-tarihi/inegol-tarihcesi",
+      "note": "Ermenibeli karşılaşması ve Baykoca’nın Hamzabey’de anılması."
+    },
+    {
+      "id": "baykoca",
+      "title": "Hamzabey · Baykoca Bey ziyaret yeri",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJURovfOLJyxQR-hZmazh29ZE",
+      "note": "Bugünkü ziyaret noktasının konumu."
+    },
+    {
+      "id": "mimari",
+      "title": "İnegöl Araştırmaları · Mimari, Arkeoloji, Sanat Tarihi",
+      "url": "https://www.inegol.bel.tr/Content/Upload/DijiKitap/Doc/filepath/inegol-arastirmalari-mimari-arkeoloji-sanat-tarihi-1767872844.pdf",
+      "note": "1299’da İnegöl’ün alınması ve Sinan Bey Hamamı’nın tarihlendirilmesindeki belirsizlikler."
+    },
+    {
+      "id": "yildirim",
+      "title": "İnegöl Belediyesi · Belediyeli Yıllar",
+      "url": "https://www.inegol.bel.tr/Content/Upload/DijiKitap/Doc/filepath/1048-inegol-belediyeli-yillar-1688559128.pdf",
+      "note": "Yıldırım Camii’nin 1398–1402 aralığı ve 1895 yenilemesi."
+    },
+    {
+      "id": "yildirim-yer",
+      "title": "İnegöl · Yıldırım Camii konumu",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJaaJfcV_JyxQR-ylrcyYJOOs",
+      "note": "Günümüzdeki caminin konumu."
+    },
+    {
+      "id": "ishak",
+      "title": "TDV İslâm Ansiklopedisi · İshak Paşa Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/ishak-pasa-kulliyesi",
+      "note": "Cami, türbe, vakfiye ve günümüze ulaşmayan yapıların durumu."
+    },
+    {
+      "id": "medrese",
+      "title": "İnegöl Belediyesi · İshak Paşa Külliyesi",
+      "url": "https://www.inegol.bel.tr/inegol/inegolde-gezilecek-yerler/ishak-pasa-kulliyesi",
+      "note": "Tabhâneli plan, 1482–83 medrese kitâbesi, dershane ve 12 hücre."
+    },
+    {
+      "id": "ishak-yer",
+      "title": "MEB · İshak Paşa Camii ve Külliyesi",
+      "url": "https://okuldisiogrenme-cdn-large.eba.gov.tr/mekan-detay/ishak-pasa-camii-ve-kulliyesi-inegol-10",
+      "note": "İnegöl’deki caminin konumu."
+    },
+    {
+      "id": "medrese-yer",
+      "title": "İnegöl · İshak Paşa Medresesi",
+      "url": "https://www.rehberim.gen.tr/gezi-rehberi/bursa-ishak-pasa-medresesi",
+      "note": "Külliyenin kuzey kanadındaki medresenin konumu."
+    },
+    {
+      "id": "turbe-yer",
+      "title": "İnegöl · İshak Paşa Türbesi",
+      "url": "https://www.rehberim.gen.tr/gezi-rehberi/bursa-ishak-pasa-turbesi",
+      "note": "Caminin güneybatısındaki türbe ve çevresi."
+    },
+    {
+      "id": "hamam-yer",
+      "title": "Kültür Envanteri · Sinan Bey Hamamı",
+      "url": "https://kulturenvanteri.com/asset/sinan-bey-hamami",
+      "note": "Yapının kuzey çarşı çevresindeki konumu."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yerleşim merkezlerinin WGS84 koordinatları Overpass yer kayıtlarından alındı. Tarihî yerleşim sınırları ve yapıları bu noktalardan çıkarılamaz."
+    }
+  ],
+  "places": [
+    {
+      "id": "hisar",
+      "name": "İnegöl tekfurunun hisarı",
+      "point": [40.080272, 29.511464],
+      "model": "fort",
+      "from": null,
+      "to": 1299,
+      "accuracy": "temsili",
+      "note": "Cumatepe, İnegöl Kalesi için önerilen yerlerden biridir. Höyük belgeli, surların çizgisi ve kalenin bu tepeyle özdeşliği belirsizdir.",
+      "sources": [ "arkeoloji", "hoyuk", "osman" ],
+      "yaw": 0.6
+    },
+    {
+      "id": "inegol-fetih",
+      "name": "İnegöl · Osmanlı idaresi",
+      "point": [40.080272, 29.511464],
+      "model": null,
+      "from": 1299,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İnegöl 1299’da Osmanlı idaresine geçti. Eski merkezin olası yerini gösteren Cumatepe işareti, yapının kuşatmadan sonra ayakta olup olmadığı konusunda hüküm vermez.",
+      "sources": [ "hoyuk", "arkeoloji", "mimari" ],
+      "yaw": 0
+    },
+    {
+      "id": "kulaca",
+      "name": "Kulaca Hisarı",
+      "point": [40.089342, 29.577465],
+      "model": "inegol-kulaca",
+      "from": null,
+      "to": 1285,
+      "accuracy": "temsili",
+      "note": "Bizans döneminin küçük hisarı. Envanterdeki yer önerisi köyün kuzeydoğusundadır. Kalenin höyükle ilişkisi, sur planı ve burçları kesinleşmedi.",
+      "sources": [ "konum", "hisar", "osman" ],
+      "yaw": -0.95
+    },
+    {
+      "id": "baskin",
+      "name": "Kulaca · Baskın alanı",
+      "point": [40.089342, 29.577465],
+      "model": null,
+      "from": 1285,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "1285 dolayındaki baskın ve yangın anlatısı nedeniyle sağlam kale kaldırıldı. Kesin yıkım sınırı veya yeniden yapım bilinmiyor.",
+      "sources": [ "konum", "hisar", "osman" ],
+      "yaw": 0
+    },
+    {
+      "id": "koy",
+      "name": "Kulaca köyü",
+      "point": [40.078491, 29.57089],
+      "model": "town",
+      "from": 1299,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Osmanlı döneminde bağımsız tekfurluğun yerini köy yerleşimi aldı. Güncel köy merkezi kale için önerilen yerden ayrıdır.",
+      "sources": [ "hisar", "osm" ],
+      "yaw": 0,
+      "osm": "node/1368908923"
+    },
+    {
+      "id": "baykoca",
+      "name": "Hamzabey · Baykoca anma yeri",
+      "point": [40.134066, 29.525551],
+      "model": null,
+      "from": 1284,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Ermenibeli karşılaşmasında hayatını kaybeden Baykoca’nın Hamzabey’e atfedilen mezar yeri. Karşılaşmanın burada geçtiği sonucuna varılamaz.",
+      "sources": [ "baykoca", "sehir" ],
+      "yaw": 0
+    },
+    {
+      "id": "yildirim",
+      "name": "Yıldırım Camii",
+      "point": [40.079165, 29.511854],
+      "model": null,
+      "from": 1402,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1398–1402 arasında yaptırılan Cuma Camii’nin yeridir. Bugünkü yapı 1895’te yeniden inşa edildiğinden erken biçimi çizilmedi.",
+      "sources": [ "yildirim-yer", "yildirim" ],
+      "yaw": 0
+    },
+    {
+      "id": "ishak",
+      "name": "İshak Paşa Camii",
+      "point": [40.078396, 29.512067],
+      "model": "inegol-ishak",
+      "from": 1469,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1468–69’dan önce tamamlandığı vakıf kayıtlarından öğrenilen tabhâneli cami. Arka arkaya iki büyük kubbe, yan odalar ve kuzeyde beş gözlü revak vardır.",
+      "sources": [ "ishak-yer", "ishak", "medrese" ],
+      "yaw": -2.79
+    },
+    {
+      "id": "medrese",
+      "name": "İshak Paşa Medresesi",
+      "point": [40.078732, 29.511868],
+      "model": "inegol-medrese",
+      "from": 1483,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Dershane kitâbesi 1482–83’e tarihlenir. Büyük dershanenin iki yanındaki toplam on iki hücre, üç yönden açık avluyu kuşatır.",
+      "sources": [ "medrese-yer", "medrese", "ishak" ],
+      "yaw": 0.35
+    },
+    {
+      "id": "turbe",
+      "name": "Tâcünnisâ Sultan Hatun Türbesi",
+      "point": [40.078293, 29.511938],
+      "model": "inegol-turbe",
+      "from": 1486,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Vakfiyeye göre İshak Paşa’nın eşi Tâcünnisâ Sultan Hatun için inşa edildi. Caminin güneybatısındaki yapı altıgen planlı ve kasnaksız kubbelidir.",
+      "sources": [ "turbe-yer", "ishak" ],
+      "yaw": -2.79
+    },
+    {
+      "id": "hamam",
+      "name": "Sinan Bey Hamamı",
+      "point": [40.080021, 29.512863],
+      "model": "bath",
+      "from": 1487,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Yapı için XIV. yüzyıl ve XV. yüzyılın ilk yarısı önerilir. Sinan Bey ile ilişkisinin sonradan yapılan onarımdan gelmesi mümkündür. Yalnız geç kesitte genel hamam simgesiyle gösterildi.",
+      "sources": [ "hamam-yer", "mimari" ],
+      "yaw": -0.68
+    }
+  ],
+  "roads": [
+    {
+      "name": "İshak Paşa Külliyesi’nin doğu yanı",
+      "points": [
+        [40.08003, 29.512562],
+        [40.07965, 29.512224],
+        [40.079246, 29.512134],
+        [40.078932, 29.512356],
+        [40.078489, 29.512651],
+        [40.078021, 29.512686]
+      ],
+      "accuracy": "temsili",
+      "note": "Yıldırım Camii ile külliyenin doğu çeperi arasındaki temsili mahalle yolu. Çarşının gelişimini anlatır. Tarihî sokak genişliği ve geçiş çizgisi belirsiz.",
+      "sources": [ "sehir", "yildirim-yer", "ishak", "ishak-yer" ],
+      "from": 1469
+    },
+    {
+      "name": "Külliye ve hamam çevresi",
+      "points": [
+        [40.07965, 29.512224],
+        [40.079514, 29.51279],
+        [40.079673, 29.513298],
+        [40.080122, 29.51336]
+      ],
+      "accuracy": "temsili",
+      "note": "1480’lerin vakıf kayıtlarındaki hamam ve ticaret çevresi ile külliye arasında yorumlanan kısa bağlantı.",
+      "sources": [ "hamam-yer", "ishak", "medrese" ],
+      "from": 1487
+    }
+  ],
+  "rivers": [],
+  "walls": []
+}

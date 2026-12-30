@@ -13,6 +13,13 @@
 #heroCanvas{display:flex;align-items:center;justify-content:center;position:relative;background:radial-gradient(ellipse at 50% 44%,#c7c38d 0,#807e50 41%,#345144 82%,#153834 100%);border-radius:11px;margin:10px auto 7px;overflow:hidden;cursor:grab;min-height:210px}
 #heroCanvas canvas{display:block;max-height:min(48vh,402px);max-width:100%;aspect-ratio:548/576}
 #heroCanvas:active{cursor:grabbing}
+#roleMotion{display:flex;align-items:center;gap:7px;background:#245349;border-radius:8px;padding:4px 5px 4px 11px;margin-bottom:6px;color:#fff4d4;font-size:13px;font-weight:600}
+#roleMotion[hidden],#heroCanvas[hidden]+#roleMotion{display:none}
+#roleMotion select,#roleMotion button{font:inherit;min-height:34px;border-radius:6px;padding:4px 8px}
+#roleMotion select{flex:1;min-width:0;background:#fbf6e7;color:#183c34;border:0}
+#roleMotion button{background:#f9d896;color:#35260f;min-width:78px}
+#roleMotion~.artifactTools button{justify-content:center}
+@media(max-width:390px){#roleMotion label{position:absolute;clip-path:inset(50%)}#roleMotion{padding-left:5px}}
 .rotatebar{display:flex;align-items:center;justify-content:space-between;gap:5px}
 .rotatebar button{background:#eadebc;font-size:22px;font-weight:600;line-height:1.1;min-height:36px;padding:6px 14px;border-radius:8px}
 #dialog .charPager{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -27,3 +34,15 @@
 .inspect:hover{background:#e5ebcf}
 @media(max-width:580px){#lens{right:6px;top:6px;border-radius:7px}#lens button{min-height:32px;min-width:32px;font-size:18px}#lens button[data-action=restore]{font-size:11px}#modeMark{left:6px;top:6px;letter-spacing:0;font-size:10px;padding:3px 5px}#toast{top:7px;font-size:11px;max-width:62%;padding:4px 6px}#heroCanvas canvas{max-height:38vh}#heroCanvas{min-height:135px}}
 @media (min-width:581px){#heroCanvas canvas{height:min(48vh,402px)}}
+#lens [data-action=caravan][aria-pressed=true]{color:#35260f;background:#f9d896}
+#cargoBar{position:absolute;display:flex;justify-content:center;align-items:stretch;left:50%;bottom:12px;transform:translateX(-50%);max-width:calc(100% - 12px);padding:2px;border-radius:10px;border:1px solid #f9d896aa;box-shadow:0 2px 10px #160d0344;background:#12342fee;color:#ffedbd;z-index:5}
+#cargoBar[hidden],#lens button[hidden]{display:none}
+#cargoBar button{border-radius:7px;color:inherit;min-height:38px;min-width:49px;padding:3px 13px;font-size:13px;font-weight:600;line-height:1.2}
+#cargoBar button:hover,#cargoBar button:focus-visible{color:#35260f;background:#f9d896}
+#cargoMenu{font:600 13px system-ui;color:#33240f;background:#f9d896;border:none;border-radius:7px;cursor:pointer;flex:0 0 76px;min-width:0;padding:0 6px}
+#cargoMenu:focus-visible{outline:2px solid white;outline-offset:2px}
+@media(max-width:610px){
+ #cargoBar{bottom:5px}
+ #cargoBar button{font-size:12px;padding:2px;min-height:32px;min-width:42px}
+ #cargoMenu{font-size:12px;flex-basis:61px;padding:0 2px}
+}

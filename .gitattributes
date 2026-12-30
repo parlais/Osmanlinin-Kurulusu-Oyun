@@ -4,7 +4,31 @@
 *.docx binary
 *.xlsx binary
 *.glb binary
-Kaynak/oyun3d/Sogut-ve-Bursa.html -text -diff linguist-generated=true
+Kaynak/oyun3d/Sogut-ve-Bursa.html filter=lfs diff=lfs merge=lfs -text linguist-generated=true
 Kaynak/oyun3d/Hanedanin-Yillari.html -text -diff linguist-generated=true
 Kaynak/plan/Beylikten-Cihana.html -text -diff linguist-generated=true
 Belgeler/Cizimden-Oyuna.html -text -diff linguist-generated=true
+index.html -text -diff linguist-generated=true
+Varliklar/Sehirler.html filter=lfs diff=lfs merge=lfs -text linguist-generated=true
+Varliklar/Hareketler.html -text -diff linguist-generated=true
+Varliklar/Hareket/Paket/*.js -text -diff linguist-generated=true
+Varliklar/Tripo/Secim.html filter=lfs diff=lfs merge=lfs -text linguist-generated=true
+Varliklar/Tripo/Sahne-Dokulari.html -text -diff linguist-generated=true
+Varliklar/Plan/Yerlesim.html -text -diff linguist-generated=true
+Varliklar/Plan/katalog.json -diff linguist-generated=true
+Varliklar/Plan/katalog.csv -diff linguist-generated=true
+Varliklar/Plan/plan.json -diff linguist-generated=true
+Varliklar/Plan/yerlesim.json -diff linguist-generated=true
+Varliklar/Tarih/Yukseklik/*.json -diff linguist-generated=true
+Varliklar/Tarih/izler.json -diff linguist-generated=true
+Varliklar/Tarih/Seferler/bolge.json -diff linguist-generated=true
+Varliklar/Tarih/Seferler/sular.json -diff linguist-generated=true
+
+# Oyun kaynağı ve teslimdeki büyük ikili dosyalar.
+Varliklar/**/*.glb filter=lfs diff=lfs merge=lfs -text
+Varliklar/**/*.png filter=lfs diff=lfs merge=lfs -text
+Varliklar/**/*.zst filter=lfs diff=lfs merge=lfs -text
+Varliklar/Hareket/Paket/*.js filter=lfs diff=lfs merge=lfs -text linguist-generated=true
+Kaynak/oyun3d/Kervan/*.glb filter=lfs diff=lfs merge=lfs -text
+Aktarim/Paketler/*.zip filter=lfs diff=lfs merge=lfs -text linguist-generated=true
+Aktarim/dizin.json -diff linguist-generated=true

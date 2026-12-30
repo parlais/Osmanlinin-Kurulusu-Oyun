@@ -20,7 +20,7 @@ async function localModel(file,targetName,host){
  if(host?.isConnected)showRole(targetName,host)
 }
 function rebuildName(target){
- if(modelName===target){if(model)studio.room.remove(model);model=null;modelName=''}
+ if(modelName===target){endRoleMotion();if(model)studio.room.remove(model);model=null;modelName=''}
  if(personName===target){personName='';lastSnapshot='';if(latestState)frame(latestState,latestTime,true)}
 }
 function removeModel(key,host){

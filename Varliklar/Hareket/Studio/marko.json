@@ -1,0 +1,15 @@
+{
+  "asset": "marko",
+  "source_model_id": "01a2c6fa-1b95-79be-a7e7-104d9b5b6ea4",
+  "export_id": "01a2c6fa-a5f4-7b14-b70c-bafaaf6624c1",
+  "task_id": "01a2c6fa-8032-788e-a963-cb2df3f0bf59",
+  "bytes": 2408076,
+  "sha256": "ab2eb8a35c86ba7d94c4526ebe109d88cbce520fc9b6dbe606ae9304302149be",
+  "triangles": 11928,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

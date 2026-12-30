@@ -1,0 +1,15 @@
+{
+  "asset": "konur",
+  "source_model_id": "01a2c55c-c646-7731-beec-ce4eb5efd13f",
+  "export_id": "01a2c55d-67c0-71d3-8d67-1b2d3b6df904",
+  "task_id": "01a2c55d-67b3-78ec-ba76-612658b721cf",
+  "bytes": 6524288,
+  "sha256": "d8d9482e1e4c11b86aa28c46b6ebb596e7ec72256322a58d543ff58bc33e1c27",
+  "triangles": 11564,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

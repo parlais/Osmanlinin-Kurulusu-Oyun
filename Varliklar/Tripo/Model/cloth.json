@@ -1,0 +1,15 @@
+{
+  "asset": "cloth",
+  "source_model_id": "01a2c567-bd86-76db-89a1-b6cb1df89bda",
+  "export_id": "01a2c567-d623-7216-b2ae-9ef48a02502c",
+  "task_id": "01a2c567-d618-7e7e-856c-1dc58d15deb4",
+  "bytes": 7240160,
+  "sha256": "b73cbc7b7cff971e525234a24cc54ae1d59d34a1b93a269ad8197f8a530cb25a",
+  "triangles": 11854,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

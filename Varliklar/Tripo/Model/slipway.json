@@ -1,0 +1,15 @@
+{
+  "asset": "slipway",
+  "source_model_id": "01a2c5af-7961-7a76-b0c0-3375f9f14151",
+  "export_id": "01a2c5af-9223-7bee-ae5e-2c6a86f9a6ea",
+  "task_id": "01a2c5af-9219-7b52-8015-77ffdca528c4",
+  "bytes": 6123596,
+  "sha256": "6c38491f65b3c26196dc9d39cf687c93f7584eb62b97979d53725fba8c2d05d9",
+  "triangles": 11822,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

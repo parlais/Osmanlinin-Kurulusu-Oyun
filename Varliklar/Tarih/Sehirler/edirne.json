@@ -1,0 +1,923 @@
+{
+  "id": "edirne",
+  "name": "Edirne",
+  "center": [41.679, 26.5502],
+  "epochs": [
+    {
+      "year": 1365,
+      "label": "Kale ve ilk saray yeri",
+      "focus": "kule",
+      "scene": "edirne"
+    },
+    {
+      "year": 1368,
+      "label": "Eski Saray",
+      "focus": "saray",
+      "scene": "edirne"
+    },
+    {
+      "year": 1399,
+      "label": "Tunca ötesi",
+      "focus": "yildirim",
+      "scene": "edirne"
+    },
+    {
+      "year": 1413,
+      "label": "Fetret’in sonu",
+      "focus": "ulu-insa",
+      "scene": "edirne-ulak"
+    },
+    {
+      "year": 1414,
+      "label": "Ulucami",
+      "focus": "ulu",
+      "scene": "edirne-ulak"
+    },
+    {
+      "year": 1420,
+      "label": "Vakıf çarşısı",
+      "focus": "bedesten",
+      "scene": "edirne-ulak"
+    },
+    {
+      "year": 1422,
+      "label": "Köprü başı",
+      "focus": "mihal",
+      "scene": "edirne-ulak"
+    },
+    {
+      "year": 1436,
+      "label": "Muradiye tepesi",
+      "focus": "muradiye",
+      "scene": "edirne-devir"
+    },
+    {
+      "year": 1444,
+      "label": "İlk taht değişimi",
+      "focus": "saray",
+      "scene": "edirne-devir"
+    },
+    {
+      "year": 1446,
+      "label": "Yeni Cami inşaatı",
+      "focus": "yeni-insa",
+      "scene": "edirne-ulufe"
+    },
+    {
+      "year": 1447,
+      "label": "Üç Şerefeli",
+      "focus": "yeni",
+      "scene": "edirne-ulufe"
+    },
+    {
+      "year": 1451,
+      "label": "Saray ve cülûs",
+      "focus": "saray",
+      "scene": "edirne-1451"
+    },
+    {
+      "year": 1452,
+      "label": "Cihannümâ Kasrı",
+      "focus": "cihannuma",
+      "scene": "edirne-1451"
+    }
+  ],
+  "note": "Kaleiçi, Tunca geçidi ve iki saray kentin gelişimini gösterir. Massaio’nun simgesel planındaki yol ve kapılar ayakta kalan izlerle karşılaştırıldı. Nehir kollarının tarihî genişliği, kayıp duvarlar ve model yönleri yaklaşıktır. 1280, daha eski yapıların oyun içindeki başlangıcıdır.",
+  "sources": [
+    {
+      "id": "plan",
+      "title": "Belleten • Pietro del Massaio’nun planına göre 15. yüzyılda Edirne",
+      "url": "https://belleten.gov.tr/tam-metin/3747/tur",
+      "note": "BnF Latin 4802’deki dönem planı, 1830 eskizi ve 1854 Osmont haritası. Özellikle şekil 7, 9, 11 ve 12’de surlar, kapılar ve ana yollar karşılaştırılır."
+    },
+    {
+      "id": "tdv",
+      "title": "TDV • Edirne",
+      "url": "https://islamansiklopedisi.org.tr/edirne",
+      "note": "Fetih tarihindeki görüş ayrılıkları, kale, mahalleler, Eski Saray’a dair farklı yer tarifleri ve Osmanlı eserlerinin kitâbeleri."
+    },
+    {
+      "id": "saray",
+      "title": "TDV • Sarây-ı Cedîd",
+      "url": "https://islamansiklopedisi.org.tr/saray-i-cedid",
+      "note": "Kavak Meydanı, 1450’de başlayan Yeni Saray ve Cihannümâ Kasrı’nın 856 (1452) tarihli kitâbesi."
+    },
+    {
+      "id": "saray-evre",
+      "title": "Edirne İl Kültür ve Turizm Müdürlüğü • Edirne Sarayı",
+      "url": "https://edirne.ktb.gov.tr/TR-90121/edirne-sarayi.html",
+      "note": "Sarayın ilk aşamadan sonra genişleyişi ve 1475’e uzanan inşa dönemi."
+    },
+    {
+      "id": "ulu",
+      "title": "Edirne İl Kültür ve Turizm Müdürlüğü • Eski Cami",
+      "url": "https://edirne.ktb.gov.tr/TR-110703/eski-cami.html",
+      "note": "1403–1414 inşaatı, Çelebi Mehmed dönemi ve dokuz kubbeli plan."
+    },
+    {
+      "id": "bedesten",
+      "title": "Kültür Portalı • Edirne Bedesteni",
+      "url": "https://www.kulturportali.gov.tr/turkiye/edirne/gezilecekyer/bedesten",
+      "note": "1417–1418’de Eski Cami’ye vakfedilen dört kapılı on dört kubbeli yapı."
+    },
+    {
+      "id": "gecit",
+      "title": "TDV • Gazi Mihal Köprüsü",
+      "url": "https://islamansiklopedisi.org.tr/gazi-mihal-koprusu",
+      "note": "Erken geçidin Roma ya da Bizans kökeni tartışmalıdır. Bugünkü görünen köprü II. Abdülhamid dönemindendir."
+    },
+    {
+      "id": "kopru",
+      "title": "Kültür Portalı • Gazi Mihal Köprüsü",
+      "url": "https://www.kulturportali.gov.tr/turkiye/edirne/gezilecekyer/gazi-mihal-hamidiye-koprusu",
+      "note": "1402’de Gazi Mihal’e atfedilen onarım. TDV, atfı doğrulayacak kesin kayıt bulunmadığını bildirir."
+    },
+    {
+      "id": "mihal",
+      "title": "TDV • Gazi Mihal Bey Camii",
+      "url": "https://islamansiklopedisi.org.tr/gazi-mihal-bey-camii",
+      "note": "Tunca’nın batısında 825 (1422) tarihli tabhâneli cami."
+    },
+    {
+      "id": "muradiye",
+      "title": "TDV • Murâdiye Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/muradiye-kulliyesi--edirne",
+      "note": "Saray ovasına bakan konum, mevlevîhâne ve kapı kitâbesinde 839 (1435–36)."
+    },
+    {
+      "id": "uc",
+      "title": "TDV • Üç Şerefeli Cami ve Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/uc-serefeli-cami-ve-kulliyesi",
+      "note": "1437–1447 tarihi, avlu ve minareler. Sonradan eklenen Peykler Medresesi gösterilmedi."
+    },
+    {
+      "id": "sarachane",
+      "title": "Kültür Portalı • Saraçhane Köprüsü",
+      "url": "https://www.kulturportali.gov.tr/turkiye/edirne/gezilecekyer/sarachane-koprusu",
+      "note": "Şehâbeddin Paşa’nın 1451 tarihli Tunca geçişi. 1702 onarımında köprü uzatılmıştır."
+    },
+    {
+      "id": "sahmelek-plan",
+      "title": "TDV • Şah Melek Camii",
+      "url": "https://islamansiklopedisi.org.tr/sah-melek-camii",
+      "note": "Yapının giriş düzeni, kubbe ve tonozu."
+    },
+    {
+      "id": "beylerbeyi-plan",
+      "title": "TDV • Edirne Beylerbeyi Camii ve Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/beylerbeyi-camii-ve-kulliyesi--edirne",
+      "note": "Kubbeli orta mekân, yan birimler ve son cemaat yeri."
+    },
+    {
+      "id": "hadis-plan",
+      "title": "TDV • Dârülhadis Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/darulhadis-kulliyesi",
+      "note": "İnşa tarihi, değişiklikler ve ilk yapının planına ilişkin sınırlamalar."
+    },
+    {
+      "id": "hamam-plan",
+      "title": "ODTÜ • Edirne hamamları, Topkapı Hamamı",
+      "url": "http://etd.lib.metu.edu.tr/upload/12621950/index.pdf",
+      "note": "Topkapı Hamamı ile ilgili bölüm, s. 177–178. Çifte hamam ve soyunmalıkların yorumlanması."
+    },
+    {
+      "id": "osmont",
+      "title": "Özkök ve Yenen • Edirne, 1854 Osmont planı",
+      "url": "https://dergipark.org.tr/tr/download/article-file/3580974#page=18",
+      "note": "Belleten 87/310 (2023), s. 870, Şekil 9A, soldaki plan. XIX. yüzyıl planı sur içi yerleşmenin ortasını belirlemek ve konumları karşılaştırmak için kullanıldı."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "WGS84 konumları, kalıntılar ve akarsu izleri güncel haritadan alındı. Adlar, kullanım tarihleri ve eksik kesimler tarihî kaynaklara göre yorumlandı."
+    }
+  ],
+  "places": [
+    {
+      "id": "kule",
+      "name": "Hadrianopolis • Büyük Kule",
+      "point": [41.677451, 26.552277],
+      "model": "edirne-tower",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kalenin kuzeydoğu köşesindeki yuvarlak burç. Bugün Makedonya Kulesi adıyla bilinir. Osmanlı’nın son dönemindeki saat katı burada yoktur.",
+      "sources": [ "plan", "tdv", "osm" ],
+      "yaw": 2.38,
+      "osm": "way/609031025"
+    },
+    {
+      "id": "kale",
+      "name": "Kaleiçi",
+      "point": [41.6748509, 26.548792],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Fetihten önceki yerleşmenin sur içindeki çekirdeği. İşaret, 1854 Osmont planındaki sur sınırlarının yaklaşık merkezini temsil eder.",
+      "sources": [ "osmont", "plan", "tdv", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "pazar",
+      "name": "Kale dışı pazarı",
+      "point": [41.67764, 26.553],
+      "model": null,
+      "from": 1280,
+      "to": 1437,
+      "accuracy": "temsili",
+      "note": "Kuzeydoğu kapıları önünde hareketli bir alışveriş alanı tarif edilir. Yeni Cami’den önceki pazarın sınırları bilinmez.",
+      "sources": [ "plan", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "gecit",
+      "name": "Batıdaki eski Tunca geçidi",
+      "point": [41.676682, 26.54162],
+      "model": null,
+      "from": 1280,
+      "to": 1402,
+      "accuracy": "yaklaşık",
+      "note": "Roma veya Bizans kökenli bir geçişin izi. İlk köprünün biçimi ve ayaklarının tam konumu tartışmalıdır.",
+      "sources": [ "gecit", "plan", "osm" ],
+      "yaw": 1.66
+    },
+    {
+      "id": "mihal-kopru",
+      "name": "Gazi Mihal Köprüsü",
+      "point": [41.676682, 26.54162],
+      "model": "edirne-bridge",
+      "from": 1402,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Gazi Mihal’e atfedilen 1402 onarımı kesinleşmiş değildir. Nehirle yolun kesiştiği yerdeki kemerler geçişi temsil eder. Bugünkü üst yapı çok daha geçtir.",
+      "sources": [ "gecit", "kopru", "osm" ],
+      "yaw": 1.66
+    },
+    {
+      "id": "saray-insa",
+      "name": "İlk sarayın yapım alanı",
+      "point": [41.67856, 26.5593],
+      "model": "edirne-first-site",
+      "from": 1365,
+      "to": 1368,
+      "accuracy": "temsili",
+      "note": "Kale dışındaki yüksek alanda I. Murad döneminin ilk saray girişimi. Tarih ve konum yaklaşıktır. Temel duvarları ile ahşap iskeletler yapım sürecini temsil eder.",
+      "sources": [ "plan", "saray", "tdv", "osm" ],
+      "yaw": -0.21
+    },
+    {
+      "id": "saray",
+      "name": "Eski Saray • Sarây-ı Atîk",
+      "point": [41.67856, 26.5593],
+      "model": "edirne-palace",
+      "from": 1368,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Massaio araştırmasındaki 1368 bitişi esas alındı. Kavak Meydanı ve Saray Hamamı yakını olası yerlerden biri. Topraklıbayır da önerilir. İşaret temsilîdir.",
+      "sources": [ "plan", "saray", "tdv", "osm" ],
+      "yaw": -0.21
+    },
+    {
+      "id": "yildirim",
+      "name": "Yıldırım Bayezid Camii",
+      "point": [41.67803, 26.532351],
+      "model": "edirne-yildirim",
+      "from": 1399,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Batı yolunda eski bir yapı izi üzerine kurulan tabhâneli cami. XIV. yüzyıl sonu için TDV’nin Edirne maddesindeki 1399 tarihi seçildi.",
+      "sources": [ "tdv", "plan", "osm" ],
+      "yaw": 3.14,
+      "osm": "way/260856942"
+    },
+    {
+      "id": "ulu-insa",
+      "name": "Ulucami inşaatı",
+      "point": [41.676642, 26.555854],
+      "model": "edirne-old-site",
+      "from": 1403,
+      "to": 1414,
+      "accuracy": "konum",
+      "note": "Emîr Süleyman devrinde başlandı. Kaynaklarda başlangıç 1402 veya 1403 olarak geçer. 1413’te yapım sürüyordu. Dokuz kubbenin hangi sırayla kapatıldığı bilinmiyor.",
+      "sources": [ "tdv", "ulu", "osm" ],
+      "yaw": -2.41,
+      "osm": "way/211425197"
+    },
+    {
+      "id": "ulu",
+      "name": "Ulucami • Eski Cami",
+      "point": [41.676642, 26.555854],
+      "model": "edirne-old",
+      "from": 1414,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Çelebi Mehmed’in tamamlattığı dokuz kubbeli Ulucami, daha sonra Yeni Cami’den ayırt edilmek üzere Eski Cami adıyla anıldı.",
+      "sources": [ "tdv", "ulu", "osm" ],
+      "yaw": -2.41,
+      "osm": "way/211425197"
+    },
+    {
+      "id": "bedesten",
+      "name": "Çelebi Mehmed Bedesteni",
+      "point": [41.676505, 26.554818],
+      "model": "edirne-bedesten",
+      "from": 1418,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Ulucami’ye gelir sağlamak üzere 1417–1418’de kurulan dört kapılı, on dört kubbeli çarşı.",
+      "sources": [ "tdv", "bedesten", "osm" ],
+      "yaw": -0.64,
+      "osm": "way/251671763"
+    },
+    {
+      "id": "mihal",
+      "name": "Gazi Mihal Bey Camii",
+      "point": [41.675904, 26.540325],
+      "model": "gazi-mihal",
+      "from": 1422,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Köprü başında yolculara hizmet veren tabhâneli cami. Kitâbedeki 825 (1422) yılı esas alındı.",
+      "sources": [ "mihal", "tdv", "osm" ],
+      "yaw": -2.74,
+      "osm": "way/260856944"
+    },
+    {
+      "id": "sahmelek",
+      "name": "Şah Melek Paşa Mescidi",
+      "point": [41.676449, 26.543789],
+      "model": "edirne-sahmelek",
+      "from": 1429,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Doğu yakasındaki köprü başında. 1428 ve 1429 tarihleri aktarılır. Doğu taçkapısı ve kuzeydeki iki tonoz gösterildi. İlk minarenin yeri kesin değildir.",
+      "sources": [ "sahmelek-plan", "plan", "tdv", "osm" ],
+      "yaw": -2.71,
+      "osm": "way/302997392"
+    },
+    {
+      "id": "beylerbeyi",
+      "name": "Beylerbeyi Camii",
+      "point": [41.682746, 26.555123],
+      "model": "edirne-beylerbeyi",
+      "from": 1429,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Sinâneddin Yûsuf Paşa’nın 1429’da vakfettiği yapı Sarayiçi’ne uzanan yoldadır. Aydınlık feneri ve üç yüzlü mihrap çıkması gösterildi. Revaklar yaklaşık yorumlandı.",
+      "sources": [ "beylerbeyi-plan", "tdv", "osm" ],
+      "yaw": -2.64,
+      "osm": "way/260689371"
+    },
+    {
+      "id": "hadis",
+      "name": "Dârülhadis",
+      "point": [41.67115, 26.54829],
+      "model": "edirne-hadis",
+      "from": 1435,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Manyas tarafındaki öğretim ve ibadet yapısı. 838 tarihli kitâbe 1434–1435’e karşılık gelir. İlk yapının örtüsü ile revakı sonraki değişiklikler nedeniyle yaklaşık yorumlandı.",
+      "sources": [ "hadis-plan", "tdv", "plan", "osm" ],
+      "yaw": -2.66,
+      "osm": "way/302997393"
+    },
+    {
+      "id": "muradiye",
+      "name": "Muradiye Külliyesi",
+      "point": [41.682392, 26.564798],
+      "model": "muradiye-edirne",
+      "from": 1436,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Saray ovasına hâkim tepede, mevlevîhâneyle ilişkili yapı. 1433 önerisi de bulunur. Harita kapı kitâbesindeki 1435–1436 aralığının sonunu kullanır.",
+      "sources": [ "muradiye", "plan", "tdv", "osm" ],
+      "yaw": -2.73,
+      "osm": "way/281702066"
+    },
+    {
+      "id": "yeni-insa",
+      "name": "Yeni Cami inşaatı",
+      "point": [41.67799, 26.553561],
+      "model": "edirne-three-site",
+      "from": 1437,
+      "to": 1447,
+      "accuracy": "konum",
+      "note": "II. Murad’ın külliyesi. Başlangıcı 1443’e yerleştiren görüş de vardır. Haritada TDV’nin 1437–1447 aralığı kullanıldı. Minarelerin ve avlunun yapım sırası temsilîdir.",
+      "sources": [ "uc", "plan", "osm" ],
+      "yaw": -2.4,
+      "osm": "way/211425199"
+    },
+    {
+      "id": "hamam",
+      "name": "Topkapı Hamamı",
+      "point": [41.677785, 26.548337],
+      "model": "edirne-topkapi",
+      "from": 1440,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kalenin kuzey girişine komşu çifte hamam. Massaio çalışmasının kronolojisindeki tarih kullanıldı. Kaybolan soyunmalıklar ile külhanın biçimi temsilîdir.",
+      "sources": [ "hamam-plan", "plan", "osm" ],
+      "yaw": -1.7,
+      "osm": "way/1432087637"
+    },
+    {
+      "id": "yeni",
+      "name": "Yeni Cami • Üç Şerefeli",
+      "point": [41.67799, 26.553561],
+      "model": "three-balconies",
+      "from": 1447,
+      "to": null,
+      "accuracy": "konum",
+      "note": "II. Murad’ın kale dışındaki avlulu camisi. Bir minaresindeki üç şerefe daha sonra yapının yaygın adını verdi.",
+      "sources": [ "uc", "tdv", "osm" ],
+      "yaw": -2.4,
+      "osm": "way/211425199"
+    },
+    {
+      "id": "yeni-saray",
+      "name": "Yeni Saray • ilk yapılar",
+      "point": [41.69137, 26.5554],
+      "model": "edirne-site",
+      "from": 1450,
+      "to": 1452,
+      "accuracy": "yaklaşık",
+      "note": "II. Murad 1450’de Sarayiçi’nde inşaatı başlattı. İlk evreyi TDV 1451’e tarihler. Cihannümâ Kasrı bu tarihte tamamlanmamıştı.",
+      "sources": [ "saray", "saray-evre", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "sarachane",
+      "name": "Saraçhane Köprüsü",
+      "point": [41.685701, 26.554247],
+      "model": "edirne-bridge",
+      "from": 1451,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Şehâbeddin Paşa’nın Tunca üzerindeki taş köprüsü. Kemerli simge geçidin yönünü verir. Köprünün 1702’de uzatılan hâli esas alınmadı.",
+      "sources": [ "sarachane", "plan", "osm" ],
+      "yaw": 0.86
+    },
+    {
+      "id": "cihannuma",
+      "name": "Yeni Saray • Cihannümâ Kasrı",
+      "point": [41.691368, 26.555401],
+      "model": "edirne-new",
+      "from": 1452,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kum Meydanı’ndaki kasrın kitâbesi 1452’yi verir. 1475’e uzanan saray inşaatı ve sonraki yüzyılların ekleri bu simgeye dahil değildir.",
+      "sources": [ "saray", "saray-evre", "osm" ],
+      "yaw": -1.68,
+      "osm": "way/833224002"
+    }
+  ],
+  "water": [
+    [
+      [41.666797, 26.51538],
+      [41.667447, 26.518873],
+      [41.667622, 26.522086],
+      [41.667973, 26.525163],
+      [41.667949, 26.526397],
+      [41.664494, 26.538209],
+      [41.663893, 26.541431],
+      [41.662755, 26.55135],
+      [41.662428, 26.552824],
+      [41.660576, 26.558978],
+      [41.660122, 26.559761],
+      [41.654186, 26.566462],
+      [41.655184, 26.568046],
+      [41.661295, 26.561118],
+      [41.661971, 26.559886],
+      [41.663901, 26.553461],
+      [41.664274, 26.551757],
+      [41.665416, 26.541807],
+      [41.665985, 26.538774],
+      [41.669481, 26.526734],
+      [41.669513, 26.524934],
+      [41.66916, 26.521846],
+      [41.66897, 26.518473],
+      [41.668304, 26.514904],
+      [41.666797, 26.51538]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Meriç",
+      "point": [41.66525, 26.53846]
+    },
+    {
+      "name": "Tunca",
+      "point": [41.68124, 26.54195]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Tunca • Sarayiçi",
+      "points": [
+        [41.703117, 26.538908],
+        [41.701016, 26.541459],
+        [41.699522, 26.542902],
+        [41.698949, 26.543933],
+        [41.698431, 26.545171],
+        [41.698152, 26.546253],
+        [41.698348, 26.549043],
+        [41.698026, 26.550889],
+        [41.698044, 26.552761],
+        [41.697953, 26.553283],
+        [41.697691, 26.553824],
+        [41.697051, 26.554662],
+        [41.696424, 26.556226],
+        [41.696074, 26.556814],
+        [41.6946, 26.558371],
+        [41.693974, 26.558644],
+        [41.691835, 26.558773],
+        [41.69106, 26.55866],
+        [41.690699, 26.558371],
+        [41.690492, 26.558015],
+        [41.690191, 26.556321],
+        [41.690004, 26.555791],
+        [41.689793, 26.555535],
+        [41.689303, 26.555288],
+        [41.687384, 26.554639],
+        [41.685753, 26.554269],
+        [41.685247, 26.553852],
+        [41.684913, 26.553321],
+        [41.684403, 26.552105],
+        [41.684147, 26.550642],
+        [41.682352, 26.544985],
+        [41.680597, 26.541539]
+      ],
+      "sources": [ "osm", "tdv", "saray" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Ana yatağın kuzey kesimi. Sarayiçi adası ile şehrin savunma sınırı arasındaki kollar yaklaşık işlendi.",
+      "width": 34
+    },
+    {
+      "name": "Tunca • batı kolu",
+      "points": [
+        [41.684284, 26.551125],
+        [41.684773, 26.549252],
+        [41.685343, 26.547688],
+        [41.685403, 26.547261],
+        [41.685112, 26.545555],
+        [41.684897, 26.544924],
+        [41.684631, 26.544492],
+        [41.683166, 26.543154],
+        [41.681361, 26.541858],
+        [41.680937, 26.541647],
+        [41.679629, 26.541272],
+        [41.678459, 26.541318],
+        [41.676841, 26.541616],
+        [41.676269, 26.541593],
+        [41.675617, 26.541346],
+        [41.675174, 26.541412],
+        [41.67426, 26.542161],
+        [41.673149, 26.543847],
+        [41.67149, 26.545172],
+        [41.670645, 26.54599],
+        [41.670274, 26.546525],
+        [41.669481, 26.548337],
+        [41.668889, 26.550031],
+        [41.667446, 26.555725],
+        [41.666873, 26.557071],
+        [41.665918, 26.558587],
+        [41.665079, 26.559435],
+        [41.663018, 26.560724],
+        [41.662122, 26.561498],
+        [41.66156, 26.56226],
+        [41.660435, 26.564409],
+        [41.658477, 26.562973]
+      ],
+      "sources": [ "osm", "tdv", "plan" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Tunca’nın kale altından Meriç’e ulaşan kolu. Köprülerin işaretleri yol ve su eksenlerinin kesişimlerine oturur.",
+      "width": 48
+    },
+    {
+      "name": "Tunca • doğu kolu",
+      "points": [
+        [41.69801, 26.551886],
+        [41.698905, 26.553371],
+        [41.699634, 26.554374],
+        [41.699782, 26.555211],
+        [41.699554, 26.555624],
+        [41.698537, 26.556515],
+        [41.698408, 26.556847],
+        [41.698925, 26.558682],
+        [41.699145, 26.560415],
+        [41.697838, 26.56542],
+        [41.697589, 26.565669],
+        [41.693578, 26.566192],
+        [41.693363, 26.566143],
+        [41.692821, 26.565699],
+        [41.688928, 26.561476],
+        [41.687741, 26.559943],
+        [41.686298, 26.557274],
+        [41.686308, 26.556029],
+        [41.686621, 26.554971],
+        [41.686484, 26.554391]
+      ],
+      "sources": [ "osm", "saray" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Saray ovasındaki doğu kolu günümüz yatağından sadeleştirildi.",
+      "width": 25
+    }
+  ],
+  "roads": [
+    {
+      "name": "Batı yolu ve Tunca geçişi",
+      "points": [
+        [41.68061, 26.52098],
+        [41.67827, 26.52958],
+        [41.67777, 26.53264],
+        [41.6772, 26.53472],
+        [41.67668, 26.53833],
+        [41.676523, 26.540583],
+        [41.676682, 26.54162],
+        [41.676701, 26.543148],
+        [41.676415, 26.545405]
+      ],
+      "sources": [ "plan", "gecit", "tdv", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kulekapı yolu",
+      "points": [
+        [41.676415, 26.545405],
+        [41.676314, 26.547525],
+        [41.67619, 26.54992],
+        [41.676289, 26.551079],
+        [41.67677, 26.552322],
+        [41.67711, 26.55352],
+        [41.67703, 26.55508],
+        [41.67712, 26.55636]
+      ],
+      "sources": [ "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Topkapı–Manyas hattı",
+      "points": [
+        [41.67784, 26.54778],
+        [41.676314, 26.547525],
+        [41.67439, 26.54717],
+        [41.6719, 26.54692],
+        [41.671735, 26.54873]
+      ],
+      "sources": [ "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Keçeciler–Balıkpazarı",
+      "points": [
+        [41.6745, 26.545712],
+        [41.67439, 26.54717],
+        [41.674242, 26.549452],
+        [41.674085, 26.55261],
+        [41.674009, 26.553316],
+        [41.67384, 26.55455]
+      ],
+      "sources": [ "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "İstanbul yolu",
+      "points": [
+        [41.67384, 26.55455],
+        [41.67305, 26.5569],
+        [41.6726, 26.5611],
+        [41.67188, 26.5642],
+        [41.6702, 26.5692],
+        [41.6676, 26.5769]
+      ],
+      "sources": [ "plan", "tdv", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Sur dışı pazar yolu",
+      "points": [
+        [41.676701, 26.543148],
+        [41.677074, 26.544828],
+        [41.678317, 26.544894],
+        [41.678015, 26.547853],
+        [41.677571, 26.552809],
+        [41.67711, 26.55352],
+        [41.67586, 26.55395],
+        [41.67384, 26.55455]
+      ],
+      "sources": [ "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Eski Saray yokuşu",
+      "points": [
+        [41.67712, 26.55636],
+        [41.67765, 26.5578],
+        [41.67829, 26.5588],
+        [41.67856, 26.5593]
+      ],
+      "sources": [ "saray", "plan", "osm" ],
+      "from": 1365,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Beylerbeyi yolu",
+      "points": [
+        [41.67711, 26.55352],
+        [41.67805, 26.55437],
+        [41.67954, 26.55466],
+        [41.68126, 26.55442],
+        [41.68275, 26.55465],
+        [41.685031, 26.555196]
+      ],
+      "sources": [ "tdv", "plan", "osm" ],
+      "from": 1429,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Dârülhadis yolu",
+      "points": [
+        [41.671735, 26.54873],
+        [41.67139, 26.5484],
+        [41.67115, 26.54829]
+      ],
+      "sources": [ "plan", "tdv", "osm" ],
+      "from": 1435,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Muradiye sırtı",
+      "points": [
+        [41.67829, 26.5588],
+        [41.67924, 26.56014],
+        [41.68035, 26.56205],
+        [41.68145, 26.56384],
+        [41.682392, 26.564798]
+      ],
+      "sources": [ "muradiye", "plan", "osm" ],
+      "from": 1436,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Saraçhane geçidi",
+      "points": [
+        [41.685031, 26.555196],
+        [41.685701, 26.554247],
+        [41.686112, 26.553515],
+        [41.68728, 26.55371],
+        [41.68911, 26.55439],
+        [41.69026, 26.55467],
+        [41.69137, 26.5554]
+      ],
+      "sources": [ "sarachane", "saray", "plan", "osm" ],
+      "from": 1451,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Köprü üzerinden Sarayiçi’ne yönelen bağlantının kıvrımları tahminidir."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Hadrianopolis surları",
+      "points": [
+        [41.677451, 26.552277],
+        [41.67753, 26.55112],
+        [41.67761, 26.55037],
+        [41.677694, 26.54966],
+        [41.67784, 26.54778],
+        [41.67809, 26.54519],
+        [41.676415, 26.545405],
+        [41.6745, 26.545712],
+        [41.67201, 26.5461],
+        [41.671735, 26.54873],
+        [41.67142, 26.55313],
+        [41.67214, 26.55303],
+        [41.674085, 26.55261],
+        [41.67677, 26.552322],
+        [41.677451, 26.552277]
+      ],
+      "sources": [ "plan", "tdv", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzey ve doğuda görülebilen sur parçaları temel alındı. Batı ve güneydeki kayıp hatların köşeleri, kapı ve cadde izlerine göre varsayıldı."
+    }
+  ],
+  "waterNotes": [
+    {
+      "sources": [ "osm", "plan", "tdv" ],
+      "accuracy": "yaklaşık",
+      "note": "Meriç’in taşkın yatağı sık yer değiştirmiştir. Güncel ana eksende yaklaşık 170 m genişlik kullanıldı. XIX. yüzyıl taş köprüsü yoktur."
+    }
+  ],
+  "method": {
+    "note": "Massaio’nun dönem çizimi Edirne’deki yerleşim ilişkilerini gösterir. Kaleiçi işareti, Özkök ve Yenen’in yayımladığı 1854 Osmont planında dört sur köşesinin çevrelediği alanın merkezini temsil eder. Daha geç tarihli Selimiye ve II. Bayezid yapıları yalnızca bu planı ölçmek için kullanıldı."
+  },
+  "registration": {
+    "source": "osmont",
+    "page": 870,
+    "figure": "9A",
+    "planYear": 1854,
+    "pdfPage": 18,
+    "method": "affine",
+    "meters": [111067, 83266],
+    "unit": "px",
+    "frame": "1471 × 1842 px. PDF sayfası 1200 dpi, sol üst (2245,3421) başlangıçlı 9A sol kesiti.",
+    "anchors": [
+      {
+        "name": "II. Bayezid Camii",
+        "pixel": [231, 377],
+        "point": [41.6856761, 26.5443366],
+        "osm": "relation/19652792"
+      },
+      {
+        "name": "Muradiye Külliyesi",
+        "pixel": [1052, 600],
+        "point": [41.682392, 26.564798],
+        "osm": "way/281702066"
+      },
+      {
+        "name": "Hadrianopolis • Büyük Kule",
+        "pixel": [514, 848],
+        "point": [41.677451, 26.552277],
+        "osm": "way/609031025"
+      },
+      {
+        "name": "Yeni Cami • Üç Şerefeli",
+        "pixel": [575, 817],
+        "point": [41.67799, 26.553561],
+        "osm": "way/211425199"
+      },
+      {
+        "name": "Selimiye Camii",
+        "pixel": [809, 825],
+        "point": [41.67809255, 26.55920255],
+        "osm": "relation/3376582"
+      },
+      {
+        "name": "Ulucami • Eski Cami",
+        "pixel": [665, 925],
+        "point": [41.676642, 26.555854],
+        "osm": "way/211425197"
+      },
+      {
+        "name": "Çelebi Mehmed Bedesteni",
+        "pixel": [629, 932],
+        "point": [41.676505, 26.554818],
+        "osm": "way/251671763"
+      },
+      {
+        "name": "Dârülhadis",
+        "pixel": [347, 1236],
+        "point": [41.67115, 26.54829],
+        "osm": "way/302997393"
+      },
+      {
+        "name": "Tunca Köprüsü",
+        "pixel": [558, 1426],
+        "point": [41.6678642, 26.5541786],
+        "osm": "way/89805437"
+      },
+      {
+        "name": "II. Bayezid Köprüsü",
+        "pixel": [231, 449],
+        "point": [41.68423315, 26.5443103],
+        "osm": "way/170145207"
+      },
+      {
+        "name": "Yalıngöz Köprüsü",
+        "pixel": [308, 540],
+        "point": [41.68280695, 26.54660335],
+        "osm": "way/170145208"
+      }
+    ],
+    "rms": 21.6,
+    "points": {
+      "kale": [372, 1010]
+    }
+  }
+}

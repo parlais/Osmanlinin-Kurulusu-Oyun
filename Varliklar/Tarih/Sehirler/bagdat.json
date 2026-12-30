@@ -1,0 +1,981 @@
+{
+  "id": "bagdat",
+  "name": "Bağdat",
+  "center": [33.3541, 44.3755],
+  "epochs": [
+    {
+      "year": 1534,
+      "label": "Şehre giriş",
+      "focus": "kopru",
+      "scene": "irakeyn"
+    },
+    {
+      "year": 1534.5,
+      "label": "Kış aylarında imar",
+      "focus": "ic-kale",
+      "scene": "irakeyn"
+    }
+  ],
+  "note": "Dicle’nin doğusunda sur içindeki Rusâfe, batısında Kerh ve kuzeyde ziyaret yerleri uzanır. İlk görünüm 1534 sonundaki teslimi, ikincisi Kanûnî’nin dört aylık konaklamasında başlattığı işleri gösterir. Matrakçı Nasuh’un minyatürü kıyı, hendek, köprü ve duvarların ilişkisini verir. Tarihî sokakların ve iskelelerin kesin yerleri bilinmiyor.",
+  "sources": [
+    {
+      "id": "menzil",
+      "title": "Hüseyin Gazi Yurdaydın • Beyân-ı Menâzil-i Sefer-i Irâkeyn",
+      "url": "https://islamansiklopedisi.org.tr/beyan-i-menazil-i-sefer-i-irakeyn",
+      "note": "İstanbul Üniversitesi Kütüphanesi T 5964’teki tek nüsha ve sefer güzergâhı. Bağdat tasviri için yayımlanmış incelemeler kullanıldı."
+    },
+    {
+      "id": "minyatur",
+      "title": "PMLA • My Name Is Blue, a Map of Ottoman Baghdad",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1EBF7237C825948CD6B5BF31B3BBB1D8/S003081290008826Xa.pdf/editors_column_my_name_is_bluea_map_of_ottoman_baghdad.pdf",
+      "note": "2008, 123/1, şekil 1 ve s. 16. T 5964, 47b–48a’daki çift sayfada Dicle, yüzer köprü, sur dışında bahçeler ve ziyaret yerleri görülür."
+    },
+    {
+      "id": "sur",
+      "title": "Ela Özkan • Matrakçı Nasuh’un Beyân-ı Menâzil-i Sefer-i Irakeyn isimli eserinde yer alan kaleler",
+      "url": "https://acikerisim.erbakan.edu.tr/server/api/core/bitstreams/ded75834-374b-49a2-bada-69e344825677/content",
+      "note": "Necmettin Erbakan Üniversitesi, 2022, bölüm 3.30, s. 160–161, resim 84–85 ve çizim 65. Nehre bitişen sur, üç yöndeki hendekler ve iç kale. Minyatürde sayılan burçlar ve dört açıklık bire bir plana aktarılmadı."
+    },
+    {
+      "id": "atlas",
+      "title": "J. M. Rogers • Itineraries and Town Views in Ottoman Histories",
+      "url": "https://press.uchicago.edu/books/hoc/HOC_V2_B1/HOC_VOLUME2_Book1_chapter12.pdf",
+      "note": "The History of Cartography, cilt 2/1, s. 241, şekil 12.8. Tek köprü, hendek ve sur dışındaki ziyaretler. Altyazı Kanûnî’nin girişini 1 Aralık 1534’e tarihler. Doğu ve batı yönleri için kapı kalıntıları ile güncel kıyılar esas alındı."
+    },
+    {
+      "id": "sefer",
+      "title": "TDV • Irakeyn Seferi",
+      "url": "https://islamansiklopedisi.org.tr/irakeyn-seferi",
+      "note": "28 Kasım 1534’te şehrin alınışı, dört aylık konaklama ve İmâm-ı Âzam Külliyesi’nde yapılan işler."
+    },
+    {
+      "id": "tdv",
+      "title": "TDV • Bağdat",
+      "url": "https://islamansiklopedisi.org.tr/bagdat",
+      "note": "Anahtarların İbrâhim Paşa’ya teslimi, ordunun dışarıda tutulması ve Kanûnî’nin imar faaliyetleri. Giriş tarihi 28 Kasım’dır. Rogers’ın kullandığı tarihle birkaç günlük fark bulunduğundan ilk görünüm 1534 sonuyla sınırlandı."
+    },
+    {
+      "id": "kent",
+      "title": "Erdinç Gülcü • Osmanlı İdaresinde Bağdat 1534–1623",
+      "url": "https://iksadyayinevi.com/wp-content/uploads/2023/10/Osmanli-Idaresinde-BAGDAT.pdf",
+      "note": "Üçüncü bölümde Rusâfe ve Kerh, Kapılar, İç Kale, Dicle Köprüsü ve çarşılar. Kuzeybatıdaki iç kale s. 133’te 1534’e bağlanır. Geç tarihli seyyahların tekne sayısı ve gümrük ayrıntıları 1534’e aynen taşınmadı."
+    },
+    {
+      "id": "kapilar",
+      "title": "Isabel Toral ve Jens Scheiner • Baghdād’s Topography and Social Composition",
+      "url": "https://refubium.fu-berlin.de/bitstream/handle/fub188/35895/Toral%2BScheiner_Baghdad_2022_Topography.pdf?isAllowed=y&sequence=5",
+      "note": "Brill, 2022, s. 50, şekil 1.5–1.6. Tılsım ile onun kuzeyindeki Vustânî’nin konumu, kuzey ve güney kapıları."
+    },
+    {
+      "id": "iz",
+      "title": "Treccani • Baghdad",
+      "url": "https://www.treccani.it/enciclopedia/baghdad_(Enciclopedia-dell'-Arte-Medievale)",
+      "note": "Minyatürde düzenlileştirilmiş plan ve sonraki izler. Doğudaki iki kalıntı ile kuzey ve güney kapılarının yaşayan adları ayrılır."
+    },
+    {
+      "id": "vustani",
+      "title": "ALECSO • Bâbülvustânî",
+      "url": "https://n.alecso.org/en/observatory/monument/112-%D8%A7%D9%84%D8%A8%D8%A7%D8%A8-%D8%A7%D9%84%D9%88%D8%B3%D8%B7%D8%A7%D9%86%D9%8A",
+      "note": "Silindire yakın tuğla burç, birbirine dik iki kapı, köprüler ve hendek."
+    },
+    {
+      "id": "burc",
+      "title": "The Restoration of Al-Bab Al-Wastani",
+      "url": "https://www.researchgate.net/publication/263241765_The_Restoration_of_Al-Bab_Al-Wastani",
+      "note": "S. 3 ve devamı. Dış giriş kuzeybatıya, iç geçit güneybatıya bakar. Ok mazgalları ile köprülerin yönü modelde kullanıldı."
+    },
+    {
+      "id": "tilsim",
+      "title": "Archnet • Talisman Gate",
+      "url": "https://www.archnet.org/sites/3832",
+      "note": "Daha erken bir geçitte 1221 yapım ve onarım kitabesi ile figürlü kapı bezemesi."
+    },
+    {
+      "id": "medrese",
+      "title": "Archnet • Mustansıriyye Medresesi",
+      "url": "https://www.archnet.org/sites/3836",
+      "note": "Dicle’nin doğu kıyısında 1234 açılışı, kuzeydoğu taçkapısı, kısa kenarlarda iki kat yüksekliğinde eyvan ve çift sıra revaklar."
+    },
+    {
+      "id": "saray",
+      "title": "Durham Üniversitesi • The Abbasid Palace",
+      "url": "https://etheses.durham.ac.uk/id/eprint/10302/1/10302_7096.PDF?UkUDh:CyT",
+      "note": "İkinci bölümde kalenin güneybatısındaki yapı, batıya açılan bezemeli eyvan, hücre ve koridorlar incelenir."
+    },
+    {
+      "id": "avlu",
+      "title": "Designed in Iraq • Abbasid Palace Baghdad",
+      "url": "https://designediniraq.org/entry/abbasid-palace-baghdad",
+      "note": "Nehre bakan batı girişi, yaklaşık kare avlu, doğu eyvanı, yıldızlı tuğla bezemeler."
+    },
+    {
+      "id": "envanter",
+      "title": "İhsan Fethi • Urban Conservation in Iraq",
+      "url": "https://etheses.whiterose.ac.uk/id/eprint/10302/3/455394_1.pdf",
+      "note": "1978, cilt 1. 1 numaralı Abbâsî Sarayı veya Şerâbiyye Medresesi için yaklaşık 1226. Sühreverdî, Mustansıriyye ve Zümrüd Hatun kayıtlarıyla karşılaştırıldı."
+    },
+    {
+      "id": "minare",
+      "title": "Archnet • Sûku’l-Gazel Minaret",
+      "url": "https://www.archnet.org/sites/3842?media_content_id=89108",
+      "note": "1279 İlhanlı minaresinin on iki kenarlı kaidesi, dört ve beş kademeli mukarnasları, silindirik gövdesi ve sivri kubbeciği."
+    },
+    {
+      "id": "turbe",
+      "title": "Archnet • Turba Zumurrud Khatun",
+      "url": "https://www.archnet.org/sites/1696",
+      "note": "Batı mezarlığındaki sekizgen tuğla gövde, cephelerde dörder kare pano ve dokuz kademeli mukarnas örtü."
+    },
+    {
+      "id": "kimlik",
+      "title": "Sitti Zübeyde’den Zümrüd Hatun’a Bir Türbenin Kimliği Meselesi",
+      "url": "https://dergipark.org.tr/en/download/article-file/3996116",
+      "note": "Yapının kime ait olduğu tartışması, tarihleme ve mukarnas hücreleri."
+    },
+    {
+      "id": "rusafe-plan",
+      "title": "Abdulhamit Dündar • Bağdat Haritasında Mercâniye Mahallesi ve Örtme Han’ın Konumu",
+      "url": "https://dergipark.org.tr/tr/download/article-file/4291142",
+      "note": "İslam Tetkikleri Dergisi 15/1, 2025, s. 34, harita 1. İstanbul Üniversitesi Nadir Eserler Kütüphanesi, Türkçe Yazmalar 09487. Çizimin yayımdaki tarihi belirsiz. Yalnız ana plandaki altı yer karşılaştırıldı. Üstteki görünüş ile büyütülmüş han ayrıntısı ölçülmedi."
+    },
+    {
+      "id": "han",
+      "title": "Archnet • Khan Marjan",
+      "url": "https://www.archnet.org/sites/15578?media_content_id=35519",
+      "note": "1358’de kurulan hanın Rusâfe’deki Sûkussülâsâ ile ilişkisi."
+    },
+    {
+      "id": "suhreverdi",
+      "title": "Archnet • Darîh al-Suhrawardi",
+      "url": "https://www.archnet.org/sites/4329",
+      "note": "Verdiyye mezarlığı, XIII. yüzyılda Ömer es-Sühreverdî kabri üzerine inşa edilen örtü ve sonraki onarımlar."
+    },
+    {
+      "id": "imar",
+      "title": "Rumeysa Teke • Bağdat’ta Üç Osmanlı Eseri",
+      "url": "https://dergipark.org.tr/en/download/article-file/2282643",
+      "note": "Matrakçı’daki İmâm-ı Âzam tasviri, 1534’te başlayan külliye işleri ve Geylânî yapılarının 1574’e dek süren genişlemesi."
+    },
+    {
+      "id": "azamiye",
+      "title": "TDV • Âzamiye Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/azamiye-kulliyesi",
+      "note": "1534’te türbe ve medresenin yenilenmesi, cami ve diğer birimlerin eklenmesi."
+    },
+    {
+      "id": "kazimiye",
+      "title": "TDV • Mûsâ Kâzım Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/musa-kazim-kulliyesi",
+      "note": "İki kubbeli 1520 türbesi, Kanûnî zamanındaki tamamlama ve II. Selim devrinde eklenen cami ile minarenin ayrımı."
+    },
+    {
+      "id": "tekne",
+      "title": "Street Names in Baghdad, Iraq • Part II",
+      "url": "https://ans-names.pitt.edu/ans/article/download/405/404/812",
+      "note": "Kerh ile doğu yakasını bağlayan teknelerde zincir, halat, kalas ve korkuluk. Geç dönem tanımı yalnızca yapım biçimi için kullanıldı."
+    },
+    {
+      "id": "geylani-yapi",
+      "title": "TDV • Abdülkādir-i Geylânî Külliyesi",
+      "url": "https://islamansiklopedisi.org.tr/abdulkadir-i-geylani-kulliyesi",
+      "note": "İlk türbe, XVI. yüzyıl başındaki tahribat ve 1534 ile 1574 arasındaki imar süreci."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Overpass ile alınan güncel WGS84 yapı izleri, kapı kalıntıları, yer adları ve Dicle kıyıları. Günümüzdeki köprü ve kıyı, yaklaşık geçiş bölgesini belirlemeye yardım eder."
+    }
+  ],
+  "places": [
+    {
+      "id": "kopru",
+      "name": "Dicle’nin yüzer köprüsü",
+      "point": [33.339015, 44.386155],
+      "model": "bagdat-bridge",
+      "from": 1534,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Matrakçı’nın çift sayfasında iki yakayı tek yüzer köprü bağlar. Doğu ucundaki Bâbülcisr ile çarşıların yakınlığına göre geçiş burada gösterildi. 1534 ayakları bilinmiyor. Sekiz kayık yalnızca yapım biçimini anlatıyor.",
+      "sources": [ "menzil", "minyatur", "atlas", "kent", "tekne", "osm" ],
+      "yaw": 2.39,
+      "osmRefs": [ "way/1077808829", "relation/1145641" ]
+    },
+    {
+      "id": "vustani",
+      "name": "Bâbülvustânî • Horasan Kapısı",
+      "point": [33.351906, 44.403977],
+      "model": "bagdat-wastani",
+      "from": 1221,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Rusâfe’nin doğu surundaki geçit. Hendeğe açılan köprülerden biri burcun dışına, diğeri şehre çıkar. Burçtaki dik dönüş doğrudan geçişi keser.",
+      "sources": [ "vustani", "burc", "kapilar", "kent", "osm" ],
+      "yaw": -2.57,
+      "osm": "way/841068623"
+    },
+    {
+      "id": "mustansir",
+      "name": "Mustansıriyye Medresesi",
+      "point": [33.338549, 44.389846],
+      "model": "bagdat-mustansir",
+      "from": 1234,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Dicle’ye paralel uzanan medrese 1234’te açıldı. Dört fıkıh mezhebinin ders gördüğü avluda kısa kenarlar yüksek eyvanlara, kuzeydoğu taçkapısı çarşıya açılır. Bu kesitteki kullanım biçimi kesin değil.",
+      "sources": [ "medrese", "envanter", "kent", "osm" ],
+      "yaw": 2.31,
+      "osm": "relation/1244584"
+    },
+    {
+      "id": "saray",
+      "name": "Abbâsî Sarayı adıyla anılan yapı",
+      "point": [33.343071, 44.383575],
+      "model": "bagdat-palace",
+      "from": 1230,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Doğu eyvanı bezemeli, girişi Dicle’ye bakan iki katlı avlulu yapı. Şerâbiyye Medresesi olduğu da öne sürülür. 1230 yaklaşık tarihtir. Adı, 1534’te hükümdar konutu olarak kullanıldığı anlamına gelmez.",
+      "sources": [ "saray", "avlu", "envanter", "osm" ],
+      "yaw": -0.95,
+      "osm": "relation/17330251"
+    },
+    {
+      "id": "gazel",
+      "name": "Sûku’l-Gazel minaresi",
+      "point": [33.338929, 44.39776],
+      "model": "bagdat-khulafa",
+      "from": 1279,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Hulefâ Camii yerindeki 1279 tarihli minare. On iki kenarlı kaidesinin üzerinde iki mukarnaslı galeri yükselir. Günümüzdeki cami kütlesi bu görünüme alınmadı.",
+      "sources": [ "minare", "osm" ],
+      "yaw": -0.53,
+      "osm": "way/1169398138"
+    },
+    {
+      "id": "zumurrud",
+      "name": "Zümrüd Hatun’a atfedilen türbe",
+      "point": [33.331682, 44.372993],
+      "model": "bagdat-zumurrud",
+      "from": 1202,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Batı yakasındaki mezarlıkta, sekizgen gövde üzerinde dokuz sıra mukarnaslı örtü. Eski yayınlarda Sitti Zübeyde adı da geçer. 1202, envanterdeki yaklaşık tarihtir.",
+      "sources": [ "turbe", "kimlik", "envanter", "osm" ],
+      "yaw": 0.23,
+      "osm": "way/1062767400"
+    },
+    {
+      "id": "mercan",
+      "name": "Mercan Hanı",
+      "point": [33.338676, 44.3927],
+      "model": "bagdat-mercan",
+      "from": 1358,
+      "to": null,
+      "accuracy": "konum",
+      "note": "1358 tarihli hanın vakfı Mercan Medresesi’ne bağlıydı. Eski Salı Çarşısı’nın ucunda, medrese ile kıyı arasındaki ticaret bölgesinde yer alır.",
+      "sources": [ "rusafe-plan", "han", "kent", "osm" ],
+      "yaw": 2.5,
+      "osm": "way/1060090902"
+    },
+    {
+      "id": "suhreverdi",
+      "name": "Ömer es-Sühreverdî Türbesi",
+      "point": [33.350659, 44.401713],
+      "model": "bagdat-suhreverdi",
+      "from": 1234,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "XIII. yüzyıldan beri Verdiyye mezarlığındaki ziyaret yeri. Konum bugünkü cami kaydına dayanır. İlk türbenin inşa yılı kesin olarak bilinmiyor.",
+      "sources": [ "suhreverdi", "envanter", "osm" ],
+      "yaw": -1.57,
+      "osmRefs": [ "node/8300413966" ]
+    },
+    {
+      "id": "tilsim",
+      "name": "Bâbüttılsım",
+      "point": [33.341042, 44.412797],
+      "model": "bagdat-tilsim-gate",
+      "from": 1221,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bâbülvustânî’nin güneyinde, figürlü bezemesiyle tanınan doğu kapısı. 1221 kitabesi biliniyor. Geçit IV. Murad’ın fethinden sonra örüldü. Nokta bugün işaretli kalıntıdadır.",
+      "sources": [ "tilsim", "kapilar", "kent", "iz", "osm" ],
+      "yaw": 1.89,
+      "osmRefs": [ "way/841068622", "way/828917858" ]
+    },
+    {
+      "id": "muazzam",
+      "name": "Bâbülmuazzam • Sultan Kapısı",
+      "point": [33.34819, 44.38471],
+      "model": "bagdat-rusafe-gate",
+      "from": 1534,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzeyden İmâm-ı Âzam’ın bulunduğu semte çıkan yol. Kapı izi kaybolduğundan güncel semt adı, yakın sur parçası ve eski yol ilişkisi birlikte kullanıldı. İki kayıp kapıda aynı temsili burçlar kullanıldı.",
+      "sources": [ "kapilar", "iz", "kent", "osm" ],
+      "yaw": -2.29,
+      "osmRefs": [ "node/12046103359", "way/1069456353" ]
+    },
+    {
+      "id": "sarki",
+      "name": "Bâbüşşarkî • Basaliyye Kapısı",
+      "point": [33.32829, 44.40841],
+      "model": "bagdat-rusafe-gate",
+      "from": 1534,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Rusâfe’den güneye açılan kapı. Bâbüşşarkî adı bugün de çevredeki semtte yaşar. Nokta Tahrir Meydanı çevresinde yaklaşık gösterildi. Burçlar Bâbülmuazzam ile ortak bir yoruma dayanıyor.",
+      "sources": [ "kapilar", "iz", "kent", "burc", "osm" ],
+      "yaw": 0.82,
+      "osmRefs": [ "node/12046103360", "way/1154123513" ]
+    },
+    {
+      "id": "iskele",
+      "name": "Rusâfe’de yük iskelesi",
+      "point": [33.33633, 44.39173],
+      "model": "bagdat-wharf",
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Yük tekneleri Dicle kıyısındaki han ve çarşılara mal taşırdı. Metinler gümrüğün bulunduğu bölgeyi tarif ediyor. Bu noktada 1534’e ait bir iskele temeli saptanmadı.",
+      "sources": [ "kent", "medrese", "minyatur", "osm" ],
+      "yaw": -0.7,
+      "osmRefs": [ "relation/1145641" ]
+    },
+    {
+      "id": "kerh",
+      "name": "Kerh • Batı yakası",
+      "point": [33.33618, 44.38295],
+      "model": null,
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Yüzer geçidin batı ucunda Kerh’e uzanan yollar başlar. Bu işaret yerleşmenin bir kesimini gösterir. Abbâsî devrinin dairesel kent planı XVI. yüzyıla taşınmadı.",
+      "sources": [ "kent", "minyatur", "iz", "osm" ],
+      "yaw": 0,
+      "osmRefs": [ "relation/1145641" ]
+    },
+    {
+      "id": "bahce",
+      "name": "Sur dışında bahçeler",
+      "point": [33.35696, 44.39412],
+      "model": null,
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Matrakçı sur dışındaki yolları, ağaçları ve bahçe duvarlarını da tasvir eder. Bu simge herhangi bir parselin tarihî yerini belirtmez.",
+      "sources": [ "minyatur", "atlas", "sur" ],
+      "yaw": 0
+    },
+    {
+      "id": "ic-kale",
+      "name": "Dicle kıyısında iç kale",
+      "point": [33.345613, 44.382752],
+      "model": "bagdat-citadel",
+      "from": 1534.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Minyatürde nehir tarafındaki köşede ayrı bir iç duvar görülür. Gülcü kuzeybatıdaki inşayı 1534’e tarihler. Burada yalnızca imar evresinde gösterilen alanın sınırları tahminîdir.",
+      "sources": [ "kent", "sur", "saray", "osm" ],
+      "yaw": 1.11,
+      "osmRefs": [ "way/1069456353", "relation/17330251" ]
+    },
+    {
+      "id": "azamiye-ilk",
+      "name": "Âzamiye • İmâm-ı Âzam’ın kabri",
+      "point": [33.372052, 44.35855],
+      "model": "bagdat-azamiye-old",
+      "from": 1508,
+      "to": 1534.5,
+      "accuracy": "konum",
+      "note": "Rusâfe’nin kuzeyinde Ebû Hanîfe’nin kabri. 1508 sonrasında harap olan türbe ve medresenin mevkii bugünkü cami üzerinden gösteriliyor.",
+      "sources": [ "tdv", "azamiye", "imar", "osm" ],
+      "yaw": -0.34,
+      "osm": "way/1208663973"
+    },
+    {
+      "id": "azamiye",
+      "name": "Âzamiye • Türbe ve medresenin imarı",
+      "point": [33.372052, 44.35855],
+      "model": "bagdat-azamiye",
+      "from": 1534.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kanûnî ziyaretten sonra türbe ve medreseyi yeniletti. Kaynaklarda cami, imaret, ribât ve hamam da anılır. Günümüzdeki külliye biçimi sonraki onarımları da içerir.",
+      "sources": [ "sefer", "azamiye", "imar", "osm" ],
+      "yaw": -0.34,
+      "osm": "way/1208663973"
+    },
+    {
+      "id": "geylani-ilk",
+      "name": "Abdülkādir-i Geylânî’nin kabri",
+      "point": [33.336532, 44.407962],
+      "model": "bagdat-geylani-old",
+      "from": 1508,
+      "to": 1534.5,
+      "accuracy": "konum",
+      "note": "Doğu suruna yakın ziyaret yeri. XVI. yüzyıl başında tahrip edilen türbenin konumu bugünkü külliyeye dayandırıldı.",
+      "sources": [ "geylani-yapi", "tdv", "imar", "osm" ],
+      "yaw": -0.64,
+      "osm": "way/83190276"
+    },
+    {
+      "id": "geylani",
+      "name": "Geylânî • Türbenin yenilenmesi",
+      "point": [33.336532, 44.407962],
+      "model": "bagdat-geylani",
+      "from": 1534.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Türbenin yenilenmesi ve vakıf tahsisi bu döneme aittir. Külliyenin genişlemesi 1574’e kadar sürdüğü için sonraki yapıların kütlesi gösterilmedi.",
+      "sources": [ "geylani-yapi", "tdv", "imar", "osm" ],
+      "yaw": -0.64,
+      "osm": "way/83190276"
+    },
+    {
+      "id": "kazimiye-ilk",
+      "name": "Kâzımiye • İki kubbeli türbe",
+      "point": [33.380225, 44.338188],
+      "model": "bagdat-kazimiye-old",
+      "from": 1520,
+      "to": 1534.5,
+      "accuracy": "konum",
+      "note": "Şah İsmâil’in 1520’de yaptırdığı iki kubbeli türbe. Kuzeybatıdaki mevki bugünkü ziyaret alanından belirlendi.",
+      "sources": [ "kazimiye", "tdv", "imar", "osm" ],
+      "yaw": -0.25,
+      "osm": "way/1245988816"
+    },
+    {
+      "id": "kazimiye",
+      "name": "Kâzımiye • Eksiklerin tamamlanması",
+      "point": [33.380225, 44.338188],
+      "model": "bagdat-kazimiye",
+      "from": 1534.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kanûnî, Safevî döneminde yarım kalmış işleri tamamlattı. II. Selim’in eklettiği büyük cami ile kuzeybatı minaresi 1570 tarihlidir.",
+      "sources": [ "kazimiye", "tdv", "imar", "osm" ],
+      "yaw": -0.25,
+      "osm": "way/1245988816"
+    }
+  ],
+  "water": [
+    [
+      [33.311, 44.412789],
+      [33.311643, 44.412323],
+      [33.314383, 44.411059],
+      [33.31616, 44.409894],
+      [33.320542, 44.406392],
+      [33.323449, 44.403565],
+      [33.323667, 44.403148],
+      [33.324484, 44.40253],
+      [33.325182, 44.401545],
+      [33.327786, 44.39909],
+      [33.331367, 44.394666],
+      [33.335567, 44.389952],
+      [33.340026, 44.384349],
+      [33.341323, 44.381654],
+      [33.34173, 44.380445],
+      [33.342058, 44.376209],
+      [33.342335, 44.374898],
+      [33.342964, 44.373466],
+      [33.345057, 44.370728],
+      [33.346789, 44.369802],
+      [33.350751, 44.370385],
+      [33.351833, 44.370917],
+      [33.351611, 44.370573],
+      [33.352727, 44.370787],
+      [33.352597, 44.37101],
+      [33.353436, 44.371045],
+      [33.355095, 44.372021],
+      [33.355617, 44.371758],
+      [33.355869, 44.371006],
+      [33.358323, 44.371215],
+      [33.358375, 44.371606],
+      [33.359643, 44.370783],
+      [33.360689, 44.368401],
+      [33.360714, 44.366269],
+      [33.36002, 44.358686],
+      [33.358428, 44.353036],
+      [33.35867, 44.350931],
+      [33.359296, 44.349406],
+      [33.360467, 44.347784],
+      [33.363398, 44.347134],
+      [33.363841, 44.347569],
+      [33.365727, 44.347823],
+      [33.366121, 44.347078],
+      [33.366046, 44.347899],
+      [33.366319, 44.347386],
+      [33.366554, 44.347508],
+      [33.366394, 44.347875],
+      [33.366954, 44.347904],
+      [33.367426, 44.348387],
+      [33.369596, 44.348623],
+      [33.370627, 44.349171],
+      [33.379075, 44.357836],
+      [33.380428, 44.358904],
+      [33.382, 44.359263],
+      [33.382, 44.361963],
+      [33.378171, 44.359647],
+      [33.371931, 44.354689],
+      [33.3707, 44.353311],
+      [33.366971, 44.351175],
+      [33.364403, 44.350301],
+      [33.362753, 44.35038],
+      [33.361012, 44.351396],
+      [33.360365, 44.352964],
+      [33.360038, 44.35495],
+      [33.361617, 44.358684],
+      [33.362627, 44.363156],
+      [33.362397, 44.364299],
+      [33.363158, 44.366873],
+      [33.36282, 44.369222],
+      [33.361149, 44.371996],
+      [33.360984, 44.373012],
+      [33.359708, 44.373805],
+      [33.354955, 44.374301],
+      [33.352944, 44.37396],
+      [33.350641, 44.372638],
+      [33.347101, 44.372422],
+      [33.34488, 44.373211],
+      [33.344014, 44.374072],
+      [33.3437, 44.374863],
+      [33.343679, 44.375082],
+      [33.343814, 44.375618],
+      [33.343745, 44.376692],
+      [33.343584, 44.377155],
+      [33.343246, 44.379181],
+      [33.343203, 44.380883],
+      [33.343091, 44.381426],
+      [33.342929, 44.381586],
+      [33.342797, 44.382239],
+      [33.342436, 44.383072],
+      [33.341645, 44.38444],
+      [33.33746, 44.390189],
+      [33.336597, 44.391482],
+      [33.336355, 44.391678],
+      [33.334664, 44.39409],
+      [33.334255, 44.394497],
+      [33.330385, 44.400164],
+      [33.328998, 44.401698],
+      [33.328744, 44.402216],
+      [33.328079, 44.403098],
+      [33.327622, 44.403573],
+      [33.326481, 44.404523],
+      [33.325656, 44.4054],
+      [33.324802, 44.406543],
+      [33.324016, 44.407412],
+      [33.323765, 44.40824],
+      [33.32335, 44.40868],
+      [33.32315, 44.408758],
+      [33.322748, 44.40862],
+      [33.322523, 44.408863],
+      [33.32251, 44.408986],
+      [33.322701, 44.409075],
+      [33.322597, 44.40938],
+      [33.321765, 44.410322],
+      [33.321234, 44.410743],
+      [33.320699, 44.410753],
+      [33.320141, 44.411231],
+      [33.319968, 44.411311],
+      [33.319632, 44.411295],
+      [33.319405, 44.411405],
+      [33.318385, 44.412261],
+      [33.318271, 44.412413],
+      [33.318109, 44.41299],
+      [33.316252, 44.414098],
+      [33.316144, 44.414243],
+      [33.314681, 44.415225],
+      [33.314585, 44.415451],
+      [33.314434, 44.41559],
+      [33.314092, 44.415779],
+      [33.313755, 44.415815],
+      [33.312253, 44.416885],
+      [33.311673, 44.417081],
+      [33.311334, 44.417038],
+      [33.311, 44.417133]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Dicle",
+      "point": [33.331, 44.39725]
+    },
+    {
+      "name": "Dicle",
+      "point": [33.3531, 44.3725]
+    },
+    {
+      "name": "Dicle",
+      "point": [33.372, 44.3526]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Rusâfe savunma hendeği",
+      "points": [
+        [33.3448, 44.38107],
+        [33.34663, 44.38241],
+        [33.34857, 44.38417],
+        [33.35064, 44.38651],
+        [33.35308, 44.39098],
+        [33.3541, 44.39483],
+        [33.35422, 44.3984],
+        [33.35363, 44.40141],
+        [33.35222, 44.40459],
+        [33.3502, 44.40615],
+        [33.3464, 44.40925],
+        [33.34363, 44.41184],
+        [33.34134, 44.41354],
+        [33.33874, 44.4137],
+        [33.33547, 44.41352],
+        [33.33247, 44.41259],
+        [33.32973, 44.41137],
+        [33.32795, 44.40901],
+        [33.32654, 44.40774],
+        [33.32553, 44.40641]
+      ],
+      "sources": [ "sur", "atlas", "kent", "vustani", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili",
+      "width": 8,
+      "note": "Matrakçı’nın minyatüründeki hendek, güncel kapı izlerini takip eden yaklaşık bir hat boyunca çizildi. Şemadaki genişlik oyun içi okunurluk içindir."
+    }
+  ],
+  "roads": [
+    {
+      "name": "Kerh, yüzer köprü ve Bâbülcisr",
+      "points": [
+        [33.33618, 44.38295],
+        [33.33816, 44.3852],
+        [33.339015, 44.386155],
+        [33.33987, 44.38711],
+        [33.3401, 44.38901],
+        [33.34025, 44.39141]
+      ],
+      "sources": [ "minyatur", "atlas", "kent", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Yol Kerh’ten Rusâfe çarşılarına yönelir. Geçiş Dicle’ye dik ve Bâbülcisr yakınında yorumlandı. Bugünkü Şühedâ Köprüsü yalnızca konum karşılaştırmasında kullanıldı."
+    },
+    {
+      "name": "Hanlar ve medresenin çarşı kapısı",
+      "points": [
+        [33.34025, 44.39141],
+        [33.33964, 44.39088],
+        [33.33886, 44.39012],
+        [33.33856, 44.39113],
+        [33.338676, 44.3927],
+        [33.33897, 44.39538],
+        [33.338929, 44.39776]
+      ],
+      "sources": [ "kent", "medrese", "han", "minare", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Yük iskelesine inen yol",
+      "points": [
+        [33.338676, 44.3927],
+        [33.33787, 44.39211],
+        [33.33729, 44.39267],
+        [33.33633, 44.39173]
+      ],
+      "sources": [ "han", "kent", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "İskeleye indiği varsayılan kısa yolun doğrudan izi yoktur. Çizgi ticaret alanının Dicle ile ilişkisini gösterir."
+    },
+    {
+      "name": "Sultan Kapısı ve Âzamiye yolu",
+      "points": [
+        [33.34025, 44.39141],
+        [33.34273, 44.38955],
+        [33.34384, 44.38769],
+        [33.34596, 44.38615],
+        [33.34819, 44.38471],
+        [33.35119, 44.38375],
+        [33.35514, 44.38222],
+        [33.35911, 44.37875],
+        [33.36334, 44.37595],
+        [33.36546, 44.37041],
+        [33.36572, 44.36539],
+        [33.36837, 44.36018],
+        [33.372052, 44.35855]
+      ],
+      "sources": [ "kent", "azamiye", "sefer", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzey duvarındaki kapıdan Ebû Hanîfe’nin bulunduğu semte çıkan yön bilinir. Dicle büklümünün doğusundaki dönüşler güncel kıyıya göre çizildi."
+    },
+    {
+      "name": "Kıyıdaki avlulu yapı",
+      "points": [
+        [33.33987, 44.38711],
+        [33.34143, 44.38568],
+        [33.34211, 44.38515],
+        [33.343071, 44.383575],
+        [33.34458, 44.38441],
+        [33.34596, 44.38615]
+      ],
+      "sources": [ "avlu", "kent", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili"
+    },
+    {
+      "name": "Horasan yoluna çıkış",
+      "points": [
+        [33.34025, 44.39141],
+        [33.34148, 44.39355],
+        [33.34335, 44.39443],
+        [33.3451, 44.39675],
+        [33.34772, 44.3985],
+        [33.350659, 44.401713],
+        [33.35115, 44.40235],
+        [33.351906, 44.403977],
+        [33.35244, 44.40362],
+        [33.35427, 44.40625],
+        [33.35558, 44.41036]
+      ],
+      "sources": [ "kent", "kapilar", "vustani", "suhreverdi", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Çarşıdan Tılsım Kapısı’na",
+      "points": [
+        [33.338929, 44.39776],
+        [33.33993, 44.40115],
+        [33.33964, 44.40341],
+        [33.34077, 44.40687],
+        [33.34045, 44.40911],
+        [33.341042, 44.412797],
+        [33.34111, 44.41568]
+      ],
+      "sources": [ "tilsim", "kapilar", "minare", "kent", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili"
+    },
+    {
+      "name": "Güney kapısı yolu",
+      "points": [
+        [33.338929, 44.39776],
+        [33.33752, 44.39956],
+        [33.33558, 44.40147],
+        [33.33411, 44.40355],
+        [33.33131, 44.40498],
+        [33.32829, 44.40841],
+        [33.32608, 44.40985],
+        [33.3222, 44.41321]
+      ],
+      "sources": [ "kent", "kapilar", "iz", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Geylânî ziyaret yeri",
+      "points": [
+        [33.336532, 44.407962],
+        [33.33575, 44.40652],
+        [33.33411, 44.40355]
+      ],
+      "sources": [ "imar", "tdv", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili"
+    },
+    {
+      "name": "Kerh’ten batı mezarlığına",
+      "points": [
+        [33.33618, 44.38295],
+        [33.33453, 44.38049],
+        [33.33348, 44.37565],
+        [33.331682, 44.372993],
+        [33.33007, 44.36875]
+      ],
+      "sources": [ "turbe", "minyatur", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili"
+    },
+    {
+      "name": "Batı kıyısından Kâzımiye yönüne",
+      "points": [
+        [33.33618, 44.38295],
+        [33.33847, 44.37682],
+        [33.34217, 44.37078],
+        [33.34712, 44.36465],
+        [33.34974, 44.35903],
+        [33.35445, 44.35503],
+        [33.35649, 44.34652],
+        [33.36271, 44.34235],
+        [33.37092, 44.34254],
+        [33.380225, 44.338188]
+      ],
+      "sources": [ "kent", "kazimiye", "imar", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kerh’ten kuzeye olası bir bağlantı gösterilir. Kanûnî’nin türbeye giderken izlediği güzergâh bilinmiyor."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Rusâfe • Kuzey duvarı",
+      "points": [
+        [33.3437, 44.38131],
+        [33.34511, 44.38226],
+        [33.346428, 44.38303],
+        [33.34819, 44.38471],
+        [33.35024, 44.38704],
+        [33.35267, 44.39139],
+        [33.35359, 44.39491],
+        [33.35367, 44.39833],
+        [33.35307, 44.40113],
+        [33.351906, 44.403977]
+      ],
+      "sources": [ "minyatur", "sur", "kent", "iz", "kapilar", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Rusâfe • Doğu ve güney duvarları",
+      "points": [
+        [33.351906, 44.403977],
+        [33.34985, 44.40546],
+        [33.34604, 44.40862],
+        [33.34327, 44.41118],
+        [33.341042, 44.412797],
+        [33.33872, 44.41301],
+        [33.33553, 44.41283],
+        [33.33258, 44.41191],
+        [33.33009, 44.41075],
+        [33.32829, 44.40841],
+        [33.32688, 44.40718],
+        [33.32573, 44.40581]
+      ],
+      "sources": [ "sur", "kent", "iz", "kapilar", "tilsim", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Kıyı tahkimatı • Kuzey kesiti",
+      "points": [
+        [33.3437, 44.38131],
+        [33.34291, 44.38253],
+        [33.34206, 44.38396],
+        [33.34131, 44.38524],
+        [33.34032, 44.38659],
+        [33.33987, 44.38711]
+      ],
+      "sources": [ "sur", "minyatur", "kent", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili"
+    },
+    {
+      "name": "Kıyı tahkimatı • Aşağı kesim",
+      "points": [
+        [33.33583, 44.39262],
+        [33.33419, 44.39497],
+        [33.33147, 44.39893],
+        [33.32913, 44.40199],
+        [33.32731, 44.4041],
+        [33.32573, 44.40581]
+      ],
+      "sources": [ "sur", "minyatur", "kent", "osm" ],
+      "from": 1534,
+      "to": null,
+      "accuracy": "temsili"
+    },
+    {
+      "name": "İç kale • İmar evresi",
+      "points": [
+        [33.346428, 44.38303],
+        [33.34513, 44.38519],
+        [33.34329, 44.3848],
+        [33.34277, 44.38361],
+        [33.34291, 44.38253]
+      ],
+      "sources": [ "sur", "kent", "saray", "osm" ],
+      "from": 1534.5,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kıyı ile kuzey duvarı arasına yerleştirildi. Matrakçı tasvirindeki iç kale ile Gülcü’nün 1534 tarihli inşa kaydını yorumlayan bir sınırdır."
+    }
+  ],
+  "method": {
+    "note": "T 5964’ün 47b–48a yaprakları yayımlanmış incelemeler üzerinden okundu. Nehir yönü ve sabit noktalar güncel WGS84 verisine, bağlantılar tasvir ile yazılı kaynaklara dayanır. Minyatüre ölçek dönüşümü uygulanmadı. Aşağıdaki karşılaştırma, tarihi kesinleşmeyen NEKTY 09487 planının altı işaretine aittir. Basılı kopyada aynı şerit iki kez görünür. Buradan 1534 için konum alınmadı. Tarihi belirsiz hatlarda 1534 bu görünümün başlangıcıdır. 1534.5 aynı seferde teslim sonrası imar evresini belirtir. Kayıp sur ve köprülerin noktaları ölçme amacıyla kullanılmamalıdır.",
+    "sources": [ "menzil", "minyatur", "atlas", "sur", "kent", "kapilar", "sefer", "rusafe-plan", "osm" ],
+    "controls": [ "way/841068623", "way/841068622", "way/1069456353", "relation/1244584", "relation/17330251", "way/1169398138", "way/1062767400" ]
+  },
+  "waterNotes": [
+    {
+      "sources": [ "minyatur", "atlas", "sur", "kent", "osm" ],
+      "accuracy": "yaklaşık",
+      "note": "Dicle kıyıları OSM 1145641 ve 2980857 numaralı ilişkilerinin ortak kesitleri birleştirilip sadeleştirilerek çizildi. XVI. yüzyılda sahilin tam çizgisi ve mevsimlik seviye bilinmiyor. Üç yandaki hendek ayrı bir temsili hat olarak gösterildi."
+    }
+  ],
+  "registration": {
+    "source": "rusafe-plan",
+    "page": 34,
+    "figure": 1,
+    "frame": "1360 × 1289 px, PDF 34. sayfa, gömülü görüntü 69 0, sol üst (0,0). Ana plan, şerit tekrarı korunarak.",
+    "method": "affine",
+    "meters": [110911, 93078],
+    "unit": "px",
+    "anchors": [
+      {
+        "name": "Bâbülvustânî",
+        "pixel": [778, 393],
+        "point": [33.351906, 44.403977],
+        "osm": "way/841068623"
+      },
+      {
+        "name": "Sühreverdî ziyaret yeri",
+        "pixel": [741, 435],
+        "point": [33.3506595, 44.4017133],
+        "osm": "node/8300413966"
+      },
+      {
+        "name": "Bâbüttılsım",
+        "pixel": [1077, 717],
+        "point": [33.3410422, 44.4127972],
+        "osm": "way/841068622"
+      },
+      {
+        "name": "Geylânî ziyaret yeri",
+        "pixel": [962, 827],
+        "point": [33.336532, 44.407962],
+        "osm": "way/83190276"
+      },
+      {
+        "name": "Zümrüd Hatun türbesi adayı",
+        "pixel": [211, 1071],
+        "point": [33.331682, 44.372993],
+        "osm": "way/1062767400"
+      },
+      {
+        "name": "Fazl Camii adayı",
+        "pixel": [519, 589],
+        "point": [33.3466174, 44.3910381],
+        "osm": "way/928893196"
+      }
+    ],
+    "rms": 53,
+    "points": {}
+  }
+}

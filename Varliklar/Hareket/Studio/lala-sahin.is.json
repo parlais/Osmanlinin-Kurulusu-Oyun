@@ -1,0 +1,27 @@
+{
+  "id": "lala-sahin",
+  "source": "01a2c58f-31fb-7490-bcbc-b3c69f0c1899",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c704-a7b1-7129-82f1-5a2ac29bdaeb"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c704-c43f-7c98-be1d-cb7f8cdf8af6"
+    },
+    {
+      "name": "run",
+      "task": "01a2c704-e72f-79a7-b654-f6db2a199ce0"
+    },
+    {
+      "name": "look_around",
+      "task": "01a2c705-0257-7387-824a-b99e4212297f"
+    }
+  ],
+  "model": "01a2c704-9fe3-71ef-aaff-a12cf1cc54b8",
+  "rig": "01a2c704-7eed-7b53-9a54-a02fbc29f8e6",
+  "task": "01a2c705-1fa7-7bfa-9730-24b79b3469ba",
+  "export": "01a2c705-4cbf-7cb3-94ba-0235a6ad228c",
+  "sha256": "5308372cdf9e16a84951aa1ae3ac2dbdfcaae1430ad43c32230d1c6ee06450d1"
+}

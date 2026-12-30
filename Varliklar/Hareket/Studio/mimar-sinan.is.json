@@ -1,0 +1,27 @@
+{
+  "id": "mimar-sinan",
+  "source": "01a2c5d5-9ceb-73a6-869f-30c69f6205b7",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c715-27ac-7943-8b4d-73aa5ee12481"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c715-4497-782e-8206-0104ba635667"
+    },
+    {
+      "name": "run",
+      "task": "01a2c715-54da-7f03-ab23-8ac3a42832b7"
+    },
+    {
+      "name": "look_around",
+      "task": "01a2c715-817f-734a-b37c-173a37ea3108"
+    }
+  ],
+  "model": "01a2c715-1867-7e4c-9a17-212e5c8fc4f7",
+  "rig": "01a2c714-d5b0-76a4-8ca6-ce7bbd1112a9",
+  "task": "01a2c715-91e1-7b49-92d7-f7c1c47b4941",
+  "export": "01a2c715-baf7-7c9e-ab83-aea39737baea",
+  "sha256": "5c5f8481a8ef3661525ac0b845278a2ea3835af286224893b3446c8c33e8703e"
+}

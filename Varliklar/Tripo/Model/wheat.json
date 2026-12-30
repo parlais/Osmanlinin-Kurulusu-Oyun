@@ -1,0 +1,15 @@
+{
+  "asset": "wheat",
+  "source_model_id": "01a2c59f-c932-7a6c-a01a-2a32d4fce4e4",
+  "export_id": "01a2c59f-dcde-7429-9479-15c55377a932",
+  "task_id": "01a2c59f-dcd3-7e92-9d95-1af9c05a6d5f",
+  "bytes": 6558124,
+  "sha256": "b7306727fb6eaf9230d4ffe1aa853f4bf6bf3ce9dc853841c946458b76a7e340",
+  "triangles": 11768,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

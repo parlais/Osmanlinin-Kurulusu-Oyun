@@ -1,0 +1,141 @@
+{
+  "id": "caldiran",
+  "name": "Çaldıran Ovası",
+  "center": [39.08164, 44.3515],
+  "epochs": [
+    {
+      "year": 1514,
+      "label": "23 Ağustos · Toplar ve araba siperi",
+      "focus": "top",
+      "scene": "caldiran"
+    }
+  ],
+  "note": "23 Ağustos 1514’te Osmanlı ve Safevî orduları Hoy yakınlarındaki ovada karşılaştı. Siyahçeşme’nin batısındaki Gol Aşağı ve Sedel, bugünkü İran’da savaşla ilişkilendirilen alanı bulmaya yardımcı olur.",
+  "method": {
+    "note": "Güncel köy noktaları ile Seyyid Sadreddin’e atfedilen mezar aynı çevrededir. İki teçhizat simgesi taktik düzeni anlatır. Aralarındaki uzaklık ve yönler tarihî bir mevzi ölçümü değildir. Bugünkü anıt kubbesi, yol ve anma yapıları gösterilmedi."
+  },
+  "sources": [
+    {
+      "id": "savas",
+      "title": "TDV İslâm Ansiklopedisi · Çaldıran Savaşı",
+      "url": "https://islamansiklopedisi.org.tr/caldiran-savasi",
+      "note": "23 Ağustos 1514, azeblerin arkasındaki bağlı toplar ve tüfekli yeniçerilerin önünde araba ve develerle kurulan siper."
+    },
+    {
+      "id": "iran",
+      "title": "Encyclopaedia Iranica · Čālderān",
+      "url": "https://iranicaonline.org/articles/calderan-battle",
+      "note": "Hoy yakınlarında, Azerbaycan’ın kuzeybatısındaki muharebe."
+    },
+    {
+      "id": "ovayer",
+      "title": "Çaldıran Muharebesi · Coğrafi dizin",
+      "url": "https://latitude.to/articles-by-country/ir/iran/7793/battle-of-chaldiran",
+      "note": "Ova için yayımlanmış bölgesel işaret. Bu kayıtta askerî bir mevzi saptanmıyor."
+    },
+    {
+      "id": "ziyaret",
+      "title": "Kültür Envanteri · Seyyid Sadreddin Türbesi",
+      "url": "https://kulturenvanteri.com/asset/seyyid-sadreddin-turbesi",
+      "note": "Bugünkü mezar yapısının harita noktası."
+    },
+    {
+      "id": "koyler",
+      "title": "Çaldıran savaş alanı · İran’daki anma yeri ve müze tasarısı",
+      "url": "https://gashttour.ir/2021/07/28/%D8%A7%D8%B2-%D8%AC%D9%86%DA%AF-%DA%86%D8%A7%D9%84%D8%AF%D8%B1%D8%A7%D9%86-%D8%AA%D8%A7-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%B3%D8%A7%DB%8C%D8%AA%E2%80%8C%D9%85%D9%88%D8%B2%D9%87%E2%80%8C-%D8%A8%D8%B1",
+      "note": "Anıtın Gol Aşağı ile Sedel arasındaki konumu ve Seyyid Sadreddin’in ölümü. Farsça yer tarifi."
+    },
+    {
+      "id": "anit",
+      "title": "İran Kültür Merkezi · Seyed Sadr Al-Din",
+      "url": "https://en.irancultura.it/turismo/attrazioni/azerbaigian-occidentale/mausoleo-di-seyyed-sadr-al-din",
+      "note": "İlk yapıyla bugünkü tuğla kubbeli anma yapısının ayrımı."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yerleşim merkezlerinin WGS84 koordinatları Overpass yer kayıtlarından alındı. Tarihî yerleşim sınırları ve yapıları bu noktalardan çıkarılamaz."
+    }
+  ],
+  "places": [
+    {
+      "id": "siyahcesme",
+      "name": "Siyahçeşme · Ovanın doğusu",
+      "point": [39.065127, 44.384403],
+      "model": null,
+      "from": null,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İran’ın Batı Azerbaycan ilindeki bugünkü ilçe merkezi. Savaş alanı bunun batısında aranır. Türkiye’deki aynı adlı ilçe ile karıştırılmamalıdır.",
+      "sources": [ "iran", "koyler", "osm" ],
+      "yaw": 0,
+      "osm": "node/879415755"
+    },
+    {
+      "id": "sedel",
+      "name": "Sedel çevresi",
+      "point": [39.097245, 44.329673],
+      "model": null,
+      "from": null,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Anma yerinin kuzeyindeki güncel köy. Yalnız yer tarifi için kullanıldı. 1514’te köyün sınırı ve hangi birliklerin buradan geçtiği bilinmiyor.",
+      "sources": [ "koyler", "osm" ],
+      "yaw": 0,
+      "osm": "node/3033208056"
+    },
+    {
+      "id": "gol",
+      "name": "Gol Aşağı çevresi",
+      "point": [39.080171, 44.334338],
+      "model": null,
+      "from": null,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Anma alanının güneydoğusundaki bugünkü köy. Ovanın bu kısmı için coğrafi dayanak, bir ordunun kanat veya kamp konumu değildir.",
+      "sources": [ "koyler", "osm" ],
+      "yaw": 0,
+      "osm": "node/3033208079"
+    },
+    {
+      "id": "sadreddin",
+      "name": "Seyyid Sadreddin anma yeri",
+      "point": [39.088621, 44.327036],
+      "model": null,
+      "from": 1514,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Savaşta ölen Safevî devlet adamına atfedilen mezar. İşaret bugünkü ziyaret yerini verir. Daha sonra yapılan tuğla anıt savaş gününe taşınmadı.",
+      "sources": [ "ziyaret", "koyler", "anit" ],
+      "yaw": 0
+    },
+    {
+      "id": "top",
+      "name": "Zincirle bağlı toplar",
+      "point": [39.086645, 44.322864],
+      "model": "caldiran-top",
+      "from": 1514,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Topların önemli bir bölümü azeblerin gerisinde zincirlerle bağlanmıştı. İki top, muharebe için yayımlanan genel işaret üzerinde bu usulü gösterir. Mevzi ve top sayısı belirlenmiş değildir.",
+      "sources": [ "savas", "ovayer" ],
+      "yaw": 1.02
+    },
+    {
+      "id": "siper",
+      "name": "Arabalarla kurulan siper",
+      "point": [39.083408, 44.328601],
+      "model": "caldiran-siper",
+      "from": 1514,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Tüfekli yeniçeriler arabalar ve develerden kurulan siperin ardındaydı. Arabaların çizimi için ova işareti ile günümüzdeki Gol Aşağı noktası arasındaki orta yer ayrıldı. Bu konum tarihî bir buluntu değildir.",
+      "sources": [ "savas", "ovayer", "koyler", "osm" ],
+      "yaw": 0.85
+    }
+  ],
+  "roads": [],
+  "rivers": [],
+  "walls": []
+}

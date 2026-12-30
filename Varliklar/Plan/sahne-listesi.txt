@@ -1,0 +1,121 @@
+# Bölüm | anahtar | ışık | örtü | odak | tiyatro düzeni | mekânın tasarım notu
+1.01|sogut|day|forest|town|hazir|Otağın önündeki meydandan geç. Köprünün güneyinde tahıl sıraları, kuzeyde tezgâh ve talim alanı var.
+1.02|yaylak|dawn|forest|sheep|suru|Çam sırtından açılan patikanın iki yanında sürü kümeleri, çadır ve kışlık yem bulunur.
+1.03|karacahisar|sunset|forest|gate|sur|Yukarı mahalle duvarın ardında kalır. Ova kapısında okçular ve zahire arabası bekler.
+1.04|sogut-pazari|day|forest|market|pazar|Tezgâhlar köy meydanının iki yanında dizilir. Ayşe’nin teslim yeri, kervan geçişinin karşısındadır.
+1.05|uc-koprusu|sunset|forest|bridge|kopru|İki taraftan gelen ulaklar köprü başında buluşur. Batıdaki ağaçların altında bir anlaşma masası vardır.
+1.06|bilecik|night|forest|gate|burc|Hisar girişini izleyen meşale dizisi, aşağıdaki çadırlara kadar sürer.
+1.07|yenisehir|day|steppe|town|oba|Otağın yanında açılan demirhane ile kuzeydeki tahıl deposu yeni merkezi birbirine bağlar.
+1.08|iznik-kesif|dawn|marsh|watchtower|sazlik|Gölün sazlık kıyısı kayığı saklar. Yolun öbür ucundaki kuleden göl geçişi izlenir.
+1.09|bafeus|day|coast|horse|kanat|Süvariler kıyı düzlüğünde toplanıyor. Arkadaki gözcü noktası yaklaşma yolunu görür.
+1.10|dimbos|sunset|forest|pass|hazir|Dar boğazda yol iki kayanın arasından geçer. Kamp yolun batısında, yedekler güneyde bekler.
+1.11|sakarya|dawn|forest|bridge|kopru|Köprüden geçince gözetleme noktası ve ahşap ulak durağı görülür. Çevrede yedek atlar vardır.
+1.12|bursa-abluka|night|forest|wall|abluka|Önündeki çadırlardan sur nöbetine bak. Tahıl arabalarının geçişi için ortada bir koridor bırakıldı.
+2.01|bursa-teslim|dawn|forest|bakery|teslim|Kale kapısının önünde iaşe arabaları bekler. Fırına uzanan yolda sepet ve çuval sıraları başlar.
+2.02|bursa|day|forest|bazaar|hazir|Hisardan inen ana yol çarşıda ikiye ayrılır. Fırın ve dokumacılar çeşmenin çevresinde buluşur.
+2.03|pelekanon|sunset|coast|archer|hazir|Kıyı yolunu tutan atlıları ve sırtlardaki okçuları ayrı hatlarda incele. Yükler iki hat arasında kalır.
+2.04|iznik-teslim|dawn|marsh|iznik-gate|gol|Göl tarafındaki ikmal noktasından İznik kapısına girilir. Çeşme çevresindeki erzak payları ayrıldı.
+2.05|iznik|day|coast|school|hazir|Doğu kapısından göl kıyısına inen yol ders avlusunun önünden geçer. Serviler kıyı ve avlu arasındadır.
+2.06|izmit|sunset|coast|dock|hazir|Kara yolunun güney ucunda iskele, iki yanında yük depoları var. Kayıklar rıhtıma yanaştı.
+2.07|karesi|day|mediterranean|cog|ticaret|Zeytin ağaçları arasında kurulmuş kıyı pazarında kayıkçılar yük gemisine adam seçiyor.
+2.08|bogaz|sunset|coast|scroll|elci-kiyi|Küçük bir kayığın yanında elçilik çadırı, nöbetçiler ve mühürlenecek anlaşma bulunur.
+2.09|gece-gecisi|night|coast|suleyman-pasa|gecis|Süleyman Paşa’nın birliği dar bir sahile çıkıyor. Kayıklar ve sal için ayrı yanaşma yeri ayrıldı.
+2.10|cimpe|dawn|mediterranean|tower|uc-kale|Duvarların ardında nöbet kulesi, önünde yeni kurulmuş bir ordugâh var. İşaretler tahıl yoluna bakar.
+2.11|gelibolu|day|coast|rubble|onarim-liman|Kıyıda moloz ayıran işçiler ve çadırlar var. Hasarlı duvarın yanına vinç ve onarım iskelesi yerleştirildi.
+2.12|trakya|sunset|steppe|inn|yerlesim|Menzil hanının karşısına evler yapılıyor. Ailelerin eşyaları ve yük arabaları yol kenarında bekler.
+3.01|iki-yaka|dawn|steppe|lala-sahin|karargah|Ordu çadırındaki defter masası iki haber kolunun buluşma yeridir. Yedek atlar yola bakar.
+3.02|edirne|day|marsh|edirne-bridge|meric|Meriç kıyısındaki köprü iki mahalleyi birleştirir. Bir yanda pazar, diğerinde ambara giden yük kolu vardır.
+3.03|filibe|sunset|steppe|wheat|hasat|Tarladaki ilk yükleri toplayan arabalar, ovayı gören garnizonun yakınından geçer.
+3.04|rumeli-ucu|dawn|forest|evrenos|izci|Evrenos Bey’in önden giden kolu ağaçların arasından kuleye çıkar. Yedek ulak patikanın girişinde bekler.
+3.05|cirmen|night|marsh|stretcher|tahliye|Nehir kıyısındaki kayıklardan geriye uzanan sedye koridoru, ateşlerle işaretlenmiş kampı bulur.
+3.06|anadolu-haber|day|steppe|seal|elci|Elçi masası ve başında nöbet tutulan sandık için ayrı avlular kuruldu.
+3.07|kutahya|sunset|forest|ledger|saray|Hediyeler kilimler üzerinde, devir belgeleri masa başında tutulur. Arka sırada kervan hazırlığı görünür.
+3.08|hamid|day|mediterranean|cart|gecit|Taş geçidin içindeki yüklü arabalara küçük bir muhafız kolu eşlik eder.
+3.09|sofya|dawn|winter|pass|kar|Kar tutmuş çamların arasından güneydeki yem çadırına bir patika iner.
+3.10|karaman|sunset|steppe|timurtas|suv|İki süvari kolu sancağa döner. Gerideki yazı masası ateşkes görüşmesine ayrılmıştır.
+3.11|balkan-ittifaki|night|forest|candarli-ali|karargah|Kampın bir yanında elçi raporları, diğer yanında Kosova’ya çıkacak arabalardaki iaşe hazırlanır.
+3.12|kosova|day|steppe|flag|kanat|İki kanat okçuları ve merkezdeki sancak ayrı okunur. Yedek atlar öndeki hatta doğru bakar.
+4.01|kosova-divan|sunset|steppe|evrenos|devir|Yeni çadırın karşısında uç beyleri ve nöbetçiler toplanır. Menzil atları doğu yoluna çevrildi.
+4.02|bati-anadolu|day|mediterranean|fort|sur|İç kalenin önündeki sancak değişimi ve kapıdaki okçular görünür. Ovanın kenarlarında zeytinlikler bulunur.
+4.03|bogaz-kontrol|night|coast|warehouse|kiyi-kale|Yol kıyı deposuna kadar iner. Kule önündeki fenerler küçük deniz kesimini işaretler.
+4.04|tuna-kaleleri|dawn|marsh|fort|nehir-kale|Tuna kıyısındaki iskele yukarıdaki tahkimata bağlanır. Bir kayık ikinci hatta haber taşır.
+4.05|nigbolu|day|marsh|fort|uc-kale|Dışarıdaki yardım çadırlarından burçlara uzanan koridor erzak ve süvari geçişine ayrıldı.
+4.06|konya|sunset|steppe|camp|suv|Kuru düzlükte atlara yem payı ayrılır. Çadırın önündeki hesap masası kentin idaresini devralır.
+4.07|sivas-amasya|night|steppe|inn|menzil|Yolcuların konakladığı hanın yanındaki fenerler iki ayrı yöne giden yük kollarını ayırır.
+4.08|dogu-menzil|dawn|steppe|scroll|multeci|Bir yanda elçi mektupları okunur. Diğer yanda sığınanlara çadır ve su dağıtılır.
+4.09|cubuk|sunset|steppe|well|susuzluk|Kuyu başındaki kuyruk ve gölgeye çekilmiş atlar, yürüyüşteki su açığını gösterir.
+4.10|ankara|day|steppe|zehra|dagilma|Dağılmış birlikler arasındaki açık koridor geri çekilmeye ayrılır. Zehra defter sandığını topluyor.
+F.01|amasya-yolu|sunset|forest|bayezid-pasa|sigina|Amasya’ya çıkan yol üzerinde sığınaklar, tahıl deposu ve geriden gelen yükler var.
+F.02|iki-merkez|night|forest|haci-ivaz|arsiv|Karşılıklı iki haber masası arasındaki ulak yolu açık tutulur. İaşe kayıtları ayrı sandıklardadır.
+F.03|camurlu|dawn|forest|bayezid-pasa|birlesme|Farklı patikalardaki süvari grupları kamp sancağının önünde yeniden bir araya gelir.
+5.01|ortak-defter|day|forest|zehra|arsiv|İki defter aynı avluda karşılaştırılır. Kütüphanenin önünde ortak kayıt için üçüncü bir masa bulunur.
+5.02|bursa-onarim|dawn|forest|haci-ivaz|onarim|Çarşı girişi önündeki yıkıntılardan biri temizlenmiştir. Evlerin yanındaki merdivenler onarım hattını gösterir.
+5.03|karaman-sinir|day|steppe|pass|gecit|Barış haberi geçit nöbetine ulaştı. Ardı ardına gelen yük arabaları hana yöneliyor.
+5.04|ege-ticaret|sunset|mediterranean|cog|ticaret|Tüccar sandıkları ve variller rıhtımda ayrılır. Açıkta kalan yük gemisine küçük bir tekne yanaşır.
+5.05|gelibolu-deniz|night|coast|galley|geri-donus|Geri dönen kadırga kıyı kulesinin ışığına yönelir. Küçük kayıklar önünde geniş bir geçiş bırakır.
+5.06|rumeli-mahalle|day|forest|farmer|pazar|Mahalle pazarında çiftçiler ve kâtip, tahıl arabalarının yanında toplanır.
+5.07|bursa-imar|sunset|forest|green-imaret|vakif|İmaret çevresinde pişirme, öğütme ve dağıtım işleri farklı köşelere ayrılmıştır.
+5.08|edirne-ulak|night|forest|horse|devir|Kent kapısında bekleyen ulakların bir grubu taht haberini, diğeri serhat yazılarını taşır.
+6.01|bursa-culus|day|forest|candarli-halil|saray|Bursa evlerinin açıldığı meydanda divan masası ve maaş sandıkları hazırlanır.
+6.02|bogaz-trafigi|dawn|coast|boat|gecis|Kıyıya yanaşan sıra kayıklarından gelen haberler ayrı bir kâtip masasından geçer.
+6.03|istanbul-1422|sunset|coast|wall|abluka|Kara surlarının önündeki kuşatma düzeni çözülür. Taşınabilir merdivenler geri alınmıştır.
+6.04|anadolu-gorusme|day|steppe|ester|elci|İç bölgeyi gösteren harita iki tarafın arasındadır. Tercüman masaya açılan iki yola hâkimdir.
+6.05|selanik|day|mediterranean|gate|kiyi-kale|Kapıların önündeki erzak arabaları limana iner. İskelenin kıyısında çuvallar istiflenir.
+6.06|tuna-iase|sunset|marsh|barn|nehir-kale|Tahkimattan nehre inen yük hattı, ambarın ve kayıkların önündeki nöbet noktalarından geçer.
+6.07|balkan-kisi|night|winter|turahan|kar|Meşalelerin gösterdiği geri dönüş yolu karlı yamaçtan aşağıdaki çadırlara uzanır.
+6.08|edirne-devir|sunset|forest|candarli-halil|devir|Edirne divanındaki antlaşma nüshalarıyla mühür, taht devrinde aynı masaya getirilir.
+6.09|varna|day|coast|archer|sahil-ordu|Kıyıdaki okçu hattı kamp ile su arasındaki dar yolu korur. Zafer ulakları geride bekler.
+6.10|edirne-ulufe|night|forest|chest|ulufe|Ulufe sandıkları bir kemer gibi dizilmiş nöbetçilerin arasından kâtip masasına taşınır.
+6.11|kosova-1448|dawn|steppe|turahan|suv|İzci kulesinin önünden çıkan süvarilerin arkasında siperler ve yedek okçular dizilir.
+6.12|manisa-haberi|dawn|forest|scroll|devir|Mühürlenen haberler doğuya bakan menzil kapısından çıkacak atlara yetiştirilir.
+7.01|edirne-1451|day|forest|zaganos|karargah|Kale kapısının gerisinde Boğaz haritası, hazine ve divan oturma düzeni bir aradadır.
+7.02|rumeli-hisari|sunset|coast|crane|hisar-insaat|Kıyıdaki kuleye çıkarılacak taşların yanında kereste ve kaldırma düzeni görünür.
+7.03|top-yolu|dawn|forest|bombard|top-kopru|Dökümhaneden çıkan ağır top, köprünün güçlendirildiği noktaya doğru çevrildi. Yedek öküzler yanda bekliyor.
+7.04|halic|night|coast|slipway|kizak|Kızaklar ve gemi ustaları bir kıyıda, liman zinciri ve kadırga suda yer alır.
+7.05|istanbul-1453|dawn|coast|bombard|top-hatti|Ön sıradaki siperlerin gerisinde kuşatma topu, kule ve gülle grupları farklı konumlardadır.
+7.06|istanbul-iase|day|coast|bakery|ticaret|Rıhtımdan fırınlara, çeşmeye ve imarete uzanan iaşe hattının iki yanında görevliler bekler.
+7.07|belgrad-1456|sunset|marsh|cannon|cekilme|Siperlerden geriye dönük sahra topları ve yedek atlar, kuşatmanın sonundaki çekiliş yolunu çizer.
+7.08|mora|dawn|mediterranean|pass|kiyi-kale|Geçitten kalan son yol, zeytinliklerin ardından bir burçla korunan kıyıya açılır.
+7.09|trabzon|day|coast|pine|ticaret|Dik çam dizileri arasından kıyı kapısına inilir. Açıkta iki farklı işi olan gemi bekler.
+7.10|bosna|sunset|forest|ester|kopru|Köprünün bir tarafında müzakere, diğerinde kervanın yük taksimi yapılır.
+7.11|egriboz|day|mediterranean|raft|sal|Dar boğazın iki kıyısına sal ve kayıklar yerleştirilir. Kara kuvveti rampada bekler.
+7.12|otlukbeli|day|steppe|guard|kanat|Dar geçitten çıkan merkez ile gerideki takip birliğini gözcü kulesi birbirine bağlar.
+7.13|kefe|dawn|coast|gedik-ahmed|ticaret|Kefe limanında karaya çıkan askerler ve ticaret yükleri iki ayrı şeride yönelir.
+7.14|venedik-barisi|sunset|coast|seal|arsiv|Müzakere masasında liman şartları ve mühür, yan avluda denizcilik kitapları durur.
+7.15|otranto|night|mediterranean|gedik-ahmed|sahil-ordu|Uzak garnizonun iaşe noktasına yaklaşan kadırga gözcü fenerlerini izler.
+8.01|yenisehir-haber|dawn|forest|horse|menzil|Yenişehir’e gelen ulaklar iki istikamette ayrıldı. Devriye pazar yerine bakan yolu korur.
+8.02|rodos-elciler|sunset|mediterranean|scroll|elci|Elçi bütçesinin tutulduğu sandık görüşme masasından uzakta koruma altındadır.
+8.03|kili-akkirman|day|marsh|fort|nehir-kale|Nehir ağzındaki ticaret gemisi erzak getirir. Tahkimat ile iskele arasındaki askerî yol açıktır.
+8.04|cukurova|dawn|mediterranean|wagon|gecit|Dağ yolunda bekleyen yüklerin bir bölümü geçide, diğerleri dönüş menziline çevrildi.
+8.05|tersane|day|coast|niko|tersane|İşçiler keresteyi kaldırma alanında sıralar. Gemi ustasının önünde yeni kadırga kızaktan çıkıyor.
+8.06|modon-koron|sunset|mediterranean|kemal-reis|donanma|Kıyı kulelerinin gerisindeki kara desteği, limanı denetleyen gemilere dönüktür.
+8.07|ege-onarim|dawn|mediterranean|shipyard|tersane|Onarıma ayrılmış yük gemisi ve gümrük sandıkları tersanenin iki yanında görülür.
+8.08|istanbul-deprem|night|coast|meryem|enkaz|Daralan sokaklardan çadırların önüne sedye götürülür. İçme suyu dağıtım yeri enkazdan uzaktadır.
+8.09|sahkulu|sunset|steppe|farmer|sigina|Köy yolundaki çadırların dışında devriye, içeride çiftçilere ayrılmış erzak bulunur.
+8.10|selim-devir|day|coast|seal|devir|Merkez kuvveti ve bekleyen görevliler devir oturumunun iki yanında saf tutar.
+9.01|selim-culus|dawn|coast|flag|ulufe|Sancak etrafındaki askerler doğu yolunun haritasını taşıyan görevlilere geçiş verir.
+9.02|dogu-yolu|day|steppe|camel|kervan|Uzun yürüyüşe çıkacak develerin yanında yük ve yem kümeleri sıra hâlinde dizilidir.
+9.03|caldiran|dawn|steppe|cannon|topcu|Sahra topları ve siperler aynı çizgide, kanatlarda koruma ve yedek süvariler vardır.
+9.04|turnadag|sunset|steppe|idris|gecit|İki geçidin arasındaki çadırlarda kılavuzlar ve yerel haberleri taşıyan bir grup buluşur.
+9.05|mercidabik|day|steppe|hadim-sinan|topcu|Düzlüğe bakan iki topun kanatlarını atlılar korur. Erzak arabaları arkada bekliyor.
+9.06|sina|sunset|desert|well|vaha|Kuyunun başında tulumlar pay edilir. Kervanın kalan bölümü palmiyelerin arasına sığınır.
+9.07|ridaniye|dawn|desert|mantlet|topcu|Kum sırtlarının önünde siper ve toplar dizilir. Doğudaki yol yan kolu şehre bağlar.
+9.08|kahire|day|desert|ledger|arsiv|Palmiyeli avluda vergi defterleri açılmıştır. Yolcular ve liman yükleri ayrı duvar gölgelerindedir.
+10.01|kanuni-divan|day|coast|map|saray|Divan masaları eyalet raporlarına ayrılır. Taşıma sandıkları ön avluda toplanır.
+10.02|belgrad-1521|dawn|marsh|bridge|nehir-kale|Köprünün yanı başında duraklayan birlikler, nehirdeki kayıkların karşı kıyıya ulaşmasını bekler.
+10.03|rodos|sunset|mediterranean|gangway|donanma|Kıyı nöbeti ile tahliye iskelesi ayrıdır. Kayıklar geçiş rampasının ucuna yanaşır.
+10.04|mohac|day|marsh|bridge|sal|Sazlıklarda açılan geçiş, atlılar ile topçu hattına ayrı manevra alanları bırakır.
+10.05|viyana|night|winter|wagon|cekilme|Soğukta dağılan kuşatma kampında arabalar ve atlar gerideki yola çevrilir.
+10.06|donanma|day|coast|barbaros|tersane|Haberleri inceleyen kaptanın karşısında tersane işçileri ve bölüştürülen gemi yükleri vardır.
+10.07|irakeyn|sunset|steppe|pass|gecit|Kervan dağ yolundan kapıya doğru ilerler. Yol azığı ve su için küçük bir mola yeri hazırlanır.
+10.08|preveze|day|mediterranean|barbaros|donanma|Bir burunla korunan gözetleme noktasından kadırgaların yay düzeni izlenir.
+10.09|budin|dawn|marsh|cog|nehir-kale|Tuna’dan gelen erzak ve evraklar iskele başında ayrılır. Burçtaki gözcüler yük yoluna bakar.
+10.10|estergon|sunset|marsh|dock|nehir-kale|Tahkimatın eteğine kurulan iskele ve teslim masası, nöbetçiler için bir koridorla bağlanır.
+10.11|bati-elcileri|night|coast|scroll|elci|Uzlaşma kayıtları fener ışığında tutulur. Gider ve gelir sandıkları farklı görevlilere ayrıldı.
+10.12|suleymaniye-temel|dawn|coast|mimar-sinan|santiye|Ustalar şantiye yolunu açık tutar. İlk taşlar vincin yanında, vakıf defteri ayrı bir masada durur.
+10.13|dogu-kisi|sunset|winter|barn|kar|Kar altında ambarın önüne gelen arabalar küçük gruplar hâlinde geçidi bekler.
+10.14|amasya|day|forest|map|elci|Masadaki harita ve mühürlü metin ulaklara verilecek iki ayrı rapor için hazırlanmıştır.
+10.15|suleymaniye|day|coast|aqueduct|vakif|Su kemerinden çeşmeye ve imarete uzanan bakım hattında Hasan Usta görev başındadır.
+10.16|malta|sunset|mediterranean|galley|geri-donus|Geri çekilen kadırgalar için koyun içi boşaltılır. Kıyıda sedye ve ikmal malzemeleri bekler.
+10.17|zigetvar|dawn|marsh|cannon|top-hatti|Su kanalı ile çevrili kale önünde topçu hattı, çadırlar ve komuta sancağı görülür.
+10.18|kanuni-mirasi|sunset|coast|books|arsiv|Arşiv avlusunda sefer defterleri kapanır. Kalan vakıf kayıtları, sancak ve kitaplar birlikte görünür.

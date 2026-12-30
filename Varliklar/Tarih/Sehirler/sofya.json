@@ -1,0 +1,446 @@
+{
+  "id": "sofya",
+  "name": "Sofya",
+  "center": [42.69796, 23.32512],
+  "epochs": [
+    {
+      "year": 1382,
+      "label": "Sredets kuşatması",
+      "focus": "dogu",
+      "scene": "sofya"
+    },
+    {
+      "year": 1382.5,
+      "label": "Osmanlı yönetiminin başlangıcı",
+      "focus": "rotunda",
+      "scene": "sofya"
+    },
+    {
+      "year": 1494,
+      "label": "Büyük Cami",
+      "focus": "buyuk",
+      "scene": "sofya"
+    }
+  ],
+  "note": "Sredets’in fethi için Sofya Tarih Müzesi’nin 1382 tarihi kullanıldı. TDV 1383 görüşünü, başka araştırmalar 1385’i aktarır. Ortaçağ sokakları antik Serdika’nın ana doğrultuları üzerinden yaklaşık kuruldu. Sur yıkımının yılı belirsizdir. İşaret yönleri tahminî, 1280 daha eski yerlerin oyun başlangıcıdır.",
+  "sources": [
+    {
+      "id": "fetih",
+      "title": "Sofya Bölge Tarih Müzesi • Ortaçağ",
+      "url": "https://www.sofiahistorymuseum.bg/en/middle-ages",
+      "note": "Üç aylık kuşatma için 1382 tarihini kullanır. Sredets adının yerini Sofya’nın alması XIV. yüzyıl sonunda başladı, XV. yüzyılda yerleşti."
+    },
+    {
+      "id": "tdv",
+      "title": "TDV İslâm Ansiklopedisi • Sofya",
+      "url": "https://islamansiklopedisi.org.tr/sofya",
+      "note": "1383 görüşünü ve 1443’te şehrin orduya üs olmasını önlemek için yakıldığı yönündeki kaydı aktarır."
+    },
+    {
+      "id": "tarih",
+      "title": "Balkanlar’da Bir Osmanlı Şehri • Sofya, 1385–1878",
+      "url": "https://dergipark.org.tr/tr/download/article-file/422176",
+      "note": "Fethin yılı için farklı bir tarihlendirme ve şehrin geç Ortaçağ’daki adları."
+    },
+    {
+      "id": "plan",
+      "title": "Sofya Belediyesi • Antik Sofya anıt haritası",
+      "url": "https://visitsofia.bg/catalog/en/Drevna_Sofia/Drevna_SofiaEN.pdf",
+      "note": "Kale, kapılar ve merkezî sokakların bugünkü kent içindeki konumları. Antik yapıların hepsinin XIV. yüzyılda ayakta olduğu varsayılmadı."
+    },
+    {
+      "id": "merkez",
+      "title": "Bulgaristan Turizm Bakanlığı • Serdika–Sredets",
+      "url": "https://www.tourism.government.bg/en/tourist-destinations/2799/5764",
+      "note": "Kuzey-güney ve doğu-batı sokaklarının kesişimi ile doğu kapısı kalıntılarının yeri."
+    },
+    {
+      "id": "sokak",
+      "title": "Sofya Bölge Tarih Müzesi • Serdika kazı alanı",
+      "url": "https://www.sofiahistorymuseum.bg/en/chain-offices/serdica-ancient-cultural-and-communicative-complex",
+      "note": "Decumanus maximus ile doğu ve batı kapısı arasındaki antik bağlantı."
+    },
+    {
+      "id": "ortacag",
+      "title": "Sofya Belediyesi • Şehrin dönemleri",
+      "url": "https://www.sofia.bg/en/web/sofia-municipality/history",
+      "note": "İkinci Bulgar Krallığı devrinde eski düzenin dönüşümü, daralan sokaklar ve 1382 kuşatması."
+    },
+    {
+      "id": "bati",
+      "title": "Sofya Kent Kütüphanesi • The Curious Sofia",
+      "url": "https://libsofia.bg/public/storage/uploads/library_collection/pdfs/Pl4ihb6Rm9KYY7K15GHa6DPEUviZfOcRIthvjBfe.pdf",
+      "note": "Doğu ve batı kapıları ile bugünkü Largo altında uzanan caddenin arkeolojik izleri."
+    },
+    {
+      "id": "dogu",
+      "title": "Sofya Bölge Tarih Müzesi • Serdika–Sredets Doğu Kapısı",
+      "url": "https://www.sofiahistorymuseum.bg/bg/20-%D0%BE%D0%BF%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B5-%D0%BD%D0%B0-%D0%BD%D0%B5%D0%B4%D0%B2%D0%B8%D0%B6%D0%B8%D0%BC%D0%BE%D1%82%D0%BE-%D0%BA%D1%83%D0%BB%D1%82%D1%83%D1%80%D0%BD%D0%BE-%D0%BD%D0%B0%D1%81%D0%BB%D0%B5%D0%B4%D1%81%D1%82%D0%B2%D0%BE/86-%D0%B8%D0%B7%D1%82%D0%BE%D1%87%D0%BD%D0%B0-%D0%BF%D0%BE%D1%80%D1%82%D0%B0-%D1%81%D0%B5%D1%80%D0%B4%D0%B8%D0%BA%D0%B0-%D1%81%D1%80%D0%B5%D0%B4%D0%B5%D1%86",
+      "note": "İki beşgen kule, üç gözlü eski iç kapı ve tek dış açıklık. Değişikliklerle Ortaçağ’da da kullanıldı."
+    },
+    {
+      "id": "yer",
+      "title": "Visit Sofia • Doğu Kapısı",
+      "url": "https://visitsofia.bg/en/cityinfrastructure/what-to-see/archaeological-monuments/ancient-serdica-east-gate",
+      "note": "Belediye rehberinin Nezavisimost Meydanı altındaki kapı için verdiği konum 42.697431° K, 23.324124° D."
+    },
+    {
+      "id": "yikim",
+      "title": "M. Stancheva • Sofya’nın arkeolojik mirası",
+      "url": "https://magdalinastancheva.net/statii/03_arheolog_nasledstvo_na_sofia.pdf",
+      "note": "Surun yıkım tarihi kesin değildir. Bazı kesimlerin XV. yüzyıldaki zemin hizasına kadar söküldüğünü ifade eder."
+    },
+    {
+      "id": "gezgin",
+      "title": "İ. Valchev • Batılı gezginlerde antik Serdika",
+      "url": "https://azbuki.bg/wp-content/uploads/2026/05/history_2_26_n-ivan-valchev.pdf",
+      "note": "1433’te Bertrandon de la Broquière’in aktardığı harap surlar ve Osmanlı Sofyası’nda artık işler bir çevre tahkimatı bulunmaması."
+    },
+    {
+      "id": "rotunda",
+      "title": "Sofya Belediyesi • Aziz Georgi Rotondası",
+      "url": "https://www.sofia.bg/en/web/sofia-municipality/w/rotunda-of-st-george-the-victorious",
+      "note": "XV. yüzyılda metropolitlik kilisesi ve 1469’da Rilalı İvan’ın kutsal emanetlerinin misafir edildiği yer. Camiye dönüşüm XVI. yüzyıl başında."
+    },
+    {
+      "id": "ayasofya",
+      "title": "Sofya Belediyesi • Ayasofya Bazilikası",
+      "url": "https://www.sofia.bg/web/sofia-municipality/w/church-of-st-sophia",
+      "note": "Şehre adını veren bazilika. Osmanlı dönemindeki cami işlevi ile yer adının ortaya çıkışı farklı olaylardır."
+    },
+    {
+      "id": "siyavus",
+      "title": "TDV İslâm Ansiklopedisi • Sofya Ayasofyası",
+      "url": "https://islamansiklopedisi.org.tr/ayasofya-camii--sofya",
+      "note": "Eski Siyavuş Paşa’ya bağlanan dönüşüm ve Gül Camii adıyla anılan Aziz Georgi Kilisesi arasındaki ayrım."
+    },
+    {
+      "id": "petka",
+      "title": "Sofya Belediyesi • Semerciler Azize Petka Kilisesi",
+      "url": "https://www.sofia.bg/web/sofia-municipality/w/church-of-st-petka-samardzhiyska",
+      "note": "Belediye, tek nefli küçük kiliseyi XIV. yüzyıla ve semerci esnafına bağlar. İlk inşa yılı belirtilmez."
+    },
+    {
+      "id": "buyuk",
+      "title": "Internet Archaeology • Osmanlı dönemi Sofya kazıları",
+      "url": "https://intarch.ac.uk/journal/issue66/21/full-text.html",
+      "note": "Şekil 8, Koca Mahmud Paşa’nın 1451–1494 arasına tarihlenen Büyük Camii."
+    },
+    {
+      "id": "muze",
+      "title": "Bulgaristan Ulusal Radyosu • Büyük Cami ve Arkeoloji Müzesi",
+      "url": "https://old-news.bnr.bg/en/post/100866768/sofias-buyuk-mosque-houses-national-archaeological-museum",
+      "note": "Ulusal Arkeoloji Enstitüsü’nden Kamen Boyadzhiev’in verdiği 1494 bitiş tarihi."
+    },
+    {
+      "id": "bati-kazi",
+      "title": "Serdika Batı Kapısı • Kazı ve koruma çalışmaları",
+      "url": "https://eecvxrw66yt.exactdn.com/wp-content/uploads/2024/11/17.-publicationssummary.pdf",
+      "note": "Beşgen kuzey kulesinin çıkması 9 metreye ulaşır. Taş kaide, çift kanatlı kapı ve surun farklı inşa evrelerinin arkeolojik özeti."
+    },
+    {
+      "id": "ucgen-kule",
+      "title": "Sofya Bölge Tarih Müzesi • Serdika üçgen kulesi",
+      "url": "https://www.sofiahistorymuseum.bg/bg/obekti/triagalna-kula-na-serdica",
+      "note": "Kuzey surundaki kulenin üçgen planı, taş bloklar üzerindeki tuğla örgüsü ve iki dış kapısı."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "WGS84 konumları, kalıntılar ve akarsu izleri güncel haritadan alındı. Adlar, kullanım tarihleri ve eksik kesimler tarihî kaynaklara göre yorumlandı."
+    }
+  ],
+  "places": [
+    {
+      "id": "dogu",
+      "name": "Sredets Doğu Kapısı",
+      "point": [42.697431, 23.324124],
+      "model": "sofia-gate",
+      "from": 1280,
+      "to": 1382.5,
+      "accuracy": "konum",
+      "note": "İki beşgen kuleyle korunan geçit, içteki eski kapı ve dıştaki tek açıklıktan oluşuyordu. Bugün girişin izleri merkezdeki meydanın altındadır.",
+      "sources": [ "dogu", "yer", "merkez", "fetih", "osm" ],
+      "yaw": 1.23
+    },
+    {
+      "id": "eski-dogu",
+      "name": "Eski Doğu Kapısı",
+      "point": [42.697431, 23.324124],
+      "model": null,
+      "from": 1382.5,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kapı kalıntısının yeri. Duvarların hangi yıl söküldüğü belirsiz olduğundan fetih sonrası görünümde işler bir kapı gösterilmiyor. 1433’te surlar harap haldeydi.",
+      "sources": [ "yer", "dogu", "yikim", "gezgin", "osm" ],
+      "yaw": 1.23
+    },
+    {
+      "id": "rotunda",
+      "name": "Aziz Georgi Rotondası",
+      "point": [42.696909, 23.322856],
+      "model": "sofia-george",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "XV. yüzyılda metropolitlik kilisesi olarak kullanıldı. XVI. yüzyıl başında Gül Camii’ne dönüşmesi bu görünümlerin sonrasındadır.",
+      "sources": [ "rotunda", "siyavus", "plan", "osm" ],
+      "yaw": -1.88,
+      "osm": "way/171437780"
+    },
+    {
+      "id": "bazilika",
+      "name": "Ayasofya Bazilikası",
+      "point": [42.696549, 23.331434],
+      "model": "sofia-sophia",
+      "from": 1280,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Eski surun doğusundaki bazilika kente adını verdi. Siyavuş Paşa’ya bağlanan daha geç cami evresi ve minaresi gösterilmez.",
+      "sources": [ "ayasofya", "siyavus", "fetih", "osm" ],
+      "yaw": -1.77,
+      "osm": "way/96646571"
+    },
+    {
+      "id": "buyuk",
+      "name": "Büyük Cami • Koca Mahmud Paşa",
+      "point": [42.696429, 23.324562],
+      "model": "sofia-buyuk",
+      "from": 1494,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bugün Ulusal Arkeoloji Müzesi’ne ev sahipliği yapan çok kubbeli cami, uzun bir yapım sürecinden sonra 1494’te tamamlandı.",
+      "sources": [ "muze", "buyuk", "tdv", "osm" ],
+      "yaw": -2.77,
+      "osm": "way/157740199"
+    },
+    {
+      "id": "petka",
+      "name": "Semerciler Azize Petka Kilisesi",
+      "point": [42.697867, 23.322175],
+      "model": "sofia-petka",
+      "from": 1400,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Semerci esnafına ait tek nefli, tek apsisli kilise kısmen toprağa gömülüdür. Belediye rehberi XIV. yüzyıla tarihler. Başlangıcı kesin olmadığı için ilk kez XV. yüzyıl görünümünde yer alır.",
+      "sources": [ "petka", "merkez", "osm" ],
+      "yaw": -1.41,
+      "osm": "way/260653250"
+    },
+    {
+      "id": "bati",
+      "name": "Batı Kapısı",
+      "point": [42.698489, 23.320226],
+      "model": "sofia-west-gate",
+      "from": 1280,
+      "to": 1382.5,
+      "accuracy": "yaklaşık",
+      "note": "Ana caddenin batıda surdan çıktığı yer. Kuzeydeki beşgen kule ve çift kanatlı kapı kazılardan bilinir. Güney kulesinin üst bölümü temsili.",
+      "sources": [ "bati", "sokak", "plan", "bati-kazi", "osm" ],
+      "yaw": -1.92
+    },
+    {
+      "id": "bati-iz",
+      "name": "Batı Kapısı’nın yeri",
+      "point": [42.698489, 23.320226],
+      "model": null,
+      "from": 1382.5,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kentin eski batı girişinin yeri. Arkeolojik kalıntılar tam yıkım yılını vermez.",
+      "sources": [ "bati", "gezgin", "yikim", "osm" ],
+      "yaw": -1.92
+    },
+    {
+      "id": "kuzey",
+      "name": "Kuzey geçidi",
+      "point": [42.700202, 23.322546],
+      "model": "sofia-cardo-gate",
+      "from": 1280,
+      "to": 1382.5,
+      "accuracy": "yaklaşık",
+      "note": "Kuzey-güney doğrultusundaki eski caddenin surla birleştiği kesim. Konumu yaklaşık. Üst örtünün biçimi bilinmediğinden iki uçta ortak geçit kullanıldı.",
+      "sources": [ "plan", "merkez", "ortacag", "osm" ],
+      "yaw": 2.93
+    },
+    {
+      "id": "guney",
+      "name": "Güney geçidi",
+      "point": [42.695265, 23.321331],
+      "model": "sofia-cardo-gate",
+      "from": 1280,
+      "to": 1382.5,
+      "accuracy": "temsili",
+      "note": "Cardo’nun güney yönündeki çıkışının yaklaşık konumu. Ortaçağ’da surdaki geçişin kesin biçimi bilinmiyor.",
+      "sources": [ "plan", "merkez", "ortacag", "osm" ],
+      "yaw": -0.24
+    },
+    {
+      "id": "ucgen",
+      "name": "Kuzey suru • üçgen kule",
+      "point": [42.700267, 23.322753],
+      "model": "sofia-triangle",
+      "from": 1280,
+      "to": 1382.5,
+      "accuracy": "konum",
+      "note": "Kuzey surunda ucu kuzeye bakan, taş kaideli üçgen tuğla kule. Müzede kaydedilen iki kapının biçimi ve üst kat temsili.",
+      "sources": [ "plan", "yikim", "ucgen-kule", "osm" ],
+      "yaw": 2.84,
+      "osm": "way/499919063"
+    },
+    {
+      "id": "kose",
+      "name": "Kuzeydoğu köşe kulesi",
+      "point": [42.699657, 23.324989],
+      "model": "sofia-round",
+      "from": 1280,
+      "to": 1382.5,
+      "accuracy": "konum",
+      "note": "Arkeolojik izi görülebilen yuvarlak köşe kulesi. Ortaçağ üst katı ve konik örtüsü temsili.",
+      "sources": [ "plan", "yikim", "osm" ],
+      "yaw": 2.11,
+      "osm": "way/332375135"
+    },
+    {
+      "id": "merkez",
+      "name": "Eski ana yolların kavşağı",
+      "point": [42.69798, 23.321946],
+      "model": null,
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Antik Serdika’nın ana yolları bu çevrede kesişiyordu. Ortaçağ’da sokaklar daraldı ve ilk ızgara düzeni değişti.",
+      "sources": [ "merkez", "sokak", "ortacag", "tarih", "osm" ],
+      "yaw": 0
+    }
+  ],
+  "water": [],
+  "waterLabels": [],
+  "rivers": [
+    {
+      "name": "Vladayska • kuzeydeki akarsu",
+      "points": [
+        [42.70607, 23.3074],
+        [42.70564, 23.31435],
+        [42.70497, 23.3234],
+        [42.70454, 23.32874],
+        [42.70499, 23.33243],
+        [42.70557, 23.33371]
+      ],
+      "sources": [ "plan", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Günümüzdeki dere yatağı ana yönü gösterir. Geç Ortaçağ kıvrımları ve genişliği kesin bilinmiyor.",
+      "width": 11
+    }
+  ],
+  "roads": [
+    {
+      "name": "Batı Kapısı ve Doğu Kapısı arası",
+      "points": [
+        [42.698489, 23.320226],
+        [42.69819, 23.32105],
+        [42.69798, 23.321946],
+        [42.69771, 23.32302],
+        [42.697431, 23.324124]
+      ],
+      "sources": [ "merkez", "sokak", "bati", "ortacag", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Decumanus doğrultusu. Geç dönem yol genişliği ve küçük sapmalar tam olarak bilinmiyor."
+    },
+    {
+      "name": "Kuzey ve güney mahalleleri",
+      "points": [
+        [42.700202, 23.322546],
+        [42.69945, 23.32229],
+        [42.69856, 23.32208],
+        [42.69798, 23.321946],
+        [42.69713, 23.32168],
+        [42.69633, 23.32154],
+        [42.695265, 23.321331]
+      ],
+      "sources": [ "plan", "merkez", "ortacag", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Cardo doğrultusundan türeyen yaklaşık omurga. Roma sokak ağının bütünüyle korunduğu varsayılmadı."
+    },
+    {
+      "name": "Kapı dışından Ayasofya’ya",
+      "points": [
+        [42.697431, 23.324124],
+        [42.69734, 23.32484],
+        [42.69715, 23.32645],
+        [42.69688, 23.32768],
+        [42.69668, 23.32917],
+        [42.6966, 23.33078]
+      ],
+      "sources": [ "ayasofya", "plan", "fetih", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bazilikanın batı girişine ulaşımın yaklaşık yönü."
+    },
+    {
+      "name": "Rotonda’ya yaklaşım",
+      "points": [
+        [42.69798, 23.321946],
+        [42.69756, 23.32207],
+        [42.69719, 23.32233],
+        [42.69698, 23.32267]
+      ],
+      "sources": [ "merkez", "ortacag", "rotunda", "osm" ],
+      "from": 1280,
+      "to": null,
+      "accuracy": "yaklaşık"
+    },
+    {
+      "name": "Büyük Cami avlusuna giriş",
+      "points": [
+        [42.697431, 23.324124],
+        [42.69706, 23.32431],
+        [42.69665, 23.32442]
+      ],
+      "sources": [ "buyuk", "muze", "merkez", "osm" ],
+      "from": 1494,
+      "to": null,
+      "accuracy": "yaklaşık"
+    }
+  ],
+  "walls": [
+    {
+      "name": "Sredets • Ortaçağ sur hattı",
+      "points": [
+        [42.698489, 23.320226],
+        [42.69876, 23.32042],
+        [42.69947, 23.32076],
+        [42.69997, 23.32104],
+        [42.70015, 23.32135],
+        [42.700202, 23.322546],
+        [42.700267, 23.322753],
+        [42.70031, 23.32327],
+        [42.699657, 23.324989],
+        [42.69853, 23.32469],
+        [42.697431, 23.324124],
+        [42.69664, 23.32382],
+        [42.69578, 23.32336],
+        [42.69556, 23.3228],
+        [42.695265, 23.321331],
+        [42.69543, 23.31967],
+        [42.69597, 23.31953],
+        [42.69665, 23.31949],
+        [42.69747, 23.31977],
+        [42.698489, 23.320226]
+      ],
+      "sources": [ "plan", "bati", "dogu", "yer", "yikim", "gezgin", "osm" ],
+      "from": 1280,
+      "to": 1382.5,
+      "accuracy": "yaklaşık",
+      "note": "Çevrim batı ve doğu kapılarıyla kuzeydeki kazı alanlarından yaklaşık geçirildi. Güney hattı daha belirsizdir. Tam olarak hangi tarihte fiziksel yıkım gerçekleştiği bilinmiyor."
+    }
+  ]
+}

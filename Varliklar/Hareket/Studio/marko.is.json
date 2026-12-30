@@ -1,0 +1,27 @@
+{
+  "id": "marko",
+  "source": "01a2c5ef-4f80-7c21-9921-e42c51877490",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6fa-2e64-7635-a3b2-0d62a77404b6"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6fa-3f7b-7202-a256-18a10f45ed31"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6fa-5145-7111-9f7d-21be85fd367d"
+    },
+    {
+      "name": "look_around",
+      "task": "01a2c6fa-630a-7caa-91d2-0a50f81a7aea"
+    }
+  ],
+  "model": "01a2c6fa-1b95-79be-a7e7-104d9b5b6ea4",
+  "rig": "01a2c6f9-f0c7-7d86-a523-3d508e86a029",
+  "task": "01a2c6fa-8032-788e-a963-cb2df3f0bf59",
+  "export": "01a2c6fa-a5f4-7b14-b70c-bafaaf6624c1",
+  "sha256": "ab2eb8a35c86ba7d94c4526ebe109d88cbce520fc9b6dbe606ae9304302149be"
+}

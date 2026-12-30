@@ -1,0 +1,552 @@
+{
+  "id": "sivas",
+  "name": "Sivas",
+  "center": [39.7483, 37.0182],
+  "epochs": [
+    {
+      "year": 1398,
+      "label": "Şehrin Yıldırım Bayezid’e bırakılması",
+      "focus": "cifte",
+      "scene": "sivas-amasya"
+    },
+    {
+      "year": 1400,
+      "label": "Timur’un kuşatması · hücum öncesi",
+      "focus": "kale",
+      "scene": "dogu-menzil"
+    },
+    {
+      "year": 1401,
+      "label": "Tahribattan sonra",
+      "focus": "ulu-hasar",
+      "scene": "dogu-menzil"
+    },
+    {
+      "year": 1514,
+      "label": "Çaldıran yolu · Sivas menzili",
+      "focus": "kale-onarim",
+      "scene": "dogu-yolu"
+    },
+    {
+      "year": 1534,
+      "label": "Irakeyn yolu ve eyalet merkezi",
+      "focus": "sifaiye-onarim",
+      "scene": "irakeyn"
+    }
+  ],
+  "note": "Topraktepe’deki yukarı kale, karşılıklı iki taçkapı ve Murdar Irmağı boyunca çarşı. Kuşatma öncesi Sivas ile Timur’un işgalinden sonra onarılan şehir aynı yerler üzerinden izlenebilir.",
+  "method": {
+    "note": "Selçuklu dönemini yorumlayan plan, altı yapı konumuyla eşleştirildi. Sur ve çarşı yolları bu çizimden yaklaşık aktarıldı. Matrakçı Nasuh’un minyatürü XVI. yüzyıl surlarının varlığına tanıklık eder. Binaların yeri için güncel yapı ve kalıntı konumları önceliklidir."
+  },
+  "sources": [
+    {
+      "id": "sehir",
+      "title": "TDV İslâm Ansiklopedisi · Sivas",
+      "url": "https://islamansiklopedisi.org.tr/sivas",
+      "note": "Topraktepe, iç kaleler ve kapılar, akarsular, 1398 devri, Timur’un işgali ve 1418’deki tamir. Mimari bölümünde ölçüler ve kitâbe tarihleri."
+    },
+    {
+      "id": "plan",
+      "title": "Gülpınar Akbulut · Sivas Şehri’nin Tarihi Coğrafyası, 2009",
+      "url": "https://dergipark.org.tr/en/download/article-file/49834",
+      "note": "S. 214–216, şekil 2. Demir’in 1996 çalışmasından hareketle Selçuklu dönemi tasviri. Sur, kapılar, Murdar, Pünzürük ile Uzunçarşı ve Mahalle Çarşısı için kullanıldı."
+    },
+    {
+      "id": "isgal",
+      "title": "Hasan Geyikoğlu · Sivas’ın Maruz Kaldığı Saldırı ve İşgaller (1232–1402)",
+      "url": "https://dergipark.org.tr/tr/download/article-file/908427",
+      "note": "TAED 61, 2018, s. 243–268. Batıdaki kuşatma, Kadı Burhâneddin’in tahkimatı, 1400 tahribatı ve 1418 kitâbesi. Özellikle 88 ve 104–110 numaralı dipnotlar."
+    },
+    {
+      "id": "kale",
+      "title": "Türkiye Kültür Portalı · Sivas Kalesi",
+      "url": "https://www.kulturportali.gov.tr/turkiye/sivas/gezilecekyer/svas-kales",
+      "note": "Topraktepe ve Selçuklu döneminde surların onarımı."
+    },
+    {
+      "id": "menzil",
+      "title": "TDV İslâm Ansiklopedisi · Süleyman I",
+      "url": "https://islamansiklopedisi.org.tr/suleyman-i",
+      "note": "Irakeyn seferinde Konya ve Kayseri’den Sivas’a, ardından Erzincan’a uzanan güzergâh."
+    },
+    {
+      "id": "minyatur",
+      "title": "Sivas Belediyesi · Sivas Tarihi, Sivas Kalesi Minyatürü",
+      "url": "https://sivas.bel.tr/sayfa/sivas-tarihi",
+      "note": "Matrakçı Nasuh’un Beyân-ı Menâzil’deki sur ve iki iç kale tasviri. Dış çevre hakkında nitel tanıklıktır."
+    },
+    {
+      "id": "ulu",
+      "title": "Türkiye Kültür Portalı · Sivas Ulu Camii",
+      "url": "https://www.kulturportali.gov.tr/turkiye/sivas/gezilecekyer/svas-ulu-cam",
+      "note": "1196–97 inşası, 1212 onarımı, 1213 minaresi ve çok sahınlı düz örtü."
+    },
+    {
+      "id": "tamir",
+      "title": "Refet Yinanç · Sivas vakıfları, Ulucami",
+      "url": "https://vakiflardergisi.org/index.php/pub/article/download/156/134/255",
+      "note": "S. 16. Timur’un tahribatı, Mezid Bey sırasındaki çatışma ve 1525’teki onarım."
+    },
+    {
+      "id": "cifte",
+      "title": "Özkan Ertuğrul · Çifte Minareli Medrese, TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/cifte-minareli-medrese--sivas",
+      "note": "Cüveynî kitâbesi, 37,54 m’lik ön cephe, yapının geç yüzyılda kaybı."
+    },
+    {
+      "id": "kazi",
+      "title": "Maxime Durocher · Çifte Minare Medrese, Courtauld Crossing Frontiers",
+      "url": "https://sites.courtauld.ac.uk/crossingfrontiers/crossing-frontiers/turkey/sivas/cifte-minare-medrese",
+      "note": "1960’lardaki kazılar ışığında dört eyvanlı ve açık avlulu düzen önerisi."
+    },
+    {
+      "id": "gok",
+      "title": "Sivas Belediyesi · Gök Medrese",
+      "url": "https://www.sivas.bel.tr/cami/gok-medrese",
+      "note": "Yapı tanımı ile belediyenin yol tarifi için verdiği koordinat kullanıldı."
+    },
+    {
+      "id": "sahip",
+      "title": "Maxime Durocher · Gök Medrese, Courtauld Crossing Frontiers",
+      "url": "https://sites.courtauld.ac.uk/crossingfrontiers/crossing-frontiers/turkey/sivas/gok-medrese",
+      "note": "Yukarı kale eteğinde Sâhib Ata’nın yapısı ve sonraki onarımlar."
+    },
+    {
+      "id": "buruciye",
+      "title": "TDV İslâm Ansiklopedisi · Burûciye Medresesi",
+      "url": "https://islamansiklopedisi.org.tr/buruciye-medresesi",
+      "note": "1271–72 kitâbesi, simetrik yerleşim, girişin iki yanındaki türbe ve mescit."
+    },
+    {
+      "id": "sifa",
+      "title": "Sivas İl Kültür ve Turizm Müdürlüğü · Şifaiye Medresesi",
+      "url": "https://sivas.ktb.gov.tr/TR-272607/sifaiye-medresesidarusifa.html",
+      "note": "1217 tarihli hastane ve türbe eyvanı. Yerel tanıtımdaki 1768 yılıyla erken dönem eğitim kayıtları arasında uyuşmazlık vardır."
+    },
+    {
+      "id": "vakif",
+      "title": "Refet Yinanç · Kayseri ve Sivas Darüşşifaları’nın Vakıfları, Belleten, 1984",
+      "url": "https://belleten.gov.tr/tam-metin/1836/tur",
+      "note": "Vakıf ve tahrir defterlerinden hareketle dârüşşifânın medreseye dönüşümü. 1574 öğrenci kaydı."
+    },
+    {
+      "id": "islev",
+      "title": "Bilkent Üniversitesi · The Prominent Health Institutions and Their Functions in Anatolia",
+      "url": "https://repository.bilkent.edu.tr/server/api/core/bitstreams/6df869af-64ab-4e1c-934d-d6f90ff3f59b/content",
+      "note": "S. 89 dolayında geç XV. ve erken XVI. yüzyıl belgelerinde Sivas Dârüssıhhası’nın harap olup medreseye dönüşmesi ele alınır."
+    },
+    {
+      "id": "guduk",
+      "title": "TDV İslâm Ansiklopedisi · Güdük Minare",
+      "url": "https://islamansiklopedisi.org.tr/guduk-minare",
+      "note": "Planın kuzeydoğu dayanağındaki Eretna dönemi türbesi 1347’ye bağlanır. Şekil farklı yüzyıllardan yapılar içerir."
+    },
+    {
+      "id": "guduk-yer",
+      "title": "Güdük Minare · Şeyh Hasan Bey Türbesi, harita kaydı",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJMS_cb9iqfkAR1DbKCZ4V8mw",
+      "note": "Küçükminare’deki yapının koordinatı kuzeydoğu dayanağıdır."
+    },
+    {
+      "id": "caldiran",
+      "title": "TDV İslâm Ansiklopedisi · Çaldıran Savaşı",
+      "url": "https://islamansiklopedisi.org.tr/caldiran-savasi",
+      "note": "Yavuz Sultan Selim’in doğuya yürüyüşü ve Sivas’ta ordu yoklaması."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Overpass üzerinden alınan WGS84 koordinatları bugünkü yapı ve kalıntıların yerini gösterir. Yapı izlerinin orta noktaları ve baskın kenarları konum ve yön için dayanak alındı. Tarihî parsel sınırları ve giriş yönleri kesin değildir."
+    }
+  ],
+  "places": [
+    {
+      "id": "kale",
+      "name": "Yukarı Kale · Topraktepe",
+      "point": [39.745695, 37.015298],
+      "model": "sivas-kale",
+      "from": 1224,
+      "to": 1401,
+      "accuracy": "yaklaşık",
+      "note": "Alâeddin Keykubad’ın 1224’te yenilettiği şehir savunmasının yüksek noktası. Kadı Burhâneddin 1388’de surları güçlendirdi. İşaret tepe üzerindeki kaleyi gösterir.",
+      "sources": [ "sehir", "kale", "isgal", "osm" ],
+      "yaw": 3.141592653589793,
+      "osm": "node/4407518351"
+    },
+    {
+      "id": "kale-hasar",
+      "name": "Topraktepe · hasarlı kale",
+      "point": [39.745695, 37.015298],
+      "model": null,
+      "from": 1401,
+      "to": 1418,
+      "accuracy": "yaklaşık",
+      "note": "Timur’un 1400’de şehri almasının ardından tahkimat büyük ölçüde zarar gördü. Bu kesitte duvar yüksekliği veya ayakta kalmış kule sayısı varsayılmadı.",
+      "sources": [ "isgal", "sehir", "osm" ],
+      "yaw": 3.141592653589793,
+      "osm": "node/4407518351"
+    },
+    {
+      "id": "kale-onarim",
+      "name": "Topraktepe · onarılan iç kale",
+      "point": [39.745695, 37.015298],
+      "model": "sivas-kale",
+      "from": 1418,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Çelebi Mehmed’in emriyle Ak Bey 1418’de kaleyi tamir etti. Matrakçı’nın Irakeyn menzilinde dış çevreyle birlikte iki iç kale seçilir.",
+      "sources": [ "sehir", "isgal", "minyatur", "menzil", "osm" ],
+      "yaw": 3.141592653589793,
+      "osm": "node/4407518351"
+    },
+    {
+      "id": "ulu",
+      "name": "Sivas Ulucamii",
+      "point": [39.747164, 37.017617],
+      "model": "sivas-ulu",
+      "from": 1213,
+      "to": 1401,
+      "accuracy": "konum",
+      "note": "1196–97’de tamamlanan caminin mihrap duvarına dik on bir sahnı bulunur. 1212 onarımının ardından tek şerefeli tuğla minare eklendi.",
+      "sources": [ "ulu", "sehir", "osm" ],
+      "yaw": 2.99,
+      "osm": "way/404561290"
+    },
+    {
+      "id": "ulu-hasar",
+      "name": "Ulucami · hasar gören harim",
+      "point": [39.747164, 37.017617],
+      "model": null,
+      "from": 1401,
+      "to": 1514,
+      "accuracy": "konum",
+      "note": "Cami 1400’de tahrip edildi. Ankara Savaşı’ndan sonra Mezid Bey’in sığındığı yapının ve minaresinin çatışma sırasında bir kez daha zarar gördüğü aktarılır.",
+      "sources": [ "tamir", "isgal", "osm" ],
+      "yaw": 2.99,
+      "osm": "way/404561290"
+    },
+    {
+      "id": "ulu-onarim",
+      "name": "Ulucami · Osmanlı onarımları",
+      "point": [39.747164, 37.017617],
+      "model": "sivas-ulu",
+      "from": 1514,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Tahribattan sonra hayır sahiplerince onarıldı. İlk tamir yılı belirsizdir. Cami 1514 görünümünde yaklaşık olarak tamamlandı. 1525’te yeniden onarıldığı kayıtlıdır.",
+      "sources": [ "tamir", "ulu", "osm" ],
+      "yaw": 2.99,
+      "osm": "way/404561290"
+    },
+    {
+      "id": "sifaiye",
+      "name": "İzzeddin Keykâvus Dârüşşifâsı",
+      "point": [39.748366, 37.014911],
+      "model": "sivas-sifaiye",
+      "from": 1217,
+      "to": 1534,
+      "accuracy": "konum",
+      "note": "1217’de hastane olarak kurulan yapının güney eyvanında I. İzzeddin Keykâvus’un türbesi yer alır. Batı kapısı karşıdaki medresenin taçkapısına bakar.",
+      "sources": [ "sehir", "sifa", "vakif", "osm" ],
+      "yaw": -1.551,
+      "osm": "relation/5956847"
+    },
+    {
+      "id": "sifaiye-onarim",
+      "name": "Şifâiye · medrese dönemi",
+      "point": [39.748366, 37.014911],
+      "model": "sivas-sifaiye",
+      "from": 1534,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Geç XV. ve erken XVI. yüzyıl vakıf kayıtları eğitim işlevine geçişi destekler. 1534, değişimin gösterildiği kesittir. Dönüşüm için kesin bir yıl saptanamadı.",
+      "sources": [ "sehir", "islev", "vakif", "sifa", "osm" ],
+      "yaw": -1.551,
+      "osm": "relation/5956847"
+    },
+    {
+      "id": "cifte",
+      "name": "Cüveynî’nin Çifte Minareli Medresesi",
+      "point": [39.748333, 37.014097],
+      "model": "sivas-cifte",
+      "from": 1272,
+      "to": 1401,
+      "accuracy": "konum",
+      "note": "1271–72 kitâbeli taçkapı dârüşşifâya açılır. Bugünkü cephenin arkasındaki açık avlu ve dört eyvan, kazı bulgularına dayanarak tamamlandı.",
+      "sources": [ "sehir", "cifte", "kazi", "osm" ],
+      "yaw": 1.586,
+      "osm": "relation/19685648"
+    },
+    {
+      "id": "cifte-hasar",
+      "name": "Çifte Minare · tahribat sonrası",
+      "point": [39.748333, 37.014097],
+      "model": null,
+      "from": 1401,
+      "to": 1514,
+      "accuracy": "konum",
+      "note": "Medrese 1400 tahribatında adı geçen eserler arasındadır. Bu kesitte sağlam kaldığı kesinleşmeyen avlu ve duvarlar yerine yapı yeri gösterilir.",
+      "sources": [ "isgal", "cifte", "osm" ],
+      "yaw": 1.586,
+      "osm": "relation/19685648"
+    },
+    {
+      "id": "cifte-onarim",
+      "name": "Çifte Minare · Osmanlı dönemi",
+      "point": [39.748333, 37.014097],
+      "model": "sivas-cifte",
+      "from": 1514,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Avlu arkasındaki yapıların büyük kaybı XIX. yüzyıl sonuna bağlanır. XVI. yüzyıl görünümünde kazılardan bilinen düzen temsili kullanıldı. Tahribat sonrası tamirin yılı bilinmiyor.",
+      "sources": [ "sehir", "cifte", "kazi", "isgal", "osm" ],
+      "yaw": 1.586,
+      "osm": "relation/19685648"
+    },
+    {
+      "id": "buruciye",
+      "name": "Burûciye Medresesi",
+      "point": [39.749098, 37.015346],
+      "model": "sivas-buruciye",
+      "from": 1272,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Muzafferüddin Burûcirdî’nin 1271–72 tarihli yapısında girişin iki yanında bâninin kubbeli türbesi ve mescit bulunur. Sınıflar simetrik bir avlu çevresindedir.",
+      "sources": [ "sehir", "buruciye", "osm" ],
+      "yaw": -1.37,
+      "osm": "relation/7111070"
+    },
+    {
+      "id": "gok",
+      "name": "Gökmedrese · Sâhibiye",
+      "point": [39.744393, 37.0166],
+      "model": "sivas-gok",
+      "from": 1272,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Sâhib Ata’nın 1271–72’de Yukarı Kale’nin eteğinde kurduğu açık avlulu medrese. Beyaz mermer kapının üstünde çini bezemeli ikiz minareler yükselir.",
+      "sources": [ "gok", "sahip", "sehir" ],
+      "yaw": -1.57
+    },
+    {
+      "id": "palas",
+      "name": "Palas Kapısı · Erzincan yolu",
+      "point": [39.74893, 37.029348],
+      "model": null,
+      "from": 1398,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Planın doğu surunda Uzunçarşı’nın Erzincan yoluna ulaştığı geçiş. İşaret tarihî çıkış doğrultusunu gösterir. Özellikle 1400 sonrasında kapının biçimi ve ayakta kalan bölümleri bilinmiyor.",
+      "sources": [ "plan", "sehir", "minyatur" ],
+      "yaw": 0
+    }
+  ],
+  "roads": [
+    {
+      "name": "Uzunçarşı ve Palas çıkışı",
+      "points": [
+        [39.750285, 37.016643],
+        [39.750131, 37.01871],
+        [39.749294, 37.020784],
+        [39.748688, 37.0216],
+        [39.748133, 37.02264],
+        [39.748763, 37.024988],
+        [39.749111, 37.026174],
+        [39.74893, 37.029348]
+      ],
+      "accuracy": "yaklaşık",
+      "note": "Paşa Kalesi yönünden doğu kapısına uzanan ticaret yolu. Çizgi, Selçuklu dönemi tasvirindeki bağlantının yaklaşık izidir.",
+      "sources": [ "plan", "sehir" ]
+    },
+    {
+      "name": "Mahalle Çarşısı doğrultusu",
+      "points": [
+        [39.744484, 37.016676],
+        [39.746948, 37.016557],
+        [39.748182, 37.016477],
+        [39.750262, 37.017125],
+        [39.752153, 37.019214],
+        [39.755012, 37.021129]
+      ],
+      "accuracy": "temsili",
+      "note": "Ulucami’nin güneyinden kuzeye çıkan yol, Uzunçarşı’yı keser. Planda ayrı sokaklarla bağlanan bölümler sadeleştirildi.",
+      "sources": [ "plan", "sehir" ]
+    },
+    {
+      "name": "Kuşatmada batı yaklaşımı",
+      "points": [
+        [39.74902, 37.00513],
+        [39.74905, 37.00627],
+        [39.748442, 37.007485]
+      ],
+      "accuracy": "temsili",
+      "note": "1400’de ordu, su dolu hendeklerin bulunmadığı batı tarafının karşısına yerleşti. Çizgi bu yönü gösterir. Karargâh alanı ve hücum kolunun tam izi bilinmiyor.",
+      "sources": [ "isgal", "plan" ],
+      "from": 1400,
+      "to": 1401
+    },
+    {
+      "name": "Çaldıran seferi · doğu çıkışı",
+      "points": [
+        [39.74893, 37.029348],
+        [39.748943, 37.03063],
+        [39.749074, 37.03167]
+      ],
+      "accuracy": "temsili",
+      "note": "Sivas’taki yoklamanın ardından Erzincan yönüne yürüyüşü gösterir. Şehir ordugâhının yeri ile kolların izlediği sokaklar bilinmiyor.",
+      "sources": [ "caldiran", "plan", "sehir" ],
+      "from": 1514,
+      "to": 1515
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Murdar Irmağı",
+      "points": [
+        [39.757586, 37.014045],
+        [39.756185, 37.013995],
+        [39.755578, 37.014449],
+        [39.755206, 37.015417],
+        [39.754525, 37.015947],
+        [39.754147, 37.017178],
+        [39.75317, 37.017471],
+        [39.752675, 37.01789],
+        [39.751941, 37.017491],
+        [39.751323, 37.017178],
+        [39.750716, 37.017268],
+        [39.749689, 37.019333],
+        [39.748152, 37.021472],
+        [39.74526, 37.024028],
+        [39.743689, 37.025158],
+        [39.741969, 37.025354]
+      ],
+      "accuracy": "yaklaşık",
+      "note": "Meydandan çarşıya ve güneydoğuya yönelen su yolu plandan sadeleştirildi. Hattın üstündeki küçük köprüler ve dükkânlar tek tek konumlandırılmadı.",
+      "sources": [ "plan", "sehir" ]
+    },
+    {
+      "name": "Pünzürük Deresi",
+      "points": [
+        [39.751556, 37.006713],
+        [39.750972, 37.007591],
+        [39.750029, 37.008712],
+        [39.749702, 37.00926],
+        [39.749077, 37.009592],
+        [39.748391, 37.009638],
+        [39.747465, 37.009975],
+        [39.746573, 37.010414],
+        [39.74536, 37.010394],
+        [39.744356, 37.010686],
+        [39.743037, 37.011547]
+      ],
+      "accuracy": "temsili",
+      "note": "Batı surunu geçen ve Kayseri yolunun doğusundan güneye inen dere. Bu kesim yalnız tarihî coğrafya çalışmasındaki şekilden okundu.",
+      "sources": [ "plan" ]
+    }
+  ],
+  "walls": [
+    {
+      "name": "Kayseri, Şalpur, Cancun, Palas ve Tokmak kapıları",
+      "points": [
+        [39.745363, 37.009266],
+        [39.748442, 37.007485],
+        [39.752601, 37.007511],
+        [39.756109, 37.012622],
+        [39.756515, 37.016893],
+        [39.75555, 37.02307],
+        [39.752076, 37.029243],
+        [39.74893, 37.029348],
+        [39.746491, 37.027655],
+        [39.744776, 37.025212],
+        [39.743595, 37.021648],
+        [39.742864, 37.014419],
+        [39.7447, 37.009917],
+        [39.745363, 37.009266]
+      ],
+      "accuracy": "temsili",
+      "note": "1224 ve 1388 onarımlarından sonra dış çevrenin yaklaşık izi. Düz bölümler sadeleştirildi, plandan doğrudan ölçülemeyen burçlar eklenmedi.",
+      "sources": [ "plan", "sehir", "isgal" ],
+      "from": 1388,
+      "to": 1401
+    },
+    {
+      "name": "Irakeyn menzilinde dış sur çevresi",
+      "points": [
+        [39.745363, 37.009266],
+        [39.748442, 37.007485],
+        [39.752601, 37.007511],
+        [39.756109, 37.012622],
+        [39.756515, 37.016893],
+        [39.75555, 37.02307],
+        [39.752076, 37.029243],
+        [39.74893, 37.029348],
+        [39.746491, 37.027655],
+        [39.744776, 37.025212],
+        [39.743595, 37.021648],
+        [39.742864, 37.014419],
+        [39.7447, 37.009917],
+        [39.745363, 37.009266]
+      ],
+      "accuracy": "temsili",
+      "note": "Matrakçı’nın resminde şehrin dış duvarı yeniden görülür. Çevre eski plan üzerinden gösterilir. Hangi parçaların hangi yıllarda onarıldığı bilinmez.",
+      "sources": [ "sehir", "plan", "minyatur", "menzil" ],
+      "from": 1534
+    }
+  ],
+  "registration": {
+    "source": "plan",
+    "page": 215,
+    "figure": 2,
+    "method": "affine",
+    "meters": [111032, 85705],
+    "unit": "px",
+    "frame": "Akbulut, PDF s. 4, s. 215. Sayfa eni 3000 piksel. Soldan yüzde 8,7–50 ve üstten yüzde 13,8–40,8 arasındaki 1239 × 1147 piksellik kırpımın sol üst köşesi başlangıçtır.",
+    "anchors": [
+      {
+        "name": "Şifâiye",
+        "pixel": [448, 727],
+        "point": [39.748366, 37.014911],
+        "source": "osm",
+        "osm": "relation/5956847"
+      },
+      {
+        "name": "Çifte Minareli Medrese",
+        "pixel": [403, 738],
+        "point": [39.748333, 37.014097],
+        "source": "osm",
+        "osm": "relation/19685648"
+      },
+      {
+        "name": "Burûciye Medresesi",
+        "pixel": [460, 675],
+        "point": [39.749098, 37.015346],
+        "source": "osm",
+        "osm": "relation/7111070"
+      },
+      {
+        "name": "Ulucami",
+        "pixel": [570, 806],
+        "point": [39.747164, 37.017617],
+        "source": "osm",
+        "osm": "way/404561290"
+      },
+      {
+        "name": "Gökmedrese",
+        "pixel": [541, 1011],
+        "point": [39.744393, 37.0166],
+        "source": "gok"
+      },
+      {
+        "name": "Güdük Minare",
+        "pixel": [809, 463],
+        "point": [39.751446, 37.022394],
+        "source": "guduk-yer"
+      }
+    ],
+    "points": {
+      "palas": [1158, 610]
+    },
+    "rms": 9.3
+  }
+}

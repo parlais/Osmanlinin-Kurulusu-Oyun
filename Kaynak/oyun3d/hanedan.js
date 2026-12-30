@@ -7,8 +7,8 @@ const sultans={
  },
  orhan:{
   name:'Orhan Gazi',file:'Orhan-Gazi',dates:'1320’ler–1362',
-  brief:'Bursa’nın 1326’da teslimi için ablukayı sürdür. Osman Gazi döneminden kalan şehri, erzağı ve orduyu yönet.',
-  note:'Bursa’nın tesliminden sonra bu sefer sona erer. Şehirde devam edebilirsin. İznik ve İzmit ilerideki bölümler için planlandı.'
+  brief:'Bursa’yı teslim al. Şehrin erzağını ve çarşısını yönet. Pelekanon’dan İznik’e ve İzmit’e uzanan yolları aç.',
+  note:'Oynanabilir sefer İzmit’teki ilk yükle sona erer. Şehir yatırımları ve yan oyunlar açık kalır.'
  },
  murad1:{
   name:'I. Murad',file:'Murad-I',dates:'1362–1389',

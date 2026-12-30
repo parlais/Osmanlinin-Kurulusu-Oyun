@@ -1,0 +1,15 @@
+{
+  "asset": "nilufer",
+  "source_model_id": "01a2c702-38af-7772-96b8-e2b02bbe6e17",
+  "export_id": "01a2c702-b626-792b-b922-29394e568cd2",
+  "task_id": "01a2c702-9364-7610-9e4f-cd94c0bdd7cf",
+  "bytes": 2731916,
+  "sha256": "9f2ff0b8dfa30720893b7593e2e73a041c82cbda4872bad6eebc743d6e032a7e",
+  "triangles": 11520,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

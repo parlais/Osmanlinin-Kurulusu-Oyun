@@ -1,0 +1,27 @@
+{
+  "id": "eleni",
+  "source": "01a2c5ec-b5ac-7687-aa69-6a768937101b",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6f8-717a-765f-b762-d049e1d95cc5"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6f8-9a81-7f3d-9340-17fb6e6c09ae"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6f8-aa9c-7807-afce-6d1b615b3d83"
+    },
+    {
+      "name": "agree",
+      "task": "01a2c6f8-c746-748c-a625-2bbaed05cc8d"
+    }
+  ],
+  "model": "01a2c6f8-6381-7393-b055-60bd92422efe",
+  "rig": "01a2c6f8-330d-750c-be69-4523be270e9f",
+  "task": "01a2c6f8-e3bf-7241-965a-4ef92a62353c",
+  "export": "01a2c6f9-06c5-7b63-a226-3c041ba73b4f",
+  "sha256": "b26706c5863fd90f538da93e0e2a4626fe11d105ff6ef7e6fba07e37040e7ddd"
+}

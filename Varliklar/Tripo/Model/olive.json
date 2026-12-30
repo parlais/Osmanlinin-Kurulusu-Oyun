@@ -1,0 +1,15 @@
+{
+  "asset": "olive",
+  "source_model_id": "01a2c5e4-d540-7980-924f-316f602f38f0",
+  "export_id": "01a2c5e4-da5e-781e-a674-d3a6ff4f3edb",
+  "task_id": "01a2c5e4-da56-70e9-a33d-1344c5083520",
+  "bytes": 7395388,
+  "sha256": "b06def3aad7a21fcd66381fd5c2475ee413c9ab2b09db06cfa5f47796fe332df",
+  "triangles": 11400,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

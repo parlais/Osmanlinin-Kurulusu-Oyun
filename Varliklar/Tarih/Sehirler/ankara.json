@@ -1,0 +1,559 @@
+{
+  "id": "ankara",
+  "name": "Ankara ve Çubuk Ovası",
+  "center": [39.942, 32.8634],
+  "inset": {
+    "center": [39.9405, 32.8628],
+    "places": [ "akkale", "zindan", "alaaddin", "dis", "arslan", "ahi", "augustus" ],
+    "focus": "akkale",
+    "label": "Ankara Kalesi ve çevresi",
+    "show": "Ankara sur içine geç",
+    "hide": "Çubuk Ovası ve Akköprü’ye dön",
+    "width": 1470,
+    "height": 1210,
+    "interval": 15,
+    "note": "Kalenin kayalık kuzey ucundan güneye doğru iç kale kapıları ve Ahî mahallesi uzanır. Batıdaki eski tapınak şehrin Roma ve Bizans dönemlerinden izler taşır. Akköprü ve savaş alanı geniş haritadadır."
+  },
+  "epochs": [
+    {
+      "year": 1402,
+      "label": "Kale kuşatması ve Çubuk Ovası",
+      "focus": "meliksah",
+      "scene": "ankara"
+    }
+  ],
+  "note": "Temmuz 1402’de Timur Ankara’yı kuşattı. Yıldırım Bayezid’in Ravlı üzerinden Melikşah’a ulaşmasıyla ordu düzeni değişti. Şehirde yapıların konumlarına, kuzeyde ise karşılaşmanın olası çevresine bakılıyor. Kaynaklar savaşın kesin gününü ve birliklerin arazi üzerindeki dizilişini kesinleştirmiyor.",
+  "sources": [
+    {
+      "id": "savas",
+      "title": "Yusuf Halaçoğlu · Ankara Savaşı, TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/ankara-savasi",
+      "note": "Kalecik, Ravlı ve Melikşah üzerinden yaklaşma ile kuşatma ve cephe değişikliği. Olası gün 28 Temmuz 1402."
+    },
+    {
+      "id": "ova",
+      "title": "Çubuk Belediyesi · Ankara Savaşı",
+      "url": "https://www.cubuk.bel.tr/kent-rehberi/cubuk-ilcesi-ic-anadolu-bolgesinde-ve-baskent-ankara-iline-bagli-bir-ilcedir-tarih-icinde-ilcenin-adi-ilk-kez-1402-yilinda-cubuk-ovasinda-yapilan-ankara-savasi-ile-duyulmustur-tarihsel-onemini-bu-sa",
+      "note": "Çubuk Çayı çevresinde Kızılca, Melikşah, Kutuören ve Esenboğa’nın batısındaki bölge."
+    },
+    {
+      "id": "kazi",
+      "title": "Anadolu Ajansı · Çubuk Ovası’ndaki kazı için tarihlendirme açıklaması",
+      "url": "https://www.aa.com.tr/tr/kultur/ankara-savasindan-kalma-toplu-mezardaki-arkeolojik-kazida-tarihlendirme-yapildi/3452737",
+      "note": "Aktarılan ölçüm aralığı 1422–1500. Tek başına 1402 muharebesine veya belirli bir cepheye kanıt oluşturmaz."
+    },
+    {
+      "id": "plan",
+      "title": "Hasan Sinan Sülüner · The Citadel of Ankara, ODTÜ (2005)",
+      "url": "https://open.metu.edu.tr/bitstream/handle/11511/15803/index.pdf",
+      "note": "Harita 1, 2 ve 5, şekil 71–73 ve bölüm 6.2.2.1.2. Güney girişinin avlusu, Parmak ve Zindan kapılarının doğrultusu ve devşirme malzemeler."
+    },
+    {
+      "id": "kale",
+      "title": "Ahmet Sansar · Ankara Kalesi’nin Geçmişten Günümüze Aldığı Ekler ve Onarımlar",
+      "url": "https://makale.isam.org.tr/server/api/core/bitstreams/fbb043f0-e6b7-4546-8be8-baad6240abf8/content",
+      "note": "Kalenin yapım evreleri, Akkale ve daha sonraki onarımlar."
+    },
+    {
+      "id": "kopru",
+      "title": "Semavi Eyice · Akköprü, TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/akkopru",
+      "note": "1222 tarihli Çubuk suyu geçişi ve yedi sivri kemer."
+    },
+    {
+      "id": "arslan",
+      "title": "TDV İslâm Ansiklopedisi · Ahî Şerafeddin Camii",
+      "url": "https://islamansiklopedisi.org.tr/ahi-serafeddin-camii",
+      "note": "Arslanhane’nin Selçuklu dönemi ve 689 tarihli minberi."
+    },
+    {
+      "id": "vakif",
+      "title": "Vakıflar Genel Müdürlüğü · Vakıf Şehir, UNESCO Tescilli Vakıf Eserleri",
+      "url": "https://cdn.vgm.gov.tr/dergi-vakiflar/unescotescillivakifeserleri/vakifsehir-39-sayi.pdf",
+      "note": "s. 31. Ahşap taşıyıcılar ile kuzey taçkapısının doğusundaki tek şerefeli minare."
+    },
+    {
+      "id": "tescil",
+      "title": "Kültür ve Turizm Bakanlığı · Anadolu’nun Orta Çağ Dönemi Ahşap Hipostil Camileri",
+      "url": "https://kvmgm.ktb.gov.tr/TR-349961/anadolunun-orta-cag-donemi-ahsap-hipostil-camiileri.html",
+      "note": "Arslanhane kaydındaki 39°56′12,681″ K, 32°51′55,042″ D yapı çevresine düşer. Haritada güncel yapı izinin orta noktası kullanıldı."
+    },
+    {
+      "id": "turbe",
+      "title": "TDV İslâm Ansiklopedisi · Ahî Şerafeddin Türbesi",
+      "url": "https://islamansiklopedisi.org.tr/ahi-serafeddin-turbesi",
+      "note": "Kare taban, devşirme taş, sekizgen gövde ve sekiz dilimli kâgir külâh."
+    },
+    {
+      "id": "zaviye",
+      "title": "Ankara Ahi Şerafettin Zaviyesi · Yapı topluluğu incelemesi",
+      "url": "https://dergipark.org.tr/tr/download/article-file/230029",
+      "note": "Türbe 1330 tarihli ve caminin yaklaşık 50 metre kuzeydoğusundadır."
+    },
+    {
+      "id": "tapinak",
+      "title": "Kültür ve Turizm Bakanlığı · Augustus Tapınağı",
+      "url": "https://muze.gov.tr/s3/MysFileLibrary/Ankara%20Augustus%20Tap%C4%B1na%C4%9F%C4%B1-03643848-fa30-465e-b6f0-5914d6a5571d.pdf",
+      "note": "İki metre dolayında podyum, güneybatı ekseni, VI. yüzyıl başlarındaki kilise dönüşümüyle açılan üç pencere ve apsis."
+    },
+    {
+      "id": "dere",
+      "title": "Ankara’da Ulaşım Sistemlerinin Altında Kalan Dereler · Bentderesi Örneği",
+      "url": "https://dergipark.org.tr/tr/download/article-file/925748",
+      "note": "Bölüm 5 ve şekil 11. Sonraki dönem planları ile Hatip Çayı’nın kale eteklerinden geçişi için coğrafi bağlam."
+    },
+    {
+      "id": "alaaddin-yapi",
+      "title": "Türkiye Kültür Portalı · Sultan Alaaddin Cami",
+      "url": "https://kulturportali.gov.tr/turkiye/ankara/gezilecekyer/alaaddin-camii-1",
+      "note": "1178 tarihli minber, XIV ve XV. yüzyıl onarımları, devşirme taşlar ve antik sütun başlıkları. Çatı ile cepheler temsilîdir."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel WGS84 konumları, kalıntı, su ve yerleşim izleri Overpass üzerinden alındı. Tarihî karşılıklar ve belirsiz konumlar ayrıca belirtildi."
+    }
+  ],
+  "places": [
+    {
+      "id": "meliksah",
+      "name": "Melikşah · Osmanlı yaklaşımı",
+      "point": [40.164503, 32.944742],
+      "model": "camp",
+      "from": 1402,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "TDV’de Yıldırım Bayezid’in ovaya indiği köy. Çadırlar bugünkü köy merkezinde ordunun geliş yönünü anlatır. Ordugâh veya saf yerleri tespit edilmedi.",
+      "sources": [ "savas", "ova", "osm" ],
+      "yaw": 0,
+      "osmRefs": [ "node/5006979232" ]
+    },
+    {
+      "id": "ravli",
+      "name": "Ravlı · Bugünkü Akyurt",
+      "point": [40.130753, 33.087068],
+      "model": "town",
+      "from": 1402,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kalecik’ten Melikşah’a uzanan yaklaşımın kaynakta geçen durağı. Güncel Akyurt merkezine bağlandı.",
+      "sources": [ "savas", "osm" ],
+      "yaw": 0,
+      "osmRefs": [ "node/84326092" ]
+    },
+    {
+      "id": "kizilca",
+      "name": "Kızılca çevresi",
+      "point": [40.138474, 32.920074],
+      "model": null,
+      "from": 1402,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Yerel anlatıda savaşın yayıldığı köylerden biri. Savaş alanının güney sınırı doğrulanamadı.",
+      "sources": [ "ova", "osm" ],
+      "yaw": 0,
+      "osmRefs": [ "node/1481364638" ]
+    },
+    {
+      "id": "kutuoren",
+      "name": "Kutuören çevresi",
+      "point": [40.198622, 32.929642],
+      "model": null,
+      "from": 1402,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Ova tarifinde kuzeydeki dayanak. Yayımlanan örnekler için 1422–1500 aralığı bildirildi. Buradaki işaret kazı alanı veya 1402’ye tarihlenmiş bir mezar konumu vermez.",
+      "sources": [ "ova", "kazi", "osm" ],
+      "yaw": 0,
+      "osmRefs": [ "node/1481364634" ]
+    },
+    {
+      "id": "cay",
+      "name": "Çubuk Ovası · Su hattı",
+      "point": [40.146788, 32.991248],
+      "model": null,
+      "from": 1402,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Güncel Çubuk Çayı yatağında Esenboğa’nın batısındaki ova ile Melikşah arasındaki ilişkiyi gösterir. Tarihî yatağın tam izi ve birliklerin suya erişimi kesinleştirilemez.",
+      "sources": [ "ova", "osm" ],
+      "yaw": 0,
+      "osmRefs": [ "way/1230070661", "node/2207138652" ]
+    },
+    {
+      "id": "akkale",
+      "name": "Akkale · İç kalenin başburcu",
+      "point": [39.941634, 32.865652],
+      "model": "ankara-akkale",
+      "from": 1402,
+      "to": null,
+      "accuracy": "konum",
+      "note": "İç kalenin kuzeydoğu çıkıntısındaki hâkim burç. Bugünkü duvar izinden konum alındı. Kule yüksekliği, mazgallar ve kaya biçimleri temsilidir.",
+      "sources": [ "plan", "kale", "osm" ],
+      "yaw": 0.35,
+      "osm": "way/874846724"
+    },
+    {
+      "id": "zindan",
+      "name": "Parmak Kapı ve Zindan Kapı",
+      "point": [39.938966, 32.86455],
+      "model": "ankara-zindan",
+      "from": 1402,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Güneyden girilen avluda ikinci kapı ilkine dik açı yapar. Kapı çifti tek işarettir. Doğrultu ve taş lento belgeli, burçların örtüsü yorumdur.",
+      "sources": [ "plan", "kale", "osm" ],
+      "yaw": 0,
+      "osmRefs": [ "way/874846720", "way/363091626" ]
+    },
+    {
+      "id": "alaaddin",
+      "name": "Sultan Alâeddin Camii",
+      "point": [39.939162, 32.864333],
+      "model": "ankara-alaaddin",
+      "from": 1402,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Selçuklu dönemi camisi, iç kale girişinin batısındaki plan dayanağıdır. Ahşap direkli Arslanhane Camii güneyde, surların dışındadır. Devşirme taşları ve antik sütun başlıkları bilinen caminin 1402’deki cephe düzeni yaklaşık gösterildi.",
+      "sources": [ "alaaddin-yapi", "plan", "osm" ],
+      "yaw": 3.05,
+      "osm": "way/363091626"
+    },
+    {
+      "id": "dis",
+      "name": "Dış kale girişi",
+      "point": [39.937739, 32.863656],
+      "model": "ankara-dis-gate",
+      "from": 1402,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İç kaleye güneyden yaklaşımı gösterir. Bugünkü Hisar Kapısı’nın geç dönem saat kulesi bu tarihte yoktur.",
+      "sources": [ "plan", "kale", "osm" ],
+      "yaw": -0.49,
+      "osmRefs": [ "node/8143642956" ]
+    },
+    {
+      "id": "akkopru",
+      "name": "Akköprü · Çubuk suyu",
+      "point": [39.953871, 32.83239],
+      "model": "ankara-akkopru",
+      "from": 1402,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Selçuklu köprüsü 1222’de inşa edildi. En geniş göz ortadadır. Diğer altı sivri kemer iki kıyıya doğru alçalır. Üzerinden bir ordunun geçtiği varsayılmadı.",
+      "sources": [ "kopru", "osm" ],
+      "yaw": 0.077,
+      "osm": "way/440511134"
+    },
+    {
+      "id": "arslan",
+      "name": "Arslanhane · Ahî Şerafeddin Camii",
+      "point": [39.936698, 32.86524],
+      "model": "ankara-arslan",
+      "from": 1402,
+      "to": null,
+      "accuracy": "konum",
+      "note": "XIII. yüzyılın ahşap direkli camisi. Kuzey girişinin doğusundaki tuğla minare ve devşirme taşlı kaide yapının ayırt edici öğeleridir.",
+      "sources": [ "arslan", "vakif", "tescil", "osm" ],
+      "yaw": 3.065,
+      "osm": "way/363095476"
+    },
+    {
+      "id": "ahi",
+      "name": "Ahî Şerafeddin Türbesi",
+      "point": [39.93704, 32.86557],
+      "model": "ankara-ahi",
+      "from": 1402,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "1330 tarihli türbe kare kaidenin üstünde sekizgendir. Camiye göre yaklaşık 50 metre kuzeydoğu tarifi, yakın yapı iziyle karşılaştırıldı. OSM’de yapının adı teyit edilemedi.",
+      "sources": [ "turbe", "zaviye", "osm" ],
+      "yaw": 0,
+      "osmRefs": [ "way/363095476", "way/1268134224" ]
+    },
+    {
+      "id": "augustus",
+      "name": "Augustus Tapınağı · Kilise evresi",
+      "point": [39.944205, 32.858314],
+      "model": "ankara-augustus",
+      "from": 1402,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Roma yapısının kiliseye uyarlanan gövdesi. Güneydoğu duvarında üç pencere, arkada apsis vardır. 1402’de üst örtünün durumu bilinmediğinden içi görünen bir kesit kullanıldı. Sonraki Hacı Bayram Camii yoktur.",
+      "sources": [ "tapinak", "osm" ],
+      "yaw": -0.706,
+      "osm": "way/469691342"
+    }
+  ],
+  "water": [],
+  "waterLabels": [],
+  "rivers": [
+    {
+      "name": "Çubuk Çayı ve batıda Ankara Çayı",
+      "points": [
+        [40.256149, 33.024114],
+        [40.252026, 33.024852],
+        [40.248153, 33.028328],
+        [40.244626, 33.028572],
+        [40.235695, 33.026997],
+        [40.2325, 33.024916],
+        [40.230161, 33.026118],
+        [40.222002, 33.024307],
+        [40.220003, 33.025521],
+        [40.217867, 33.030894],
+        [40.215895, 33.031802],
+        [40.211799, 33.029912],
+        [40.210888, 33.026762],
+        [40.207812, 33.026928],
+        [40.203999, 33.024878],
+        [40.200417, 33.027825],
+        [40.199294, 33.023478],
+        [40.196891, 33.023024],
+        [40.193832, 33.019486],
+        [40.191091, 33.021432],
+        [40.189623, 33.017978],
+        [40.187463, 33.019289],
+        [40.183522, 33.016559],
+        [40.181299, 33.019278],
+        [40.178435, 33.015469],
+        [40.177313, 33.01125],
+        [40.174833, 33.011477],
+        [40.173235, 33.00971],
+        [40.170998, 33.010465],
+        [40.163835, 33.005132],
+        [40.160392, 33.006855],
+        [40.159078, 33.004147],
+        [40.15537, 33.003251],
+        [40.154042, 32.997915],
+        [40.150294, 32.997033],
+        [40.146788, 32.991248],
+        [40.145901, 32.98991],
+        [40.14408, 32.989328],
+        [40.142417, 32.98512],
+        [40.140464, 32.984018],
+        [40.138705, 32.975891],
+        [40.137436, 32.974502],
+        [40.134512, 32.975273],
+        [40.132323, 32.972856],
+        [40.128821, 32.97227],
+        [40.12619, 32.975574],
+        [40.11985, 32.976621],
+        [40.110186, 32.97364],
+        [40.10788, 32.97143],
+        [40.106301, 32.973831],
+        [40.104216, 32.974149],
+        [40.102811, 32.969835],
+        [40.098449, 32.971064],
+        [40.091255, 32.968317],
+        [40.083612, 32.962338],
+        [40.082831, 32.957935],
+        [40.07884, 32.957043],
+        [40.077673, 32.954859],
+        [40.074601, 32.954742],
+        [40.072064, 32.952493],
+        [40.069463, 32.954424],
+        [40.066857, 32.951323],
+        [40.0614, 32.955341],
+        [40.059034, 32.954527],
+        [40.0563, 32.956613],
+        [40.052283, 32.956831],
+        [40.050916, 32.956016],
+        [40.051619, 32.952017],
+        [40.050676, 32.949446],
+        [40.049174, 32.949825],
+        [40.049541, 32.953439],
+        [40.047483, 32.955494],
+        [40.044383, 32.954344],
+        [40.041314, 32.955141],
+        [40.034901, 32.951807],
+        [40.032438, 32.949023],
+        [40.029852, 32.949446],
+        [40.027394, 32.945524],
+        [40.024689, 32.947195],
+        [40.02168, 32.944204],
+        [40.018218, 32.945614],
+        [40.008566, 32.934526],
+        [40.003437, 32.932178],
+        [40.002636, 32.923203],
+        [39.999732, 32.92244],
+        [39.99928, 32.916557],
+        [39.995619, 32.917027],
+        [39.993927, 32.915487],
+        [39.995392, 32.905555],
+        [39.990849, 32.901926],
+        [39.987002, 32.904335],
+        [39.986558, 32.897864],
+        [39.984385, 32.896829],
+        [39.981825, 32.892327],
+        [39.982927, 32.887452],
+        [39.98222, 32.885317],
+        [39.977592, 32.884715],
+        [39.975475, 32.882818],
+        [39.976625, 32.880003],
+        [39.974133, 32.877008],
+        [39.973911, 32.874931],
+        [39.977255, 32.870868],
+        [39.977337, 32.868535],
+        [39.974661, 32.868109],
+        [39.972544, 32.865117],
+        [39.965537, 32.86443],
+        [39.964973, 32.854969],
+        [39.961281, 32.84999],
+        [39.959196, 32.842165],
+        [39.955814, 32.839115],
+        [39.953871, 32.83239],
+        [39.953734, 32.831682],
+        [39.954372, 32.825905],
+        [39.950731, 32.821708],
+        [39.951975, 32.809979],
+        [39.948357, 32.800956],
+        [39.948879, 32.795436]
+      ],
+      "sources": [ "osm", "ova", "kopru", "dere" ],
+      "from": 1402,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü yatak ova ile Akköprü arasında sadeleştirildi. Baraj ve kanal yapıları eklenmedi. Su seviyesinin ve dönemin yataklarının tam izi bilinmiyor.",
+      "width": 17
+    },
+    {
+      "name": "Yaylaca Deresi",
+      "points": [
+        [40.164558, 32.957257],
+        [40.163578, 32.961129],
+        [40.151808, 32.973448],
+        [40.14871, 32.988885]
+      ],
+      "sources": [ "osm", "ova" ],
+      "from": 1402,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Melikşah’ın güneydoğusunda mevsimlik akarsu. Bugün çizilmiş bölümün bitiminden sonra Çubuk Çayı’na bağlandığı nokta belirsiz olduğundan tamamlanmadı.",
+      "width": 6
+    },
+    {
+      "name": "Hatip Çayı · Bentderesi",
+      "points": [
+        [39.94253, 32.87729],
+        [39.94372, 32.87264],
+        [39.94288, 32.86823],
+        [39.94248, 32.86587],
+        [39.94263, 32.86332],
+        [39.94493, 32.86153],
+        [39.94963, 32.86149],
+        [39.95573, 32.8606],
+        [39.961281, 32.84999]
+      ],
+      "sources": [ "dere", "plan", "osm" ],
+      "from": 1402,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kale eteğindeki vadi ve kuzeydeki birleşim kaynaklardaki genel tarifle çizildi. 1839 planının çizgisi 1402’ye bire bir taşınmadı."
+    }
+  ],
+  "roads": [
+    {
+      "name": "Ravlı’dan Melikşah’a · Geliş yönü",
+      "points": [
+        [40.130753, 33.087068],
+        [40.164503, 32.944742]
+      ],
+      "sources": [ "savas", "osm" ],
+      "from": 1402,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Kalecik üzerinden yaklaşan Osmanlı ordusunun son iki odağı. Aradaki çizgi doğrulanmış bir yol veya cephe değildir."
+    },
+    {
+      "name": "Dış kaleden iç kaleye",
+      "points": [
+        [39.937739, 32.863656],
+        [39.938966, 32.86455]
+      ],
+      "sources": [ "plan", "osm" ],
+      "from": 1402,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Güney girişleri arasındaki yön ilişkisi. Ortaçağ sokak dokusu yeniden kurulmadı."
+    }
+  ],
+  "walls": [
+    {
+      "name": "İç kale · Batı ve güney",
+      "points": [
+        [39.941921, 32.863777],
+        [39.94065, 32.863635],
+        [39.938979, 32.863783],
+        [39.939022, 32.864412],
+        [39.938835, 32.864464],
+        [39.938832, 32.864672],
+        [39.939022, 32.86471],
+        [39.938914, 32.864922],
+        [39.939021, 32.865312],
+        [39.938862, 32.865521],
+        [39.93935, 32.865683]
+      ],
+      "sources": [ "plan", "kale", "osm" ],
+      "from": 1402,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Güney girişinin kırılması güncel kalıntı hattına göre sadeleştirildi."
+    },
+    {
+      "name": "İç kale · Doğu",
+      "points": [
+        [39.939465, 32.865597],
+        [39.940018, 32.865227],
+        [39.940705, 32.86532],
+        [39.94074, 32.865479],
+        [39.940849, 32.865363],
+        [39.941096, 32.865619]
+      ],
+      "sources": [ "plan", "kale", "osm" ],
+      "from": 1402,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü doğu hattı. Kesintilerde duvarın yıkıldığı yıl bilinmiyor."
+    },
+    {
+      "name": "Akkale çıkıntısı",
+      "points": [
+        [39.941179, 32.865546],
+        [39.941625, 32.865896],
+        [39.941793, 32.865337]
+      ],
+      "sources": [ "plan", "kale", "osm" ],
+      "from": 1402,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Başburç çevresindeki doğu uzantısı."
+    },
+    {
+      "name": "İç kale kuzeyi ve dış sur parçası",
+      "points": [
+        [39.941641, 32.865434],
+        [39.941618, 32.865288],
+        [39.941846, 32.865339],
+        [39.941834, 32.86432],
+        [39.941921, 32.863777],
+        [39.942105, 32.863614],
+        [39.941979, 32.862363],
+        [39.941244, 32.862204],
+        [39.939484, 32.862467],
+        [39.939064, 32.86225],
+        [39.938925, 32.861719]
+      ],
+      "sources": [ "plan", "kale", "osm" ],
+      "from": 1402,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "İki surun kuzeyde yaklaşan bölümleri. Onarımların geriye dönük ayrımı yapılamıyor."
+    }
+  ],
+  "method": {
+    "note": "Sülüner’in planları ve kurumların yapı tarifleri güncel OSM duvar, köprü ve yapı izleriyle karşılaştırıldı. Surun kayıtlı kısımları sadeleştirildi. Ovada yer adları yalnız bölgesel kontrol noktalarıdır. Timur’un Kayseri ve Kırşehir üzerinden gelişi harita dışındadır. Saflar, kuşatma çemberi ve ordugâh sınırları çizilmedi.",
+    "sources": [ "plan", "kale", "savas", "ova", "osm" ],
+    "controls": [ "way/874846720", "way/874846722", "way/874846723", "way/874846724", "way/874846726", "way/363091626", "way/363095476", "way/1313203685", "way/1268134224", "way/469691342", "way/440511134", "node/84326092", "node/5006979232", "node/1481364638", "node/1481364634", "way/740748015", "way/81708789", "way/1230070661", "way/1230070660", "way/865588076", "way/721134907", "way/364501700", "way/364501701", "way/364501705", "way/364501704", "way/364501703", "way/364501702", "way/1029021320", "way/59854329", "way/902803579", "way/263990086", "way/902803578", "way/902803577", "way/263990088", "way/263990087", "way/124897352", "way/1069339580", "way/32802194", "way/602535620" ]
+  }
+}

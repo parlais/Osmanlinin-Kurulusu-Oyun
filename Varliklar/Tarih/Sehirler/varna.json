@@ -1,0 +1,461 @@
+{
+  "id": "varna",
+  "name": "Varna",
+  "center": [43.209, 27.894],
+  "epochs": [
+    {
+      "year": 1444,
+      "label": "Göl ile Franga sırtları arasında",
+      "focus": "hoyuk",
+      "scene": "varna"
+    }
+  ],
+  "note": "10 Kasım 1444’teki muharebe, surların batısındaki ovada gerçekleşti. Güneyde göl ve sazlıklar, kuzeyde Franga sırtları, doğuda Varna limanı vardı. Karşı kıyıdaki Galata Burnu ve rıhtımı ayrı bir limana aittir. Haritada bugünkü kanallar ve yeni mendirekler yoktur.",
+  "sources": [
+    {
+      "id": "saha",
+      "title": "Ewa Srebro • The Battlefield of Varna (1444)",
+      "url": "http://journal-history.com/wp-content/uploads/2022/10/2021-2-3-Srebro.pdf",
+      "note": "Dönem tanıklarının ova, göl ve Franga platosu tarifleri. Piotrowski’nin çizimi iki höyükten birini gösterir."
+    },
+    {
+      "id": "savas",
+      "title": "TDV • Varna Muharebesi",
+      "url": "https://islamansiklopedisi.org.tr/varna-muharebesi",
+      "note": "10 Kasım 1444, bataklıktan şehre uzanan cephe, araba taburu ve Osmanlı ordugâhı."
+    },
+    {
+      "id": "muze",
+      "title": "Vladislav Varnençik Park Müzesi • Muharebe alanı",
+      "url": "https://varnenchikmuseum.com/istoria/karvavata-bitka-na-narodite",
+      "note": "Şehir önünde 9 Kasım’daki konaklama, Franga yamaçları ve Çek savaş arabaları."
+    },
+    {
+      "id": "park",
+      "title": "Vladislav Varnençik Park Müzesi • Trak höyüğü",
+      "url": "https://varnenchikmuseum.com/en/exhibitions/park",
+      "note": "Müze, höyüklerden birini II. Murad’ın kumanda yeriyle ilişkilendirir. Modern anıtlar döneme taşınmadı."
+    },
+    {
+      "id": "kent",
+      "title": "TDV • Varna",
+      "url": "https://islamansiklopedisi.org.tr/varna",
+      "note": "Doğal liman, bataklık, Varna ile Galata kalelerinin 1444’teki durumu."
+    },
+    {
+      "id": "kale",
+      "title": "Nadya Stamatova • Varna iç kalesinin doğu köşesi, 2024",
+      "url": "https://journals.mu-varna.bg/index.php/isuvknv/article/download/10147/9018",
+      "note": "Şekil 2 ve 7’deki eski sınır ve kadastro karşılaştırması. Eski hendek üzerindeki 8 Noemvri, San Stefano ve Preslav sokakları. Doğu burcunun biçimi bir varsayımdır."
+    },
+    {
+      "id": "sur",
+      "title": "Odessos ve Varna surları • Ortaçağ kalesi",
+      "url": "http://www.gradvarna.com/castles_past.htm",
+      "note": "Yaklaşık dört hektarlık çokgen çevre suru ve batıdaki küçük iç kale için ikincil tarif."
+    },
+    {
+      "id": "plan",
+      "title": "Pierre Lapie • Plan de Varna, 1808",
+      "url": "https://www.maritime.bg/82588/",
+      "note": "Yeni kanallardan önceki göl, Devnya kolları, kıyı ve kale ilişkisini gösterir. Planın geç dönem tahkimatı ayıklandı."
+    },
+    {
+      "id": "galata",
+      "title": "Preslav Peev • Galata Kalesi ve limanı, 2022",
+      "url": "https://journals.uni-vt.bg/getarticle.aspx?aid=9454&type=.pdf",
+      "note": "Şekil 1’de burun batısındaki koy, şekil 2’de güncel iskelenin doğusunda saptanan L biçimli liman yapısı."
+    },
+    {
+      "id": "rihtim",
+      "title": "Archaeologia Bulgarica • Galata sualtı araştırması, 2024",
+      "url": "https://www.archaeologia-bulgarica.com/%D0%BF%D0%BE%D0%B4%D0%B2%D0%BE%D0%B4%D0%BD%D0%B0-%D0%B5%D0%BA%D1%81%D0%BF%D0%B5%D0%B4%D0%B8%D1%86%D0%B8%D1%8F-%D0%BD%D0%B0-%D0%BD%D0%B8%D0%BC-%D1%80%D0%B0%D0%B7%D0%BA%D1%80%D0%B8-%D0%BA%D0%B5%D1%8F/",
+      "note": "Bulgaristan Ulusal Tarih Müzesi ekibinin ölçümünde taş rıhtımın ana kolu 50, dik dönüşü yaklaşık 20 metredir."
+    },
+    {
+      "id": "koy",
+      "title": "Ivan Hristov • Galata, bölüm IX, şekil 4, s. 164",
+      "url": "https://www.ancientportsantiques.com/wp-content/uploads/Documents/PLACES/Bosphorus-BlackSea/Bulgaria-Hristov2024.pdf",
+      "note": "Kale ile Eski Baalık koyundaki taş rıhtımın planı. Deniz aşındırması nedeniyle burundaki kale sınırları tartışmalıdır."
+    },
+    {
+      "id": "trak",
+      "title": "Vladislav Varnençik Park Müzesi • İki Trak höyüğü",
+      "url": "https://varnenchikmuseum.com/ekspozitsii/trakiiska-grobnitsa",
+      "note": "Park alanında korunan iki tümülüs MÖ IV–III. yüzyıllara tarihlenir. Birindeki mezar odası kireç taşı bloklarla yapılmıştır."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yapı, yer adı ve su çizgileri coğrafi dayanak sağlar. Ortaçağ konumlarının belirsizliği her kayıtta ayrıca belirtilir."
+    }
+  ],
+  "places": [
+    {
+      "id": "kale",
+      "name": "Varna Kalesi • Kaleiçi",
+      "point": [43.19904, 27.91616],
+      "model": "varna-castle",
+      "from": 1444,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Liman üstündeki Ortaçağ tahkimatı. İşaret eski hendeğin izleri arasındadır. 1444’te ayakta bulunan kulelerin tümü ve kapıların yeri bilinmiyor.",
+      "sources": [ "kale", "sur", "kent", "plan", "osm" ],
+      "yaw": -0.47
+    },
+    {
+      "id": "liman",
+      "name": "Varna’nın şehir limanı",
+      "point": [43.19685, 27.91744],
+      "model": "dock",
+      "from": 1444,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Şehir surunun altındaki korunaklı kıyı. Ahşap iskele liman faaliyetini temsil eder. Denize doğru uzanan bugünkü büyük mendirek henüz yoktu.",
+      "sources": [ "kent", "plan", "osm" ],
+      "yaw": -0.28
+    },
+    {
+      "id": "galata",
+      "name": "Galata Burnu • Eski kale çevresi",
+      "point": [43.17095, 27.94572],
+      "model": null,
+      "from": 1444,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Körfezin güney girişindeki sarp burun. Kalenin 1444’teki akıbetine ilişkin anlatılar farklıdır. Deniz aşındırması da dikkate alınarak ayakta bir kale gösterilmedi.",
+      "sources": [ "galata", "koy", "kent", "muze", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "galata-liman",
+      "name": "Galata limanı • Taş rıhtım",
+      "point": [43.17061, 27.94406],
+      "model": "varna-galata",
+      "from": 1444,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Burnun batısındaki koyda bulunan L biçimli taş rıhtım. Güncel iskelenin doğusundaki kıyı başlangıcı yaklaşık alındı. İlk yapım tarihi ve 1444’teki su seviyesi kesinleşmedi.",
+      "sources": [ "galata", "rihtim", "koy", "osm" ],
+      "yaw": -0.785
+    },
+    {
+      "id": "hoyuk",
+      "name": "Trak höyüğü • Kumanda yeri",
+      "point": [43.230644, 27.86914],
+      "model": "varna-mound",
+      "from": 1444,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Müze parkındaki kuzeydoğu höyüğü II. Murad’ın kumanda yeriyle ilişkilendirilir. İşaret bugünkü anma noktasına dayanır. Otağın bulunduğu nokta kesin olarak bilinmiyor.",
+      "sources": [ "park", "saha", "trak", "osm" ],
+      "yaw": 0.07
+    },
+    {
+      "id": "trak",
+      "name": "Güneybatıdaki Trak höyüğü",
+      "point": [43.2300009, 27.8682858],
+      "model": "varna-mound",
+      "from": 1444,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Ovada yüzyıllardır görülen iki yükseltiden biri. Sonradan üzerine bir anıt mezar yapıldı. Kral Vladislav’ın tam burada öldüğü ya da gömüldüğü kesinleşmedi.",
+      "sources": [ "saha", "park", "trak", "osm" ],
+      "yaw": 0,
+      "osm": "way/176970291"
+    },
+    {
+      "id": "ova",
+      "name": "Varna Ovası",
+      "point": [43.224, 27.869],
+      "model": null,
+      "from": 1444,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Muharebe meydanı Franga etekleri ile göl arasındaki geniş düzlükteydi. Bu işaret alanın bir bölümünü gösterir. Orduların ön safları belirlenmedi.",
+      "sources": [ "saha", "savas", "osm" ],
+      "yaw": 0
+    },
+    {
+      "id": "franga",
+      "name": "Franga platosunun etekleri",
+      "point": [43.245, 27.857],
+      "model": "camp",
+      "from": 1444,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Osmanlı kuvvetlerinin muharebe öncesi konakladığı yüksekçe kesim. Yer, bugünkü Vladislavovo çevresi ile göl arasındaki genel arazi tarifine dayanır.",
+      "sources": [ "muze", "saha", "osm" ],
+      "yaw": 0.28
+    },
+    {
+      "id": "sazlik",
+      "name": "Varna Gölü kıyısındaki sazlık",
+      "point": [43.2108, 27.879],
+      "model": "balkan-reeds",
+      "from": 1444,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Savaş alanının güneyi göl ve bataklıklarla sınırlıydı. Buradaki sazlık işareti dönem ekolojisini temsil eder. Kasım 1444’teki su çizgisi bilinmiyor.",
+      "sources": [ "saha", "kent", "savas", "osm" ],
+      "yaw": -0.84
+    },
+    {
+      "id": "tabur",
+      "name": "Çek araba taburu",
+      "point": [43.226, 27.889],
+      "model": "varna-tabur",
+      "from": 1444,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Haçlı ordusunun gerisinde savaş ve yük arabalarıyla bir sığınak oluşturulmuştu. İşaret, ova ile şehir arasındaki göreli yerini anlatır.",
+      "sources": [ "muze", "savas", "saha", "osm" ],
+      "yaw": 0.42
+    },
+    {
+      "id": "konak",
+      "name": "Şehir önündeki ordugâh",
+      "point": [43.2109, 27.904],
+      "model": "tent",
+      "from": 1444,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "9 Kasım’da müttefik kuvvetler Varna surlarının önünde konakladı. Batı yaklaşımındaki çadır, kaynakta geçen konaklamayı temsil eder.",
+      "sources": [ "muze", "savas", "osm" ],
+      "yaw": -0.15
+    }
+  ],
+  "water": [
+    [
+      [43.1905, 27.76191],
+      [43.19064, 27.76476],
+      [43.1957, 27.77046],
+      [43.19689, 27.76927],
+      [43.1959, 27.77091],
+      [43.19776, 27.77734],
+      [43.20075, 27.78182],
+      [43.19806, 27.78385],
+      [43.19996, 27.78959],
+      [43.20194, 27.78905],
+      [43.20492, 27.79307],
+      [43.20275, 27.79789],
+      [43.19951, 27.79817],
+      [43.19648, 27.80489],
+      [43.19911, 27.80874],
+      [43.19844, 27.81483],
+      [43.19595, 27.81851],
+      [43.1951, 27.83357],
+      [43.19766, 27.83439],
+      [43.20693, 27.85088],
+      [43.2084, 27.857],
+      [43.208, 27.8662],
+      [43.2094, 27.873],
+      [43.2098, 27.877],
+      [43.207, 27.8839],
+      [43.2046, 27.888],
+      [43.2004, 27.8885],
+      [43.197, 27.8843],
+      [43.1941, 27.8789],
+      [43.1957, 27.8725],
+      [43.1933, 27.8665],
+      [43.1926, 27.8613],
+      [43.1876, 27.85559],
+      [43.18927, 27.84508],
+      [43.18538, 27.84078],
+      [43.18649, 27.8329],
+      [43.18089, 27.81437],
+      [43.18644, 27.79822],
+      [43.18408, 27.78482],
+      [43.18638, 27.76824],
+      [43.1884, 27.7595]
+    ],
+    [
+      [43.23, 27.987],
+      [43.212, 27.956],
+      [43.2105, 27.944],
+      [43.2072, 27.934],
+      [43.2048, 27.9269],
+      [43.2005, 27.922],
+      [43.1985, 27.9205],
+      [43.1965, 27.9174],
+      [43.1948, 27.913],
+      [43.1922, 27.9136],
+      [43.186, 27.912],
+      [43.181, 27.9112],
+      [43.1756, 27.9144],
+      [43.17342, 27.92196],
+      [43.17485, 27.92761],
+      [43.17477, 27.92864],
+      [43.17353, 27.9311],
+      [43.17351, 27.93331],
+      [43.17322, 27.93537],
+      [43.17233, 27.93746],
+      [43.17095, 27.93949],
+      [43.17014, 27.94136],
+      [43.1705, 27.94355],
+      [43.17171, 27.94506],
+      [43.17172, 27.94603],
+      [43.1711, 27.9463],
+      [43.16913, 27.94605],
+      [43.16794, 27.94667],
+      [43.16491, 27.94659],
+      [43.16104, 27.94566],
+      [43.16108, 27.94524],
+      [43.15974, 27.94486],
+      [43.15924, 27.9442],
+      [43.143, 27.942],
+      [43.143, 27.987]
+    ]
+  ],
+  "waterLabels": [
+    {
+      "name": "Varna Gölü",
+      "point": [43.2008, 27.8627]
+    },
+    {
+      "name": "Karadeniz • Varna Körfezi",
+      "point": [43.1875, 27.934]
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Devnya • Gölün denize çıkışı",
+      "points": [
+        [43.199, 27.885],
+        [43.1974, 27.8905],
+        [43.1975, 27.897],
+        [43.1956, 27.9008],
+        [43.1944, 27.9051],
+        [43.1921, 27.9095],
+        [43.192, 27.9149]
+      ],
+      "sources": [ "plan", "kent", "osm" ],
+      "from": 1444,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Devnya’nın bataklık içindeki kolları, Lapie’nin çok daha geç planındaki genel ilişkiye göre tek hatla temsil edilir.",
+      "width": 29
+    }
+  ],
+  "roads": [
+    {
+      "name": "Provadya yönünden Varna önlerine",
+      "points": [
+        [43.221, 27.826],
+        [43.223, 27.847],
+        [43.2204, 27.8665],
+        [43.2168, 27.8803],
+        [43.2141, 27.893],
+        [43.2109, 27.904],
+        [43.2045, 27.911],
+        [43.20044, 27.91612]
+      ],
+      "sources": [ "muze", "saha", "osm" ],
+      "from": 1444,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Provadya’dan gelen yolun ovaya açılan son kesimi. Muharebe hattı ya da ordunun izlediği kesin güzergâh bilinmiyor."
+    },
+    {
+      "name": "Kale ile kıyı",
+      "points": [
+        [43.19904, 27.91616],
+        [43.19841, 27.91683],
+        [43.19791, 27.91731],
+        [43.19685, 27.91744]
+      ],
+      "sources": [ "kale", "kent", "plan", "osm" ],
+      "from": 1444,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Eski tahkimat ile kıyının ilişkisi. Sokakların ortaçağdaki yeri belirsiz."
+    }
+  ],
+  "walls": [
+    {
+      "name": "Varna • Ortaçağ suru",
+      "points": [
+        [43.20029, 27.9161],
+        [43.19972, 27.91713],
+        [43.19921, 27.91798],
+        [43.19859, 27.91798],
+        [43.19816, 27.91717],
+        [43.19807, 27.91596],
+        [43.19862, 27.91496],
+        [43.19948, 27.91548],
+        [43.20029, 27.9161]
+      ],
+      "sources": [ "kale", "sur", "plan", "osm" ],
+      "from": 1444,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Hendek hattındaki üç sokağın içinde kalan çokgen yaklaşık çizildi. Müzenin güneydoğu köşesindeki tartışmalı burca kesin bir biçim verilmedi."
+    }
+  ],
+  "method": {
+    "note": "İki Trak höyüğünün yeri müze parkındaki izlerden, kale çevresi eski hendeğin yerini alan sokaklardan okundu. Pierre Lapie’nin 1808 planı su kollarının varlığı için geç bir dayanak sağlar. Galata rıhtımı güncel iskelenin doğusundaki kıyıya yaklaştırıldı. Kralın öldüğü nokta ile tabur sınırı kesinleştirilmedi.",
+    "sources": [
+      "saha",
+      "savas",
+      "muze",
+      "park",
+      "kent",
+      "kale",
+      "sur",
+      "plan",
+      "galata",
+      "rihtim",
+      "koy",
+      "osm",
+      "trak"
+    ],
+    "controls": [
+      "node/31058194",
+      "node/8628489154",
+      "node/3574928794",
+      "way/176960270",
+      "way/147004222",
+      "way/230461695",
+      "way/930586386",
+      "way/11033907",
+      "way/100606419",
+      "way/100606423",
+      "way/1237630524",
+      "way/18638750",
+      "way/11034230",
+      "way/100606422",
+      "way/930586383",
+      "way/1237630535",
+      "way/36822041",
+      "way/40637587",
+      "way/40638280",
+      "way/40640360",
+      "way/111567639",
+      "way/189992445",
+      "way/397766267",
+      "way/560496429",
+      "way/617852912",
+      "way/637972179",
+      "way/637972180",
+      "way/644553011",
+      "way/817929814",
+      "way/1164070766",
+      "way/1164070767",
+      "way/1484658331",
+      "way/176970291"
+    ]
+  },
+  "waterNotes": [
+    {
+      "accuracy": "yaklaşık",
+      "note": "Varna Gölü’nün bugünkü sınırı sadeleştirildi. Liman dolguları kaldırıldı. Bataklıkların tarihî sınırları belirsizdir.",
+      "sources": [ "osm", "saha", "plan" ]
+    },
+    {
+      "accuracy": "yaklaşık",
+      "note": "Karadeniz kıyısında güncel burun çizgileri korundu. Geç dönem liman kanalları ve mendirekler ayıklandı. Galata’daki eski rıhtım kıyıdan itibaren yorumlandı.",
+      "sources": [ "osm", "galata", "koy", "plan" ]
+    }
+  ]
+}

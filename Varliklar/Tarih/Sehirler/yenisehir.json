@@ -1,0 +1,300 @@
+{
+  "id": "yenisehir",
+  "name": "Bursa Yenişehri",
+  "center": [40.2622, 29.6503],
+  "epochs": [
+    {
+      "year": 1302,
+      "label": "Osman Bey’in uç merkezi",
+      "focus": "karargah",
+      "scene": "yenisehir"
+    },
+    {
+      "year": 1481,
+      "label": "Cem ve II. Bayezid’in karşılaşması",
+      "focus": "ova",
+      "scene": "yenisehir-haber"
+    },
+    {
+      "year": 1550,
+      "label": "İznik ile Akbıyık arasında menzil",
+      "focus": "bali",
+      "scene": "irakeyn"
+    }
+  ],
+  "note": "Bursa ve İznik yollarının birleştiği ovada Osman Bey uç merkezini kurdu. Bursa’nın 1326’da alınmasından sonra Yenişehir seferlerin konak yeri olarak önemini korudu. 1481’de Cem ile II. Bayezid’in orduları bu ovada karşılaştı.",
+  "method": {
+    "note": "Matrakçı Nasuh’un 14b varağındaki tasviri İznik, Yenişehir ve Akbıyık arasındaki menzil sırasına dayanak olur. Binaların yerleri için güncel yapı izleri kullanıldı. Erken merkezde kesintisiz bir sur hattına dair yeterli veri bulunmuyor. Doğudaki Köprühisar ayrı bir yerleşmedir. Kesin inşa yılı bilinmeyen yapılar güvenle görülebilecekleri kesitte açılır."
+  },
+  "sources": [
+    {
+      "id": "tarih",
+      "title": "Mehmet Can Çetin · Osmanlı Döneminde Yenişehir, 2026",
+      "url": "https://dergipark.org.tr/tr/download/article-file/6217978",
+      "note": "s. 2706–2710 ve 2712–2713. Söğüt’ten taşınan karargâh, Bey Sarayı, İznik ve Akbıyık yolu, taht mücadeleleri. Ek I ve II bölgesel bağlantıları ve ovayı gösterir."
+    },
+    {
+      "id": "osman",
+      "title": "Halil İnalcık · Osman I, TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/osman-i",
+      "note": "Bilecik ile Yenişehir’in ayrı işlevleri ve İznik’e uzanan akınlar."
+    },
+    {
+      "id": "saray",
+      "title": "Yenişehir Bey Sarayı’nın İzinde (3) · XVI. yüzyıl seyahat kayıtları",
+      "url": "https://ayrintigazetesi.com/yazarlar-pa/yenisehir-bey-sarayinin-izinde3",
+      "note": "1534 seferi ve XVI. yüzyılda görülen dört köşe yapı. Sarayın kuruluş çağındaki biçimi, değişimleri ve hangi hükümdara ait olduğu tartışmalıdır."
+    },
+    {
+      "id": "arama",
+      "title": "İHA · Yenişehir’de saray alanı araştırması",
+      "url": "https://www.yenimesaj.com.tr/osmanlinin-ilk-sarayi-yenisehirde-araniyor-H1227243.htm",
+      "note": "Aranan alan Ulucami Mahallesi, Gökgöz Meydanı çevresi. Haber bir kazı sonuç raporu sunmuyor."
+    },
+    {
+      "id": "gokgoz",
+      "title": "Gökgöz Sokağı · Ulucami Mahallesi",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJ5xxEnKulyxQR6-T-9PNwIM4",
+      "note": "17 numara çevresindeki sokak konumu, meydan çevresini göstermek için yuvarlandı. Tarihî parsel bilinmiyor."
+    },
+    {
+      "id": "orhan",
+      "title": "Türkiye Kültür Portalı · Orhan Gazi Cami, Ulu Cami",
+      "url": "https://www.kulturportali.gov.tr/turkiye/bursa/kulturenvanteri/orhan-gazi-cami-ulu-cami",
+      "note": "Yenişehir merkezi, Ulucami Mahallesi, ada 208 parsel 1. Orhan devri, taş gövde, kâgir minare ve 1923 tamiri."
+    },
+    {
+      "id": "orhan-iz",
+      "title": "Kültür Envanteri · Orhan Gazi Camii, Yenişehir",
+      "url": "https://kulturenvanteri.com/en/asset/orhan-gazi-camii-yenisehir",
+      "note": "Bugünkü Ulu Cami işareti ve ayakta kalan eski minare kaidesi. OSM’de isimsiz cami alanıyla karşılaştırıldı."
+    },
+    {
+      "id": "zaviye",
+      "title": "Ebru Karakaya · Postinpûş Baba Zâviyesi, TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/postinpus-baba-zaviyesi",
+      "note": "Orhan Gazi ve I. Murad devirlerine ilişkin farklı değerlendirmeler, Babasultan höyüğü ve Matrakçı Nasuh’un Yenişehir tasviri. İÜNEK, NEKTY05964, vr. 14b."
+    },
+    {
+      "id": "zaviye-iz",
+      "title": "Kültür Envanteri · Postinpûş Baba Zaviyesi",
+      "url": "https://kulturenvanteri.com/asset/postinpus-baba-zaviyesi",
+      "note": "Höyükteki yapı kaydı OSM’de Postumpost Camii adıyla görülen izle örtüşür."
+    },
+    {
+      "id": "kumluk",
+      "title": "Kültür Envanteri · Kumluk Camii",
+      "url": "https://kulturenvanteri.com/yer/kumluk-camii",
+      "note": "Süleyman Paşa Külliyesi’yle konum ilişkisi, kuruluş rivayeti, XVI. yüzyıl sonundaki hasar ve 1608’de yenileme."
+    },
+    {
+      "id": "anitlar",
+      "title": "Bursa Yenişehir Belediyesi · Tarihî ve turistik yerler",
+      "url": "https://www.bursa-yenisehir.bel.tr/bel/yenisehir/tarihi-ve-turistik-yerler/207",
+      "note": "Çınarlı ve Bâlî Bey camilerinin yapım tarihlerindeki belirsizlikler. Çınarlı’nın kubbe feneri ve medresesi."
+    },
+    {
+      "id": "cinar-iz",
+      "title": "Gündoğan Mahallesi · Çınarlı Camii",
+      "url": "https://www.google.com/maps/place?q=place_id:ChIJC0X08nOlyxQRT1rj0zwHetk",
+      "note": "Lapacı Sokağı’nda verilen güncel cami noktası, OSM’deki isimsiz cami iziyle karşılaştırıldı."
+    },
+    {
+      "id": "bali",
+      "title": "Semavi Eyice · Bâlî Bey Camii, TDV İslâm Ansiklopedisi",
+      "url": "https://islamansiklopedisi.org.tr/bali-bey-camii",
+      "note": "XV. yüzyıl sonuna ve daha geç bir döneme uzanan farklı atıflar, eski tabhâneler ve tamirler."
+    },
+    {
+      "id": "cem",
+      "title": "Türk Tarih Kurumu · Sultan Bayezid ve Cem Sultan Mücadelesi ile Neticesi",
+      "url": "https://ttk.gov.tr/sultan-bayezid-ve-cem-sultan-mucadelesi-ile-neticesi",
+      "note": "20 Haziran 1481’de Yenişehir Ovası’ndaki karşılaşma ve Cem’in Eskişehir yönüne çekilmesi."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Overpass üzerinden alınan WGS84 koordinatları bugünkü yapı ve kalıntıların yerini gösterir. Yapı izlerinin orta noktaları ve baskın kenarları konum ve yön için dayanak alındı. Tarihî parsel sınırları ve giriş yönleri kesin değildir."
+    }
+  ],
+  "places": [
+    {
+      "id": "karargah",
+      "name": "Osman Bey’in uç karargâhı",
+      "point": [40.262632, 29.652195],
+      "model": "yenisehir-karargah",
+      "from": 1299,
+      "to": 1326,
+      "accuracy": "temsili",
+      "note": "İznik üzerine akınlarda kullanılan merkez. İşaret bugünkü yerleşim noktasında, ordugâhın sınırı ve çadırların düzeni bilinmiyor. Bursa’nın fethiyle ilk merkez dönemi kapanır.",
+      "sources": [ "osman", "tarih", "osm" ],
+      "yaw": 0,
+      "osm": "node/168586664"
+    },
+    {
+      "id": "saray",
+      "name": "Bey Sarayı çevresi",
+      "point": [40.2604, 29.6523],
+      "model": "yenisehir-saray",
+      "from": 1302,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Gökgöz Meydanı çevresinde aranan ilk yönetim yapısı. 1555’te görülen dört köşe yapı sarayla ilişkilendirilir. Aynı yapının kesintisiz kullanımı ve erken görünümü belirsizdir.",
+      "sources": [ "arama", "gokgoz", "tarih", "saray" ],
+      "yaw": 3.14
+    },
+    {
+      "id": "ulu",
+      "name": "Orhan Gazi Ulu Camii",
+      "point": [40.261043, 29.651273],
+      "model": "yenisehir-ulu",
+      "from": 1362,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Merkezdeki kubbesiz taş cami Orhan Gazi devrine bağlanır. 1362, o devrin sonudur. Tuğla minare ve çokgen kaide eski yapıdan izler taşır. Yarhisar köyündeki aynı adlı cami ayrıdır.",
+      "sources": [ "orhan", "orhan-iz", "osm" ],
+      "yaw": -3.013,
+      "osm": "way/508110533"
+    },
+    {
+      "id": "postinpus",
+      "name": "Postinpûş Baba Zâviyesi",
+      "point": [40.266853, 29.645611],
+      "model": "yenisehir-postinpus",
+      "from": 1389,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bursa yolu tarafındaki alçak höyükte yolcuları ağırlayan kubbeli sofa ve iki tabhâne. Yapı Orhan veya I. Murad devrine tarihlenir. İki görüşü de kapsamak için 1389 sınırı kullanıldı.",
+      "sources": [ "zaviye", "zaviye-iz", "anitlar", "osm" ],
+      "yaw": 1.968,
+      "osm": "way/1290618398"
+    },
+    {
+      "id": "ova",
+      "name": "Yenişehir Ovası • 20 Haziran",
+      "point": [40.2546, 29.6516],
+      "model": "flag",
+      "from": 1481,
+      "to": 1482,
+      "accuracy": "temsili",
+      "note": "Cem’in kuvvetleri Yenişehir Ovası’nda yenildi. Sancak, yerleşimin güneyinde ovaya açılan alanı gösterir. Safların yeri ve savaşın merkezi kesin olarak bilinmiyor.",
+      "sources": [ "cem", "tarih", "osm" ],
+      "yaw": 0,
+      "osmRefs": [
+        "way/360121204"
+      ]
+    },
+    {
+      "id": "cinarli",
+      "name": "Çınarlı Camii",
+      "point": [40.263001, 29.650607],
+      "model": "yenisehir-cinarli",
+      "from": 1500,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Fener kubbeli cami için 1415 ve XV. yüzyılın ikinci yarısı önerilir. Bu nedenle ilk görünüm ihtiyatla yüzyıl sonrasına bırakıldı. Voyvoda adı ve kubbenin 1830’daki tamiri daha geçtir.",
+      "sources": [ "anitlar", "cinar-iz", "osm" ],
+      "yaw": -3.139,
+      "osm": "way/858925946"
+    },
+    {
+      "id": "bali",
+      "name": "Bâlî Bey Camii • Çarşı",
+      "point": [40.262217, 29.650188],
+      "model": "yenisehir-bali",
+      "from": 1550,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Bânisi ve yapım tarihi tartışmalı olduğu için son kesitte gösterilir. Ortada geniş bir kubbe, yanlarda küçük kubbeli iki tabhâne, kuzeyde pâyeli revak bulunurdu.",
+      "sources": [ "bali", "anitlar", "osm" ],
+      "yaw": -3.05,
+      "osm": "way/508091243"
+    },
+    {
+      "id": "kumluk",
+      "name": "Kumluk Camii’nin erken yeri",
+      "point": [40.264314, 29.651069],
+      "model": null,
+      "from": 1550,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kumluk’taki bugünkü caminin yerinde 1608 yenilemesinden önce de bir ibadet yapısı vardı. Osman Bey’e atıf ve ilk hutbe rivayeti kitâbeyle doğrulanamadığından kuruluş kesitine eklenmedi.",
+      "sources": [ "kumluk", "osm" ],
+      "yaw": 3.101,
+      "osm": "way/1390829185"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Bursa ile Bilecik arasında",
+      "points": [
+        [40.266, 29.6398],
+        [40.2654, 29.6429],
+        [40.2661, 29.6454],
+        [40.2652, 29.6476],
+        [40.264, 29.6503],
+        [40.2639, 29.6523],
+        [40.2635, 29.6563],
+        [40.2631, 29.661]
+      ],
+      "accuracy": "temsili",
+      "note": "Bursa yönü zâviyenin yakınından, Bilecik yönü Kumluk çevresinden geçer. Yalnız bağlantı sırası ve genel yönler gösterilir.",
+      "sources": [ "osman", "tarih", "anitlar", "kumluk", "osm" ]
+    },
+    {
+      "name": "İznik ve Akbıyık menzil yolu",
+      "points": [
+        [40.2703, 29.6489],
+        [40.2665, 29.6498],
+        [40.264, 29.6503],
+        [40.2626, 29.6507],
+        [40.2614, 29.6508],
+        [40.2596, 29.6528],
+        [40.2567, 29.6563],
+        [40.2548, 29.6599]
+      ],
+      "accuracy": "temsili",
+      "note": "İznik yönünden gelen menzil, kasabadan sonra Akbıyık ve Pazaryeri’ne uzanır. XVI. yüzyıl sefer güzergâhının yerleşim içindeki kesimi yorumdur.",
+      "sources": [ "tarih", "zaviye", "saray", "osm" ],
+      "from": 1534
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Ovanın batı su yolu",
+      "points": [
+        [40.269446, 29.642384],
+        [40.267483, 29.641375],
+        [40.267072, 29.641492],
+        [40.265691, 29.642915],
+        [40.264438, 29.642641],
+        [40.26368, 29.642775],
+        [40.262649, 29.642957],
+        [40.26137, 29.642848],
+        [40.260559, 29.643204],
+        [40.259335, 29.644437],
+        [40.259244, 29.64563],
+        [40.258853, 29.646372],
+        [40.25803, 29.646951],
+        [40.257045, 29.647303],
+        [40.256425, 29.648223],
+        [40.255844, 29.648379],
+        [40.254407, 29.649879],
+        [40.25354, 29.65183],
+        [40.253279, 29.653067]
+      ],
+      "accuracy": "yaklaşık",
+      "note": "Bugün zâviyenin batısından geçen dere yatağı. Ana Göksu Çayı daha güneyde kalır. Eski yatağın ayrıntıları bilinmiyor.",
+      "sources": [ "osm" ],
+      "osmRefs": [
+        "way/191955275",
+        "way/1167735268",
+        "way/360121205",
+        "way/1167735272",
+        "way/360121204"
+      ]
+    }
+  ],
+  "walls": []
+}

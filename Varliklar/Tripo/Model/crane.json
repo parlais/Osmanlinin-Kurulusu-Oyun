@@ -1,0 +1,15 @@
+{
+  "asset": "crane",
+  "source_model_id": "01a2c5da-5637-707a-9602-22358878ceb7",
+  "export_id": "01a2c5da-5fb8-7760-ac2d-e63f5404bf6e",
+  "task_id": "01a2c5da-5fb0-7071-bd13-e78638ca2301",
+  "bytes": 6626104,
+  "sha256": "83ea4c5fd4f41b6f90c50e26334b01a720def2d90ab1fa40084ad5c49829bb1b",
+  "triangles": 11816,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

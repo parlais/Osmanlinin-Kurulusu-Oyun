@@ -1,4 +1,5 @@
 async function exportBuiltIn(id){
+ if(campModels.has(id))return campModels.get(id).bytes.slice(0);
  const item=galleryObject(id);
  const disposeSet=new Set();
  const shades=new Map(Object.entries(mats).map(([a,b])=>[b,a]));
@@ -11,6 +12,7 @@ async function exportBuiltIn(id){
    emissive:m.emissive||0,emissiveIntensity:m.emissiveIntensity??1});
   material.name=shades.get(m)||m.name||'Malzeme';remap.set(m,material);disposeSet.add(material);
   if(m.userData.study){disposeSet.add(m);if(m.map)disposeSet.add(m.map)}
+  if(m.userData.parsel)disposeSet.add(m);
   return material
  }
  item.traverse(el=>{

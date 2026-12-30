@@ -1,0 +1,15 @@
+{
+  "asset": "timber",
+  "source_model_id": "01a2c5d8-9f18-73f2-ac2f-538f1e05cdf9",
+  "export_id": "01a2c5d8-ce80-7a0f-8094-51fed145cdce",
+  "task_id": "01a2c5d8-ce75-7bc6-bc6f-1aa1d72bc74e",
+  "bytes": 6694508,
+  "sha256": "17b05e2d1cb70b16f89344fc7bebbd8555731a37df27976da0212dbe5991866f",
+  "triangles": 11558,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

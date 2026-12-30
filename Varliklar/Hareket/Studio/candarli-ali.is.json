@@ -1,0 +1,27 @@
+{
+  "id": "candarli-ali",
+  "source": "01a2c593-7006-798a-af5c-b08d88deeb34",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c707-bfab-7746-b7c9-dab90bad4771"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c707-d10d-7c0d-9db3-d4274a8cce17"
+    },
+    {
+      "name": "run",
+      "task": "01a2c707-e1ac-724e-bb6e-5154915f084c"
+    },
+    {
+      "name": "bow",
+      "task": "01a2c707-f2ee-7222-9bf1-c430b864a789"
+    }
+  ],
+  "model": "01a2c707-ae50-7d3d-b3f3-701b22160187",
+  "rig": "01a2c707-82fa-757a-9f2c-e9b19b17bb68",
+  "task": "01a2c708-040b-74aa-a0d5-abdab32266b8",
+  "export": "01a2c708-2578-7535-b650-61c35f647623",
+  "sha256": "300db3faa6e66a5d474f0d4c810fe86622ce6ee0097d20dce1c96a6691d791bc"
+}

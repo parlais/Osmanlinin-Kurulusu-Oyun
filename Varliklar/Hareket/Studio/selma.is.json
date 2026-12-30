@@ -1,0 +1,27 @@
+{
+  "id": "selma",
+  "source": "01a2c56c-43df-7b79-bcae-01c6fb07aa58",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6f6-f122-7385-8bb9-6fec293bb5d1"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6f7-0e24-7a08-8747-04692333bd4b"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6f7-2371-7eca-ba57-b99473de4d7f"
+    },
+    {
+      "name": "look_around",
+      "task": "01a2c6f7-402a-77b2-a15f-8873138f37de"
+    }
+  ],
+  "model": "01a2c6f6-ec62-77ba-858e-c593ffa74fed",
+  "rig": "01a2c6f6-b478-7cb5-94fb-b1965e321ba5",
+  "task": "01a2c6f7-5b9c-75eb-83c1-a5f3bbeb3923",
+  "export": "01a2c6f7-7fab-7f17-9d0c-f5de5ba75b7c",
+  "sha256": "2777e2abd02c314f3e6a6b14e135b090a9c54a8db72a2ee3cf948bcd0b4df34e"
+}

@@ -1,0 +1,15 @@
+{
+  "asset": "scroll",
+  "source_model_id": "01a2c5c8-893e-7ad5-b188-71749d6f4c60",
+  "export_id": "01a2c5c8-a985-7986-938a-1f5e43d5c8a4",
+  "task_id": "01a2c5c8-a97d-7ae8-80c4-2eb65798b3b0",
+  "bytes": 4649044,
+  "sha256": "8cd7e818a5c9b7d2c606b1edcba4048c77a7aee8f4ff025aa6dc9feea19383b8",
+  "triangles": 11970,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

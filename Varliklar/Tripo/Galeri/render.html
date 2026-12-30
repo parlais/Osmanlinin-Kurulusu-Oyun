@@ -1,0 +1,91 @@
+<!doctype html><meta charset="utf-8"><link rel="icon" href="data:,">
+<script type="importmap">{"imports":{"three":"/three/build/three.module.min.js","three/addons/":"/three/examples/jsm/"}}</script>
+<canvas></canvas>
+<script type="module">
+import * as T from 'three';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const canvas=document.querySelector('canvas');
+const renderer=new T.WebGLRenderer({canvas,antialias:true,preserveDrawingBuffer:true,powerPreference:'low-power'});
+renderer.outputColorSpace=T.SRGBColorSpace;
+renderer.setPixelRatio(1);
+renderer.shadowMap.enabled=true;
+renderer.shadowMap.type=T.PCFSoftShadowMap;
+renderer.shadowMap.autoUpdate=false;
+const scene=new T.Scene();
+scene.background=new T.Color(0xf1ebde);
+const pmrem=new T.PMREMGenerator(renderer),room=new RoomEnvironment();
+scene.environment=pmrem.fromScene(room,.09).texture;
+scene.environmentIntensity=.45;
+room.dispose();pmrem.dispose();
+const key=new T.DirectionalLight(0xfff0d5,2.14),rim=new T.DirectionalLight(0xeff5ff,1.16);
+key.castShadow=true;
+key.shadow.mapSize.set(1024,1024);
+key.shadow.normalBias=.002;
+key.shadow.bias=-.0004;
+key.shadow.radius=3;
+const floor=new T.Mesh(new T.PlaneGeometry(64,64),new T.ShadowMaterial({opacity:.13,color:0x604731}));
+floor.receiveShadow=true;floor.rotation.x=-Math.PI/2;
+scene.add(floor,key,key.target,rim,new T.HemisphereLight(0xfffcf4,0xf2d4bc,1.32));
+const camera=new T.OrthographicCamera(-1,1,1,-1,.01,32);
+const loader=new GLTFLoader(),vec=(...a)=>new T.Vector3(...a);
+function dispose(root){
+ const mats=new Set(),geo=new Set(),tex=new Set();
+ root.traverse(o=>{if(!o.isMesh)return;geo.add(o.geometry);for(const m of [o.material].flat())mats.add(m)});
+ for(const m of mats){for(const item of Object.values(m))if(item?.isTexture)tex.add(item);m.dispose()}
+ for(const t of tex){t.source.data?.close?.();t.dispose()}
+ for(const g of geo)g.dispose();
+ root.removeFromParent();renderer.renderLists.dispose()
+}
+// Ölçü doğrudan metreye ayarlanmış GLB'den gelir. Yalnızca bu sahnedeki
+// kopyayı ışık ve gölge çözünürlüğü için birim boyuta getiriyoruz.
+async function render({id,person,triangles}){
+ const {scene:model}=await loader.loadAsync('/model/'+encodeURIComponent(id));
+ const box=new T.Box3().setFromObject(model,true),size=box.getSize(vec()),center=box.getCenter(vec());
+ const unit=Math.max(size.x,size.y,size.z),pivot=new T.Group();
+ if(!(unit>0&&Number.isFinite(unit)))throw Error('Ölçü bulunamadı '+id);
+ pivot.add(model);pivot.scale.setScalar(1/unit);pivot.position.copy(center).multiplyScalar(-1/unit);
+ scene.add(pivot);pivot.updateMatrixWorld(true);
+ const points=[],v=vec();let count=0,pbr=false;
+ pivot.traverse(o=>{
+  if(!o.isMesh)return;
+  o.castShadow=o.receiveShadow=true;
+  const a=o.geometry.attributes.position;
+  count+=(o.geometry.index?.count||a.count)/3;
+  pbr ||= !!o.material.map&&!!o.material.normalMap&&!!o.material.metalnessMap;
+  for(let i=0;i<a.count;i++)points.push(v.fromBufferAttribute(a,i).applyMatrix4(o.matrixWorld).clone());
+ });
+ if(count!==triangles||!pbr)throw Error(id+' · üçgenler veya PBR uyumsuz '+count);
+ floor.position.y=-size.y/unit*.5-.0007;
+ const horizontal=size.y<Math.max(size.x,size.z)*.28;
+ const frames=[];
+ try{
+  for(let i=0;i<10;i++){
+   const angle=i<8?i*Math.PI/4:0;
+   const pitch=i===8?Math.PI*.49997:i===9?-Math.PI*.49997:person?.111:horizontal?.617:.354;
+   const el=Math.cos(pitch);
+   const eye=vec(Math.sin(angle)*el,Math.sin(pitch),Math.cos(angle)*el);
+   camera.position.copy(eye).multiplyScalar(4);camera.lookAt(0,0,0);camera.updateMatrixWorld(true);
+   const bound=new T.Box3();
+   for(const p of points)bound.expandByPoint(v.copy(p).applyMatrix4(camera.matrixWorldInverse));
+   const span=bound.getSize(vec()),at=bound.getCenter(vec());
+   const edge=Math.max(span.x,span.y)*.584;
+   Object.assign(camera,{left:at.x-edge,right:at.x+edge,top:at.y+edge,bottom:at.y-edge});camera.updateProjectionMatrix();
+   const back=i===9?-1:1;
+   key.position.set(-2.7,4.6*back,3.2).applyAxisAngle(vec(0,1,0),angle);
+   rim.position.set(3.3,1.9*back,-2.8).applyAxisAngle(vec(0,1,0),angle);
+   Object.assign(key.shadow.camera,{near:.1,far:13,left:-.92,right:.92,top:.92,bottom:-.92});
+   key.shadow.camera.updateProjectionMatrix();
+   floor.visible=i!==9;renderer.shadowMap.needsUpdate=true;
+   const side=i===1?736:568;
+   if(renderer.domElement.width!==side)renderer.setSize(side,side,false);
+   renderer.render(scene,camera);
+   const raw=canvas.toDataURL('image/webp',i===1?.862:.78);
+   if(!raw.startsWith('data:image/webp;base64,')||raw.length<850||renderer.getContext().isContextLost())throw Error('Önizleme alınamadı '+id+' / '+i);
+   frames.push(raw.split(',')[1]);
+  }
+  return {frames,dimensions:size.toArray().map(m=>+m.toFixed(4)),triangles:count};
+ } finally {dispose(pivot)}
+}
+window.render=render
+</script>

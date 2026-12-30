@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#123632">
+<title>Şehirler · Beylikten Cihana</title>
+<link rel="icon" href="data:,">
+<style>/* STIL */</style>
+</head>
+<body>
+<header>
+ <a class="brand" href="#s=bursa" aria-label="Beylikten Cihana · Bursa">
+  <svg viewBox="0 0 38 47" width="33" height="41" aria-hidden="true">
+   <path fill="#943921" stroke="#edc584" stroke-width="1.7" d="M2 2h34v31L19 45 2 33z"/>
+   <g fill="none" stroke="#f9d699" stroke-width="1.5"><path d="M19 6 33 20 19 34 5 20Z"/><path d="M9 10h20v20H9z"/></g>
+   <path fill="#ffe5b1" d="M19 12c2 5 5 6 8 8-3 2-6 4-8 8-2-4-5-6-8-8 3-2 6-3 8-8Z"/>
+  </svg>
+  <span>Beylikten Cihana</span>
+ </a>
+ <nav id="tabs" aria-label="Görünüm">
+  <button data-tab="s"><i data-icon="city"></i>Sahneler</button>
+  <button data-tab="h" title="Tarihî harita"><i data-icon="plan"></i>Harita</button>
+  <button data-tab="a"><i data-icon="cube"></i>Modeller</button>
+  <button data-tab="r"><i data-icon="art"></i>Çizimler</button>
+ </nav>
+ <div class="headtools">
+  <button class="icon" id="help" aria-label="Kullanım kılavuzu" title="Kullanım kılavuzu"><i data-icon="help"></i></button>
+  <a id="plan" class="link" target="_blank" rel="noopener" href="Plan/Yerlesim.html" title="Yerleşim atlası"><i data-icon="plan"></i><span>Plan</span></a>
+  <a id="game" class="link gold" href="../Kaynak/oyun3d/Sogut-ve-Bursa.html"><i data-icon="arrow"></i><span>Oyuna dön</span></a>
+ </div>
+</header>
+<main>
+ <section id="viewport" aria-label="Sahne ve model inceleme">
+  <canvas id="screen" tabindex="0" aria-label="3B görünüm. Döndürmek için sürükle. Yaklaşmak için tekerleği veya artı düğmesini kullan."></canvas>
+  <div id="historicalMap" hidden>
+   <div id="survey" hidden></div>
+   <output id="reading" hidden aria-live="polite"></output>
+   <div id="pins"></div>
+   <div id="mapKey">
+    <strong id="outlineKey" hidden>Güncel yapı izleri · OSM</strong>
+    <button id="north" title="Kuzey yukarı" aria-label="Kuzey yukarı"><svg id="needle" viewBox="0 0 40 50" width="42" height="52" aria-hidden="true"><text x="20" y="10" text-anchor="middle" font-size="11" font-weight="bolder">K</text><path d="M20 12 10 44 20 38 30 44Z" fill="#a24524" stroke="#6a361e" stroke-width="1"/><path d="M20 13 20 37 29 43Z" fill="#f6dfa2"/></svg></button>
+    <div id="measure"><strong id="scaleText"></strong><div id="scaleBar"></div></div>
+    <div class="credits"><a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a> · <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md" target="_blank" rel="noopener">Mapzen</a> · <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a></div>
+   </div>
+   <div id="yearBox" class="bar">
+    <button id="older" aria-label="Önceki dönem"><i data-icon="left"></i></button>
+    <select id="year" aria-label="Harita dönemi"></select>
+    <button id="newer" aria-label="Sonraki dönem"><i data-icon="right"></i></button>
+   </div>
+   <div id="layers" class="bar">
+    <button id="mapTerrain" aria-label="Arazi maketi" title="Arazi maketi ile şehir planı arasında geç"><i data-icon="relief"></i></button>
+    <button id="mapModels" aria-label="3B yapı simgeleri" title="3B yapılar ile güncel yapı izleri arasında geç"><i data-icon="cube"></i></button>
+    <button id="mapLabels" aria-label="Yer adları" title="Yer adlarını göster veya gizle">Aa</button>
+   </div>
+  </div>
+  <div id="artView" hidden>
+   <div id="print">
+    <img id="plate" alt="" draggable="false">
+    <div id="pair" hidden><div role="img"></div><div role="img"></div></div>
+   </div>
+   <div id="paperFoot">
+    <div id="eras" role="group" aria-label="Portre dönemleri" hidden></div>
+    <div id="paperInfo"></div>
+   </div>
+  </div>
+  <div id="picker">
+   <button id="choose" aria-haspopup="dialog" aria-controls="drawer">
+    <span><small id="eyebrow"></small><strong id="title"></strong></span><i data-icon="down"></i>
+   </button>
+   <button id="openInfo" aria-label="Ayrıntılar" title="Ayrıntılar"><i data-icon="info"></i></button>
+  </div>
+  <div id="environment">
+   <div class="bar" id="times" role="group" aria-label="Günün saati"></div>
+   <button id="save" class="bar link"><i data-icon="download"></i><span id="saveText">Sahne GLB</span></button>
+  </div>
+  <div id="tools" class="bar" role="group" aria-label="Kamera"></div>
+  <button id="full" class="bar icon" title="Tam ekran" aria-label="Tam ekran"><i data-icon="expand"></i></button>
+  <button id="hide" class="bar icon" title="Arayüzü gizle" aria-label="Arayüzü gizle"><i data-icon="eye"></i></button>
+  <button id="show" class="bar icon" hidden aria-label="Arayüzü göster"><i data-icon="eye"></i></button>
+  <div id="motion" class="bar" role="group" aria-label="Kadro hareketleri" hidden>
+   <button id="motionToggle" aria-label="Hareketleri oynat" aria-controls="screen">
+    <svg class="ico" viewBox="0 0 24 24" aria-hidden="true">
+     <path class="play" d="M7 4.5 19 12 7 19.5Z"/>
+     <path class="pause" d="M6.5 5H10v14H6.5zM14 5h3.5v14H14z"/>
+     <path class="retry" d="M19.2 7.7a8.5 8.5 0 1 0 .3 8.5M20 3v6h-6"/>
+    </svg>
+   </button>
+   <button id="motionNear" title="En yakın karaktere git" aria-label="En yakın karaktere git">Kadro<i data-icon="target"></i></button>
+   <select id="motionClip" aria-label="Hareket seç" aria-controls="screen" hidden></select>
+   <span id="motionStatus" role="status"></span>
+  </div>
+  <div id="focusTag" hidden></div>
+  <div id="peek" class="bar" hidden></div>
+  <div id="activity" role="status" hidden><span class="spinner"></span><span id="message"></span></div>
+  <div id="error" hidden></div>
+  <div id="note" role="status" hidden></div>
+ </section>
+ <aside id="detail" hidden aria-label="Ayrıntılar">
+  <div class="asideHead"><b id="detailLabel"></b><button class="icon" id="closeInfo" aria-label="Ayrıntıları kapat"><i data-icon="close"></i></button></div>
+  <div id="contents"></div>
+ </aside>
+ <div id="rail">
+  <button id="all" title="Dizini aç" aria-label="Dizini aç"><i data-icon="grid"></i><small id="total"></small></button>
+  <button class="icon" id="previous" aria-label="Önceki"><i data-icon="left"></i></button>
+  <div id="quick"></div>
+  <button class="icon" id="next" aria-label="Sonraki"><i data-icon="right"></i></button>
+ </div>
+ <nav id="walk" aria-label="Şehir gezisi" hidden>
+  <div class="walkAbout"><strong id="walkTitle"></strong><span id="walkNote"></span></div>
+  <button id="walkBack" class="walkMove" title="Önceki durak" aria-label="Önceki durak"><i data-icon="left"></i></button>
+  <button id="walkPlace" aria-controls="detail" aria-live="polite" title="Durak bilgisi"><small id="walkIndex"></small><strong id="walkName"></strong></button>
+  <button id="walkNext" class="walkMove" title="Sonraki durak" aria-label="Sonraki durak"><i data-icon="right"></i></button>
+  <button id="walkClose" title="Geziden çık" aria-label="Geziden çık"><i data-icon="close"></i><span>Geziden çık</span></button>
+ </nav>
+</main>
+<dialog id="drawer">
+ <div class="asideHead"><b id="shelfName"></b><button class="icon" id="closeList" aria-label="Dizini kapat"><i data-icon="close"></i></button></div>
+ <div class="searchbar">
+  <label class="search"><i data-icon="search"></i><input id="find" type="search" autocomplete="off" placeholder="Şehir, dönem veya görev ara" aria-label="Ara"></label>
+  <select id="filter" aria-label="Görünümü filtrele"></select>
+  <span id="count"></span>
+ </div>
+ <div id="entries"></div>
+</dialog>
+<dialog id="guide">
+ <div class="asideHead"><b>Kısa kılavuz</b><button class="icon" id="closeGuide" aria-label="Kapat"><i data-icon="close"></i></button></div>
+ <section>
+  <h2>Bir şehirde dolaş</h2>
+  <p>Sol üstteki ada dokunup dönemi ve mekânı seç. Güneş ve ay simgeleri saat değiştirir. Bir yapıya dokunup <b>Yaklaş</b> ile ayrıntılarına in.</p>
+  <h3>Karakter hareketleri</h3>
+  <p><b>Kadro</b> ile yakındaki bir kişiye git veya sahneden bir karakter seç. Alt çubuktan hareket seçip oynatabilir, aynı düğmeyle duraklatabilirsin. Karakterler hareketleri kendi konumunda gösterir. Şehirden uzaklaşınca oynatma durur.</p>
+  <p>Telefonda, işlemciyle çizimde ve hareketi azalt ayarında oynatma sen başlatana kadar bekler. Modeller bölümünde <b>Tripo</b> görünümünü seçerek aynı hareketleri inceleyebilirsin.</p>
+  <p>Tekil karakterde yüz simgesine dokunarak göz hizasına yaklaş. Aynı düğme seni tam boy görünüme döndürür. Bu incelemeyi hareketi başlatmadan da yapabilirsin.</p>
+  <h3>Kamera</h3>
+  <p>Haritada <b>3B gezi</b> ile seçtiğin yılın yerlerini sırayla incele. Alt şeritteki oklarla durak değiştir, ada dokunarak o yerin öyküsünü aç. Bu sıralar birer inceleme önerisidir. Tarihî yürüyüş güzergâhları belgelenmişse harita notlarında ayrıca belirtilir.</p>
+  <p>WebGL 2 açılamazsa çizimi işlemci yapar. Bu görünümde yerel ışıklar ve malzeme yansımaları sadeleşir. İndirilen 3B dosyanın içeriği aynıdır.</p>
+  <p>Sürükleyerek döndür. Sağ tuşla veya iki parmakla kaydır. Yaklaşmak için fare tekerleğini veya iki parmağını kullan. Ok tuşları kamerayı yönetir. <kbd>Home</kbd> başlangıç açısına döner. <kbd>Esc</kbd> açık paneli kapatır.</p>
+  <h3>Tarihî harita</h3>
+  <p><b>Sefer haritaları</b> ile on saltanatı ve Fetret dönemini gez. Bir yer seçince ona bağlı bölümler açılır. Ayrıntılı haritası olan şehirlerde ilgili yıla geçebilirsin.</p>
+  <p>Yılı değiştirerek bir şehrin gelişimini izle. Bir işarete dokununca yerin açıklaması ve kaynakları açılır. Yeşil bilinen konumu, sarı yaklaşık yeri, kiremit rengi temsilî alanı gösterir. <b>K</b> kuzeyi yukarı getirir.</p>
+  <p>3B simgeler okunabilirlik için büyütüldü. Küp düğmesi bunları kaldırır. Günümüzde izi bilinen yapıların bir bölümünde mavi dış çizgiyi görebilirsin. Bu sınırlar sonraki değişiklikleri de içerebilir.</p>
+  <p>Bir yer seçip <b>Buradan uzaklık ölç</b> düğmesine dokun. Ardından diğer yeri haritadan veya listeden seç. Çizgi iki konum arasındaki kuş uçuşu uzaklığı verir.</p>
+  <h3>Arazi maketi</h3>
+  <p>Dağ düğmesi şehrin kabartmasını açar. Konumlar yatay düzlemde ölçülür. Yükseltiler günümüzden gelir. Bir anıta dokunarak boyutunun belgeli bir ölçüden, güncel yapı izinden veya tahminden geldiğini öğrenebilirsin. <b>Haritada yaklaş</b> ile avlu seviyesine in.</p>
+  <p>Uygun dönemlerde <b>Temsilî evleri ekle</b> ile yol kenarlarına konut yerleştirebilirsin. Evlerin tek tek yerleri ve sayıları kurgudur. Bu katmanı açarsan GLB dosyasına da girer. Makette bir GLB birimi bir metredir.</p>
+  <h3>Çizimler</h3>
+  <p>Hanedan çizimlerinde yıl seçerek ön ve yan yüzü birlikte incele. <b>Tüm yaşlar</b> ile paftayı aç. Bu portreler yoruma dayalı çizimlerdir. Yeni hükümdar modelleri için onay bekleniyor.</p>
+  <h3>Dosyaları al</h3>
+  <p>Üstteki GLB düğmesi sabit modeli veya tüm sahneyi dokularıyla birlikte indirir. İskeleti ve hareketleri almak için tekil karakterin ayrıntılarında <b>Hareketli GLB indir</b> düğmesini kullan. Sahne dosyalarında aynı parçayı kullanan öğeler <code>EXT_mesh_gpu_instancing</code> ile paylaşılır.</p>
+  <h3>Oyun kapsamı</h3>
+  <p>120 sahne, tarihî yerlerin oyun için hazırlanmış yorumlarıdır. Görev işaretleri tasarım planını izler. Bu görünümde yaptığın değişiklikler oyun kaydına yazılmaz.</p>
+  <a class="base link" href="Plan/Yerlesim.html" target="_blank" rel="noopener">Katmanlı yerleşim atlasını aç <i data-icon="arrow"></i></a>
+ </section>
+</dialog>
+<!-- VERI -->
+<!-- LISANSLAR -->
+<script>/* BETIK */</script>
+</body></html>

@@ -1,0 +1,27 @@
+{
+  "id": "sailor",
+  "source": "01a2c516-7e8e-7067-811b-783364262fb5",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c6f4-427e-71e2-a7a5-1ea0258f5474"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c6f4-52fc-7a56-be70-9da7a7fdc72c"
+    },
+    {
+      "name": "run",
+      "task": "01a2c6f4-6358-788a-bada-27a95c9d6803"
+    },
+    {
+      "name": "wave_goodbye_01",
+      "task": "01a2c6f4-7395-7eac-b4f9-3bcaa645b886"
+    }
+  ],
+  "model": "01a2c6f4-3ac5-7b49-a57d-ed8cc7b4b25b",
+  "rig": "01a2c6f4-185c-70c6-80c2-23b8eb90be7b",
+  "task": "01a2c6f4-84f7-7d08-89ee-03a583b1ec40",
+  "export": "01a2c6f4-c20c-7d1a-b2a3-78233b9fd156",
+  "sha256": "525ec0f7d97cd7cd84ae92a9bf2e814f1d378ca8493d33c9ed8325b97f5a0ac5"
+}

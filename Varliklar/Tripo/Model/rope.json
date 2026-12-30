@@ -1,0 +1,15 @@
+{
+  "asset": "rope",
+  "source_model_id": "01a2c580-8d34-7b0f-907d-d7c3b816c775",
+  "export_id": "01a2c580-b134-7351-a612-b6be935d01c9",
+  "task_id": "01a2c580-b12a-782b-980a-1953e6aa6cef",
+  "bytes": 5662560,
+  "sha256": "34ee2b40248f460f1483e72b324335c81bd1647150c6c4ab7444ede8f6bb8ac4",
+  "triangles": 11952,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

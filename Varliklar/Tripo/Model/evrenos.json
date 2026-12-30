@@ -1,0 +1,15 @@
+{
+  "asset": "evrenos",
+  "source_model_id": "01a2c590-b521-7f04-9737-b1cba0f5c407",
+  "export_id": "01a2c590-e6ca-765b-8461-07a7a2407532",
+  "task_id": "01a2c590-e6be-7b46-a16f-177b79c68812",
+  "bytes": 6790648,
+  "sha256": "ab10a68f169803456835248e6937c50ec1447a802368a770f2d06c9c5a9f509e",
+  "triangles": 11670,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

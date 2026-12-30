@@ -1,0 +1,390 @@
+{
+  "id": "yayca",
+  "name": "Yayça • Jajce",
+  "center": [44.33948, 17.27052],
+  "epochs": [
+    {
+      "year": 1463,
+      "label": "Bosna seferi • yaz",
+      "focus": "kale",
+      "scene": "bosna"
+    }
+  ],
+  "note": "Pliva’nın Vrbas’a döküldüğü kayalıkta Bosna krallarının son merkezlerinden biri yükseliyordu. 1463 yazında Osmanlıların aldığı şehir yıl sonunda Macar kuvvetlerinin eline geçti.",
+  "sources": [
+    {
+      "id": "kent",
+      "title": "UNESCO Geçici Liste · Yayça’nın doğal ve mimari bütünü",
+      "url": "https://whc.unesco.org/en/tentativelists/2098",
+      "note": "İç kale ile surların üç ana evresi, traverten kıyılara doğru inen tahkimat ve kapıların birbirine göre konumu."
+    },
+    {
+      "id": "kale",
+      "title": "Bosna-Hersek Ulusal Anıtları Koruma Komisyonu · Yayça Kalesi",
+      "url": "https://tinawikarkitekter.se/wordpress/wp-content/uploads/2014/03/Jajce-Fort-Designation-by-The-Commission-to-Preserve-National-Monuments-in-Bosnia-Herzegovina.pdf",
+      "note": "1463’e kadar genişleyen sur hattı, Papaz Kapısı, Ayı Kulesi’nin duvar kalınlıkları ve kraliyet portalının dört silmesi."
+    },
+    {
+      "id": "yer",
+      "title": "Yayça Kültür ve Doğa Mirası Kurumu · Ulusal anıtlar",
+      "url": "https://www.agencija-jajce.ba/nacionalni-spomenici-2",
+      "note": "Pliva ile Vrbas arasındaki surlu kentin yamaçtaki konumu ve 1.300 metrelik çevresi."
+    },
+    {
+      "id": "kapi",
+      "title": "Yayça Kültür ve Doğa Mirası Kurumu · Kent rehberi",
+      "url": "https://www.agencija-jajce.ba/images/pdf/pdf-vodic-Jajce.pdf",
+      "note": "Kraliyet armasının bulunduğu taçkapı bugünkü iç kale girişinin yanındadır."
+    },
+    {
+      "id": "tarih",
+      "title": "Hırvat Ansiklopedisi · Jajce",
+      "url": "http://www.enciklopedija.hr/clanak/jajce",
+      "note": "Geç Gotik portal ve krallık evresi, Aziz Luka Kulesi için 1460 tarihlemesi, traverten şelale ve iki katlı yer altı yapısı."
+    },
+    {
+      "id": "luka",
+      "title": "Jajce · Meryem Ana Kilisesi ve Aziz Luka Kulesi",
+      "url": "https://www.hercegbosna.org/STARO/engleski/jajce_en.html",
+      "note": "Batıdaki eski portal ve gül pencere, kuzeydoğudaki kulenin üçlü açıklıklı galerileri ve yaklaşık 1460 tarihlemesi."
+    },
+    {
+      "id": "gec",
+      "title": "Journal of Science · Medieval Wall Painting in Bosnia and Herzegovina",
+      "url": "https://dergipark.org.tr/en/download/article-file/2444270",
+      "note": "Tek nef, dikdörtgen koro ve çan kulesi için XV. yüzyıl sonu veya XVI. yüzyıl başı önerisi. Kilise 1528’de camiye çevrildi."
+    },
+    {
+      "id": "kript",
+      "title": "Catacombs of Jajce · Yer altı kilisesi ve mezar odası",
+      "url": "https://www.ancient-history-sites.com/sites/catacombs-of-jajce",
+      "note": "Hrvoje Vukčić Hrvatinić bağlantısı, güney girişi, alt odadaki çift kollu haç, ay ve güneş açıklıkları."
+    },
+    {
+      "id": "bosna",
+      "title": "TDV İslâm Ansiklopedisi · Bosna Eyaleti",
+      "url": "https://islamansiklopedisi.org.tr/bosna-eyaleti",
+      "note": "1463’teki Osmanlı seferi ve aynı yıl içindeki Macar müdahalesi."
+    },
+    {
+      "id": "osm",
+      "title": "© OpenStreetMap katkıcıları · ODbL 1.0",
+      "url": "https://www.openstreetmap.org/copyright",
+      "note": "Güncel yapı, yer adı ve su çizgileri coğrafi dayanak sağlar. Ortaçağ konumlarının belirsizliği her kayıtta ayrıca belirtilir."
+    }
+  ],
+  "places": [
+    {
+      "id": "kale",
+      "name": "Yayça • tepe kalesi",
+      "point": [44.3407358, 17.2692176],
+      "model": "jajce-fort",
+      "from": 1463,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Dar tepede kurulan iç kale, doğuya genişleyen surlardan daha eski. İçerideki avlu yapıları temsilen yerleştirildi. Sonraki topçu tabyaları görünmüyor.",
+      "sources": [ "kale", "kent", "yer", "osm" ],
+      "yaw": -0.29,
+      "osm": "way/964069177"
+    },
+    {
+      "id": "tackapi",
+      "name": "Kraliyet taçkapısı",
+      "point": [44.3405747, 17.2688219],
+      "model": "jajce-royal",
+      "from": 1463,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Bugünkü girişin yanındaki Gotik kemerin üzerinde Kotromanić hanedanının arması bulunur. Taçkapının konumu için bugünkü girişe başvurduk. Kabartma ve taç küçük ölçekte sadeleştirildi.",
+      "sources": [ "kapi", "kale", "tarih", "osm" ],
+      "yaw": -0.86,
+      "osm": "way/964069167"
+    },
+    {
+      "id": "meryem",
+      "name": "Meryem Ana Kilisesi ve Aziz Luka Kulesi",
+      "point": [44.3393643, 17.2689249],
+      "model": "jajce-mary",
+      "from": 1463,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Kilisenin batı kapısında bir gül pencere vardı. Çan kulesini 1460 dolayına tarihlendiren görüşü izledik. Bazı araştırmacılar yapımı daha geçe koyuyor. Kilise 1528’de camiye çevrildi.",
+      "sources": [ "tarih", "luka", "gec", "osm" ],
+      "yaw": -1.45,
+      "osm": "way/251493921"
+    },
+    {
+      "id": "ayi",
+      "name": "Medvjed • Ayı Kulesi",
+      "point": [44.3392963, 17.2681296],
+      "model": "jajce-bear",
+      "from": 1463,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Batıya bakan yuvarlak kulede kalınlık yer yer altı metreye ulaşır. Nehir kıyısına uzanan duvar, kuleyi iç kaleye bağlıyordu.",
+      "sources": [ "kale", "kent", "osm" ],
+      "yaw": 0.28,
+      "osm": "way/192508339"
+    },
+    {
+      "id": "yeralti",
+      "name": "Hrvoje’nin yer altı kilisesi",
+      "point": [44.3395994, 17.2683154],
+      "model": "jajce-catacombs",
+      "from": 1463,
+      "to": null,
+      "accuracy": "konum",
+      "note": "Aile mezarı olarak tasarlanan yapı kayaya oyulmuştu. İçini görebilmen için iki katı kesit halinde açtık. Alt odada çift kollu haç, ay ve güneş yer alır.",
+      "sources": [ "kript", "tarih", "osm" ],
+      "yaw": 0.03,
+      "osm": "way/1154975831"
+    },
+    {
+      "id": "selale",
+      "name": "Pliva Şelalesi",
+      "point": [44.3377015, 17.2704926],
+      "model": "jajce-falls",
+      "from": 1463,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Pliva traverten basamaktan Vrbas’a dökülür. Şelalenin kolları ve düşüş yüksekliği zamanla değişti. Burada bugünkü konumunu izliyorsun.",
+      "sources": [ "tarih", "kent", "osm" ],
+      "yaw": 0.91,
+      "osm": "way/251590947"
+    },
+    {
+      "id": "papaz",
+      "name": "Papaz Kapısı çevresi",
+      "point": [44.3404754, 17.2723232],
+      "model": null,
+      "from": 1463,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Kuzey savunması XV. yüzyıl ortasında bu kesime ulaştı. Günümüzdeki geçidin bütün parçaları o dönemden kalmış olmayabilir.",
+      "sources": [ "kale", "kent", "osm" ],
+      "yaw": 0,
+      "osm": "way/914109827"
+    },
+    {
+      "id": "travnik",
+      "name": "Travnik yönündeki geçit",
+      "point": [44.338559, 17.2702374],
+      "model": null,
+      "from": 1463,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Pliva yönünden surlara ulaşan güney geçidi. Modern kapının konumu esas alındı. Yıl sonundaki tahkimat değişiklikleri bu yaz görünümüne eklenmedi.",
+      "sources": [ "kent", "kale", "osm" ],
+      "yaw": 0,
+      "osm": "way/964069175"
+    }
+  ],
+  "roads": [
+    {
+      "name": "Papaz Kapısı yönünde • temsilî sokak",
+      "points": [
+        [44.3394294, 17.2710974],
+        [44.3396063, 17.2711898],
+        [44.3398851, 17.2715603],
+        [44.3401712, 17.2719584]
+      ],
+      "sources": [
+        "kent",
+        "kale",
+        "kapi",
+        "yer",
+        "osm"
+      ],
+      "from": 1463,
+      "to": null,
+      "accuracy": "temsili",
+      "note": "Travnik ve Papaz kapıları arasındaki yerleşmede, kuzey surunun gerisinde kalan kısa bir kesim gösterilir. Yön bugünkü Hrvoja Vukčića Hrvatinića Caddesi’nden alındı (OSM way/902746087). 1463’teki sokak çizgisi bilinmiyor."
+    }
+  ],
+  "walls": [
+    {
+      "name": "İç kale",
+      "points": [
+        [44.340341, 17.26915],
+        [44.340543, 17.268895],
+        [44.340583, 17.268747],
+        [44.340905, 17.268863],
+        [44.341026, 17.268981],
+        [44.341121, 17.268978],
+        [44.34118, 17.269037],
+        [44.340949, 17.269688],
+        [44.340392, 17.269365],
+        [44.340291, 17.269347],
+        [44.340341, 17.26915]
+      ],
+      "sources": [ "kent", "kale", "osm" ],
+      "from": 1463,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Surların günümüze ulaşan ana çizgisini izledik. Daha sonraki eklentiler ve değişen burç biçimleri nedeniyle 1463 hattı yaklaşık."
+    },
+    {
+      "name": "Ayı Kulesi hattı",
+      "points": [
+        [44.338695, 17.270133],
+        [44.338926, 17.269945],
+        [44.339063, 17.26927],
+        [44.339136, 17.269163],
+        [44.338953, 17.268762],
+        [44.33891, 17.268527],
+        [44.338806, 17.268311],
+        [44.338923, 17.268183],
+        [44.339084, 17.268204],
+        [44.339228, 17.268133],
+        [44.3393, 17.268041],
+        [44.339445, 17.268059],
+        [44.339568, 17.268142],
+        [44.339709, 17.268126],
+        [44.339757, 17.268207],
+        [44.339755, 17.268418],
+        [44.339831, 17.268477],
+        [44.340136, 17.268474],
+        [44.340253, 17.268595],
+        [44.340581, 17.268749]
+      ],
+      "sources": [ "kent", "kale", "osm" ],
+      "from": 1463,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Surların günümüze ulaşan ana çizgisini izledik. Daha sonraki eklentiler ve değişen burç biçimleri nedeniyle 1463 hattı yaklaşık."
+    },
+    {
+      "name": "Papaz Kapısı hattı",
+      "points": [
+        [44.340959, 17.270175],
+        [44.341004, 17.270219],
+        [44.341014, 17.270307],
+        [44.34099, 17.270424],
+        [44.340912, 17.270468],
+        [44.340833, 17.27079],
+        [44.34068, 17.271535],
+        [44.340713, 17.271557],
+        [44.340674, 17.271676],
+        [44.340642, 17.271657],
+        [44.340587, 17.271862],
+        [44.340543, 17.272336],
+        [44.340461, 17.272409],
+        [44.340443, 17.272382],
+        [44.340165, 17.273014],
+        [44.340191, 17.273057],
+        [44.34012, 17.273148]
+      ],
+      "sources": [ "kent", "kale", "osm" ],
+      "from": 1463,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Surların günümüze ulaşan ana çizgisini izledik. Daha sonraki eklentiler ve değişen burç biçimleri nedeniyle 1463 hattı yaklaşık."
+    }
+  ],
+  "rivers": [
+    {
+      "name": "Pliva",
+      "points": [
+        [44.34048, 17.262192],
+        [44.340438, 17.262358],
+        [44.34045, 17.262543],
+        [44.340553, 17.263092],
+        [44.340476, 17.263478],
+        [44.339866, 17.264691],
+        [44.339779, 17.265037],
+        [44.339537, 17.265665],
+        [44.339137, 17.266228],
+        [44.338679, 17.267379],
+        [44.338263, 17.268568],
+        [44.338251, 17.268753],
+        [44.338291, 17.269145],
+        [44.338272, 17.269313],
+        [44.338172, 17.26964],
+        [44.337934, 17.270151],
+        [44.337951, 17.27038],
+        [44.337921, 17.270461],
+        [44.337839, 17.270499],
+        [44.337771, 17.270469],
+        [44.337728, 17.270516],
+        [44.337684, 17.270593],
+        [44.337665, 17.270828]
+      ],
+      "sources": [ "yer", "kent", "osm" ],
+      "from": 1463,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Pliva yatağı günümüzdeki akış yönünü gösterir. Eski traverten kıyıların kesin yeri ve genişliği bilinmiyor.",
+      "width": 28
+    },
+    {
+      "name": "Vrbas",
+      "points": [
+        [44.334907, 17.266136],
+        [44.335061, 17.266196],
+        [44.335377, 17.266447],
+        [44.335539, 17.266624],
+        [44.335581, 17.26676],
+        [44.33547, 17.267124],
+        [44.335437, 17.267688],
+        [44.335504, 17.268395],
+        [44.335677, 17.268815],
+        [44.335662, 17.269024],
+        [44.335711, 17.26906],
+        [44.335783, 17.269033],
+        [44.336059, 17.269232],
+        [44.336201, 17.269385],
+        [44.336306, 17.269365],
+        [44.336419, 17.269413],
+        [44.336515, 17.269605],
+        [44.336778, 17.269867],
+        [44.336863, 17.27006],
+        [44.337445, 17.270598],
+        [44.337665, 17.270828],
+        [44.337862, 17.271107],
+        [44.338025, 17.271242],
+        [44.338312, 17.271639],
+        [44.338302, 17.271844],
+        [44.339029, 17.272641],
+        [44.33929, 17.272656],
+        [44.339607, 17.273044],
+        [44.339765, 17.273296],
+        [44.339858, 17.273362],
+        [44.339895, 17.273495],
+        [44.33994, 17.273537],
+        [44.339964, 17.273666],
+        [44.340368, 17.274353],
+        [44.340735, 17.274914],
+        [44.341079, 17.275358],
+        [44.34182, 17.275899],
+        [44.342238, 17.276123]
+      ],
+      "sources": [ "yer", "kent", "osm" ],
+      "from": 1463,
+      "to": null,
+      "accuracy": "yaklaşık",
+      "note": "Vrbas yatağı günümüzdeki akış yönünü gösterir. Eski traverten kıyıların kesin yeri ve genişliği bilinmiyor.",
+      "width": 35
+    }
+  ],
+  "water": [],
+  "waterNotes": [],
+  "waterLabels": [],
+  "method": {
+    "note": "Kaleden nehir kıyısına inen duvarların korunmuş bölümlerini ve yapıların güncel konumlarını kullandık. Krallık kapısının yeri komşu girişe göre yaklaşık. Çan kulesi için erken tarihleme tercih edildi. Daha geç tahkimat ayrıntılarını dışarıda bıraktık.",
+    "sources": [ "kent", "kale", "yer", "kapi", "tarih", "luka", "gec", "kript", "bosna", "osm" ],
+    "controls": [
+      "way/192488894",
+      "way/914258245",
+      "way/964069177",
+      "way/27917855",
+      "way/27917857",
+      "way/964069167",
+      "way/251493921",
+      "way/192508339",
+      "way/1154975831",
+      "way/251590947",
+      "way/914109827",
+      "way/964069175"
+    ]
+  }
+}

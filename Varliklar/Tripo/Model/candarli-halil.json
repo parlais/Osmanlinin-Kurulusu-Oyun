@@ -1,0 +1,15 @@
+{
+  "asset": "candarli-halil",
+  "source_model_id": "01a2c5b2-8537-7283-9da2-fb91c2c7134e",
+  "export_id": "01a2c5b2-8f5e-7748-82ea-5673f9b94e85",
+  "task_id": "01a2c5b2-8f52-72ee-9625-88d49a25ce8a",
+  "bytes": 5648800,
+  "sha256": "600b44fa23f4b8629a4748fa63fd2447c0cac89d63fa4364cde204025a69232e",
+  "triangles": 11782,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

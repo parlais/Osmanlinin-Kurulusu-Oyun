@@ -1,0 +1,27 @@
+{
+  "id": "ali-kuscu",
+  "source": "01a2c5b5-2bf4-7317-81b6-018d35fb446a",
+  "clips": [
+    {
+      "name": "idle",
+      "task": "01a2c70d-f4c2-713a-bc75-19ee62c69ad6"
+    },
+    {
+      "name": "walk",
+      "task": "01a2c70e-11f2-781b-bf22-9114f1955f9c"
+    },
+    {
+      "name": "run",
+      "task": "01a2c70e-301c-78a8-8709-8f898dcd6cec"
+    },
+    {
+      "name": "look_around",
+      "task": "01a2c70e-4079-7c7e-8e9f-e1629cc9146e"
+    }
+  ],
+  "model": "01a2c70d-e17e-7307-bf01-288d0cba181b",
+  "rig": "01a2c70d-b83c-7212-bedf-c4079adeb032",
+  "task": "01a2c70e-5d3d-7da1-a204-6f99b3265964",
+  "export": "01a2c70e-80f4-7b0a-8607-f36619608910",
+  "sha256": "1b73cb20487ff583f8fb818398cc43f71d40a12f83bc75a3ecdb8be726f7f7d6"
+}
