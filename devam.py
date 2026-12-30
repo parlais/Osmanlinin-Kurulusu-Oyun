@@ -6,6 +6,7 @@ bağımlılıklarını tamamlar, ücretli üretim başlatmaz ve oyun dosyaların
 from pathlib import Path
 import argparse
 import hashlib
+import json
 import os
 import re
 import shutil
@@ -14,7 +15,8 @@ import sys
 
 ROOT = Path(__file__).resolve().parent
 GAME = ROOT/'Kaynak/oyun3d'
-EXTRA = 'Aktarim/Paketler/'
+PACKS = 'Aktarim/Paketler/'
+SKETCHES = 'Aktarim/Eskizler/'
 PREF = b'version https://git-lfs.github.com/spec/v1\n'
 
 
@@ -85,23 +87,49 @@ def verify(items,deep):
     return empty,wrong
 
 
+def verify_origins(sketches):
+    """Her önceki çizimi ilgili açı ve sürümle eşleştir."""
+    matched={name:h for name,_,h in sketches if not name.startswith(SKETCHES+'Diger/')}
+    people=set()
+    for record in sorted((ROOT/'Varliklar/Kadro-HD').glob('K[0-9][0-9]/istemler.json')):
+        code=record.parent.name
+        for view,node in json.loads(record.read_bytes()).items():
+            history=[]
+            while 'origin' in node:
+                node=node['origin']
+                history.append(node['sha256'])
+            for i,h in enumerate(reversed(history),1):
+                name=f'{SKETCHES}{code}/{view}-{i:02}.png'
+                if matched.pop(name,None)!=h:
+                    raise ValueError('Üretim kaydıyla eşleşmeyen çizim '+name)
+                people.add(code)
+    if matched:
+        raise ValueError('Üretim kaydı eksik '+next(iter(matched)))
+    print(f'{len(people)} karakterin çizim geçmişi doğrulandı.')
+
+
 def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--hazirla',action='store_true',help='Eksik kaynakları Git LFS ile al, gerekirse npm ci çalıştır, ardından denetle.')
     ap.add_argument('--kontrol',action='store_true',help='Kaynaklardaki LFS içeriklerini ve hazır oyunu çevrimdışı doğrula.')
+    ap.add_argument('--eskizler',action='store_true',help='İlk çizimleri ve alternatifleri de seç. İndirmek için --hazirla ile kullan.')
     a=ap.parse_args()
     version=git('rev-parse','--short=12','HEAD').decode().strip()
     branch=git('branch','--show-current').decode().strip() or 'sabit commit'
     print(f'Beylikten Cihana · {branch} · {version}',flush=True)
     print('Önce AGENTS.md ve DEVAM.md dosyalarını okuyun.')
     items=list(entries())
-    mandatory=[v for v in items if not v[0].startswith(EXTRA)]
-    packs=[v for v in items if v[0].startswith(EXTRA)]
+    mandatory=[v for v in items if not v[0].startswith((PACKS,SKETCHES))]
+    packs=[v for v in items if v[0].startswith(PACKS)]
+    sketches=[v for v in items if v[0].startswith(SKETCHES)]
     print(f'Kaynaklar {len(mandatory)} LFS dosyası, {sum(v[1] for v in mandatory)/2**30:.2f} GiB')
     print(f'Teslim {len(packs)} ek paket, {sum(v[1] for v in packs)/2**30:.2f} GiB')
+    print(f'İsteğe bağlı eskizler {len(sketches)} çizim, {sum(v[1] for v in sketches)/2**20:.2f} MiB')
     if not mandatory:
         raise ValueError('Bu commit paketlenmiş oyun kaynaklarını içermiyor. Dalı ve sürümü kontrol edin.')
-    missing,changed=verify(mandatory,a.kontrol or a.hazirla)
+    selected=mandatory+sketches if a.eskizler else mandatory
+    prepare='python3 devam.py --hazirla'+(' --eskizler' if a.eskizler else '')
+    missing,changed=verify(selected,a.kontrol or a.hazirla)
     if changed:
         print('Yerel farklar korunuyor.',len(changed),*changed[:4],sep='\n')
     if a.hazirla:
@@ -114,11 +142,12 @@ def main():
             # Özel teslim paketleri aktar.py ile isteğe bağlı alınır.
             if changed:
                 raise ValueError('Önce yerel farkları gözden geçirin. İndirme başlamadı.')
-            run('git','lfs','pull','--include=Varliklar/**,Kaynak/**','--exclude=')
-            missing,changed=verify(mandatory,True)
+            paths='Varliklar/**,Kaynak/**'+(','+SKETCHES+'**' if a.eskizler else '')
+            run('git','lfs','pull','--include='+paths,'--exclude=')
+            missing,changed=verify(selected,True)
     if missing:
         print(f'Eksik veya indirilmemiş {len(missing)} kaynak',*missing[:4],sep='\n')
-        print('Git LFS kuruluysa python3 devam.py --hazirla çalıştırın.')
+        print('Git LFS kuruluysa '+prepare+' çalıştırın.')
     if missing or changed:
         return 2
     node,npm=shutil.which('node'),shutil.which('npm')
@@ -131,6 +160,8 @@ def main():
     if need:
         print('Kaynaklardan derleme için npm ci --prefix Kaynak/oyun3d çalıştırın.')
     if a.kontrol or a.hazirla:
+        if a.eskizler:
+            verify_origins(sketches)
         print('LFS kaynakları SHA-256 ile doğrulandı. Hazır oyun sınanıyor.',flush=True)
         run(sys.executable,'-B','derle.py','--kontrol')
     print('Oyun için index.html dosyasını açın. Ek teslimler için python3 aktar.py çalıştırın.')

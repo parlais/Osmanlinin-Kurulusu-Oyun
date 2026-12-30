@@ -1,2 +1,2 @@
 [lfs]
-	fetchexclude = Aktarim/Paketler/**
+	fetchexclude = Aktarim/Paketler/**,Aktarim/Eskizler/**

@@ -12,9 +12,10 @@ Kodla çalışmak veya projeyi incelemek için bütün teslimleri açman gerekme
 | --- | ---: |
 | 1.656 kaynak dosyasının Git LFS içeriği | 6,14 GB |
 | İsteğe bağlı 60 aktarım paketinin toplamı | 2,28 GB |
+| İsteğe bağlı 39 [ilk çizim ve alternatif](Aktarim/Eskizler/README.md) | 82,68 MB |
 | Teslimlerin açık hali, arşivler dahil 1.467 dosya | 24,61 GB |
 
-GB burada bir milyar bayt. Git LFS aynı veriyi hem çalışma ağacında hem kendi nesne deposunda tutabilir. Tam kurulumda, bağımlılıklar ve geçici dosyalarla birlikte yaklaşık 45 GB boş alan ayır. Yalnızca metinlerle çalışmak için tablodaki düşük veri kullanımı seçeneğiyle klonla. `.lfsconfig` hazır teslim paketlerini normal klonlamadan hariç tutar. `aktar.py` gerektiğinde ilgili paketleri ayrıca ister.
+GB burada bir milyar bayt. Git LFS aynı veriyi hem çalışma ağacında hem kendi nesne deposunda tutabilir. Tam kurulumda, bağımlılıklar ve geçici dosyalarla birlikte yaklaşık 45 GB boş alan ayır. Yalnızca metinlerle çalışmak için tablodaki düşük veri kullanımı seçeneğiyle klonla. `.lfsconfig` teslim paketlerini ve önceki çizimleri normal klonlamadan hariç tutar. `aktar.py` gerektiğinde ilgili teslim paketlerini ayrıca ister.
 
 ## İlk kez açıyorsan
 
@@ -45,6 +46,7 @@ GitHub’ın **Download ZIP** seçeneğinde büyük varlıklar işaretçi olarak
 | --- | --- |
 | Düşük veri kullanımıyla metinleri incele | Bash'te `GIT_LFS_SKIP_SMUDGE=1 git clone --single-branch --depth 1 https://github.com/parlais/Osmanlinin-Kurulusu-Oyun.git` |
 | Oyun ve kaynak dosyalarını hazırla | `python3 devam.py --hazirla` |
+| Oyunu önceki çizimlerle birlikte indir ve üretim kayıtlarıyla karşılaştır | `python3 devam.py --hazirla --eskizler` |
 | Tek başına oynanabilen sefer sayfasını al | `git lfs pull --include="Kaynak/oyun3d/Sogut-ve-Bursa.html" --exclude=""` |
 | Hazır teslimlerin boyutlarını gör | `python3 aktar.py` |
 | 42 kişilik karşılaştırmayı ve Ayşe'nin ayrı sunumunu aç | `python3 aktar.py --kur --grup kadro` |

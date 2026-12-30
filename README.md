@@ -26,7 +26,7 @@ Ana seferde **Sahnede gör** satırından bir kişi veya eşya seç. Örneğin S
 
 ## Yeni sohbet veya farklı bir bilgisayarda devam etme
 
-[Kurulum ve hesap değişimi](BASLA.md) · [Yeni sohbete verilecek metin](DEVAM.md#yeni-sohbete-yapıştır) · [Teslim dosyalarını açma](Aktarim/README.md)
+[Kurulum ve hesap değişimi](BASLA.md) · [Yeni sohbete verilecek metin](DEVAM.md#yeni-sohbete-yapıştır) · [Teslim dosyalarını açma](Aktarim/README.md) · [Çizim geçmişi](Aktarim/Eskizler/README.md)
 
 Git LFS ile klonla. Depo kökünde `python3 devam.py --hazirla` oyun kaynaklarını ve bağımlılıkları denetler. `python3 aktar.py` ek paketlerin kapsamını ve açılmış boyutlarını gösterir. `python3 aktar.py --kur --grup kadro` 42 kişinin HD karşılaştırmasını getirir. [HD üretim dosyaları](Varliklar/Kadro-HD/README.md), [Ayşe Hatun](Varliklar/Ayse-Hatun/README.md) ve [şehir rehberi](Varliklar/Kadro-HD/Uretim/Salon/Gezi/README.md) için ayrıntılı kılavuzlar var.
 

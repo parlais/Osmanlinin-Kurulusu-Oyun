@@ -31,4 +31,5 @@ Varliklar/**/*.zst filter=lfs diff=lfs merge=lfs -text
 Varliklar/Hareket/Paket/*.js filter=lfs diff=lfs merge=lfs -text linguist-generated=true
 Kaynak/oyun3d/Kervan/*.glb filter=lfs diff=lfs merge=lfs -text
 Aktarim/Paketler/*.zip filter=lfs diff=lfs merge=lfs -text linguist-generated=true
+Aktarim/Eskizler/**/*.png filter=lfs diff=lfs merge=lfs -text
 Aktarim/dizin.json -diff linguist-generated=true
