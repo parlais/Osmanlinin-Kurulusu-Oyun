@@ -1,0 +1,15 @@
+{
+  "asset": "rig",
+  "source_model_id": "01a2c7ef-88da-7bd4-aa9d-1f9a0444b1e5",
+  "export_id": "01a2c7f3-80ac-7882-ac83-ac5e8da674b3",
+  "task_id": "01a2c7f3-1f59-7821-9c1c-4732cc8a75f3",
+  "bytes": 824108,
+  "sha256": "ecad08e660e7a65026944f0c9a88b154f374fa70b772bf04b9e1fb88315073ae",
+  "triangles": 95963,
+  "materials": 0,
+  "images": 0,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

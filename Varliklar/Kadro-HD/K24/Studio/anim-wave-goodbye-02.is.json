@@ -1,0 +1,18 @@
+{
+  "op": "retarget_model",
+  "args": {
+    "source_model_id": "01a2c81b-e014-7066-9804-c6a4a5a0e7de",
+    "motion_source": "preset",
+    "motion_id": "preset:biped:wave_goodbye_02"
+  },
+  "inputs": {},
+  "request": "beylik-k24-v2-20261230-anim-wave-goodbye-02",
+  "task_id": "01a2c81c-70b9-7ded-bf82-5a395451bfca",
+  "status": "success",
+  "task_type": "retarget_model",
+  "model_ids": [],
+  "model_version": "default",
+  "create_time": "2026-12-30T18:00:36.828Z",
+  "finish_time": "2026-12-30T18:00:39.673Z",
+  "motion": "tripo_retarget_01a2c81c-70b9-7ded-bf82-5a395451bfca.glb"
+}

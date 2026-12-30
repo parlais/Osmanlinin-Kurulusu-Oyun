@@ -1,0 +1,46 @@
+{
+  "op": "multiview_to_model",
+  "args": {
+    "family": "hd",
+    "model_version": "v3.5-20261108",
+    "geometry_quality": "detailed",
+    "face_limit": 5000000,
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "extreme",
+    "texture_mode": "traditional",
+    "delight": true
+  },
+  "inputs": {
+    "front": {
+      "file": "Varliklar/Kadro-HD/K13/Codex/On.png",
+      "size": 2110467,
+      "sha256": "29f331a4d8c8c6319bf753651556fce871dbb1e3591ca1daa2707864738795ae"
+    },
+    "left": {
+      "file": "Varliklar/Kadro-HD/K13/Codex/Sol.png",
+      "size": 1644155,
+      "sha256": "bc8e0f49d56f7503972bb1c1a0ea77caa58e6d40ff2282381f9cb96cdbb47b10"
+    },
+    "back": {
+      "file": "Varliklar/Kadro-HD/K13/Codex/Arka.png",
+      "size": 2025122,
+      "sha256": "67963eba7a2c845d82cdc296826d126a07ff8bb61e0f4d13fd5e172e360c12a5"
+    },
+    "right": {
+      "file": "Varliklar/Kadro-HD/K13/Codex/Sag.png",
+      "size": 1624317,
+      "sha256": "0cbd693b029909c8fc8a09603431aa8d8275f9885df1a29ee19ff185d3f7c8e0"
+    }
+  },
+  "request": "beylik-k13-v2-20261230-ana",
+  "task_id": "01a2c7d6-5a81-71f0-b915-2ba695767f89",
+  "status": "success",
+  "task_type": "multiview_to_model",
+  "model_ids": [
+    "01a2c7d9-c078-73b9-9679-3fbad74dcdba"
+  ],
+  "model_version": "v3.5-20261108",
+  "create_time": "2026-12-30T16:44:04.39Z",
+  "finish_time": "2026-12-30T16:47:46.296Z"
+}

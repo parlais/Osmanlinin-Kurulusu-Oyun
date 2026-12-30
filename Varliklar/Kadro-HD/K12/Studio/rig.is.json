@@ -1,0 +1,25 @@
+{
+  "op": "export_model",
+  "args": {
+    "source_model_id": "01a2c7f1-e9c9-7446-b3b3-12cfb2e87196",
+    "format": "glb",
+    "name": "k12-rig",
+    "pack_uv": false,
+    "animations": [
+      "01a2c7f5-2edc-7586-9ba7-15f987498aff",
+      "01a2c7f5-70cc-7dc1-8e48-a5e4dbaa4a6a",
+      "01a2c7f5-b00e-78f0-8a9e-c6be118a598b",
+      "01a2c7f5-d672-7330-b243-2908a01fbd59"
+    ]
+  },
+  "inputs": {},
+  "request": "beylik-k12-v2-20261230-rig",
+  "task_id": "01a2c7f5-fa47-7bad-865d-33a0bc12f167",
+  "status": "success",
+  "task_type": "export_model",
+  "model_ids": [],
+  "model_version": "default",
+  "create_time": "2026-12-30T17:18:36.164Z",
+  "export_id": "01a2c7f6-3063-768f-b8e0-972f08e6ca73",
+  "finish_time": "2026-12-30T17:18:49.955Z"
+}

@@ -1,0 +1,18 @@
+{
+  "op": "retarget_model",
+  "args": {
+    "source_model_id": "01a2c7e5-b8f0-71c3-88c6-f14bcc5ec5bf",
+    "motion_source": "preset",
+    "motion_id": "preset:biped:standing_relax"
+  },
+  "inputs": {},
+  "request": "beylik-k09-v2-20261230-anim-standing-relax",
+  "task_id": "01a2c7eb-1a2b-7d7f-af30-96b26d7a2c74",
+  "status": "success",
+  "task_type": "retarget_model",
+  "model_ids": [],
+  "model_version": "default",
+  "create_time": "2026-12-30T17:06:43.417Z",
+  "finish_time": "2026-12-30T17:06:46.317Z",
+  "motion": "tripo_retarget_01a2c7eb-1a2b-7d7f-af30-96b26d7a2c74.glb"
+}

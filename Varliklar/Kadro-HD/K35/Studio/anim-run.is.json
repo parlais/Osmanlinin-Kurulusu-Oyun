@@ -1,0 +1,18 @@
+{
+  "op": "retarget_model",
+  "args": {
+    "source_model_id": "01a2c78d-1eae-742d-be3d-b641dc68d72b",
+    "motion_source": "preset",
+    "motion_id": "preset:biped:run"
+  },
+  "inputs": {},
+  "request": "beylik-k35-v2-20261230-anim-run",
+  "task_id": "01a2c78d-b381-71fb-b42e-a149e65eef88",
+  "status": "success",
+  "task_type": "retarget_model",
+  "model_ids": [],
+  "model_version": "default",
+  "create_time": "2026-12-30T15:24:42.28Z",
+  "finish_time": "2026-12-30T15:25:25.103Z",
+  "motion": "tripo_retarget_01a2c78d-b381-71fb-b42e-a149e65eef88.glb"
+}

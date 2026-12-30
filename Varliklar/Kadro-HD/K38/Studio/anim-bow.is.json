@@ -1,0 +1,18 @@
+{
+  "op": "retarget_model",
+  "args": {
+    "source_model_id": "01a2c7a5-6380-7809-aff0-41a3ed10537e",
+    "motion_source": "preset",
+    "motion_id": "preset:biped:bow"
+  },
+  "inputs": {},
+  "request": "beylik-k38-v2-20261230-anim-bow",
+  "task_id": "01a2c7a6-ab32-797c-8829-5e34d55ed6bb",
+  "status": "success",
+  "task_type": "retarget_model",
+  "model_ids": [],
+  "model_version": "default",
+  "create_time": "2026-12-30T15:51:58.553Z",
+  "finish_time": "2026-12-30T15:52:22.503Z",
+  "motion": "tripo_retarget_01a2c7a6-ab32-797c-8829-5e34d55ed6bb.glb"
+}

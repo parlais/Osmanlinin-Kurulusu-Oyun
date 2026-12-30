@@ -1,0 +1,46 @@
+{
+  "op": "multiview_to_model",
+  "args": {
+    "family": "hd",
+    "model_version": "v3.5-20261108",
+    "geometry_quality": "detailed",
+    "face_limit": 5000000,
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "extreme",
+    "texture_mode": "traditional",
+    "delight": true
+  },
+  "inputs": {
+    "front": {
+      "file": "Varliklar/Ayse-Hatun/Codex/On.png",
+      "size": 2123966,
+      "sha256": "320217a89ca63e49c7a4f36c4aa3ec51049c3cfe8eb64055ebe4ded7be9d83b7"
+    },
+    "left": {
+      "file": "Varliklar/Ayse-Hatun/Codex/Sol.png",
+      "size": 1678263,
+      "sha256": "f64ae79f4321b753fe141c98211d853314745c6f89997cbc3a81548d6600315e"
+    },
+    "back": {
+      "file": "Varliklar/Ayse-Hatun/Codex/Arka.png",
+      "size": 2178255,
+      "sha256": "0426fbbb584378a26e37e4057b98eaafa9fba1cf3415dcb25a3cb56788a1a5e0"
+    },
+    "right": {
+      "file": "Varliklar/Ayse-Hatun/Codex/Sag.png",
+      "size": 1674497,
+      "sha256": "e82fdb427ad73a79b2fb37afb77e7c2184549a86b26d99f8eb2f240c9294b18f"
+    }
+  },
+  "request": "beylik-k31-v2-20261230-ayse-ana",
+  "task_id": "01a2c748-5115-7a17-9711-f9b4bdc60519",
+  "status": "success",
+  "task_type": "multiview_to_model",
+  "model_ids": [
+    "01a2c74b-db0d-7a9e-a8e6-255ace6b040f"
+  ],
+  "model_version": "v3.5-20261108",
+  "create_time": "2026-12-30T14:08:55.98Z",
+  "finish_time": "2026-12-30T14:12:46.99Z"
+}

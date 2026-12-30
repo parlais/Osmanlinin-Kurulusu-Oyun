@@ -1,0 +1,26 @@
+[
+  {
+    "name": "K31_Kese",
+    "bone": "Waist",
+    "studio": "kese",
+    "axis": "x",
+    "metres": 0.091,
+    "pivot": [
+      0.5,
+      0.905,
+      0.35
+    ],
+    "at": [
+      0.052,
+      1.005,
+      0.147
+    ],
+    "angles": [
+      -14,
+      7,
+      -11
+    ],
+    "track": true,
+    "lining": true
+  }
+]

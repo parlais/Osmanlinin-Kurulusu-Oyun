@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#103f37">
+<link rel="icon" href="data:,">
+<title>Karakter arşivi · Beylikten Cihana</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="star" viewBox="0 0 48 48"><path d="M24 2 30.4 8.4H39.6V17.6L46 24 39.6 30.4V39.6H30.4L24 46 17.6 39.6H8.4V30.4L2 24 8.4 17.6V8.4H17.6Z"/><path d="m24 8 4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/><path d="M15 15 24 19 33 15 29 24 33 33 24 29 15 33 19 24Z"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.75"/><path d="m15 15 6 6"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+<symbol id="compare" viewBox="0 0 24 24"><path d="M3 8h18m-5-5 5 5-5 5m5 3H3m5-5-5 5 5 5"/></symbol>
+<symbol id="open" viewBox="0 0 24 24"><path d="M8 4h12v12M20 4 4 20"/></symbol>
+<symbol id="person" viewBox="0 0 24 24"><circle cx="12" cy="7.8" r="4.3"/><path d="M4 21v-2a6 6 0 0 1 6-5h4a6 6 0 0 1 6 5v2z"/></symbol>
+</svg>
+<header class="mast"><div class="wrap"><span class="brand"><svg><use href="#star"/></svg>Beylikten Cihana</span><span class="sub">Karakter arşivi</span><span class="status" id="total">Hazırlanıyor…</span></div></header>
+<main class="wrap">
+<section class="intro">
+<div><div class="tag">3B karşılaştırma</div><h1>Oyun kadrosu</h1>
+<p id="introHelp">Bir portre seçerek eski ve yeni modeli aynı hareketle incele.</p></div>
+<label class="query"><svg><use href="#search"/></svg><input id="q" aria-label="Ad veya kod ara" type="search" placeholder="Ad veya kod ara" autocomplete="off" spellcheck="false"></label>
+</section>
+<div class="indexBar">
+  <nav aria-label="Karakter grupları" id="groups"></nav>
+  <button type="button" id="compareAll" aria-pressed="false" aria-controls="cards"><svg><use href="#compare"/></svg><span id="compareCaption">Yüzleri yan yana gör</span></button>
+</div>
+<div id="empty" hidden>Eşleşen karakter bulunamadı. <button id="clear">Aramayı temizle</button></div>
+<div id="busy" role="status">Portreler açılıyor…</div>
+<section id="cards" aria-label="Kadrodaki karakterler"></section>
+<div class="export"><button id="pack"><svg><use href="#download"/></svg><span id="packLabel">Hafif modelleri indir</span></button>
+<span id="packStatus" role="status">Yeni önizlemelerin tümü tek ZIP dosyasında. Her modelde dört hareket bulunur.</span></div>
+<div class="more" aria-label="Kadro dosyaları">
+  <a href="Cizimler.html" id="allArt">Çizim defteri <svg><use href="#right"/></svg></a>
+  <a href="Uretim.html" id="allTasks">Üretim raporu <svg><use href="#right"/></svg></a>
+  <a href="Yerlesim.html" id="allPlaces">Yerleşim planı <svg><use href="#right"/></svg></a>
+  @@GEZI@@
+  <a href="Kadro.mp4" id="movie">Karşılaştırma filmi <svg><use href="#right"/></svg></a>
+  <a href="Olcumler.csv" download>Ölçümler <svg><use href="#download"/></svg></a>
+</div>
+<footer><svg><use href="#star"/></svg>Portreler, yeni 3B modellerin yüksek çözünürlüklü yüzeylerinden alındı. Hareket sayfası iki hafif sürümü birlikte oynatır. HD dosyalarına aynı klasördeki Modeller dizininden ulaşabilirsin.</footer>
+</main>
+<dialog id="detail" aria-labelledby="who">
+ <header class="bar">
+  <button class="back" id="back" title="Kadroya dön" aria-label="Kadroya dön"><svg><use href="#left"/></svg><span>Kadro</span></button>
+  <div class="actor"><button id="earlier" title="Önceki karakter" aria-label="Önceki karakter"><svg><use href="#left"/></svg></button><b id="who"></b><button id="later" title="Sonraki karakter" aria-label="Sonraki karakter"><svg><use href="#right"/></svg></button></div>
+  <div class="tabs"><button data-view="move" aria-pressed="true"><svg><use href="#compare"/></svg>Hareket</button><button data-view="face" aria-pressed="false"><svg><use href="#person"/></svg>Yüzler</button><button data-view="place" aria-pressed="false" @@CITY@@><svg><use href="#star"/></svg>Sahne</button></div>
+  <a id="high" title="Ayrıntılı animasyonlu dosyayı indir" href="#"><svg><use href="#download"/></svg>HD GLB<span id="bytes"></span></a>
+ </header>
+ <div id="screen"></div>
+ <div class="info" id="faces" hidden>
+  <div class="section"><div><div class="tag" id="tag"></div><h2 id="name"></h2><p>İki 3B model aynı ışık ve ölçekte, önden görülüyor.</p></div>
+    <div class="surface"><span>Yeni modelin yüzü</span>
+     <div role="group" aria-label="Yeni modelin yüz dokusu"><button id="raw" aria-pressed="false">İlk Tripo dokusu</button><button id="enhanced" aria-pressed="true">Portre uygulanmış</button></div>
+    </div>
+  </div>
+  <div id="photos"></div>
+  <div class="detailFoot">
+    <div id="facts"></div>
+    <label id="useFile">GLB seç<input type="file" id="local" accept=".glb,model/gltf-binary" aria-label="Cihazdan HD GLB seç"></label>
+    <button type="button" id="mode">Hareketleri izle <svg><use href="#right"/></svg></button>
+    <button type="button" id="directHD" hidden>HD oynat</button>
+  </div>
+  <p class="explain" id="hdInfo" role="status">Ayrıntılı karşılaştırma için GLB seç ile Modeller klasöründeki aynı karakteri aç.</p>
+  <p id="issue" role="alert" hidden></p>
+  <div class="more"><a href="Yerlesim.html" id="showPlace">Sahnedeki yerini gör <svg><use href="#right"/></svg></a><a href="Cizimler.html" id="showDrawing">Çizim defterinde aç <svg><use href="#right"/></svg></a></div>
+  <section class="art">
+    <h2>Codex çizimleri</h2>
+    <p>Tripo’ya verilen dört tam boy çizim ile portre çalışmalarını büyütmek için bir görsel seç.</p>
+    <div id="artwork"></div>
+  </section>
+  <section class="art" id="measures">
+    <h2>Yüz ve hareket ölçümleri</h2>
+    <p id="summary"></p>
+    <div class="rows">
+      <table><caption>Yüzün merkezindeki ayrıntı</caption>
+        <thead><tr><th scope="col">Ölçü</th><th scope="col">Eski</th><th scope="col">Yeni</th></tr></thead>
+        <tbody id="geo"></tbody></table>
+      <table><caption>Ayak kayması · cm/sn</caption>
+        <thead><tr><th scope="col">Hareket</th><th scope="col">Eski</th><th scope="col">Yeni</th></tr></thead>
+        <tbody id="slide"></tbody></table>
+    </div>
+    <p>Kayma, ayak yere basarken tabanın yatay hızının ortancasıdır. Düşük değer, zeminde daha az sürüklenme anlamına gelir. Göz hizasındaki doku örnekleri yüzde kullanılan piksel sayısını gösterir. Yüzün çizime benzerliği gözle değerlendirilir.</p>
+    <p>Ölçümler özgün eski model ile HD modelden alındı. Tüm hareketlerin değerlerini <a href="Olcumler.csv" download>CSV dosyasında</a> inceleyebilirsin.</p>
+  </section>
+  <dialog id="lightbox" aria-labelledby="caption">
+   <div class="lightTop"><strong id="caption"></strong><a href="#" id="png"><svg><use href="#download"/></svg>PNG</a><button id="exit" aria-label="Çizimi kapat"><svg><use href="#close"/></svg></button></div>
+   <div id="panel"><button id="before" aria-label="Önceki çizim"><svg><use href="#left"/></svg></button><img id="print" alt=""><button id="after" aria-label="Sonraki çizim"><svg><use href="#right"/></svg></button></div>
+  </dialog>
+ </div>
+ <div id="load"><svg><use href="#star"/></svg><span id="progress">İki model hazırlanıyor…</span></div>
+</dialog>
+<noscript>Bu dosyayı JavaScript destekleyen bir tarayıcı ile aç.</noscript>
+@@VERI@@
+<script type="application/json" id="index">@@KADRO@@</script>
+<script>@@JS@@</script></body></html>

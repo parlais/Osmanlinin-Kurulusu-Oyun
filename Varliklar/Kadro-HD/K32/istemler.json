@@ -1,0 +1,104 @@
+{
+  "Yuz": {
+    "prompt": "This is Ali Usta, an original adult character from our historical Anatolian strategy game. Use the attached drawing as a precise identity and costume anchor. Make a single studio sculptor’s reference SQUARE close portrait of this same individual, perfectly frontal, face looking exactly at lens, head level and upright in center with both eyes open, relaxed gaze, entire face and headwear, top of shoulders only. Whole head visible with small definite margin above the crown. Ali Usta, an experienced village blacksmith around fifty, strong broad face with a wide jaw, tanned reddish olive skin from work near the forge. Dark brown eyes under strong dark expressive eyebrows, slight smile, closed lips, fine lines, wide nose with a prominent rounded tip. Thick charcoal moustache joining a full dark wavy well-kept beard going distinctly iron-grey around the center of chin. Short dark hair graying at temples under a low soft burgundy red cap with a dark brown turned up wool edge featuring one narrow ochre woven stripe running along its center. Simple rich burgundy tunic with golden embroidered neckline, brown leather apron straps at shoulders. No tools or objects. Preserve the distinctive age, specific ethnicity, skin tone, hairstyle, anatomy, color and period tailoring from the attached drawing. Finely painted naturalistic high-end historical game realism with extraordinarily detailed tactile woven linen, wool and skin, dimples, pores, crisp eyelashes, eyelids and iris reflections, neutral even diffuse studio light, precise colors with sharp edges. Accurate natural anatomy. No glossy cosmetics or exaggeration. Uniform very pale neutral gray seamless backdrop. One head only. No text, numbers, labels, badges, frames, watermarks, scenery, collage or contact sheet.",
+    "references": [
+      "Gorsel-Referanslar/Ali-Usta.webp"
+    ],
+    "file": "Varliklar/Kadro-HD/K32/Codex/Yuz.png",
+    "sha256": "48ac02677acb58ed16e0aec8aff63452b599d374a00e5cdd385b5bb8eeb5fa6e",
+    "size": [
+      1254,
+      1254
+    ],
+    "bytes": 2799328,
+    "tool": "Codex image_gen"
+  },
+  "On": {
+    "prompt": "Create one FULL-BODY figure from these two references of the same adult game character, Ali Usta, from our historical Anatolian strategy game, with precision for sculpting a detailed 3D model. Face matches reference 1 exactly: Ali Usta, an experienced village blacksmith around fifty, strong broad face with a wide jaw, tanned reddish olive skin from work near the forge. Dark brown eyes under strong dark expressive eyebrows, slight smile, closed lips, fine lines, wide nose with a prominent rounded tip. Thick charcoal moustache joining a full dark wavy well-kept beard going distinctly iron-grey around the center of chin. Short dark hair graying at temples under a low soft burgundy red cap with a dark brown turned up wool edge featuring one narrow ochre woven stripe running along its center. Simple rich burgundy tunic with golden embroidered neckline, brown leather apron straps at shoulders. No tools or objects. Entire outfit as reference 2 except no external props and empty hands. Sturdy muscular adult master blacksmith with thick strong forearms and working hands. Low burgundy cap with folded dark brown edge and one ochre stripe. Burgundy wool tunic with narrow golden geometric neck trim, sleeves rolled up to elbows, forearms bare. Weathered plain warm medium brown leather blacksmith apron in front from chest to just above knees with NO attachments or pocket, two plain brown leather straps over shoulders looping into small brass rings on the apron bib. Brown leather belt at waist with square brass buckle. Loose charcoal brown shalvar trousers tucked into two separate dark brown calf-high work boots. Absolutely NO hammer, NO pliers, NO hanging tools on apron, NO pouch on belt, NO hanging objects or straps, open working hands. One centered figure, facing DIRECTLY FORWARD in a true 0 degree front orthographic camera, eye level, no rotation. Vertical 2:3 canvas at maximum resolution 1024 x 1536, whole silhouette from headwear crown to soles with tiny definite margins top and bottom, 94-96% of the frame height. True natural adult anatomy, 7.25 heads tall, detailed face and hands. Eyes open and level. Neutral unobstructed symmetric rigging A-POSE: BOTH ARMS EXTEND OUT straight DOWN DIAGONALLY AWAY from torso at 34 degrees from vertical, shoulders down and relaxed, both arms the same length, elbows level with waist. Both wrists aligned with forearms, fingers hanging directly down and lightly spread, thumbs toward body. All 5 individual fingers clearly visible on each completely empty open hand. A wide triangular area of blank background separates each arm from body all the way to fingertips. Boots stand slightly apart, parallel straight ahead on one line and remain separately and fully visible. All accessories and tools removed. No dangling fabrics on arms, and no hat or headwrap touching upper arms. Preserve specific costume colors, embroidery, woven material, sharp face and eye detail from attached art, tactile high-end finely painted historical game realism with subtle skin texture. Soft flat diffuse even lighting, no floor, cast shadows, gradient, vignette, scene, flowers or props, plain uniform light neutral grey background. One person only, no numbers, no labels, no text, no borders, no collage.",
+    "references": [
+      "Varliklar/Kadro-HD/K32/Codex/Yuz.png",
+      "Gorsel-Referanslar/Ali-Usta.webp"
+    ],
+    "file": "Varliklar/Kadro-HD/K32/Codex/On.png",
+    "sha256": "69633ab8ec06388478dc93f5b0864df7d583f372eed22d9ac2f92bc5597e4f83",
+    "size": [
+      1024,
+      1536
+    ],
+    "bytes": 2037906,
+    "tool": "Codex image_gen"
+  },
+  "Sol": {
+    "prompt": "A single matching next view for sculpting, one full-length person isolated on a mat light neutral grey seamless background. Reproduce reference 1 EXACTLY EXCEPT ROTATE THE CAMERA around this same adult character from our historical Anatolian game: True 90 degree anatomical left PROFILE view, nose, chin, body and toes all point toward the LEFT edge of the image. Strict side view, NO three quarter angle. Camera level at great distance. The nearer arm is extended OUTWARD toward viewer in this pose and therefore visibly FORESHORTENED in length from shoulder to cuff. Cuff stays on body vertical center line, fingertips near upper thigh (59 percent from top of frame). Arm straight, no bend, hand fully open and relaxed with thumb facing the front, fingers hanging lightly spaced, side of hand toward camera. Only one arm is visible, the other directly behind. Exactly one boot visible in side silhouette, other leg completely hidden behind that one. Shoes point to the LEFT. Vertical 1024x1536 full-length head to sole composition, tiny margins at headwear and feet as in first image; keep identical proportions and height, same vertical positions of eyes, shoulders, sash, hems, hands and feet. Reference 2 gives face and headwear detail ONLY. Dark burgundy wool cap, brown band with a single ochre stripe. Short dark grey hair at nape, dark burly forearms beneath rolled up burgundy sleeves at elbows y=590. Fingertips at y=916. Dark burgundy wool tunic to y=1060. The dark ochre brown worn leather smith apron is in FRONT ONLY, starting at chest, y=390, to just above knees y=1070, with a plain brown belt y=655–710 around waist. Two brown leather straps over shoulders forming an X on burgundy shirt at shoulder blades, descending to belt at waist, plain brown straps at back, all rings and buckles at front only. Burgundy tunic hem entirely visible in back until it meets charcoal-brown baggy trousers y=1060, gathered into dark brown worn leather calf boots at y=1270. No other objects, no dangling strips, nothing held in hands, no props. Preserve age and all color nuances, accurate soft shadowless lighting, sharp fine material definition and handwoven thread, delicate skin detail. Historic painterly realism exactly like first reference. No ground line, no cast shadows, no pedestal or background elements. One single full body only, no text, no labels, no split view, no watermark, no collage. The nose and toes both point towards the LEFT in exact profile.",
+    "references": [
+      "Varliklar/Kadro-HD/K32/Codex/On.png",
+      "Varliklar/Kadro-HD/K32/Codex/Yuz.png"
+    ],
+    "file": "Varliklar/Kadro-HD/K32/Codex/Sol.png",
+    "sha256": "64635d9dfab348e0e4d53ade7c7ea86f55c7728d11b147f990712b9e1b222ae1",
+    "size": [
+      1024,
+      1536
+    ],
+    "bytes": 1820231,
+    "tool": "Codex image_gen"
+  },
+  "Sag": {
+    "prompt": "A single matching next view for sculpting, one full-length person isolated on a mat light neutral grey seamless background. Reproduce reference 1 EXACTLY EXCEPT ROTATE THE CAMERA around this same adult character from our historical Anatolian game: True 90 degree anatomical right PROFILE view, nose, chin, body and toes all point toward the RIGHT edge of the image. Strict side view, NO three quarter angle. Camera level at great distance. The nearer arm is extended OUTWARD toward viewer in this pose and therefore visibly FORESHORTENED in length from shoulder to cuff. Cuff stays on body vertical center line, fingertips near upper thigh (59 percent from top of frame). Arm straight, no bend, hand fully open and relaxed with thumb facing the front, fingers hanging lightly spaced, side of hand toward camera. Only one arm is visible, the other directly behind. Exactly one boot visible in side silhouette, other leg completely hidden behind that one. Shoes point to the RIGHT. Vertical 1024x1536 full-length head to sole composition, tiny margins at headwear and feet as in first image; keep identical proportions and height, same vertical positions of eyes, shoulders, sash, hems, hands and feet. Reference 2 gives face and headwear detail ONLY. Dark burgundy wool cap, brown band with a single ochre stripe. Short dark grey hair at nape, dark burly forearms beneath rolled up burgundy sleeves at elbows y=590. Fingertips at y=916. Dark burgundy wool tunic to y=1060. The dark ochre brown worn leather smith apron is in FRONT ONLY, starting at chest, y=390, to just above knees y=1070, with a plain brown belt y=655–710 around waist. Two brown leather straps over shoulders forming an X on burgundy shirt at shoulder blades, descending to belt at waist, plain brown straps at back, all rings and buckles at front only. Burgundy tunic hem entirely visible in back until it meets charcoal-brown baggy trousers y=1060, gathered into dark brown worn leather calf boots at y=1270. No other objects, no dangling strips, nothing held in hands, no props. Preserve age and all color nuances, accurate soft shadowless lighting, sharp fine material definition and handwoven thread, delicate skin detail. Historic painterly realism exactly like first reference. No ground line, no cast shadows, no pedestal or background elements. One single full body only, no text, no labels, no split view, no watermark, no collage. The nose and toes both point towards the RIGHT in exact profile.",
+    "references": [
+      "Varliklar/Kadro-HD/K32/Codex/On.png",
+      "Varliklar/Kadro-HD/K32/Codex/Yuz.png"
+    ],
+    "file": "Varliklar/Kadro-HD/K32/Codex/Sag.png",
+    "sha256": "d248ea77ec0963b15333e79886260ca3fab6647c206c49907a8ab9c00f17cb9a",
+    "size": [
+      1024,
+      1536
+    ],
+    "bytes": 1571850,
+    "tool": "Codex image_gen"
+  },
+  "Arka": {
+    "prompt": "A single matching next view for sculpting, one full-length person isolated on a mat light neutral grey seamless background. Reproduce reference 1 EXACTLY EXCEPT ROTATE THE CAMERA around this same adult character from our historical Anatolian game: Exactly 180 degree FULL REAR view from directly behind, the whole figure faces away, the entire back of the head and both heels facing the camera. NO face visible. Show the reverse side of every garment, no front openings or belt buckle around the back. Keep precisely the same SYMMETRIC A pose silhouette as image one, including its arms and fingers. Both arms are extended diagonally outward and DOWN 34 degrees from vertical, completely empty hands, straight arms, separated fingers hanging vertically, hands fully separated from hips, two feet apart and flat on one line. Palms are turned slightly toward camera so that fingerprint pads and palm creases are visible in this rear view, with thumbs nearest the body. Preserve fingertip level of first reference. Vertical 1024x1536 full-length head to sole composition, tiny margins at headwear and feet as in first image; keep identical proportions and height, same vertical positions of eyes, shoulders, sash, hems, hands and feet. Reference 2 gives face and headwear detail ONLY. Dark burgundy wool cap, brown band with a single ochre stripe. Short dark grey hair at nape, dark burly forearms beneath rolled up burgundy sleeves at elbows y=590. Fingertips at y=916. Dark burgundy wool tunic to y=1060. The dark ochre brown worn leather smith apron is in FRONT ONLY, starting at chest, y=390, to just above knees y=1070, with a plain brown belt y=655–710 around waist. Two brown leather straps over shoulders forming an X on burgundy shirt at shoulder blades, descending to belt at waist, plain brown straps at back, all rings and buckles at front only. Burgundy tunic hem entirely visible in back until it meets charcoal-brown baggy trousers y=1060, gathered into dark brown worn leather calf boots at y=1270. No other objects, no dangling strips, nothing held in hands, no props. Preserve age and all color nuances, accurate soft shadowless lighting, sharp fine material definition and handwoven thread, delicate skin detail. Historic painterly realism exactly like first reference. No ground line, no cast shadows, no pedestal or background elements. One single full body only, no text, no labels, no split view, no watermark, no collage. This is the BACK view only.",
+    "references": [
+      "Varliklar/Kadro-HD/K32/Codex/On.png",
+      "Varliklar/Kadro-HD/K32/Codex/Yuz.png"
+    ],
+    "file": "Varliklar/Kadro-HD/K32/Codex/Arka.png",
+    "sha256": "84be2f844a7b9dff8f72ec693579dfb7ede3c0e838c6f790eec51770b645b587",
+    "size": [
+      1024,
+      1536
+    ],
+    "bytes": 2140056,
+    "tool": "Codex image_gen"
+  },
+  "Yuz-Capraz": {
+    "prompt": "Using our portrait as precise identity anchor for a matching historical adult character reference, create one new SQUARE view of this exact same individual at the SAME CLOSE HEAD size as the supplied reference. Rotate the whole head, headwear, eyes, neck and shoulders together. Three-quarter face, a 43 degree turn with the nose pointing towards the RIGHT of frame, BOTH eyes visible looking ahead in the same direction as the nose. Ali Usta, an experienced village blacksmith around fifty, strong broad face with a wide jaw, tanned reddish olive skin from work near the forge. Dark brown eyes under strong dark expressive eyebrows, slight smile, closed lips, fine lines, wide nose with a prominent rounded tip. Thick charcoal moustache joining a full dark wavy well-kept beard going distinctly iron-grey around the center of chin. Short dark hair graying at temples under a low soft burgundy red cap with a dark brown turned up wool edge featuring one narrow ochre woven stripe running along its center. Simple rich burgundy tunic with golden embroidered neckline, brown leather apron straps at shoulders. No tools or objects. Preserve exact likeness, bone structure, age, expression and closed lips, hair, headdress, visible costume and color. Sharp high detail skin, irises and woven textile under diffuse balanced studio illumination, fine historical realism of original artwork. Entire head and top of headwear with just a slight definite margin above, shoulders cut off near neck. No ground line or shadows, plain very light neutral grey background. One adult only, one portrait, no other objects. No text, labels, letters, digits, borders, collage or watermark.",
+    "references": [
+      "Varliklar/Kadro-HD/K32/Codex/Yuz.png"
+    ],
+    "file": "Varliklar/Kadro-HD/K32/Codex/Yuz-Capraz.png",
+    "sha256": "32d46a47a5a97c64c7f8c5a749e7751447ef381638feb93119517dedf18882d6",
+    "size": [
+      1254,
+      1254
+    ],
+    "bytes": 2730250,
+    "tool": "Codex image_gen"
+  },
+  "Yuz-Profil": {
+    "prompt": "Using our portrait as precise identity anchor for a matching historical adult character reference, create one new SQUARE view of this exact same individual at the SAME CLOSE HEAD size as the supplied reference. Rotate the whole head, headwear, eyes, neck and shoulders together. Strict left-facing SIDE profile, turned exactly 90 degrees, nose towards the LEFT of frame. One single eye seen, gaze straight towards left. No three quarter or front angle. Ali Usta, an experienced village blacksmith around fifty, strong broad face with a wide jaw, tanned reddish olive skin from work near the forge. Dark brown eyes under strong dark expressive eyebrows, slight smile, closed lips, fine lines, wide nose with a prominent rounded tip. Thick charcoal moustache joining a full dark wavy well-kept beard going distinctly iron-grey around the center of chin. Short dark hair graying at temples under a low soft burgundy red cap with a dark brown turned up wool edge featuring one narrow ochre woven stripe running along its center. Simple rich burgundy tunic with golden embroidered neckline, brown leather apron straps at shoulders. No tools or objects. Preserve exact likeness, bone structure, age, expression and closed lips, hair, headdress, visible costume and color. Sharp high detail skin, irises and woven textile under diffuse balanced studio illumination, fine historical realism of original artwork. Entire head and top of headwear with just a slight definite margin above, shoulders cut off near neck. No ground line or shadows, plain very light neutral grey background. One adult only, one portrait, no other objects. No text, labels, letters, digits, borders, collage or watermark.",
+    "references": [
+      "Varliklar/Kadro-HD/K32/Codex/Yuz.png"
+    ],
+    "file": "Varliklar/Kadro-HD/K32/Codex/Yuz-Profil.png",
+    "sha256": "e770a048901dcca6ff81355f5351cc43c820132d51ab96de74b65e3c9b6ffedf",
+    "size": [
+      1254,
+      1254
+    ],
+    "bytes": 2833379,
+    "tool": "Codex image_gen"
+  }
+}

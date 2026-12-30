@@ -1,0 +1,70 @@
+{
+  "file": "K04.glb",
+  "bytes": 20968584,
+  "sha256": "37b6caa7f27aecf2b1cfec94828bd4753be433937808e5395efc9da262e366d6",
+  "gltf": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "issues": []
+  },
+  "height": 1.76,
+  "triangles": 264988,
+  "joints": 78,
+  "eyes": [
+    -0.0029516079840064147,
+    1.6055993272998932,
+    0.07238680690820577
+  ],
+  "images": [
+    4096,
+    8192,
+    4096
+  ],
+  "clips": [
+    {
+      "name": "idle",
+      "keys": 461,
+      "duration": 15.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.27,
+      "groundMinMm": 0.07,
+      "groundMaxMm": 0.53,
+      "poseMaxM": 1.7648,
+      "speed": 0.0
+    },
+    {
+      "name": "walk",
+      "keys": 71,
+      "duration": 2.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.08,
+      "groundMinMm": 0.0,
+      "groundMaxMm": 1.76,
+      "poseMaxM": 1.7566,
+      "speed": 1.0751
+    },
+    {
+      "name": "run",
+      "keys": 39,
+      "duration": 1.26667,
+      "loopDeviation": 0.0,
+      "faceMm": 0.36,
+      "groundMinMm": 0.0,
+      "groundMaxMm": 54.62,
+      "poseMaxM": 1.6084,
+      "speed": 3.3296
+    },
+    {
+      "name": "wave_goodbye_01",
+      "keys": 199,
+      "duration": 6.6,
+      "loopDeviation": 0.0,
+      "faceMm": 0.2,
+      "groundMinMm": 0.07,
+      "groundMaxMm": 0.66,
+      "poseMaxM": 1.7885,
+      "speed": 0.0
+    }
+  ]
+}

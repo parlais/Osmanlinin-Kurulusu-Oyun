@@ -1,0 +1,72 @@
+{
+  "file": "K34-Tam.glb",
+  "bytes": 120588440,
+  "sha256": "465cd5b8a195593845fbb6443859bba135983642609df8fc15fab56760a8d1ab",
+  "gltf": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "issues": []
+  },
+  "height": 1.8,
+  "triangles": 4953162,
+  "joints": 92,
+  "eyes": [
+    0.00435293988468647,
+    1.6349825266877533,
+    0.11444715813323131
+  ],
+  "images": [
+    4096,
+    8192,
+    4096
+  ],
+  "clips": [
+    {
+      "name": "idle",
+      "keys": 461,
+      "duration": 15.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.16,
+      "groundMinMm": -0.031,
+      "groundMaxMm": 0.69,
+      "poseMaxM": 1.8002,
+      "speed": 0.0
+    },
+    {
+      "name": "walk",
+      "keys": 71,
+      "duration": 2.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.04,
+      "groundMinMm": -0.041,
+      "groundMaxMm": 1.49,
+      "poseMaxM": 1.799,
+      "speed": 1.0733
+    },
+    {
+      "name": "run",
+      "keys": 39,
+      "duration": 1.26667,
+      "loopDeviation": 0.0,
+      "faceMm": 0.16,
+      "groundMinMm": -0.221,
+      "groundMaxMm": 58.55,
+      "poseMaxM": 1.6995,
+      "speed": 3.0745
+    },
+    {
+      "name": "greet_02",
+      "keys": 169,
+      "duration": 5.6,
+      "loopDeviation": 0.0,
+      "faceMm": 0.27,
+      "groundMinMm": -0.157,
+      "groundMaxMm": 0.87,
+      "poseMaxM": 1.9023,
+      "speed": 0.0
+    }
+  ],
+  "animatedSource": "d6db7661a4319a4842d5cf508fd3fddb76e23103fb2a19572233dc7cddd901f8",
+  "studioSource": "3f8ebbdd0a6cc113edc919bf20d56eeb5840cbbecca1d96077f0ea991b317f56"
+}

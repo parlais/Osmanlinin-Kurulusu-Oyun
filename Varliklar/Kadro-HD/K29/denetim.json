@@ -1,0 +1,70 @@
+{
+  "file": "K29.glb",
+  "bytes": 23733160,
+  "sha256": "e7d0c819a9e6f134400442fa7e0086e7c1481ebcbcc966a38da6ec170a05de7a",
+  "gltf": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "issues": []
+  },
+  "height": 1.71,
+  "triangles": 264992,
+  "joints": 92,
+  "eyes": [
+    0.0002539350056648161,
+    1.5441487589471343,
+    0.1113520900562582
+  ],
+  "images": [
+    4096,
+    8192,
+    4096
+  ],
+  "clips": [
+    {
+      "name": "idle",
+      "keys": 461,
+      "duration": 15.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.08,
+      "groundMinMm": -0.0,
+      "groundMaxMm": 0.09,
+      "poseMaxM": 1.7129,
+      "speed": 0.0
+    },
+    {
+      "name": "walk",
+      "keys": 71,
+      "duration": 2.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.02,
+      "groundMinMm": -0.0,
+      "groundMaxMm": 1.87,
+      "poseMaxM": 1.7105,
+      "speed": 1.0645
+    },
+    {
+      "name": "run",
+      "keys": 39,
+      "duration": 1.26667,
+      "loopDeviation": 0.0,
+      "faceMm": 0.07,
+      "groundMinMm": 0.031,
+      "groundMaxMm": 65.0,
+      "poseMaxM": 1.6449,
+      "speed": 2.8368
+    },
+    {
+      "name": "agree",
+      "keys": 121,
+      "duration": 4.0,
+      "loopDeviation": 0.0,
+      "faceMm": 0.13,
+      "groundMinMm": 0.164,
+      "groundMaxMm": 0.2,
+      "poseMaxM": 1.7108,
+      "speed": 0.0
+    }
+  ]
+}

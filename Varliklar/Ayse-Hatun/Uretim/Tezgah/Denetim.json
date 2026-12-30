@@ -1,0 +1,449 @@
+{
+  "body_sha256": "c9417a20fb917210df2868746c4fd7cf8b19155c474c09402acfee29a278316a",
+  "normalized_sha256": {
+    "kese": "de62130dbac1760c969751dc8f3b0f3310002810ce6368b110cf3e1f52f015b0",
+    "kumas": "25b124778bbe33ec7ad8e9137789a6d275650f24476e8201199beea58cf2f0e2"
+  },
+  "sergi": {
+    "angles": {
+      "R_Upperarm": 6.48,
+      "R_Forearm": 89.54,
+      "R_Hand": 28.73,
+      "L_Upperarm": 11.16,
+      "L_Forearm": 18.41,
+      "R_Thumb1": 3.0,
+      "R_Thumb3": -4.0,
+      "R_Thumb1_spread": 1.0,
+      "R_Index1": 25.0,
+      "R_Index2": 40.0,
+      "R_Index3": 14.0,
+      "R_Index1_spread": 6.0,
+      "R_Mid1": 28.0,
+      "R_Mid2": 40.0,
+      "R_Mid3": 15.0,
+      "R_Mid1_spread": -1.0,
+      "R_Ring1": 28.0,
+      "R_Ring2": 38.0,
+      "R_Ring3": 15.0,
+      "R_Ring1_spread": -4.0,
+      "R_Pinky1": 24.0,
+      "R_Pinky2": 29.0,
+      "R_Pinky3": 16.0,
+      "R_Pinky1_spread": -8.0
+    },
+    "joints": {
+      "R_Upperarm": [
+        -0.166374,
+        1.288375,
+        -0.016185
+      ],
+      "R_Forearm": [
+        -0.289092,
+        1.076959,
+        -0.036597
+      ],
+      "R_Hand": [
+        -0.224518,
+        1.044803,
+        0.214118
+      ],
+      "R_Mid1": [
+        -0.158681,
+        1.03553,
+        0.277173
+      ],
+      "Waist": [
+        0.003236,
+        0.968726,
+        0.022956
+      ],
+      "L_Forearm": [
+        0.248471,
+        1.047485,
+        -0.024641
+      ],
+      "L_Hand": [
+        0.260007,
+        0.801375,
+        0.044064
+      ]
+    },
+    "hand": {
+      "vertices": 63,
+      "max_mm": 1.4525
+    },
+    "sleeves": {
+      "R": {
+        "vertices": 404,
+        "max_mm": 4.1502
+      },
+      "L": {
+        "vertices": 91,
+        "max_mm": 0.3107
+      }
+    },
+    "seam_mm": {
+      "R_Upperarm": 0.289
+    },
+    "accessories": [
+      {
+        "name": "K31_Kese",
+        "bone": "Waist",
+        "index": 3,
+        "attachment": [
+          0.083,
+          1.005,
+          0.131
+        ],
+        "track": null,
+        "dimensions": [
+          0.118,
+          0.22619,
+          0.06429
+        ],
+        "sha256": "3b5ecbf9c203d3d68aabb2884dac5b56af7e8d16dc24d068bc61f1e346b5227b"
+      },
+      {
+        "name": "K31_Kumas",
+        "bone": "R_Forearm",
+        "index": 6,
+        "attachment": [
+          -0.23867849514557427,
+          1.0535240392879366,
+          0.123054447569713
+        ],
+        "track": null,
+        "dimensions": [
+          0.20099,
+          0.41677,
+          0.25454
+        ],
+        "sha256": "119f3aba7a263bf09def2b1fe93f6ee4834ca57fe47741b65dfa79d681bd874b"
+      }
+    ],
+    "maxGrowthMM": 7.274,
+    "maxShrinkMM": 6.923,
+    "bytes": 48154124,
+    "sha256": "3439dfea265ad6920b1ae67a9fb476884e9cd5a5c09faa5a4cd8eb4d8a999cc4",
+    "validator": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "details": []
+    },
+    "triangles": [
+      265068,
+      62022,
+      91130
+    ],
+    "joint_count": 0,
+    "textures_preserved": 9,
+    "pairs": {
+      "body_lower_purse": {
+        "margin_mm": 3.0,
+        "pairs": 0,
+        "minimum_mm": 0.69005
+      },
+      "R_arm_self": {
+        "faces": 22710,
+        "box_pairs": 9344,
+        "pairs": 0
+      },
+      "L_arm_self": {
+        "faces": 22989,
+        "box_pairs": 9741,
+        "pairs": 0
+      },
+      "body_whole_purse": {
+        "margin_mm": 1.0,
+        "pairs": 433,
+        "minimum_mm": 0.0
+      },
+      "body_cloth": {
+        "margin_mm": 2.0,
+        "pairs": 0,
+        "minimum_mm": 0.0778,
+        "nearest_face_center_mm": [
+          -263.27,
+          1083.36,
+          188.91
+        ]
+      },
+      "purse_cloth": {
+        "margin_mm": 2.0,
+        "pairs": 0,
+        "minimum_mm": null
+      }
+    },
+    "cloth_edges": {
+      "edges": 136695,
+      "unpaired": 0,
+      "unbalanced": 0
+    },
+    "intervals": {
+      "kese": {
+        "step_mm": 1.0,
+        "median_cm3": 1.62,
+        "samples": [
+          {
+            "axis": "X",
+            "volume_cm3": 1.62,
+            "max_mm": 17.426,
+            "max_at_mm": [
+              80.72,
+              1009.05,
+              127.09
+            ],
+            "gap_mm": -21.779,
+            "bad_body": 1,
+            "bad_prop": 0,
+            "rays": 18792
+          },
+          {
+            "axis": "Y",
+            "volume_cm3": 1.619,
+            "max_mm": 17.074,
+            "max_at_mm": [
+              75.61,
+              1006.8,
+              129.09
+            ],
+            "gap_mm": -65.936,
+            "bad_body": 0,
+            "bad_prop": 0,
+            "rays": 10614
+          },
+          {
+            "axis": "Z",
+            "volume_cm3": 1.6238,
+            "max_mm": 5.864,
+            "max_at_mm": [
+              75.61,
+              1000.05,
+              131.01
+            ],
+            "gap_mm": -14.25,
+            "bad_body": 0,
+            "bad_prop": 1,
+            "rays": 26352
+          }
+        ]
+      },
+      "kumas": {
+        "step_mm": 1.0,
+        "median_cm3": 0.0,
+        "samples": [
+          {
+            "axis": "X",
+            "volume_cm3": 0.0,
+            "max_mm": 0.0,
+            "max_at_mm": null,
+            "gap_mm": 0.15,
+            "bad_body": 2,
+            "bad_prop": 0,
+            "rays": 77330
+          },
+          {
+            "axis": "Y",
+            "volume_cm3": 0.0,
+            "max_mm": 0.0,
+            "max_at_mm": null,
+            "gap_mm": 0.117,
+            "bad_body": 3,
+            "bad_prop": 0,
+            "rays": 53095
+          },
+          {
+            "axis": "Z",
+            "volume_cm3": 0.0,
+            "max_mm": 0.0,
+            "max_at_mm": null,
+            "gap_mm": 0.326,
+            "bad_body": 2,
+            "bad_prop": 1,
+            "rays": 119966
+          }
+        ]
+      },
+      "birlikte": {
+        "step_mm": 1.0,
+        "median_cm3": 0.0,
+        "samples": [
+          {
+            "axis": "X",
+            "volume_cm3": 0.0,
+            "max_mm": 0.0,
+            "max_at_mm": null,
+            "gap_mm": 179.616,
+            "bad_body": 0,
+            "bad_prop": 0,
+            "rays": 18792
+          },
+          {
+            "axis": "Y",
+            "volume_cm3": 0.0,
+            "max_mm": 0.0,
+            "max_at_mm": null,
+            "gap_mm": null,
+            "bad_body": 0,
+            "bad_prop": 0,
+            "rays": 10614
+          },
+          {
+            "axis": "Z",
+            "volume_cm3": 0.0,
+            "max_mm": 0.0,
+            "max_at_mm": null,
+            "gap_mm": null,
+            "bad_body": 0,
+            "bad_prop": 1,
+            "rays": 26352
+          }
+        ]
+      }
+    }
+  },
+  "hareket": {
+    "accessories": [
+      {
+        "name": "K31_Kese",
+        "bone": "Waist",
+        "index": 94,
+        "attachment": [
+          0.052,
+          1.005,
+          0.147
+        ],
+        "track": {
+          "face": [
+            90923,
+            90920,
+            90922
+          ],
+          "weights": [
+            0.6542838463702,
+            0.2868293548348889,
+            0.0588867987949111
+          ],
+          "gapMM": 0.203,
+          "maxShiftMM": 0.0
+        },
+        "dimensions": [
+          0.091,
+          0.17443,
+          0.04958
+        ],
+        "sha256": "3b5ecbf9c203d3d68aabb2884dac5b56af7e8d16dc24d068bc61f1e346b5227b"
+      }
+    ],
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "greet_01"
+    ],
+    "samples": 677,
+    "sha256": "6a299a4558a912ad5e185408064f0480e310f15c4b52542e4740f747ad68d2b9",
+    "bytes": 37942904,
+    "validator": {
+      "numErrors": 0,
+      "numWarnings": 0,
+      "numInfos": 0,
+      "numHints": 0,
+      "details": []
+    },
+    "triangles": [
+      265068,
+      62022
+    ],
+    "joint_count": 92,
+    "textures_preserved": 6,
+    "bind_pairs": {
+      "body_lower_purse": {
+        "margin_mm": 3.0,
+        "pairs": 0,
+        "minimum_mm": 0.69459
+      }
+    },
+    "body_binary_preserved": true,
+    "intervals": {
+      "beam_spacing_mm": 1.5,
+      "beam_count": 3655,
+      "bad_prop": 1,
+      "dimensions_mm": [
+        91.0,
+        174.4,
+        49.6
+      ],
+      "trim_top_pct": 25.0,
+      "anchor_mm": [
+        52.0,
+        1005.0,
+        147.0
+      ],
+      "clips": {
+        "bind": {
+          "keys": 1,
+          "max_gap_mm": 0.2,
+          "max_slide_mm": 0.0,
+          "samples": 1,
+          "deep_area_pct": 0.0,
+          "depth_mm": 0.0,
+          "hook_depth_mm": 8.06,
+          "deepest_xy_mm": null,
+          "max_odd_rays": 13,
+          "deepest_t": null
+        },
+        "idle": {
+          "keys": 461,
+          "max_gap_mm": 0.2,
+          "max_slide_mm": 0.0,
+          "samples": 461,
+          "deep_area_pct": 0.0,
+          "depth_mm": 0.0,
+          "hook_depth_mm": 8.06,
+          "deepest_xy_mm": null,
+          "max_odd_rays": 14,
+          "deepest_t": null
+        },
+        "walk": {
+          "keys": 71,
+          "max_gap_mm": 0.2,
+          "max_slide_mm": 0.0,
+          "samples": 71,
+          "deep_area_pct": 0.0,
+          "depth_mm": 0.0,
+          "hook_depth_mm": 8.06,
+          "deepest_xy_mm": null,
+          "max_odd_rays": 14,
+          "deepest_t": null
+        },
+        "run": {
+          "keys": 39,
+          "max_gap_mm": 0.2,
+          "max_slide_mm": 0.0,
+          "samples": 39,
+          "deep_area_pct": 0.0,
+          "depth_mm": 0.0,
+          "hook_depth_mm": 8.06,
+          "deepest_xy_mm": null,
+          "max_odd_rays": 25,
+          "deepest_t": null
+        },
+        "greet_01": {
+          "keys": 106,
+          "max_gap_mm": 0.2,
+          "max_slide_mm": 0.0,
+          "samples": 106,
+          "deep_area_pct": 0.0,
+          "depth_mm": 0.0,
+          "hook_depth_mm": 8.06,
+          "deepest_xy_mm": null,
+          "max_odd_rays": 14,
+          "deepest_t": null
+        }
+      }
+    }
+  }
+}

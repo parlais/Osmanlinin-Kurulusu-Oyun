@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#123e37">
+<link rel="icon" href="data:,">
+<title>Karakterlerin yerleri · Beylikten Cihana</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<symbol id="star" viewBox="0 0 48 48"><path d="M24 2 30.4 8.4H39.6V17.6L46 24 39.6 30.4V39.6H30.4L24 46 17.6 39.6H8.4V30.4L2 24 8.4 17.6V8.4H17.6Z"/><rect x="13" y="13" width="22" height="22" transform="rotate(45 24 24)"/><path d="M24 18v12m-6-6h12"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+<symbol id="launch" viewBox="0 0 24 24"><path d="M8 4h12v12M20 4 4 20"/></symbol>
+<symbol id="find" viewBox="0 0 24 24"><circle cx="10" cy="10" r="6.9"/><path d="m15 15 6 6"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 22s8-7 8-12a8 8 0 1 0-16 0c0 5 8 12 8 12Z"/><circle cx="12" cy="10" r="2.75"/></symbol>
+</svg>
+<header><div class="top"><div class="brand"><svg><use href="#star"/></svg>Beylikten Cihana</div><span>Yerleşim planı</span><a href="Kadro.html">3B kadro <svg><use href="#launch"/></svg></a></div></header>
+<main>
+ <aside>
+   <h1>Karakterler</h1>
+   <p id="total"></p>
+   <label class="input"><svg><use href="#find"/></svg><input id="findPerson" aria-label="Karakter, meslek veya yer ara" type="search" placeholder="Karakter, meslek veya yer"></label>
+   <div id="list" role="group" aria-label="Karakter seç"></div>
+   <div id="empty" hidden>Eşleşen karakter yok. <button id="clear">Temizle</button></div>
+ </aside>
+ <article>
+   <section class="title">
+     <div class="portrait" id="portrait"></div>
+     <div class="who"><div id="tag" class="tag"></div><h2 id="who"></h2><p id="story"></p></div>
+     <div class="actions"><a id="face" href="#">Yüzler</a><a id="move" href="#">Hareketler <svg><use href="#launch"/></svg></a></div>
+   </section>
+   <div class="both">
+   <section class="map">
+     <div class="subtitle">
+       <div><div class="tag" id="mission"></div><h3 id="scene"></h3></div>
+       <div class="step"><button id="prev" aria-label="Önceki sahne" title="Önceki sahne"><svg><use href="#left"/></svg></button><span id="count"></span><button id="next" aria-label="Sonraki sahne" title="Sonraki sahne"><svg><use href="#right"/></svg></button></div>
+     </div>
+     <div class="paper">
+       <svg role="img" aria-label="Oyun sahnesi" id="map" viewBox="-32 -26 64 52"></svg>
+       <div class="north" aria-hidden="true">K<span>↑</span></div>
+       <div class="scale" aria-hidden="true">5 m</div>
+       <div id="tip" role="status" hidden></div>
+     </div>
+     <div class="legend"><span><i></i>Seçili konum</span><span><i></i>Diğer kişiler</span><span><i></i>Yapı</span><span><i></i>Su</span></div>
+   </section>
+   <section class="info">
+     <label for="locations">Oyun sahnesi</label>
+     <select id="locations"></select>
+     <div id="period"></div><p id="date"></p>
+     <p id="missionName"></p>
+     <div id="copies" hidden><label for="copy">Sahnedeki konum</label><select id="copy"></select></div>
+     <div class="place"><svg><use href="#pin"/></svg><strong id="area"></strong></div>
+     <p id="point"></p>
+     <a id="city" href="#" hidden>3B sahneyi aç <svg><use href="#launch"/></svg></a>
+     <h4>Yakınında</h4><ol id="near"></ol>
+     <h4 id="othersTitle">Aynı sahnede</h4><div id="others"></div>
+   </section>
+   </div>
+   <footer>Bu plan oyundaki görev sahnesini gösterir. Noktalar kişilerin başlangıç yerini, dikdörtgenler döneme göre seçilen yapıların yaklaşık alanını belirtir. Uzaklıklar, karakterden yapı ve eşya merkezlerine kuş uçuşu ölçülür. <a href="Yerlesim.json" download>Konumları indir</a></footer>
+ </article>
+</main>
+<script type="application/json" id="positions">@@DATA@@</script>
+<script>@@JS@@</script></body></html>

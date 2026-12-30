@@ -1,0 +1,90 @@
+{
+  "config": {
+    "id": "kemal-reis-hd",
+    "name": "Kemal Reis",
+    "eyes": [
+      79.707,
+      89.4181,
+      119.9873,
+      89.0289
+    ],
+    "robe": true,
+    "drape": true,
+    "boot": 0.211,
+    "ankle": 0.179,
+    "smooth": 26,
+    "spread": 3.53,
+    "finger": 0.6,
+    "leg": {
+      "walk": 0.967,
+      "run": 0.791
+    },
+    "width": 0.241,
+    "belt": [
+      0.549,
+      0.63
+    ],
+    "margin": 0.925,
+    "clearance": 0.017,
+    "sleeve": 0.593,
+    "full_sole": true,
+    "stand": {
+      "clip": "wave_goodbye_02",
+      "torso": true,
+      "seconds": [
+        0.36,
+        1.17,
+        4.8,
+        5.68
+      ]
+    },
+    "keep_fingers": true,
+    "protect_arm": true,
+    "finger_bend": {
+      "R": {
+        "all": {
+          "scale": 1.0
+        }
+      },
+      "L": {
+        "all": {
+          "scale": 1.0
+        }
+      }
+    }
+  },
+  "body": {
+    "code": "K24",
+    "name": "Kemal Reis",
+    "id": "kemal-reis",
+    "height": 1.76,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "wave_goodbye_02"
+    ]
+  },
+  "sha256": "efbd08fab168ecce4e07eec83bff013ea38eab233ab6c5d7ebc0c763908d51c8",
+  "triangles": 265000,
+  "joints": 92,
+  "speed": {
+    "idle": 0,
+    "walk": 0.986,
+    "run": 2.9042,
+    "wave_goodbye_02": 0.0
+  },
+  "material": "82f21cc61948fff31f711b9de6fe64eff10d721a033f17ca7db7d699f2250b6b",
+  "proxyMatchMm": [
+    0.0186,
+    0.0586,
+    0.0817
+  ],
+  "bytes": 21957872,
+  "duration": {
+    "idle": 15.33333,
+    "walk": 2.33333,
+    "run": 1.26667,
+    "wave_goodbye_02": 5.9
+  }
+}

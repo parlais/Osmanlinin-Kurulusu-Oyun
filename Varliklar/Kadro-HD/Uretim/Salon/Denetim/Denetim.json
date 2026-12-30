@@ -1,0 +1,2397 @@
+{
+  "kadro": 42,
+  "dinlenmede_bir_mm_ustu": {
+    "K01": [
+      1.5632,
+      -0.0
+    ],
+    "K09": [
+      1.5884,
+      -0.0
+    ],
+    "K12": [
+      2.0052,
+      0.0
+    ],
+    "K24": [
+      1.3174,
+      -0.0
+    ]
+  },
+  "konum": 624,
+  "sahne": 116,
+  "kisi_olmayan_sahneler": [
+    "dogu-kisi",
+    "dogu-yolu",
+    "mora",
+    "sina"
+  ],
+  "kisi_hedefli_gorev": 90,
+  "yakinlik_kaydi": 1872,
+  "klip_anahtari": 35610,
+  "eski_y_sifir_disi": 622,
+  "eski_olcek_araligi": [
+    1.59,
+    1.88
+  ],
+  "iznik_ogrenci_hoca_max_fark_derece": 11.869,
+  "en_az_plan_payi_m": 0.2117,
+  "yayin_hd": [
+    "K01",
+    "K02",
+    "K03",
+    "K04",
+    "K05",
+    "K06",
+    "K07",
+    "K08",
+    "K09",
+    "K10",
+    "K11",
+    "K12",
+    "K13",
+    "K14",
+    "K15",
+    "K16",
+    "K17",
+    "K18",
+    "K19",
+    "K20",
+    "K21",
+    "K22",
+    "K23",
+    "K24",
+    "K25",
+    "K26",
+    "K27",
+    "K28",
+    "K29",
+    "K30",
+    "K31",
+    "K32",
+    "K33",
+    "K34",
+    "K35",
+    "K36",
+    "K37",
+    "K38",
+    "K39",
+    "K40",
+    "K41",
+    "K42"
+  ],
+  "olculen_hd": [
+    "K01",
+    "K02",
+    "K03",
+    "K04",
+    "K05",
+    "K06",
+    "K07",
+    "K08",
+    "K09",
+    "K10",
+    "K11",
+    "K12",
+    "K13",
+    "K14",
+    "K15",
+    "K16",
+    "K17",
+    "K18",
+    "K19",
+    "K20",
+    "K21",
+    "K22",
+    "K23",
+    "K24",
+    "K25",
+    "K26",
+    "K27",
+    "K28",
+    "K29",
+    "K30",
+    "K31",
+    "K32",
+    "K33",
+    "K34",
+    "K35",
+    "K36",
+    "K37",
+    "K38",
+    "K39",
+    "K40",
+    "K41",
+    "K42"
+  ],
+  "olculen_konum": 624,
+  "eski_kod_istisna": {
+    "K32": "Arşiv"
+  },
+  "eski_ornek_donus_farki_derece": {
+    "-90.0": 548,
+    "180": 76
+  },
+  "ornek_matrisi_maks_fark": 8.850097650281441e-07,
+  "duzenlenebilir_glb": true,
+  "yon_sayilari": {
+    "Güneybatı": 67,
+    "Batı": 37,
+    "Güneydoğu": 85,
+    "Doğu": 56,
+    "Güney": 220,
+    "Kuzeybatı": 17,
+    "Kuzey": 92,
+    "Kuzeydoğu": 50
+  },
+  "donem_model_sayisi": 356,
+  "donem_model_sahne": 103,
+  "en_yakin_uc_fark": {
+    "ilk_plan": {
+      "ilk": 16,
+      "uc": 75,
+      "sahne": 39
+    },
+    "yerlesim_sayfasi": {
+      "ilk": 0,
+      "uc": 0,
+      "sahne": 0
+    },
+    "atolye": {
+      "ilk": 0,
+      "uc": 0,
+      "sahne": 0
+    }
+  },
+  "en_buyuk_merkez_kotu_mm": 0.0,
+  "en_buyuk_ayak_kotu_mm": 2.00524,
+  "gorev_206_sonuna_kadar": {
+    "sahne": 18,
+    "konum": 117
+  },
+  "modeller": {
+    "K01": {
+      "boy": 1.86,
+      "boy_hedef": 1.86,
+      "yatay_yaricap": 0.557098,
+      "yatay_mm": [
+        0.0,
+        -0.051
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        1.5632,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 2.2906,
+        "Thigh": 0.0,
+        "Eye": 0.4581
+      },
+      "eklem": 92,
+      "sha256": "50e39befb320d5fe870d91988309e3c10321a0d45d3bfdc6d2d3e7fad24a1501",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.002,
+          "en_yuksek_alt_mm": 0.172,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.161,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 49.14,
+          "iki_ayak_havada_6mm": 14,
+          "zemin_alti_6mm": 0
+        },
+        "standing_relax": {
+          "anahtar": 529,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.19,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K02": {
+      "boy": 1.79,
+      "boy_hedef": 1.79,
+      "yatay_yaricap": 0.537114,
+      "yatay_mm": [
+        0.0,
+        -0.056
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        -0.0,
+        0.1117
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": 0.1517
+      },
+      "eklem": 78,
+      "sha256": "3135d064a8c1c0c4095681f0dbfed6859a42c683d4540a7305af40fb9ea26bce",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.104,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.247,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 52.309,
+          "iki_ayak_havada_6mm": 13,
+          "zemin_alti_6mm": 0
+        },
+        "wait": {
+          "anahtar": 181,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.254,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K03": {
+      "boy": 1.77,
+      "boy_hedef": 1.77,
+      "yatay_yaricap": 0.519095,
+      "yatay_mm": [
+        -0.055,
+        0.021
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        0.2211,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": 0.0898
+      },
+      "eklem": 92,
+      "sha256": "55b218b28fe8a9e46348ecafd8aa1d421a7b65e0cb6b42b07e5bd2e6c1148cba",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.094,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.566,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 47.35,
+          "iki_ayak_havada_6mm": 13,
+          "zemin_alti_6mm": 0
+        },
+        "look_around": {
+          "anahtar": 469,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.355,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K04": {
+      "boy": 1.76,
+      "boy_hedef": 1.76,
+      "yatay_yaricap": 0.547199,
+      "yatay_mm": [
+        0.0,
+        -0.103
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        0.0548,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": -0.8451
+      },
+      "eklem": 78,
+      "sha256": "37b6caa7f27aecf2b1cfec94828bd4753be433937808e5395efc9da262e366d6",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.103,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.132,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 54.267,
+          "iki_ayak_havada_6mm": 16,
+          "zemin_alti_6mm": 0
+        },
+        "wave_goodbye_01": {
+          "anahtar": 199,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.51,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K05": {
+      "boy": 1.62,
+      "boy_hedef": 1.62,
+      "yatay_yaricap": 0.511375,
+      "yatay_mm": [
+        0.126,
+        0.038
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        0.0504,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": -0.2177
+      },
+      "eklem": 92,
+      "sha256": "cb0e7aab321ceeff0b62d4ba321796cbfa56e3a4275aee618290d9dbbac44826",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.085,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.125,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 50.933,
+          "iki_ayak_havada_6mm": 16,
+          "zemin_alti_6mm": 0
+        },
+        "look_around": {
+          "anahtar": 469,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.206,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K06": {
+      "boy": 1.75,
+      "boy_hedef": 1.75,
+      "yatay_yaricap": 0.521722,
+      "yatay_mm": [
+        0.027,
+        -0.02
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.0,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": -0.2147
+      },
+      "eklem": 92,
+      "sha256": "5275da8728c74a5b56ab9e9f02aff7b8796121850714334b774a6c9f66c93fc9",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.07,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.975,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 65.222,
+          "iki_ayak_havada_6mm": 18,
+          "zemin_alti_6mm": 0
+        },
+        "agree": {
+          "anahtar": 121,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.034,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K07": {
+      "boy": 1.76,
+      "boy_hedef": 1.76,
+      "yatay_yaricap": 0.544695,
+      "yatay_mm": [
+        -0.027,
+        -0.082
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.0,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -1.0809,
+        "Thigh": -0.0,
+        "Eye": 0.198
+      },
+      "eklem": 92,
+      "sha256": "90797633670ed239d512d1e84770980d8060cac2fc39717f2d8bb42d683e7949",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.093,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.763,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 58.3,
+          "iki_ayak_havada_6mm": 17,
+          "zemin_alti_6mm": 0
+        },
+        "look_around": {
+          "anahtar": 469,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.088,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K08": {
+      "boy": 1.84,
+      "boy_hedef": 1.84,
+      "yatay_yaricap": 0.574025,
+      "yatay_mm": [
+        0.0,
+        -0.014
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        0.0,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": -0.0,
+        "Eye": 0.434
+      },
+      "eklem": 92,
+      "sha256": "7a2c25eb7874afb9d94eaf1b961cb58600b883cf2cd5154c50ca5b821dec9bc2",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.239,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.903,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 46.167,
+          "iki_ayak_havada_6mm": 12,
+          "zemin_alti_6mm": 0
+        },
+        "agree": {
+          "anahtar": 121,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.056,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K09": {
+      "boy": 1.82,
+      "boy_hedef": 1.82,
+      "yatay_yaricap": 0.537212,
+      "yatay_mm": [
+        -0.0,
+        -0.014
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        1.5884,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": -0.0,
+        "Eye": 0.4997
+      },
+      "eklem": 92,
+      "sha256": "3237f7c575acbe8491a94017c2c04a1c00a8ab2b9c101ac053aaccfdeb882c4f",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.15,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.28,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 62.82,
+          "iki_ayak_havada_6mm": 17,
+          "zemin_alti_6mm": 0
+        },
+        "standing_relax": {
+          "anahtar": 529,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.138,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K10": {
+      "boy": 1.65,
+      "boy_hedef": 1.65,
+      "yatay_yaricap": 0.478448,
+      "yatay_mm": [
+        -0.128,
+        0.0
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.0,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": 0.0,
+        "Eye": -0.0487
+      },
+      "eklem": 92,
+      "sha256": "f3cc4c3b29bcf55d65b351d8e01aa084999eeda87fed79bf6cf0050478c21a64",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.079,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.552,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 62.028,
+          "iki_ayak_havada_6mm": 19,
+          "zemin_alti_6mm": 0
+        },
+        "bow": {
+          "anahtar": 181,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.108,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K11": {
+      "boy": 1.78,
+      "boy_hedef": 1.78,
+      "yatay_yaricap": 0.563327,
+      "yatay_mm": [
+        -0.055,
+        0.0
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.0554,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": -0.0,
+        "Eye": -0.2313
+      },
+      "eklem": 92,
+      "sha256": "42be043c88fbca9d6e3809d8dae95815ac32b250abf301785d8bfd231021dba5",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.103,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.567,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 61.833,
+          "iki_ayak_havada_6mm": 18,
+          "zemin_alti_6mm": 0
+        },
+        "agree": {
+          "anahtar": 121,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.03,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K12": {
+      "boy": 1.84,
+      "boy_hedef": 1.84,
+      "yatay_yaricap": 0.552869,
+      "yatay_mm": [
+        -0.0,
+        -0.093
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        2.0052,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": 0.0,
+        "Eye": 0.5581
+      },
+      "eklem": 92,
+      "sha256": "33568ef75efcb22580dbd194ddfa981a37aedfbec4cfef87e56b04c35eaa830d",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.124,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.702,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 58.244,
+          "iki_ayak_havada_6mm": 15,
+          "zemin_alti_6mm": 0
+        },
+        "greet_03": {
+          "anahtar": 274,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.301,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K13": {
+      "boy": 1.83,
+      "boy_hedef": 1.83,
+      "yatay_yaricap": 0.53723,
+      "yatay_mm": [
+        0.0,
+        -0.028
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.0,
+        0.1709
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": -0.0,
+        "Eye": 2.9012
+      },
+      "eklem": 92,
+      "sha256": "2f4f04cb4ed0cb753c2852ef6a5f282a4adfd8f138ed9b7511fa997e4d1d0b6e",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.09,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.369,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 69.54,
+          "iki_ayak_havada_6mm": 23,
+          "zemin_alti_6mm": 0
+        },
+        "look_around": {
+          "anahtar": 469,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.147,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K14": {
+      "boy": 1.76,
+      "boy_hedef": 1.76,
+      "yatay_yaricap": 0.545889,
+      "yatay_mm": [
+        -0.055,
+        -0.055
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        -0.0,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": 0.0,
+        "Eye": -0.1694
+      },
+      "eklem": 92,
+      "sha256": "78ee2100c9156b7b8cce6c19778515c385c958bdf429b9bf3b651b53bcd4b221",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.335,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.229,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 60.73,
+          "iki_ayak_havada_6mm": 15,
+          "zemin_alti_6mm": 0
+        },
+        "wait": {
+          "anahtar": 181,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.354,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K15": {
+      "boy": 1.82,
+      "boy_hedef": 1.82,
+      "yatay_yaricap": 0.554159,
+      "yatay_mm": [
+        -0.028,
+        -0.042
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        0.17,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": -0.0728
+      },
+      "eklem": 92,
+      "sha256": "3e4affb4b5f2fd91ee7da795e7046eb1b15af9fc285743ce4b488c1926f5c4a8",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.129,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.898,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 57.659,
+          "iki_ayak_havada_6mm": 14,
+          "zemin_alti_6mm": 0
+        },
+        "standing_relax": {
+          "anahtar": 529,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.15,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K16": {
+      "boy": 1.83,
+      "boy_hedef": 1.83,
+      "yatay_yaricap": 0.552988,
+      "yatay_mm": [
+        0.085,
+        -0.014
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.0,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": 0.0,
+        "Eye": -0.0565
+      },
+      "eklem": 92,
+      "sha256": "4e0d54c8bad481b7d2fd61fc4dc995488b4de78f419305fe7c9a25e0a58d7bcb",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.101,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 2.045,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.016,
+          "en_yuksek_alt_mm": 53.484,
+          "iki_ayak_havada_6mm": 17,
+          "zemin_alti_6mm": 0
+        },
+        "bow": {
+          "anahtar": 181,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.119,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K17": {
+      "boy": 1.77,
+      "boy_hedef": 1.77,
+      "yatay_yaricap": 0.497771,
+      "yatay_mm": [
+        0.055,
+        -0.103
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        0.0,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": -0.0,
+        "Eye": -0.4249
+      },
+      "eklem": 92,
+      "sha256": "386be3b2ec4725b0b5a3a553b26e11c051c01334f742fa76babc4111ae747086",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.088,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 2.014,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 61.674,
+          "iki_ayak_havada_6mm": 18,
+          "zemin_alti_6mm": 0
+        },
+        "agree": {
+          "anahtar": 121,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.035,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K18": {
+      "boy": 1.75,
+      "boy_hedef": 1.75,
+      "yatay_yaricap": 0.541817,
+      "yatay_mm": [
+        0.082,
+        0.007
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        -0.0,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": -0.0,
+        "Eye": 0.0183
+      },
+      "eklem": 92,
+      "sha256": "57cb7a9208e3f9b13d5f247174e69aacee7b3972e3036b191ba21038e96c5e25",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.088,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.107,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 58.846,
+          "iki_ayak_havada_6mm": 18,
+          "zemin_alti_6mm": 0
+        },
+        "look_around": {
+          "anahtar": 469,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.132,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K19": {
+      "boy": 1.85,
+      "boy_hedef": 1.85,
+      "yatay_yaricap": 0.529873,
+      "yatay_mm": [
+        -0.144,
+        -0.022
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        0.2305,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": 0.0,
+        "Eye": -0.285
+      },
+      "eklem": 92,
+      "sha256": "210632b255fe8143a26402cbfd9884c40f0e491a03609a870c12946a5f4665a4",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.117,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.446,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.016,
+          "en_yuksek_alt_mm": 54.612,
+          "iki_ayak_havada_6mm": 14,
+          "zemin_alti_6mm": 0
+        },
+        "standing_relax": {
+          "anahtar": 529,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.223,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K20": {
+      "boy": 1.84,
+      "boy_hedef": 1.84,
+      "yatay_yaricap": 0.557451,
+      "yatay_mm": [
+        0.144,
+        0.057
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        0.0,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": 0.5862
+      },
+      "eklem": 92,
+      "sha256": "019f8d4419a4eb3c61a9c32367962972bf5958e20bcc863d7562e6df901daa02",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.178,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.727,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 69.135,
+          "iki_ayak_havada_6mm": 20,
+          "zemin_alti_6mm": 0
+        },
+        "agree": {
+          "anahtar": 121,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.054,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K21": {
+      "boy": 1.87,
+      "boy_hedef": 1.87,
+      "yatay_yaricap": 0.58692,
+      "yatay_mm": [
+        -0.029,
+        -0.0
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.0583,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": -0.0,
+        "Eye": 0.0098
+      },
+      "eklem": 92,
+      "sha256": "ff96cbfe02042b22fa69f212a984b465fc8de32dc3fa26837396b10b56ebe788",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.073,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.645,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 57.238,
+          "iki_ayak_havada_6mm": 14,
+          "zemin_alti_6mm": 0
+        },
+        "greet_04": {
+          "anahtar": 85,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.439,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K22": {
+      "boy": 1.75,
+      "boy_hedef": 1.75,
+      "yatay_yaricap": 0.513644,
+      "yatay_mm": [
+        0.163,
+        -0.02
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        -0.0,
+        0.7078
+      ],
+      "yon_derece": {
+        "Upperarm": 1.1017,
+        "Thigh": 1.7899,
+        "Eye": 0.634
+      },
+      "eklem": 92,
+      "sha256": "90f1698029760e667e3e8bc777bcf3dceaa0e1fb269abc4acfb7b77fa90de344",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.133,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 2.136,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.015,
+          "en_yuksek_alt_mm": 63.856,
+          "iki_ayak_havada_6mm": 18,
+          "zemin_alti_6mm": 0
+        },
+        "look_around": {
+          "anahtar": 469,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.337,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K23": {
+      "boy": 1.87,
+      "boy_hedef": 1.87,
+      "yatay_yaricap": 0.551095,
+      "yatay_mm": [
+        -0.058,
+        -0.036
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.4073,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0002,
+        "Thigh": -0.0002,
+        "Eye": 0.5105
+      },
+      "eklem": 92,
+      "sha256": "c1ced99c61de9cdccb56ce0726c50219db7fdfa090a731417ba0c836cedb3b30",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.146,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.01,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": 0.0,
+          "en_yuksek_alt_mm": 62.134,
+          "iki_ayak_havada_6mm": 18,
+          "zemin_alti_6mm": 0
+        },
+        "wait": {
+          "anahtar": 181,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.333,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K24": {
+      "boy": 1.76,
+      "boy_hedef": 1.76,
+      "yatay_yaricap": 0.545264,
+      "yatay_mm": [
+        0.082,
+        -0.075
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        1.3174,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": -0.5282
+      },
+      "eklem": 92,
+      "sha256": "efbd08fab168ecce4e07eec83bff013ea38eab233ab6c5d7ebc0c763908d51c8",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.094,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.435,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 52.451,
+          "iki_ayak_havada_6mm": 14,
+          "zemin_alti_6mm": 0
+        },
+        "wave_goodbye_02": {
+          "anahtar": 178,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.295,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K25": {
+      "boy": 1.78,
+      "boy_hedef": 1.78,
+      "yatay_yaricap": 0.530652,
+      "yatay_mm": [
+        -0.028,
+        -0.0
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.1111,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0001,
+        "Thigh": -0.0,
+        "Eye": 1.0825
+      },
+      "eklem": 92,
+      "sha256": "62b969f8fa9ca2b35d8a5e510e600165f00157a5accb2f6f29608f2391156ca4",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.097,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.465,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 62.551,
+          "iki_ayak_havada_6mm": 18,
+          "zemin_alti_6mm": 0
+        },
+        "look_around": {
+          "anahtar": 469,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.184,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K26": {
+      "boy": 1.86,
+      "boy_hedef": 1.86,
+      "yatay_yaricap": 0.557933,
+      "yatay_mm": [
+        -0.058,
+        0.014
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.0,
+        0.6369
+      ],
+      "yon_derece": {
+        "Upperarm": -1.2189,
+        "Thigh": 0.0,
+        "Eye": 0.196
+      },
+      "eklem": 92,
+      "sha256": "7c4b42928eac3cb829bce5d477f6a39bbb5a40b316eaf31aebe76af84d005dee",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.153,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.598,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 53.95,
+          "iki_ayak_havada_6mm": 14,
+          "zemin_alti_6mm": 0
+        },
+        "greet_02": {
+          "anahtar": 169,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.561,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K27": {
+      "boy": 1.84,
+      "boy_hedef": 1.84,
+      "yatay_yaricap": 0.557629,
+      "yatay_mm": [
+        0.0,
+        -0.036
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        -0.0,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": 0.1245
+      },
+      "eklem": 92,
+      "sha256": "34d201d56e57df77b10bb6de1fcdf0162652161b4dd5f870c89ef5faebe1d4af",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.077,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.803,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 63.774,
+          "iki_ayak_havada_6mm": 17,
+          "zemin_alti_6mm": 0
+        },
+        "bow": {
+          "anahtar": 181,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.112,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K28": {
+      "boy": 1.88,
+      "boy_hedef": 1.88,
+      "yatay_yaricap": 0.581923,
+      "yatay_mm": [
+        -0.059,
+        0.029
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        0.0,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": -0.0469
+      },
+      "eklem": 92,
+      "sha256": "bf5c95867684150c258772e4989932f65272bd8d5cf656064fe64098a66554a8",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.206,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.886,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 58.457,
+          "iki_ayak_havada_6mm": 14,
+          "zemin_alti_6mm": 0
+        },
+        "agree": {
+          "anahtar": 121,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.055,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K29": {
+      "boy": 1.71,
+      "boy_hedef": 1.71,
+      "yatay_yaricap": 0.443184,
+      "yatay_mm": [
+        0.027,
+        0.0
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.1066,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": 0.0896
+      },
+      "eklem": 92,
+      "sha256": "e7d0c819a9e6f134400442fa7e0086e7c1481ebcbcc966a38da6ec170a05de7a",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.087,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.851,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 64.98,
+          "iki_ayak_havada_6mm": 21,
+          "zemin_alti_6mm": 0
+        },
+        "agree": {
+          "anahtar": 121,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.034,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K30": {
+      "boy": 1.76,
+      "boy_hedef": 1.76,
+      "yatay_yaricap": 0.523672,
+      "yatay_mm": [
+        -0.0,
+        -0.069
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.0,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": 0.0,
+        "Eye": -0.4762
+      },
+      "eklem": 92,
+      "sha256": "555609c6ef56d3aaaa798cd50c169ddb853e9c8925461cf48f158dd66217c09e",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.12,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.043,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 51.827,
+          "iki_ayak_havada_6mm": 14,
+          "zemin_alti_6mm": 0
+        },
+        "look_around": {
+          "anahtar": 469,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.196,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K31": {
+      "boy": 1.67,
+      "boy_hedef": 1.67,
+      "yatay_yaricap": 0.474945,
+      "yatay_mm": [
+        -0.158,
+        0.046
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        0.0,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": -0.0001,
+        "Eye": -0.1465
+      },
+      "eklem": 92,
+      "sha256": "c9417a20fb917210df2868746c4fd7cf8b19155c474c09402acfee29a278316a",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.053,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.33,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 63.21,
+          "iki_ayak_havada_6mm": 21,
+          "zemin_alti_6mm": 0
+        },
+        "greet_01": {
+          "anahtar": 106,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.689,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K32": {
+      "boy": 1.794,
+      "boy_hedef": 1.794,
+      "yatay_yaricap": 0.499115,
+      "yatay_mm": [
+        0.0,
+        -0.042
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        0.0558,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": -0.0,
+        "Eye": 0.0582
+      },
+      "eklem": 92,
+      "sha256": "604347f9dea39ac7c59cc07348191af781e858cdcdb89be287f7f8cbf67c3790",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.166,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.719,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 48.737,
+          "iki_ayak_havada_6mm": 13,
+          "zemin_alti_6mm": 0
+        },
+        "agree": {
+          "anahtar": 121,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.042,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K33": {
+      "boy": 1.59,
+      "boy_hedef": 1.59,
+      "yatay_yaricap": 0.462642,
+      "yatay_mm": [
+        0.199,
+        -0.025
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.0,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": -0.0,
+        "Eye": 0.0693
+      },
+      "eklem": 92,
+      "sha256": "3fa02fa2622fbeae6759322a668057cc0c17d7f314c891c1fbcefda4543fe6c2",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.092,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.538,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": 0.0,
+          "en_yuksek_alt_mm": 60.352,
+          "iki_ayak_havada_6mm": 20,
+          "zemin_alti_6mm": 0
+        },
+        "look_around": {
+          "anahtar": 469,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.179,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K34": {
+      "boy": 1.8,
+      "boy_hedef": 1.8,
+      "yatay_yaricap": 0.484352,
+      "yatay_mm": [
+        -0.0,
+        -0.021
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.1126,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": -0.0,
+        "Eye": 0.3613
+      },
+      "eklem": 92,
+      "sha256": "d6db7661a4319a4842d5cf508fd3fddb76e23103fb2a19572233dc7cddd901f8",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.106,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.153,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 58.304,
+          "iki_ayak_havada_6mm": 16,
+          "zemin_alti_6mm": 0
+        },
+        "greet_02": {
+          "anahtar": 169,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.47,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K35": {
+      "boy": 1.66,
+      "boy_hedef": 1.66,
+      "yatay_yaricap": 0.433386,
+      "yatay_mm": [
+        0.026,
+        0.052
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        -0.0,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": -0.1458
+      },
+      "eklem": 92,
+      "sha256": "afa264ae19d3ae06baf3e887e45668eee132ec1a5ddeea150dc6d8446fbe654a",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.047,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.66,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 63.515,
+          "iki_ayak_havada_6mm": 20,
+          "zemin_alti_6mm": 0
+        },
+        "agree": {
+          "anahtar": 121,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.027,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K36": {
+      "boy": 1.76,
+      "boy_hedef": 1.76,
+      "yatay_yaricap": 0.52397,
+      "yatay_mm": [
+        0.0,
+        0.007
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.055,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 1.9413,
+        "Thigh": 1.591,
+        "Eye": 0.6299
+      },
+      "eklem": 78,
+      "sha256": "84632607692af70c4c53154d15fef229b8bbfb409eaa744faeaab9f235013ed5",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.112,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.08,
+          "en_yuksek_alt_mm": 1.485,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.098,
+          "en_yuksek_alt_mm": 45.668,
+          "iki_ayak_havada_6mm": 12,
+          "zemin_alti_6mm": 0
+        },
+        "greet_03": {
+          "anahtar": 274,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.651,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K37": {
+      "boy": 1.77,
+      "boy_hedef": 1.77,
+      "yatay_yaricap": 0.543069,
+      "yatay_mm": [
+        0.028,
+        -0.021
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        -0.0,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": -0.0,
+        "Eye": 0.0376
+      },
+      "eklem": 92,
+      "sha256": "e5c392bdb177ddceb8685bc9677e06f6abb86eec3ae6102fddd832f49d1a5657",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.147,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.319,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 57.244,
+          "iki_ayak_havada_6mm": 16,
+          "zemin_alti_6mm": 0
+        },
+        "look_around": {
+          "anahtar": 469,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.091,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K38": {
+      "boy": 1.66,
+      "boy_hedef": 1.66,
+      "yatay_yaricap": 0.415686,
+      "yatay_mm": [
+        -0.013,
+        -0.032
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        -0.0,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": 0.0686
+      },
+      "eklem": 92,
+      "sha256": "b66ead38adf5bda4aafd282406938504c341a030ff4c1bc2f4ed1b05aa602bbe",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.081,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.524,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 64.826,
+          "iki_ayak_havada_6mm": 20,
+          "zemin_alti_6mm": 0
+        },
+        "bow": {
+          "anahtar": 181,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.107,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K39": {
+      "boy": 1.66,
+      "boy_hedef": 1.66,
+      "yatay_yaricap": 0.41333,
+      "yatay_mm": [
+        0.013,
+        0.026
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        -0.0,
+        0.0517
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": 2.6825
+      },
+      "eklem": 92,
+      "sha256": "bee8fa45f5df9e5420cd367bb0443883f2c441c7c552c996821c066f7cfd4e7f",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.068,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 2.084,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 62.696,
+          "iki_ayak_havada_6mm": 20,
+          "zemin_alti_6mm": 0
+        },
+        "wait": {
+          "anahtar": 181,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.345,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K40": {
+      "boy": 1.81,
+      "boy_hedef": 1.81,
+      "yatay_yaricap": 0.516277,
+      "yatay_mm": [
+        -0.056,
+        -0.028
+      ],
+      "taban_mm": 0.0,
+      "ayak_mm": [
+        0.8448,
+        0.0
+      ],
+      "yon_derece": {
+        "Upperarm": -0.0,
+        "Thigh": -0.0,
+        "Eye": -0.2006
+      },
+      "eklem": 78,
+      "sha256": "004f233cdab4b6f593bc50c1c95d1a6ff4494da2bbc747436234979f87dcde0f",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.089,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.037,
+          "en_yuksek_alt_mm": 1.576,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 64.128,
+          "iki_ayak_havada_6mm": 17,
+          "zemin_alti_6mm": 0
+        },
+        "wait": {
+          "anahtar": 181,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.382,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K41": {
+      "boy": 1.64,
+      "boy_hedef": 1.64,
+      "yatay_yaricap": 0.448193,
+      "yatay_mm": [
+        -0.026,
+        -0.051
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        0.0512,
+        -0.0
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": 0.0027
+      },
+      "eklem": 92,
+      "sha256": "9fc6ef4cb8c00dc1e0af3e0cdaf7ebc2e53c0985cc89b11b3b4f432803cd7174",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.071,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.779,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 55.639,
+          "iki_ayak_havada_6mm": 17,
+          "zemin_alti_6mm": 0
+        },
+        "agree": {
+          "anahtar": 121,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.031,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    },
+    "K42": {
+      "boy": 1.78,
+      "boy_hedef": 1.78,
+      "yatay_yaricap": 0.484319,
+      "yatay_mm": [
+        0.0,
+        0.049
+      ],
+      "taban_mm": -0.0,
+      "ayak_mm": [
+        -0.0,
+        0.0556
+      ],
+      "yon_derece": {
+        "Upperarm": 0.0,
+        "Thigh": 0.0,
+        "Eye": -0.0472
+      },
+      "eklem": 92,
+      "sha256": "ce149fcf8990ab0d370e19d2a8fa0b357d4cc9197e328b6fb8c7297bc4ce5563",
+      "klip": {
+        "idle": {
+          "anahtar": 461,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.116,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "walk": {
+          "anahtar": 71,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 1.731,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        },
+        "run": {
+          "anahtar": 39,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 59.998,
+          "iki_ayak_havada_6mm": 17,
+          "zemin_alti_6mm": 0
+        },
+        "standing_relax": {
+          "anahtar": 529,
+          "en_alt_mm": -0.0,
+          "en_yuksek_alt_mm": 0.173,
+          "iki_ayak_havada_6mm": 0,
+          "zemin_alti_6mm": 0
+        }
+      }
+    }
+  },
+  "paketler": {
+    "Sogut-ve-Bursa.html": {
+      "eski_paket": [
+        "K01",
+        "K02",
+        "K03",
+        "K05",
+        "K06",
+        "K07",
+        "K08",
+        "K09",
+        "K31",
+        "K32",
+        "K33",
+        "K34"
+      ],
+      "hd_birebir": [],
+      "diger": [],
+      "sahne_kartlari": [
+        "sogut",
+        "sogut-pazari",
+        "dimbos",
+        "bursa-abluka",
+        "bursa-teslim",
+        "bursa",
+        "pelekanon",
+        "iznik-teslim",
+        "iznik",
+        "izmit"
+      ]
+    },
+    "Sehirler.html": {
+      "eski_paket": [
+        "K01",
+        "K02",
+        "K03",
+        "K04",
+        "K05",
+        "K06",
+        "K07",
+        "K08",
+        "K09",
+        "K10",
+        "K11",
+        "K12",
+        "K13",
+        "K14",
+        "K15",
+        "K16",
+        "K17",
+        "K18",
+        "K19",
+        "K20",
+        "K21",
+        "K22",
+        "K23",
+        "K24",
+        "K25",
+        "K26",
+        "K27",
+        "K28",
+        "K29",
+        "K30",
+        "K31",
+        "K32",
+        "K33",
+        "K34",
+        "K35",
+        "K36",
+        "K37",
+        "K38",
+        "K39",
+        "K40",
+        "K41",
+        "K42"
+      ],
+      "hd_birebir": [],
+      "diger": [],
+      "sahne_kartlari": []
+    }
+  }
+}

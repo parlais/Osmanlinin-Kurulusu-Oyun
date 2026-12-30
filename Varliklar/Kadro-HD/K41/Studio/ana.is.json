@@ -1,0 +1,46 @@
+{
+  "op": "multiview_to_model",
+  "args": {
+    "family": "hd",
+    "model_version": "v3.5-20261108",
+    "geometry_quality": "detailed",
+    "face_limit": 5000000,
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "extreme",
+    "texture_mode": "traditional",
+    "delight": true
+  },
+  "inputs": {
+    "front": {
+      "file": "Varliklar/Kadro-HD/K41/Codex/On.png",
+      "size": 2187936,
+      "sha256": "aa721173c94615488224489958719947e256f3c126be4df2b198fe1e962fb1e1"
+    },
+    "left": {
+      "file": "Varliklar/Kadro-HD/K41/Codex/Sol.png",
+      "size": 1658418,
+      "sha256": "312d2a34968c5f99806ea2e10c80921a77fb10f4f7a5980971b1d99375ada4af"
+    },
+    "back": {
+      "file": "Varliklar/Kadro-HD/K41/Codex/Arka.png",
+      "size": 2468870,
+      "sha256": "cdceb64a840e767ad7c40512ff4cf59949026e327ef8beeb7cc271ba9952a0dc"
+    },
+    "right": {
+      "file": "Varliklar/Kadro-HD/K41/Codex/Sag.png",
+      "size": 1731869,
+      "sha256": "9a1995b41beb79d727745258753b710b2b977c646184605d7c0532f8b5547193"
+    }
+  },
+  "request": "beylik-k41-v2-20261230-ana",
+  "task_id": "01a2c7b5-8b7d-747f-8e9c-57750e2e9be6",
+  "status": "success",
+  "task_type": "multiview_to_model",
+  "model_ids": [
+    "01a2c7b8-9e9d-7ec1-a570-672bf4ab7d74"
+  ],
+  "model_version": "v3.5-20261108",
+  "create_time": "2026-12-30T16:08:14.247Z",
+  "finish_time": "2026-12-30T16:11:34.942Z"
+}

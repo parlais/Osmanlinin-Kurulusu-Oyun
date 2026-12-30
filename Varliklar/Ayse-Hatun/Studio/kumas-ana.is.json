@@ -1,0 +1,31 @@
+{
+  "op": "image_to_model",
+  "args": {
+    "family": "hd",
+    "model_version": "v3.5-20261108",
+    "geometry_quality": "detailed",
+    "face_limit": 95000,
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "detailed",
+    "texture_mode": "traditional",
+    "delight": true
+  },
+  "inputs": {
+    "image_key": {
+      "file": "Varliklar/Ayse-Hatun/Codex/Kumas.png",
+      "size": 2478304,
+      "sha256": "0ddad7e10cb4adea922d886e14cefbe76f46f1486eb9b9ccf7a0dd3aab3d1eab"
+    }
+  },
+  "request": "beylik-k31-v2-20261230-kumas-ana",
+  "task_id": "01a2c752-874c-761e-a411-064cdb6b1c4f",
+  "status": "success",
+  "task_type": "image_to_model",
+  "model_ids": [
+    "01a2c754-e44c-7936-adbb-dbc19a2c300d"
+  ],
+  "model_version": "v3.5-20261108",
+  "create_time": "2026-12-30T14:20:04.853Z",
+  "finish_time": "2026-12-30T14:22:39.182Z"
+}

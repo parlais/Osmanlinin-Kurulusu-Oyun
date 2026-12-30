@@ -1,0 +1,89 @@
+{
+  "motion": {
+    "robe": true,
+    "drape": true,
+    "width": 0.246,
+    "boot": 0.106,
+    "ankle": 0.073,
+    "belt": [
+      0.597,
+      0.645
+    ],
+    "spread": 3.4,
+    "margin": 0.84,
+    "leg": {
+      "walk": 0.933,
+      "run": 0.682
+    },
+    "keep_fingers": true,
+    "protect_arm": true,
+    "arm_space": {
+      "wait": {
+        "L": 2.75,
+        "L_wrist": -13.75,
+        "R": 16.75,
+        "R_wrist": 21.5
+      }
+    },
+    "finger_bend": {
+      "R": {
+        "all": {
+          "scale": 1.0
+        },
+        "walk": {
+          "scale": 1.0,
+          "thumb": {
+            "burgu": 1.0,
+            "aci": 1.35,
+            "yon": 48.0
+          }
+        }
+      },
+      "L": {
+        "all": {
+          "scale": 1.0
+        },
+        "idle": {
+          "scale": 1.0,
+          "thumb": {
+            "burgu": 1.0,
+            "aci": 5.35,
+            "yon": 48.0
+          }
+        },
+        "walk": {
+          "scale": 1.0,
+          "thumb": {
+            "burgu": 1.0,
+            "aci": 5.35,
+            "yon": 48.0
+          }
+        },
+        "run": {
+          "scale": 1.0,
+          "thumb": {
+            "burgu": 1.0,
+            "aci": 2.35,
+            "yon": 48.0
+          }
+        },
+        "wait": {
+          "scale": 1.0,
+          "angles": [
+            0.75,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "palm_space": {
+      "wait": {
+        "L": 0.25,
+        "L_wrist": -1.5,
+        "R_wrist": 2.25
+      }
+    }
+  }
+}

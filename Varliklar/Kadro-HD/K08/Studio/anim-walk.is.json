@@ -1,0 +1,18 @@
+{
+  "op": "retarget_model",
+  "args": {
+    "source_model_id": "01a2c7e4-3ac8-7938-bdbe-f80f588b4fce",
+    "motion_source": "preset",
+    "motion_id": "preset:biped:walk"
+  },
+  "inputs": {},
+  "request": "beylik-k08-v2-20261230-anim-walk",
+  "task_id": "01a2c7e9-c039-7271-af30-e9ab937b49c8",
+  "status": "success",
+  "task_type": "retarget_model",
+  "model_ids": [],
+  "model_version": "default",
+  "create_time": "2026-12-30T17:05:14.844Z",
+  "finish_time": "2026-12-30T17:05:20.363Z",
+  "motion": "tripo_retarget_01a2c7e9-c039-7271-af30-e9ab937b49c8.glb"
+}

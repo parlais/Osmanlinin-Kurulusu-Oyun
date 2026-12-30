@@ -1,0 +1,20 @@
+{
+  "op": "export_model",
+  "args": {
+    "source_model_id": "01a2c754-e44c-7936-adbb-dbc19a2c300d",
+    "format": "glb",
+    "name": "kumas",
+    "pack_uv": false,
+    "texture_size": 4096
+  },
+  "inputs": {},
+  "request": "beylik-k31-v2-20261230-kumas",
+  "task_id": "01a2c754-f050-72b4-beff-53df73630ea0",
+  "status": "success",
+  "task_type": "export_model",
+  "model_ids": [],
+  "model_version": "default",
+  "create_time": "2026-12-30T14:22:42.313Z",
+  "export_id": "01a2c755-0af4-7f21-b4cc-af809c09c0fc",
+  "finish_time": "2026-12-30T14:22:49.078Z"
+}

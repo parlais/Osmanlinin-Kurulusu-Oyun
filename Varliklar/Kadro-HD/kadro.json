@@ -1,0 +1,506 @@
+[
+  {
+    "code": "K01",
+    "name": "Muhafız",
+    "id": "guard",
+    "height": 1.86,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "standing_relax"
+    ]
+  },
+  {
+    "code": "K02",
+    "name": "Hamal",
+    "id": "porter",
+    "height": 1.79,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "wait"
+    ]
+  },
+  {
+    "code": "K03",
+    "name": "Okçu",
+    "id": "archer",
+    "height": 1.77,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "look_around"
+    ]
+  },
+  {
+    "code": "K04",
+    "name": "Denizci",
+    "id": "sailor",
+    "height": 1.76,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "wave_goodbye_01"
+    ]
+  },
+  {
+    "code": "K05",
+    "name": "Çiftçi",
+    "id": "farmer",
+    "height": 1.62,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "look_around"
+    ]
+  },
+  {
+    "code": "K06",
+    "name": "Öğrenci",
+    "id": "student",
+    "height": 1.75,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "agree"
+    ]
+  },
+  {
+    "code": "K07",
+    "name": "Köse Mihal",
+    "id": "mihal",
+    "height": 1.76,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "look_around"
+    ]
+  },
+  {
+    "code": "K08",
+    "name": "Akça Koca",
+    "id": "akca",
+    "height": 1.84,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "agree"
+    ]
+  },
+  {
+    "code": "K09",
+    "name": "Konuralp",
+    "id": "konur",
+    "height": 1.82,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "standing_relax"
+    ]
+  },
+  {
+    "code": "K10",
+    "name": "Nilüfer Hatun",
+    "id": "nilufer",
+    "height": 1.65,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "bow"
+    ]
+  },
+  {
+    "code": "K11",
+    "name": "Dâvûd-i Kayserî",
+    "id": "davud",
+    "height": 1.78,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "agree"
+    ]
+  },
+  {
+    "code": "K12",
+    "name": "Süleyman Paşa",
+    "id": "suleyman-pasa",
+    "height": 1.84,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "greet_03"
+    ]
+  },
+  {
+    "code": "K13",
+    "name": "Lala Şahin Paşa",
+    "id": "lala-sahin",
+    "height": 1.83,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "look_around"
+    ]
+  },
+  {
+    "code": "K14",
+    "name": "Evrenos Bey",
+    "id": "evrenos",
+    "height": 1.76,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "wait"
+    ]
+  },
+  {
+    "code": "K15",
+    "name": "Timurtaş Paşa",
+    "id": "timurtas",
+    "height": 1.82,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "standing_relax"
+    ]
+  },
+  {
+    "code": "K16",
+    "name": "Çandarlı Ali Paşa",
+    "id": "candarli-ali",
+    "height": 1.83,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "bow"
+    ]
+  },
+  {
+    "code": "K17",
+    "name": "Bayezid Paşa",
+    "id": "bayezid-pasa",
+    "height": 1.77,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "agree"
+    ]
+  },
+  {
+    "code": "K18",
+    "name": "Hacı İvaz Paşa",
+    "id": "haci-ivaz",
+    "height": 1.75,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "look_around"
+    ]
+  },
+  {
+    "code": "K19",
+    "name": "Turahan Bey",
+    "id": "turahan",
+    "height": 1.85,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "standing_relax"
+    ]
+  },
+  {
+    "code": "K20",
+    "name": "Çandarlı Halil Paşa",
+    "id": "candarli-halil",
+    "height": 1.84,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "agree"
+    ]
+  },
+  {
+    "code": "K21",
+    "name": "Zağanos Paşa",
+    "id": "zaganos",
+    "height": 1.87,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "greet_04"
+    ]
+  },
+  {
+    "code": "K22",
+    "name": "Ali Kuşçu",
+    "id": "ali-kuscu",
+    "height": 1.75,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "look_around"
+    ]
+  },
+  {
+    "code": "K23",
+    "name": "Gedik Ahmed Paşa",
+    "id": "gedik-ahmed",
+    "height": 1.87,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "wait"
+    ]
+  },
+  {
+    "code": "K24",
+    "name": "Kemal Reis",
+    "id": "kemal-reis",
+    "height": 1.76,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "wave_goodbye_02"
+    ]
+  },
+  {
+    "code": "K25",
+    "name": "Pîrî Reis",
+    "id": "piri-reis",
+    "height": 1.78,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "look_around"
+    ]
+  },
+  {
+    "code": "K26",
+    "name": "Hadım Sinan Paşa",
+    "id": "hadim-sinan",
+    "height": 1.86,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "greet_02"
+    ]
+  },
+  {
+    "code": "K27",
+    "name": "İdrîs-i Bitlisî",
+    "id": "idris",
+    "height": 1.84,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "bow"
+    ]
+  },
+  {
+    "code": "K28",
+    "name": "Barbaros Hayreddin Paşa",
+    "id": "barbaros",
+    "height": 1.88,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "agree"
+    ]
+  },
+  {
+    "code": "K29",
+    "name": "Hürrem Sultan",
+    "id": "hurrem",
+    "height": 1.71,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "agree"
+    ]
+  },
+  {
+    "code": "K30",
+    "name": "Mimar Sinan",
+    "id": "mimar-sinan",
+    "height": 1.76,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "look_around"
+    ]
+  },
+  {
+    "code": "K31",
+    "name": "Ayşe Hatun",
+    "id": "ayse",
+    "height": 1.67,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "greet_01"
+    ]
+  },
+  {
+    "code": "K32",
+    "name": "Ali Usta",
+    "id": "ali",
+    "height": 1.794,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "agree"
+    ]
+  },
+  {
+    "code": "K33",
+    "name": "Selma Ana",
+    "id": "selma",
+    "height": 1.59,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "look_around"
+    ]
+  },
+  {
+    "code": "K34",
+    "name": "Kervancı Sinan",
+    "id": "sinan",
+    "height": 1.8,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "greet_02"
+    ]
+  },
+  {
+    "code": "K35",
+    "name": "Eleni Usta",
+    "id": "eleni",
+    "height": 1.66,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "agree"
+    ]
+  },
+  {
+    "code": "K36",
+    "name": "Yusuf Reis",
+    "id": "yusuf",
+    "height": 1.76,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "greet_03"
+    ]
+  },
+  {
+    "code": "K37",
+    "name": "Marko Usta",
+    "id": "marko",
+    "height": 1.77,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "look_around"
+    ]
+  },
+  {
+    "code": "K38",
+    "name": "Zehra",
+    "id": "zehra",
+    "height": 1.66,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "bow"
+    ]
+  },
+  {
+    "code": "K39",
+    "name": "Ester",
+    "id": "ester",
+    "height": 1.66,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "wait"
+    ]
+  },
+  {
+    "code": "K40",
+    "name": "Niko",
+    "id": "niko",
+    "height": 1.81,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "wait"
+    ]
+  },
+  {
+    "code": "K41",
+    "name": "Meryem",
+    "id": "meryem",
+    "height": 1.64,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "agree"
+    ]
+  },
+  {
+    "code": "K42",
+    "name": "Hasan",
+    "id": "hasan",
+    "height": 1.78,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "standing_relax"
+    ]
+  }
+]

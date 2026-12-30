@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="application-name" content="gezi-rehberi">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b3a34">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; object-src 'none'">
+<link rel="icon" href="data:,">
+<title>Şehirler ve seferler · Beylikten Cihana</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="badge" viewBox="0 0 48 48"><path d="m24 2 6.3 6.6H40v9.5l6 5.9-6 6.3V40h-9.6L24 46l-6.3-6H8v-9.6L2 24l6-6V8.6h9.7Z"/><path d="M11 24h26M24 11v26M15 15l18 18M33 15 15 33"/><circle cx="24" cy="24" r="8"/></symbol>
+ <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M7 5h12v12"/></symbol>
+ <symbol id="arrow" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+ <symbol id="download" viewBox="0 0 24 24"><path d="M3 15v5h18v-5M12 3v12m-5-5 5 5 5-5"/></symbol>
+ <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+ <symbol id="find" viewBox="0 0 24 24"><path d="m15 15 6 6"/><circle cx="10" cy="10" r="7"/></symbol>
+ <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm0 20V12m-9-5 9 5 9-5"/></symbol>
+ <symbol id="loc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3"/></symbol>
+</svg>
+<header><div class="bar shell">
+ <a class="brand" href="Dosyalar.html"><svg><use href="#badge"/></svg>Beylikten Cihana</a>
+ <nav aria-label="Diğer dosyalar"><a href="Kadro-HD/Kadro.html">Kadro</a><a href="Kadro-HD/Kadro.mp4">Film</a><a href="Dosyalar.html">Dosyalar</a></nav>
+</div></header>
+<main class="shell">
+ <div class="top">
+  <div><div class="eyebrow">1280 – 1566</div><h1>Şehirler ve seferler</h1>
+   <p>71 şehir ve bölge · 190 maket · 120 görev sahnesi</p></div>
+  <div class="query">
+   <label for="query"><svg><use href="#find"/></svg>
+   <input type="search" id="query" role="combobox" aria-label="Yer, yapı, görev veya kişi ara" placeholder="Yer, yapı, görev veya kişi ara" aria-controls="results" aria-autocomplete="list" aria-expanded="false" autocomplete="off"></label>
+   <div id="results" role="listbox" hidden></div>
+   <span class="sr" role="status" id="matches"></span>
+  </div>
+ </div>
+ <section class="columns" aria-label="Şehirler">
+  <div class="world">
+   <div id="map">
+    <canvas tabindex="0" role="img" aria-label="Şehir merkezlerinin konumları"></canvas>
+    <div class="north" aria-hidden="true"><span>K</span><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="16.5"/><path d="m24 2 5 17 15 5-15 5-5 17-5-17-15-5 15-5Z" fill="#fff5da"/><path d="M24 2v22h20L29 19Zm0 44V24H4l15 5Z" fill="currentColor"/></svg></div>
+    <div class="zoom">
+     <button id="scaleUp" title="Yaklaş" aria-label="Yaklaş">+</button>
+     <button id="scaleDown" title="Uzaklaş" aria-label="Uzaklaş">−</button>
+     <button id="toCity" title="Seçili merkeze dön" aria-label="Seçili merkeze dön"><svg><use href="#loc"/></svg></button>
+    </div>
+    <div class="mapBottom"><button id="allMap">Tüm harita</button><div class="length"><span id="scaleLine"></span></div></div>
+   </div>
+   <div class="routing">
+    <div class="cityInput"><svg><use href="#pin"/></svg><select id="city" aria-label="Şehir veya bölge seç"></select></div>
+    <span id="coord"></span>
+   </div>
+   <div id="quick" aria-label="Öne çıkan yerler"></div>
+  </div>
+  <article class="panel">
+   <div class="cityTitle"><h2 id="cityTitle"></h2><span id="count"></span></div>
+   <label class="tiny" for="year">Dönem ve görünüm</label>
+   <select id="year"></select>
+   <p id="cityNote"></p>
+   <div class="actions"><a class="primary" id="cityLink"><svg><use href="#cube"/></svg>3B maketi aç</a><a id="cityFile" class="file" download><svg><use href="#download"/></svg><span></span></a></div>
+   <div class="stopList">
+    <label class="tiny" for="stop" id="points">Tarihî durak</label>
+    <select id="stop"></select>
+    <div id="stopText">
+     <div class="certainty"><span id="confidence"></span><span id="modelKind"></span></div>
+     <p id="stopNote"></p>
+     <a id="spotLink" class="textLink">Haritada bu durağa git <svg><use href="#out"/></svg></a>
+     <details id="sources"><summary>Kaynaklar ve konum bilgisi</summary><div id="sourceList"></div></details>
+    </div>
+   </div>
+  </article>
+ </section>
+ <section class="scenes" aria-labelledby="sceneTitle">
+  <div class="heading"><div><div class="eyebrow">Oyun sahneleri</div><h2 id="sceneTitle">Görevler ve kişiler</h2></div>
+   <select id="scene" aria-label="Seçili yerdeki görevler"></select>
+  </div>
+  <div id="chapter">
+   <div id="relation"></div>
+   <div id="mission"></div>
+   <div id="cast"></div>
+   <p class="legend">Bir portre seçtiğinde o kişinin oyundaki konumu açılır. Görev sahnelerinin ölçeği oynanışa göre düzenlendi. Haritadaki işaretler tarihî yerleri gösterir.</p>
+  </div>
+ </section>
+ <section class="routes" aria-labelledby="routeTitle">
+  <div class="heading"><div><div class="eyebrow">11 sefer haritası</div><h2 id="routeTitle">Dönemlere göre gez</h2></div>
+   <select id="period" aria-label="Sefer dönemi"></select></div>
+  <div class="routeHead">
+    <span id="periodCount"></span>
+    <a id="periodLink" class="textLink">Sefer haritasını aç <svg><use href="#out"/></svg></a>
+    <a id="periodFile" class="file" download><svg><use href="#download"/></svg><span></span></a>
+  </div>
+  <div id="chapters"></div>
+  <p class="legend">Ana sefer İzmit’te 1337 yılına, 2.06’daki ilk iskele yüküne kadar oynanabilir. Sonraki görevler atölyede incelenebilir. Sefer haritaları bölüm sırasını gösterir. Tarihî yol veya ordu sınırı çizmez.</p>
+ </section>
+ <footer>
+  <nav aria-label="İnceleme"><a href="Kadro-HD/Kadro.html#yuzler">42 kişiyi karşılaştır</a><a href="Kadro-HD/Yerlesim.html">624 konumu incele</a><a href="Kadro-HD/Cizimler.html">Çizim defteri</a><a href="Kadro-HD/Uretim.html">Tripo işlemleri</a></nav>
+  <details><summary>Harita verileri ve kullanım</summary>
+   <p>Kent merkezlerinden birini seç. Haritayı sürükleyebilir, iki parmakla veya artı ve eksi tuşlarıyla yakınlığı değiştirebilirsin. Tekerleği kullanmak için önce haritaya tıkla. Klavyede ok tuşları haritayı kaydırır. Home seçili merkeze döner.</p>
+   <p>Koordinat ve kısa mesafe ölçeği WGS84 kent merkezi için yaklaşık değerlerdir. Arka planda güncel kıyı ve yükseklik verileri kullanılır. Dönemsel kıyı yorumları ve kaynaklar her maketin kendi kaydında bulunur.</p>
+   <p>Yer biliniyorsa <b>Konum</b>, kaynaklar yalnız çevreyi destekliyorsa <b>Yaklaşık</b>, alan veya olay için bir gösterim seçildiyse <b>Temsili</b> yazılır. Kayıt sayısına farklı evreleri olan yapıların ayrı dönemleri de dahildir.</p>
+   <pre id="credit"></pre>
+  </details>
+ </footer>
+</main>
+<script id="info" type="application/json">@@VERI@@</script>
+<script>@@MAP@@</script><script>@@JS@@</script>
+</body></html>

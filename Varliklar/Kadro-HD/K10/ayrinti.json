@@ -1,0 +1,72 @@
+{
+  "file": "K10-Tam.glb",
+  "bytes": 124363784,
+  "sha256": "64466a6ba125ee6d83ff8cdf17c4efd3a42e14c1507bb3fd308dc4026222dda0",
+  "gltf": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "issues": []
+  },
+  "height": 1.65,
+  "triangles": 4997909,
+  "joints": 92,
+  "eyes": [
+    -0.00014643749788407004,
+    1.5120598131513243,
+    0.10852109529949402
+  ],
+  "images": [
+    4096,
+    8192,
+    4096
+  ],
+  "clips": [
+    {
+      "name": "idle",
+      "keys": 461,
+      "duration": 15.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.12,
+      "groundMinMm": 0.015,
+      "groundMaxMm": 0.33,
+      "poseMaxM": 1.6561,
+      "speed": 0.0
+    },
+    {
+      "name": "walk",
+      "keys": 71,
+      "duration": 2.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.04,
+      "groundMinMm": 0.016,
+      "groundMaxMm": 1.7,
+      "poseMaxM": 1.6523,
+      "speed": 1.0552
+    },
+    {
+      "name": "run",
+      "keys": 39,
+      "duration": 1.26667,
+      "loopDeviation": 0.0,
+      "faceMm": 0.17,
+      "groundMinMm": -0.013,
+      "groundMaxMm": 62.03,
+      "poseMaxM": 1.5849,
+      "speed": 2.5973
+    },
+    {
+      "name": "bow",
+      "keys": 181,
+      "duration": 6.0,
+      "loopDeviation": 0.0,
+      "faceMm": 0.21,
+      "groundMinMm": 0.048,
+      "groundMaxMm": 0.19,
+      "poseMaxM": 1.659,
+      "speed": 0.0
+    }
+  ],
+  "animatedSource": "f3cc4c3b29bcf55d65b351d8e01aa084999eeda87fed79bf6cf0050478c21a64",
+  "studioSource": "ebbab242f8e2d69e34fbe516a7357d48cb5cd99ecf35b3c7c24debfc1ef75ea9"
+}

@@ -1,0 +1,20 @@
+{
+  "op": "export_model",
+  "args": {
+    "source_model_id": "01a2c7b8-9e9d-7ec1-a570-672bf4ab7d74",
+    "format": "glb",
+    "name": "k41-ham",
+    "pack_uv": false,
+    "texture_size": 8192
+  },
+  "inputs": {},
+  "request": "beylik-k41-v2-20261230-ham",
+  "task_id": "01a2c7b9-7fc0-75f9-b716-bea341738431",
+  "status": "success",
+  "task_type": "export_model",
+  "model_ids": [],
+  "model_version": "default",
+  "create_time": "2026-12-30T16:12:32.635Z",
+  "export_id": "01a2c7ba-02e1-7efb-828c-29538c4ec9e6",
+  "finish_time": "2026-12-30T16:13:06.146Z"
+}

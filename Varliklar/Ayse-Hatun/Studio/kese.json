@@ -1,0 +1,15 @@
+{
+  "asset": "kese",
+  "source_model_id": "01a2c750-9070-7d68-bae6-350a378e1a0d",
+  "export_id": "01a2c750-d350-750a-9e0d-9e34c29d5171",
+  "task_id": "01a2c750-ba33-72cb-a72b-542cf818a13e",
+  "bytes": 7202728,
+  "sha256": "d0e2ff3a4479f4ec9d7ae157da952edb8f9f6d6431ca439e71f6c5159a2d89a9",
+  "triangles": 59866,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

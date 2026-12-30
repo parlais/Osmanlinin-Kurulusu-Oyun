@@ -1,0 +1,80 @@
+{
+  "config": {
+    "id": "ali-kuscu-hd",
+    "name": "Ali Kuşçu",
+    "eyes": [
+      80.8381,
+      104.0859,
+      119.5982,
+      104.4661
+    ],
+    "robe": true,
+    "drape": true,
+    "boot": 0.101,
+    "ankle": 0.067,
+    "smooth": 29,
+    "spread": 4.17,
+    "finger": 0.6,
+    "leg": {
+      "walk": 0.927,
+      "run": 0.68
+    },
+    "width": 0.25,
+    "belt": [
+      0.548,
+      0.64
+    ],
+    "margin": 0.936,
+    "clearance": 0.018,
+    "sleeve": 0.598,
+    "full_sole": true,
+    "keep_fingers": true,
+    "protect_arm": true,
+    "finger_bend": {
+      "R": {
+        "all": {
+          "scale": 1.0
+        }
+      },
+      "L": {
+        "all": {
+          "scale": 1.0
+        }
+      }
+    }
+  },
+  "body": {
+    "code": "K22",
+    "name": "Ali Kuşçu",
+    "id": "ali-kuscu",
+    "height": 1.75,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "look_around"
+    ]
+  },
+  "sha256": "90f1698029760e667e3e8bc777bcf3dceaa0e1fb269abc4acfb7b77fa90de344",
+  "triangles": 264994,
+  "joints": 92,
+  "speed": {
+    "idle": 0,
+    "walk": 0.998,
+    "run": 2.4762,
+    "look_around": 0
+  },
+  "material": "bf89fd38b5dd8fdc6a38ec381b7d81878e7b1a45307ffb63a245b04a49e336d3",
+  "proxyMatchMm": [
+    0.0187,
+    0.0557,
+    0.0836
+  ],
+  "bytes": 22335336,
+  "duration": {
+    "idle": 15.33333,
+    "walk": 2.33333,
+    "run": 1.26667,
+    "look_around": 15.6
+  }
+}

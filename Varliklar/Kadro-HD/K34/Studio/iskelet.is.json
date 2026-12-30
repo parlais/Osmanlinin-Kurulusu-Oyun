@@ -1,0 +1,19 @@
+{
+  "op": "rig_model",
+  "args": {
+    "source_model_id": "01a2c781-b79e-732c-97bb-b49f3365f273",
+    "spec": "tripo",
+    "topology": "biped"
+  },
+  "inputs": {},
+  "request": "beylik-k34-v2-20261230-iskelet",
+  "task_id": "01a2c782-59c3-7a10-b9e0-1d9adc128a6d",
+  "status": "success",
+  "task_type": "rig_model",
+  "model_ids": [
+    "01a2c782-fb39-79d5-92b1-18ed55e7a2b5"
+  ],
+  "model_version": "v3.0-20260909",
+  "create_time": "2026-12-30T15:12:18.433Z",
+  "finish_time": "2026-12-30T15:12:59.707Z"
+}

@@ -1,0 +1,128 @@
+{
+  "config": {
+    "id": "gedik-ahmed-hd",
+    "name": "Gedik Ahmed Paşa",
+    "eyes": [
+      81.0337,
+      130.5799,
+      121.1107,
+      130.7623
+    ],
+    "robe": true,
+    "drape": true,
+    "boot": 0.161,
+    "ankle": 0.14,
+    "smooth": 26,
+    "spread": 3.88,
+    "finger": 0.6,
+    "leg": {
+      "walk": 0.953,
+      "run": 0.75
+    },
+    "width": 0.246,
+    "belt": [
+      0.542,
+      0.593
+    ],
+    "margin": 0.937,
+    "clearance": 0.018,
+    "sleeve": 0.599,
+    "full_sole": true,
+    "keep_fingers": true,
+    "protect_arm": true,
+    "finger_bend": {
+      "R": {
+        "all": {
+          "scale": 1.0
+        },
+        "idle": {
+          "scale": 1.0,
+          "thumb": {
+            "burgu": 1.0,
+            "aci": 3.35,
+            "yon": 48.0
+          }
+        },
+        "walk": {
+          "scale": 1.0,
+          "thumb": {
+            "burgu": 1.0,
+            "aci": 5.35,
+            "yon": 48.0
+          }
+        }
+      },
+      "L": {
+        "all": {
+          "scale": 1.0
+        },
+        "idle": {
+          "scale": 1.0,
+          "thumb": {
+            "burgu": 1.0,
+            "aci": 7.35,
+            "yon": 48.0
+          }
+        },
+        "walk": {
+          "scale": 1.0,
+          "thumb": {
+            "burgu": 1.0,
+            "aci": 9.85,
+            "yon": 48.0
+          }
+        },
+        "run": {
+          "scale": 1.0,
+          "thumb": {
+            "burgu": 1.0,
+            "aci": 3.35,
+            "yon": 48.0
+          }
+        }
+      }
+    },
+    "palm_space": {
+      "wait": {
+        "L": 5.25,
+        "L_wrist": -5.25,
+        "R": 15.25,
+        "R_wrist": 21.75
+      }
+    }
+  },
+  "body": {
+    "code": "K23",
+    "name": "Gedik Ahmed Paşa",
+    "id": "gedik-ahmed",
+    "height": 1.87,
+    "clips": [
+      "idle",
+      "walk",
+      "run",
+      "wait"
+    ]
+  },
+  "sha256": "c1ced99c61de9cdccb56ce0726c50219db7fdfa090a731417ba0c836cedb3b30",
+  "triangles": 264978,
+  "joints": 92,
+  "speed": {
+    "idle": 0,
+    "walk": 1.0429,
+    "run": 2.993,
+    "wait": 0
+  },
+  "material": "3b8690bbb6a44f59c5b73ad2dfd1c29a8df0453fa7c8cbbae985972d00e689e4",
+  "proxyMatchMm": [
+    0.02,
+    0.0607,
+    0.0887
+  ],
+  "bytes": 22907612,
+  "duration": {
+    "idle": 15.33333,
+    "walk": 2.33333,
+    "run": 1.26667,
+    "wait": 6.0
+  }
+}

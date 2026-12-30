@@ -1,0 +1,345 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103f37">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Kadro üretimi · Beylikten Cihana</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#103f37;--dark:#092f29;--rust:#954125;--brass:#dca45b;--paper:#faf7f0;--light:#fffdf8;--line:#dcd4c3;--muted:#526660;--serif:Georgia,"P052",serif}
+body{margin:0;color:var(--ink);font:14px/1.45 system-ui,"Segoe UI",sans-serif;background:var(--paper);font-variant-numeric:tabular-nums}
+button,input,a{font:inherit;color:inherit}
+button,input{padding:0;border:none;background:none}
+button,a{cursor:pointer;touch-action:manipulation}
+a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#c2a875}
+a:hover,button:hover{color:var(--rust)}
+[hidden]{display:none!important}
+:focus-visible,.search:focus-within{outline:3px solid #c4742b;outline-offset:3px}
+h1,h2,p{margin:0}
+svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.7;flex-shrink:0}
+header{background:linear-gradient(111deg,#0a352e,#154d41);border-bottom:3px solid var(--brass);color:var(--paper)}
+.wrap,main{margin:auto;width:min(1200px,92%)}
+.wrap,.brand,.links,.intro,.stamp,.search,.tools,nav,.tag,.axis,.caption,.person,.ruler,.barhead,.sub{display:flex;align-items:center;gap:10px}
+.wrap{min-height:67px;justify-content:space-between}
+.brand{font:27px var(--serif);letter-spacing:-.035em;gap:13px}
+.brand svg{width:39px;height:39px;color:#f6c572;stroke-width:1.5}
+.links{gap:24px;font-size:14px;font-weight:550}
+.links a{display:flex;align-items:center;gap:7px;color:var(--paper);min-height:42px;text-decoration:none}
+.links a:hover{color:#ffdb9b}
+.links a+a{padding:0 14px;border:1px solid #efe1c555;border-radius:8px;min-height:36px}
+.intro{align-items:end;justify-content:space-between;margin:28px 0 17px}
+.tag{font-size:11px;letter-spacing:.16em;font-weight:750;color:var(--rust)}
+.tag:before{content:"";width:28px;height:1px;background:#b77c46}
+h1{font:normal clamp(40px,4vw,54px)/1.08 var(--serif);letter-spacing:-.04em;margin-top:3px}
+.stamp{font-size:13px;color:var(--muted);gap:7px;padding-bottom:4px}
+.summary{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));background:var(--light);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.metric{position:relative;padding:15px clamp(14px,1.7vw,24px) 16px}
+.metric+.metric{border-left:1px solid var(--line)}
+.metric .title{display:block;font-size:13px;color:var(--muted);font-weight:580}
+.metric strong{display:block;margin:3px 0 7px;font-size:28px;font-weight:620;letter-spacing:-.045em;line-height:1.16}
+.metric small{font-size:14px;font-weight:450;letter-spacing:0;color:var(--muted)}
+.track{display:block;border-radius:4px;background:#e9e6da;height:4px}
+.track i{display:block;background:#2b705b;height:100%;border-radius:inherit}
+.open{background:var(--ink);color:var(--light);display:flex;flex-direction:column;justify-content:center}
+.open .title{color:#f9d396}
+.open strong{margin:1px 0 0}
+.open small{color:#d8e5de;font-size:12px}
+.time{margin-top:15px;padding:15px 22px 14px;border-radius:12px;border:1px solid var(--line);background:var(--light)}
+.barhead{justify-content:space-between;margin-bottom:8px;flex-wrap:wrap;gap:4px 16px}
+h2{font:normal 24px/1.2 var(--serif);letter-spacing:-.025em}
+.barhead p{color:var(--muted);font-size:13px}
+.barhead b{color:var(--rust);font-weight:650}
+.plot{display:grid;grid-template-columns:18px 1fr;gap:8px;margin:14px 8px 0 0}
+.y{display:flex;position:relative;justify-content:space-between;align-items:end;flex-direction:column;color:var(--muted);font-size:11px;margin:-7px 0}
+.chart{height:90px;position:relative;cursor:crosshair;touch-action:pan-y}
+.chart>svg{width:100%;height:100%;display:block;overflow:visible}
+.chart:before{content:"";height:100%;position:absolute;left:var(--x);border-left:1px solid #a14b27;pointer-events:none}
+.chart:after{content:"";position:absolute;left:var(--x);top:var(--y);width:9px;height:9px;transform:translate(-50%,-50%);border:2px solid var(--light);background:#b95b29;border-radius:50%;pointer-events:none}
+.axis{justify-content:space-between;margin:5px 8px 0 26px;font-size:11px;color:var(--muted);position:relative;height:17px}
+.axis span{position:absolute;transform:translateX(-50%)}
+.axis span:first-child{left:0;transform:none}
+.axis span:last-child{right:0;transform:none}
+.caption{font-size:13px;gap:5px 13px;margin-top:9px;border-top:1px solid #ece6da;padding-top:9px;flex-wrap:wrap}
+.caption b{font-weight:650}
+#which{color:var(--muted);letter-spacing:.015em;overflow-wrap:anywhere}
+#peak{margin-left:auto;color:var(--rust);text-decoration:underline;text-underline-offset:4px;font-size:13px;font-weight:600}
+.tools{margin:22px 0 12px;justify-content:space-between}
+nav{gap:20px;flex-wrap:wrap}
+nav button{display:flex;align-items:center;justify-content:center;gap:7px;color:var(--muted);padding:10px 0;border-bottom:3px solid transparent;font-size:14px;font-weight:600}
+nav span{font-size:12px;min-width:22px;border-radius:4px;padding:1px 5px;background:#ece6d9;color:#55594d}
+nav [aria-pressed=true]{border-color:#b85b2d;color:var(--rust)}
+nav [aria-pressed=true] span{background:#f5e2cf;color:#964626}
+.search{border-radius:9px;border:1px solid #cfc3aa;background:var(--light);width:245px;color:var(--muted);padding:0 12px;gap:10px}
+input{height:40px;min-width:0;flex:1;outline:none!important}
+table{width:100%;border-spacing:0;background:var(--light);border-radius:12px;overflow:hidden;border:1px solid var(--line);font-size:13px}
+thead{background:#eee9dd;color:#3f574f}
+th,td{padding:11px 16px;font-weight:500;text-align:left}
+th{font-size:12px;font-weight:650;letter-spacing:.025em}
+th:first-child{width:32%}
+th:nth-child(2){width:16%}
+th:nth-child(3){width:14%}
+th:nth-child(4){width:12%}
+td{border-top:1px solid #e8e2d6;line-height:1.35}
+tr.row:hover,tr.selected{background:#f7f3ea}
+.person{font-size:14px;text-align:left;width:100%;gap:10px;min-height:28px}
+.person b{display:block;font-weight:620}
+.person svg{width:15px;height:15px;color:#6b776c;transition:transform .12s}
+.person[aria-expanded=true] svg{transform:rotate(90deg)}
+.code{display:inline-block;font:600 12px/1.6 system-ui;border-radius:4px;border:1px solid #d9d4c7;padding:1px 6px;color:var(--muted);letter-spacing:.03em;background:#faf7ef}
+.person small{display:block;font-size:12px;color:var(--muted);font-weight:460;margin-top:2px}
+.state{display:inline-flex;align-items:center;gap:6px}
+.state:before{content:"";width:7px;height:7px;flex:none;border-radius:50%;background:currentColor}
+.done{color:#166348}
+.on{color:#93401b}
+.on:before{background:#c66b31}
+.hold{color:#65716b}
+.hold:before{background:none;border:1px solid #968b76;width:6px;height:6px}
+.bad{color:#a1261a}
+.flow{display:inline-flex;align-items:center;gap:3px;margin-right:9px;vertical-align:middle}
+.flow i{width:5px;height:13px;background:#ded9cc;border-radius:2px}
+.flow .done{background:#29745e}
+.flow .on{background:#c66b31}
+.flow .bad{background:#a1261a}
+.row a{font-weight:600;white-space:nowrap;display:inline-flex;align-items:center;gap:5px}
+.row a svg{height:14px;width:14px}
+.mobile{display:none}
+.note{display:grid;grid-template-columns:repeat(4,1fr);gap:10px 16px;padding:4px 0 6px}
+.note span{display:block;font-size:12px;color:var(--muted);margin-bottom:3px}
+.extra td{background:#f4f0e6;padding-left:42px}
+.extra b{font-size:13px;font-weight:590}
+.extra p{color:var(--muted);font-weight:450;margin:7px 0 2px}
+#empty{text-align:center;padding:26px;color:var(--muted)}
+#clear{color:var(--rust);text-decoration:underline}
+footer{margin:14px 0 34px;color:var(--muted);font-size:12px}
+@media(max-width:980px){.wrap,main{width:94%}th,td{padding:10px}.metric{padding:14px 12px}.flow{display:none}nav{gap:15px}.tools{flex-wrap:wrap}.search{width:204px}.brand{font-size:24px}}
+@media(max-width:800px){
+.wrap{min-height:57px}.brand{font-size:22px;gap:7px}.brand svg{width:31px;height:31px}.links{gap:14px;font-size:13px}.links a+a{padding:0 9px}.links svg{display:none}
+.intro{margin:20px 0 15px}.stamp{font-size:12px}.summary{grid-template-columns:repeat(3,1fr)}
+.metric{padding:10px 16px}.metric:nth-child(4){border-left:0}.metric:nth-child(n+4){border-top:1px solid var(--line)}
+.metric strong{font-size:24px}.metric small{font-size:12px}.metric .title{font-size:12px}
+.time{padding:14px}.chart{height:80px}.caption{font-size:12px}.barhead p{font-size:12px}
+.tools{margin:18px 0 11px;gap:9px}.search{order:-1;width:100%}input{height:38px;font-size:16px}nav{gap:5px 22px}
+table,tbody{display:block;background:none;border:none;overflow:visible}
+thead{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;white-space:nowrap}
+.mobile{display:inline}
+tr.row{margin-top:10px}tr.extra{margin:5px 0}
+tr.row{display:grid;grid-template-columns:1.36fr 1.15fr 1fr .56fr;background:var(--light);border-radius:10px;border:1px solid var(--line);padding:0 12px}
+td{display:block;padding:9px 0;font-size:12px;min-width:0}
+td:first-child{grid-column:1/-1;border:0}
+.person{gap:7px}.person svg{margin-left:auto;order:3}.person small{font-size:11px}
+td[data-label]:before{display:block;content:attr(data-label);font-size:11px;color:var(--muted);margin-bottom:5px}
+td:nth-child(6){grid-column:1/3}td:nth-child(7){grid-column:3/5;text-align:right}
+td:nth-child(n+6){padding:8px 0}
+.row a{min-height:24px}.state{gap:4px}
+tr.extra{grid-column:1/-1;display:block}tr.extra td{padding:12px;border-radius:9px}.note{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:680px){
+.wrap,main{width:calc(100% - 28px)}
+.intro{align-items:start;flex-direction:column;gap:5px;margin:17px 0 12px}.stamp{padding:0}.stamp svg{width:15px;height:15px}
+h1{font-size:36px}.tag{font-size:10px}
+.metric{padding:10px 11px}.metric strong{margin:2px 0 5px}.open strong{margin:0}
+.barhead{display:block}h2{font-size:22px}.barhead p{margin-top:3px}
+.caption{gap:4px 10px}.caption #which{flex-basis:100%;font-size:11px}
+.chart{height:73px}.axis span:nth-child(2),.axis span:nth-child(4){display:none}
+nav{width:100%;gap:2px 10px;justify-content:space-between}nav button{font-size:13px;gap:5px;padding:7px 0}nav span{font-size:11px;min-width:17px;padding:1px 4px}
+tr.row{padding:0 13px}.links a:first-child{display:none}.tools{margin:14px 0 6px;gap:6px}
+}
+@media(max-width:400px){
+.brand{font-size:20px}.brand svg{width:28px;height:28px}.wrap{min-height:52px}.links a+a{min-height:32px}
+.metric{padding:9px 8px}.metric .title{font-size:11px}.metric strong{font-size:22px}.metric small{font-size:11px}
+.time{padding:12px}.intro h1{font-size:34px}
+nav{gap:4px 6px}nav button{font-size:12px;gap:4px}
+tr.row{padding:0 10px}.row td{font-size:11px}.state:before{width:6px;height:6px}.hold:before{width:5px;height:5px}
+}
+@media(max-width:355px){nav{display:grid;grid-template-columns:repeat(2,1fr)}nav button{justify-content:start}.metric small{font-size:10px}.metric strong{font-size:20px}.state{display:inline-block}.state:before{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand"><svg aria-hidden="true" viewBox="0 0 48 48"><path d="M24 2 30.4 8.4H39.6V17.6L46 24 39.6 30.4V39.6H30.4L24 46 17.6 39.6H8.4V30.4L2 24 8.4 17.6V8.4H17.6Z"/><path d="m24 8 4 12 12 4-12 4-4 12-4-12-12-4 12-4z"/><path d="M15 15 24 19 33 15 29 24 33 33 24 29 15 33 19 24Z"/></svg>Beylikten Cihana</div>
+<div class="links"><a id="art" href="Cizimler.html">Çizim defteri</a><a id="gallery" href="Kadro.html">Galeri <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+</div></header>
+<main>
+<section class="intro"><div><div class="tag">TRIPO STUDIO</div><h1>Kadro üretimi</h1></div>
+<div class="stamp"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></svg><time id="date"></time></div></section>
+<section class="summary" id="summary" aria-label="Kayda geçen işlemler"></section>
+<section class="time" aria-labelledby="title">
+<div class="barhead"><h2 id="title">Eşzamanlı ana modeller</h2><p id="coverage"></p></div>
+<div id="history">
+<div class="plot"><div class="y" aria-hidden="true"></div><div class="chart" id="chart" role="slider" tabindex="0" aria-label="Üretim aralığı" aria-describedby="interval"><svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"></svg></div></div>
+<div class="axis" id="axis"></div>
+<div class="caption" id="interval"><b id="when"></b><span id="how"></span><span id="which"></span><button id="peak" hidden>Zirveye dön</button></div>
+</div>
+</section>
+<div class="tools">
+<nav id="filters" aria-label="Üretim aşaması"></nav>
+<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.75"/><path d="m15 15 6 6"/></svg><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Ad veya kod ara" aria-label="Ad veya kod ara"></label>
+</div>
+<table aria-label="Karakterlerin üretim durumu">
+<thead><tr><th scope="col">Karakter</th><th scope="col">Ana HD</th><th scope="col">İskelet</th><th scope="col">Hareket</th><th scope="col">GLB</th><th scope="col">Çizimler</th><th scope="col">Galeri</th></tr></thead>
+<tbody id="rows"></tbody></table>
+<div id="empty" hidden>Eşleşme bulunamadı. <button type="button" id="clear">Tümünü göster</button></div>
+<footer>Açık işlemlerin sonucu henüz kayda geçmedi. GLB sayısı, indirilen gövde ve hareketli iskelet dosyalarını gösterir.</footer>
+</main>
+<script type="application/json" id="data">@@VERI@@</script>
+<script>
+(()=>{
+'use strict';
+const $=id=>document.getElementById(id);
+const el=(tag,text='',cls='')=>Object.assign(document.createElement(tag),{textContent:text,className:cls});
+const {kayitZamani:stamp,ozet:s,kadro:all,esZamanlilik:t}=JSON.parse($('data').textContent);
+const clock=(value,seconds=false)=>value.slice(11,seconds?19:16).replaceAll(':','.');
+const day=value=>new Intl.DateTimeFormat('tr-TR',{dateStyle:'long',timeZone:'Europe/Istanbul'}).format(new Date(value));
+const interval=(from,to,ref=stamp)=>[from,to].map((value,i)=>(
+ (value.slice(0,10)===(i?from:ref).slice(0,10)?'':day(value)+' · ')+clock(value,true))).join(' – ');
+const local=ms=>new Date(ms+10800000).toISOString();
+const norm=x=>x.toLocaleLowerCase('tr-TR').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replaceAll('ı','i');
+const active=['Gönderildi','İşleniyor','Sırada'];
+const tone=x=>x==='Hazır'?'done':active.includes(x)?'on':['İncele','İptal','Başarısız'].includes(x)?'bad':'hold';
+$('art').hidden=!all.some(r=>r.cizimBaglantisi);
+$('art').textContent='Çizim defteri · '+s.cizim;
+$('gallery').hidden=!all.some(r=>r.galeriBaglantisi);
+$('date').dateTime=stamp;
+$('date').textContent=day(stamp)+' · '+clock(stamp,true)+' TSİ kaydı';
+for(const [label,n,total] of [['Açık işlem',s.acikIslem,0],['Ana HD',s.anaHD,s.kisi],['İskelet',s.iskelet,s.kisi],['Hareket',s.hareket,4*s.kisi],['GLB çifti',s.glb,s.kisi],['Galeride',s.galeride,s.kisi]]){
+ const box=el('div','','metric'+(!total?' open':'')),v=el('strong',n);
+ box.append(el('span',label,'title'),v);
+ if(total){
+  v.append(el('small',' / '+total));
+  const line=el('span','','track'),fill=el('i');
+  fill.style.width=(100*n/total)+'%';line.append(fill);box.append(line);
+ }else box.append(el('small',s.aktifKisi?s.aktifKisi+' karakterde':'Açık kayıt yok'));
+ $('summary').append(box);
+}
+
+function draw(){
+ const spans=t.araliklar,peak=t.enCok;
+ if(!spans.length){$('coverage').textContent='Henüz tamamlanmış zaman aralığı yok.';$('history').hidden=true;return}
+ $('coverage').append(t.olculen+' tamamlanmış model · ',el('b','Aynı anda en çok '+peak));
+ const chart=$('chart'),a=Date.parse(spans[0].baslangic),b=Date.parse(spans.at(-1).bitis);
+ const px=i=>1000*(Date.parse(i)-a)/(b-a), py=n=>100*(1-n/peak);
+ const highest=spans.findIndex(x=>x.kodlar.length===peak);
+ let d='M0 100',grid='',bars='';
+ const ticks=peak===1?[1,0]:[peak,Math.floor(peak/2),0];
+ for(const n of ticks){
+  document.querySelector('.y').append(el('span',n));
+  grid+='M0 '+py(n)+'H1000';
+ }
+ for(const v of spans){
+  const l=px(v.baslangic),r=px(v.bitis),n=v.kodlar.length;
+  d+='V'+py(n)+'H'+r;
+  if(n===peak)bars+='<rect x="'+l+'" y="0" width="'+(r-l)+'" height="100" fill="#ddad63" opacity=".65"/>';
+ }
+ chart.firstElementChild.innerHTML='<path d="'+grid+'" stroke="#d9d5c8" vector-effect="non-scaling-stroke"/><path d="'+d+'V100Z" fill="#b0cec0" stroke="none"/>'+bars+'<path d="'+d+'" stroke="#1b6252" stroke-width="2" stroke-linejoin="miter" vector-effect="non-scaling-stroke"/>';
+ for(let i=0;i<=4;i++){
+  const time=local(a+(b-a)*i/4),tick=el('span',clock(time,b-a<240000));
+  if(i&&i<4)tick.style.left=25*i+'%';
+  if(spans[0].baslangic.slice(0,10)!==spans.at(-1).bitis.slice(0,10)&&!(i%2))tick.textContent=time.slice(8,10)+'.'+time.slice(5,7)+' '+tick.textContent;
+  $('axis').append(tick);
+ }
+ chart.setAttribute('aria-valuemin','1');chart.setAttribute('aria-valuemax',spans.length);
+ let cur=-1;
+ function select(i){
+  if(i===cur||i<0||i>=spans.length)return;
+  cur=i;
+  const v=spans[i],n=v.kodlar.length;
+  chart.style.setProperty('--x',((px(v.baslangic)+px(v.bitis))/20)+'%');
+  chart.style.setProperty('--y',py(n)+'%');
+  const time=interval(v.baslangic,v.bitis);
+  $('when').textContent=time;
+  $('how').textContent=n+' model';
+  $('which').textContent=v.kodlar.join(' · ');
+  $('peak').hidden=i===highest;
+  chart.setAttribute('aria-valuenow',i+1);
+  chart.setAttribute('aria-valuetext',time+', '+n+' model, '+v.kodlar.join(' '));
+ }
+ function pick(e){
+  const box=chart.getBoundingClientRect(),point=(e.clientX-box.x)*1000/box.width;
+  const idx=spans.findIndex(v=>px(v.bitis)>point);
+  select(idx<0?spans.length-1:idx);
+ }
+ chart.onpointerdown=pick;
+ chart.onpointermove=e=>{if(e.buttons)pick(e)};
+ chart.onkeydown=e=>{
+  const target={ArrowLeft:cur-1,ArrowDown:cur-1,ArrowRight:cur+1,ArrowUp:cur+1,Home:0,End:spans.length-1}[e.key];
+  if(target!==undefined){e.preventDefault();select(target)}
+ };
+ $('peak').onclick=()=>{select(highest);chart.focus({preventScroll:true})};select(highest);
+}
+draw();
+const matches=[
+ ['Tümü',()=>true],['Açık',r=>r.acikIslem>0],['Bekleyen',r=>!r.acikIslem&&!r.galeride],['Galeride',r=>r.galeride]
+];
+if(s.incele)matches.push(['İncele',r=>r.incele]);
+const classes=r=>r.incele?0:r.acikIslem?1:r.galeride?3:2;
+const status=x=>el('span',x,'state '+tone(x));
+const cell=label=>{const td=el('td');if(label)td.dataset.label=label;return td};
+const arrow='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>';
+function link(text,href,desc){
+ const a=el('a',text);a.href=href;a.setAttribute('aria-label',desc);a.insertAdjacentHTML('beforeend',arrow);return a
+}
+function amount(items){
+ const vals=Object.values(items),count=vals.filter(x=>x==='Hazır').length;
+ const span=el('span'),bar=el('span','','flow');
+ for(const x of vals)bar.append(el('i','',tone(x)));
+ bar.setAttribute('aria-hidden','true');span.append(bar,count+' / '+vals.length);
+ span.title=Object.entries(items).map(([k,v])=>k+' · '+v).join('\n');return span
+}
+const nodes=[...all].sort((a,b)=>classes(a)-classes(b)||a.kod.localeCompare(b.kod)).map(r=>{
+ const k=r.kod,row=el('tr','','row'),extra=el('tr','','extra'),detail=cell(),note=el('div','','note');
+ row.id=k;extra.id='detay-'+k;extra.hidden=true;detail.colSpan=7;
+ const first=cell(),button=el('button','','person');
+ const title=el('span');title.append(el('b',r.ad));
+ if(!r.galeride||r.acikIslem||r.incele)title.append(el('small',r.asama+(r.acikIslem?' · '+r.acikIslem+' açık':'')));
+ button.setAttribute('aria-expanded','false');button.setAttribute('aria-controls',extra.id);
+ button.insertAdjacentHTML('beforeend',arrow);
+ button.append(el('span',k,'code'),title);
+ button.onclick=()=>{
+  extra.hidden=!extra.hidden;button.setAttribute('aria-expanded',String(!extra.hidden));
+  row.classList.toggle('selected',!extra.hidden)
+ };
+ first.append(button);row.append(first);
+ const exports={'HD gövde':r.govdeGLB,'Hareketli iskelet':r.hareketliGLB};
+ for(const [label,content] of [['Ana HD',status(r.anaHD)],['İskelet',status(r.iskelet)],['Hareket',amount(r.hareketler)],['GLB',amount(exports)]]){
+  const td=cell(label);td.append(content);row.append(td)
+ }
+ const art=cell(),show=cell();
+ art.append(r.cizimBaglantisi?link(r.cizim+' çizim','Cizimler.html#'+k,r.ad+' çizimleri'):r.cizim+' çizim');
+ if(r.galeriBaglantisi)show.append(link('Galeride aç','Kadro.html#'+k+'/face',r.ad+' yüzünü galeride aç'));
+ else if(r.galeride)show.append('Galeride');
+ else show.append(el('span','Galeri · ','mobile'),'Bekliyor');
+ row.append(art,show);
+ for(const [name,v] of Object.entries({...r.hareketler,...exports,'İskelet girdisi':r.iskeletGirdisi,'Galeri':r.galeride?'Yayında':'Bekliyor'})){
+  const box=el('div');box.append(el('span',name),el('b',v,tone(v)));note.append(box)
+ }
+ detail.append(note);
+ if(r.baslangic)detail.append(el('p','Ana HD · '+day(r.baslangic)+' · '+(r.bitis?interval(r.baslangic,r.bitis,r.baslangic)+' TSİ':clock(r.baslangic,true)+' TSİ · '+r.anaHD)));
+ extra.append(detail);$('rows').append(row,extra);
+ return {r,row,extra,button,key:norm(k+' '+k.slice(1)+' '+r.ad).split(/[^a-z0-9]+/)}
+});
+let mode=0;
+function filter(){
+ const q=norm($('q').value.trim()).split(/[\s'’.-]+/);
+ let count=0;
+ for(const {r,row,extra,button,key} of nodes){
+  row.hidden=!matches[mode][1](r)||!q.every(part=>key.some(word=>word.startsWith(part)));
+  extra.hidden=row.hidden||button.getAttribute('aria-expanded')==='false';
+  if(!row.hidden)count++
+ }
+ $('empty').hidden=count!==0;
+ for(const [i,b] of Array.from($('filters').children).entries())b.setAttribute('aria-pressed',String(i===mode));
+}
+for(const [i,[title,f]] of matches.entries()){
+ const b=el('button',title);
+ b.append(el('span',all.filter(f).length));b.onclick=()=>{mode=i;filter()};$('filters').append(b)
+}
+$('q').oninput=filter;
+$('q').onkeydown=e=>{if(e.key==='Escape'){$('q').value='';filter()}};
+$('clear').onclick=()=>{mode=0;$('q').value='';filter();$('q').focus()};
+filter();
+})();
+</script>
+</body>
+</html>

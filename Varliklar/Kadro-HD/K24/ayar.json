@@ -1,0 +1,47 @@
+{
+  "motion": {
+    "robe": true,
+    "drape": true,
+    "smooth": 26,
+    "boot": 0.211,
+    "ankle": 0.179,
+    "width": 0.241,
+    "belt": [
+      0.549,
+      0.63
+    ],
+    "spread": 3.53,
+    "margin": 0.925,
+    "clearance": 0.017,
+    "sleeve": 0.593,
+    "leg": {
+      "walk": 0.967,
+      "run": 0.791
+    },
+    "full_sole": true,
+    "stand": {
+      "clip": "wave_goodbye_02",
+      "torso": true,
+      "seconds": [
+        0.36,
+        1.17,
+        4.8,
+        5.68
+      ]
+    },
+    "keep_fingers": true,
+    "protect_arm": true,
+    "finger_bend": {
+      "R": {
+        "all": {
+          "scale": 1.0
+        }
+      },
+      "L": {
+        "all": {
+          "scale": 1.0
+        }
+      }
+    }
+  }
+}

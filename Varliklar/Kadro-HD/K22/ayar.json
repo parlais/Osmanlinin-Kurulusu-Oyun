@@ -1,0 +1,37 @@
+{
+  "motion": {
+    "robe": true,
+    "drape": true,
+    "smooth": 29,
+    "boot": 0.101,
+    "ankle": 0.067,
+    "width": 0.25,
+    "belt": [
+      0.548,
+      0.64
+    ],
+    "spread": 4.17,
+    "margin": 0.936,
+    "clearance": 0.018,
+    "sleeve": 0.598,
+    "leg": {
+      "walk": 0.927,
+      "run": 0.68
+    },
+    "full_sole": true,
+    "keep_fingers": true,
+    "protect_arm": true,
+    "finger_bend": {
+      "R": {
+        "all": {
+          "scale": 1.0
+        }
+      },
+      "L": {
+        "all": {
+          "scale": 1.0
+        }
+      }
+    }
+  }
+}

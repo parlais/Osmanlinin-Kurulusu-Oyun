@@ -1,0 +1,72 @@
+{
+  "file": "K07-Tam.glb",
+  "bytes": 122628980,
+  "sha256": "1c0b1c0f1be0031d7026246a81744fc23748771b64d791dc455226ad0a9415c1",
+  "gltf": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "issues": []
+  },
+  "height": 1.76,
+  "triangles": 4997934,
+  "joints": 92,
+  "eyes": [
+    0.0005001039972901307,
+    1.5777043834510445,
+    0.10147609050764797
+  ],
+  "images": [
+    4096,
+    8192,
+    4096
+  ],
+  "clips": [
+    {
+      "name": "idle",
+      "keys": 461,
+      "duration": 15.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.17,
+      "groundMinMm": -0.0,
+      "groundMaxMm": 1.61,
+      "poseMaxM": 1.7647,
+      "speed": 0.0
+    },
+    {
+      "name": "walk",
+      "keys": 71,
+      "duration": 2.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.06,
+      "groundMinMm": -0.0,
+      "groundMaxMm": 2.0,
+      "poseMaxM": 1.7608,
+      "speed": 1.0094
+    },
+    {
+      "name": "run",
+      "keys": 39,
+      "duration": 1.26667,
+      "loopDeviation": 0.0,
+      "faceMm": 0.23,
+      "groundMinMm": 0.0,
+      "groundMaxMm": 59.28,
+      "poseMaxM": 1.6637,
+      "speed": 2.8759
+    },
+    {
+      "name": "look_around",
+      "keys": 469,
+      "duration": 15.6,
+      "loopDeviation": 0.0,
+      "faceMm": 0.44,
+      "groundMinMm": -0.0,
+      "groundMaxMm": 0.63,
+      "poseMaxM": 1.767,
+      "speed": 0.0
+    }
+  ],
+  "animatedSource": "90797633670ed239d512d1e84770980d8060cac2fc39717f2d8bb42d683e7949",
+  "studioSource": "8a36088a6eacb77fec8744ab5e7849bff9d3389b231c284e4d5be05443dc42fb"
+}

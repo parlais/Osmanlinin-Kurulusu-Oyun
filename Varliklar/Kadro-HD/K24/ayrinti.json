@@ -1,0 +1,72 @@
+{
+  "file": "K24-Tam.glb",
+  "bytes": 121106792,
+  "sha256": "48ec0770fbbe105389c0191fbad8e076f7c9b9161c792a3e625416b9f9d57bda",
+  "gltf": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "issues": []
+  },
+  "height": 1.76,
+  "triangles": 4999630,
+  "joints": 92,
+  "eyes": [
+    -0.00026901599854232267,
+    1.6029666313141586,
+    0.1043097977713085
+  ],
+  "images": [
+    4096,
+    8192,
+    4096
+  ],
+  "clips": [
+    {
+      "name": "idle",
+      "keys": 461,
+      "duration": 15.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.15,
+      "groundMinMm": -0.052,
+      "groundMaxMm": 0.88,
+      "poseMaxM": 1.7626,
+      "speed": 0.0
+    },
+    {
+      "name": "walk",
+      "keys": 71,
+      "duration": 2.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.04,
+      "groundMinMm": -0.046,
+      "groundMaxMm": 2.09,
+      "poseMaxM": 1.7602,
+      "speed": 0.986
+    },
+    {
+      "name": "run",
+      "keys": 39,
+      "duration": 1.26667,
+      "loopDeviation": 0.0,
+      "faceMm": 0.17,
+      "groundMinMm": 0.002,
+      "groundMaxMm": 52.93,
+      "poseMaxM": 1.6796,
+      "speed": 2.9042
+    },
+    {
+      "name": "wave_goodbye_02",
+      "keys": 178,
+      "duration": 5.9,
+      "loopDeviation": 0.0,
+      "faceMm": 0.27,
+      "groundMinMm": -0.029,
+      "groundMaxMm": 0.91,
+      "poseMaxM": 1.8094,
+      "speed": 0.0
+    }
+  ],
+  "animatedSource": "efbd08fab168ecce4e07eec83bff013ea38eab233ab6c5d7ebc0c763908d51c8",
+  "studioSource": "1048d14a8263f6b6de1a6a5bc82952b3ceec80c32cfb819432c8ca81a6a5471a"
+}

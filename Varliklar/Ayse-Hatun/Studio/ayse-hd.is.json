@@ -1,0 +1,20 @@
+{
+  "op": "export_model",
+  "args": {
+    "source_model_id": "01a2c74b-db0d-7a9e-a8e6-255ace6b040f",
+    "format": "glb",
+    "name": "ayse-hd",
+    "pack_uv": false,
+    "texture_size": 8192
+  },
+  "inputs": {},
+  "request": "beylik-k31-v2-20261230-ayse-hd",
+  "task_id": "01a2c74c-e21e-7b1b-8e70-7792f3b06522",
+  "status": "success",
+  "task_type": "export_model",
+  "model_ids": [],
+  "model_version": "default",
+  "create_time": "2026-12-30T14:13:54.382Z",
+  "export_id": "01a2c74d-5984-76ab-ba84-49ca5fbb2f8a",
+  "finish_time": "2026-12-30T14:14:24.901Z"
+}

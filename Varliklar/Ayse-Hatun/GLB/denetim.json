@@ -1,0 +1,70 @@
+{
+  "file": "Ayse-Hatun.glb",
+  "bytes": 29040184,
+  "sha256": "c9417a20fb917210df2868746c4fd7cf8b19155c474c09402acfee29a278316a",
+  "gltf": {
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "issues": []
+  },
+  "height": 1.67,
+  "triangles": 265068,
+  "joints": 92,
+  "eyes": [
+    -0.0002087499946356007,
+    1.5180299609899524,
+    0.09409700004213853
+  ],
+  "images": [
+    4096,
+    8192,
+    4096
+  ],
+  "clips": [
+    {
+      "name": "idle",
+      "keys": 461,
+      "duration": 15.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.12,
+      "groundMinMm": -0.0,
+      "groundMaxMm": 0.26,
+      "poseMaxM": 1.6709,
+      "speed": 0.0
+    },
+    {
+      "name": "walk",
+      "keys": 71,
+      "duration": 2.33333,
+      "loopDeviation": 0.0,
+      "faceMm": 0.03,
+      "groundMinMm": 0.0,
+      "groundMaxMm": 1.43,
+      "poseMaxM": 1.6703,
+      "speed": 0.9893
+    },
+    {
+      "name": "run",
+      "keys": 39,
+      "duration": 1.26667,
+      "loopDeviation": 0.0,
+      "faceMm": 0.09,
+      "groundMinMm": 0.0,
+      "groundMaxMm": 64.22,
+      "poseMaxM": 1.6117,
+      "speed": 2.638
+    },
+    {
+      "name": "greet_01",
+      "keys": 106,
+      "duration": 3.5,
+      "loopDeviation": 0.0,
+      "faceMm": 0.13,
+      "groundMinMm": 0.0,
+      "groundMaxMm": 2.23,
+      "poseMaxM": 1.8493,
+      "speed": 0.8866
+    }
+  ]
+}

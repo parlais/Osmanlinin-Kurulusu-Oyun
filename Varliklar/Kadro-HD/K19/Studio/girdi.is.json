@@ -1,0 +1,24 @@
+{
+  "op": "import_model",
+  "args": {
+    "skip_normalization": false,
+    "use_original_uv": false
+  },
+  "inputs": {
+    "model": {
+      "file": "Varliklar/Kadro-HD/K19/Studio/iskelet-girdisi.glb",
+      "size": 2074548,
+      "sha256": "ee46c166b7937074e43bb3d16707f1a6a88dc95fdb4f44dfc920d71d77d0dc82"
+    }
+  },
+  "request": "beylik-k19-v2-20261230-girdi",
+  "task_id": "01a2c809-2f5a-7554-a882-ecd85a70f00d",
+  "status": "success",
+  "task_type": "import_model",
+  "model_ids": [
+    "01a2c809-4f7f-7710-b9d2-40e7e4ddd32b"
+  ],
+  "model_version": "default",
+  "create_time": "2026-12-30T17:39:34.921Z",
+  "finish_time": "2026-12-30T17:39:43.102Z"
+}

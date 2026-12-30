@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; img-src blob: data:; connect-src blob: data:; worker-src blob:">
+<title>Görev sahnesi · Beylikten Cihana</title>
+<style>@@CSS@@</style>
+</head>
+<body data-ready="loading">
+<header>
+ <label class="field place">
+  <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19.6 9.6c0 5.1-7.6 12.1-7.6 12.1S4.4 14.7 4.4 9.6A7.6 7.6 0 1 1 19.6 9.6Z"/><circle cx="12" cy="9.6" r="2.7"/></svg>
+  <span><small id="date"></small><strong id="placeName"></strong></span>
+  <select id="place" aria-label="Görev yeri"></select>
+ </label>
+ <label class="field spot">
+  <span><small id="counter">Konum</small><strong id="spotName"></strong></span>
+  <select id="spot" aria-label="Karakterin konumu"></select>
+ </label>
+ <label class="field light">
+  <svg aria-hidden="true" viewBox="0 0 24 24"><g id="sun"><circle cx="12" cy="12" r="4.5"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.3 2.3M18 18l2 2M4 20l2-2M18 6l2-2"/></g><path id="moon" d="M20.8 14A9.3 9.3 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/></svg>
+  <strong id="lightName"></strong>
+  <select id="light" aria-label="Günün saati">
+   <option value="dawn">Şafak</option><option value="day">Gündüz</option><option value="sunset">Gün batımı</option><option value="night">Gece</option>
+  </select>
+ </label>
+ <div class="camera" role="group" aria-label="Kamera">
+  <button id="near" aria-label="Seçiliye dön" title="Seçiliye dön">
+   <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8V3h5m8 0h5v5M3 16v5h5m8 0h5v-5"/><circle cx="12" cy="9" r="2.8"/><path d="M7 17a5.4 5.4 0 0 1 10 0"/></svg><span>Seçiliye dön</span>
+  </button>
+  <button id="wide" aria-label="Uzaktan gör" title="Uzaktan gör">
+   <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m2.5 7.5 9.5-5 9.5 5-9.5 5-9.5-5Zm0 4.5 9.5 5 9.5-5m-19 4.5 9.5 5 9.5-5"/></svg><span>Uzaktan gör</span>
+  </button>
+ </div>
+</header>
+<main aria-label="3B görev sahnesi" aria-busy="true">
+ <canvas id="screen" data-clean tabindex="0" aria-describedby="help"></canvas>
+ <div id="pins" aria-label="Sahnedeki konumlar"></div>
+ <button id="nearby" aria-pressed="false" aria-label="Yakındakileri canlandır" aria-describedby="nearStatus" hidden>
+  <span class="switch" aria-hidden="true"></span><span>Yakındakileri canlandır</span>
+  <span id="nearCount" aria-hidden="true"></span>
+ </button>
+ <span id="nearStatus" role="status"></span>
+ <div class="zoom" role="group" aria-label="Yakınlık">
+  <button id="plus" aria-label="Yakınlaştır" title="Yakınlaştır (+)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+  <button id="minus" aria-label="Uzaklaştır" title="Uzaklaştır (−)"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+ </div>
+ <span id="help">Döndürmek için sürükle. Yakınlaştırmak için tekerleği veya iki parmağını kullan. Yön tuşlarıyla da bakabilirsin.</span>
+ <div id="status" role="status">Sahne hazırlanıyor…</div>
+ <div id="issue" role="alert" hidden><span id="message"></span><button id="retry">Tekrar dene</button></div>
+</main>
+<footer>
+ <div class="playback" role="group" aria-label="Karakter hareketleri">
+  <button id="toggle" aria-label="Oynat" title="Oynat">
+   <svg aria-hidden="true" viewBox="0 0 24 24"><path id="play" d="M6 3.9v16.2a1 1 0 0 0 1.5.85l13.1-8.1a1 1 0 0 0 0-1.7L7.5 3.05A1 1 0 0 0 6 3.9Z"/><path id="pause" d="M5 4H10V20H5ZM14 4H19V20H14Z"/></svg>
+  </button>
+  <div id="clips" role="group" aria-label="Hareket seç"></div>
+ </div>
+ <label class="field cast">
+  <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="9" cy="7.4" r="3.6"/><path d="M2 20v-1a6.5 6.5 0 0 1 6.5-6.5h1A6.5 6.5 0 0 1 16 19v1M15 4a3.6 3.6 0 0 1 0 7M18 13q4 1 4 6v1"/></svg>
+  <span><small id="castLabel"></small><strong id="actorName"></strong></span>
+  <select id="cast" aria-label="Sahnedeki karakterler"></select>
+ </label>
+</footer>
+<!--
+@@LICENSE@@
+-->
+<script>@@CODE@@</script>
+</body>
+</html>

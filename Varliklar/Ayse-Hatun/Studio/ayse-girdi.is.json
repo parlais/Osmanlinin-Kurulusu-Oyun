@@ -1,0 +1,24 @@
+{
+  "op": "import_model",
+  "args": {
+    "skip_normalization": false,
+    "use_original_uv": false
+  },
+  "inputs": {
+    "model": {
+      "file": "Varliklar/Ayse-Hatun/Studio/iskelet-girdisi.glb",
+      "size": 1917316,
+      "sha256": "d2f8f3522b29b6103b6c813b2bcd21d754ef97b24ffd2d3f782266364b079c3e"
+    }
+  },
+  "request": "beylik-k31-v2-20261230-ayse-girdi",
+  "task_id": "01a2c750-feed-77b0-9a95-b41a0a4f5201",
+  "status": "success",
+  "task_type": "import_model",
+  "model_ids": [
+    "01a2c751-179a-744e-87a2-19d10946b611"
+  ],
+  "model_version": "default",
+  "create_time": "2026-12-30T14:18:23.891Z",
+  "finish_time": "2026-12-30T14:18:30.171Z"
+}

@@ -1,0 +1,25 @@
+{
+  "op": "export_model",
+  "args": {
+    "source_model_id": "01a2c794-6acd-72ea-83ae-55cd517fc815",
+    "format": "glb",
+    "name": "k36-rig",
+    "pack_uv": false,
+    "animations": [
+      "01a2c794-9907-734f-9008-904964a45333",
+      "01a2c794-cb6b-7256-8acb-fe84805ade00",
+      "01a2c794-f90d-72e8-b8bf-f503b653bc74",
+      "01a2c795-2891-7243-9abf-ffcc65f797ff"
+    ]
+  },
+  "inputs": {},
+  "request": "beylik-k36-v2-20261230-rig",
+  "task_id": "01a2c795-5c63-7a30-b01e-7c0db916b024",
+  "status": "success",
+  "task_type": "export_model",
+  "model_ids": [],
+  "model_version": "default",
+  "create_time": "2026-12-30T15:33:04.286Z",
+  "export_id": "01a2c795-887c-7944-9dcf-8147e08f8209",
+  "finish_time": "2026-12-30T15:33:15.518Z"
+}

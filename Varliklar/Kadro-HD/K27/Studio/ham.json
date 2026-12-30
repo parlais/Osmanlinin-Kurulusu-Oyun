@@ -1,0 +1,15 @@
+{
+  "asset": "ham",
+  "source_model_id": "01a2c7e2-4f8d-755e-aa32-9076b33926d2",
+  "export_id": "01a2c822-6c7b-72bf-8165-8f80ff0300ba",
+  "task_id": "01a2c821-e36a-76e8-aa8e-90007f034bed",
+  "bytes": 43122376,
+  "sha256": "a2e7738df63d30620ef9bb7198821210b2ae210f51c00d1593b64dc441f62929",
+  "triangles": 4996948,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

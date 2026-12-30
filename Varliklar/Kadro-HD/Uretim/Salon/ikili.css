@@ -1,0 +1,38 @@
+
+:root{--header:0px}
+.mast,body.expanded .mast{height:0;border:0;position:relative;z-index:9}
+.mast .limit,body.expanded .mast .limit{position:absolute;right:max(3.5%,calc(50% - 730px));top:calc((var(--title) - 35px)/2);height:auto;width:auto;gap:6px}
+.brand,.chapter{display:none}
+.mast #help,.mast #expand{height:34px;width:34px;background:#fffdf8;color:var(--deep);border-color:var(--line);padding:0}
+.mast #help span{display:none}
+body:not(.expanded) .heading{padding-right:89px}
+.name{min-width:0}
+.name h1,.name span{white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+body:not(.expanded) h1{font-size:clamp(22px,2.55vw,36px)}
+#common{font-size:12px}
+@media(max-width:1150px){.mast .limit{right:2.5%}}
+@media(max-width:1030px){.heading{gap:6px}.name h1{line-height:1.03}.look svg{display:none}.mast #expand,.mast #help{width:30px;height:30px}.name span{font-size:9px}.look button{padding-inline:7px}.angles button{padding-inline:8px}}
+@media(max-width:920px){body:not(.expanded) .heading{padding-right:76px}.name span:before{display:none}.heading h1{font-size:20px}}
+@media(max-width:760px){
+ body:not(.expanded) .heading{padding-right:0;grid-template-columns:auto 1fr auto auto;padding-top:8px}
+ .mast .limit{right:2.5%;top:11px}
+ .heading .name{display:none}
+ .heading .look{grid-column:1/3;grid-row:1;margin-left:0;justify-self:start}
+ .look button svg{display:block}
+}
+@media(max-width:580px){.mast .limit{right:12px;top:10px}.sign b{font-size:15px}.clips button{padding-inline:7px}}
+@media(max-width:380px){.mast .limit{right:9px;top:9px}.sign b{font-size:14px}.clips button{padding-inline:4px;font-size:11px}}
+@media(max-height:500px) and (min-width:540px){.mast .limit{top:6px;right:10px}body:not(.expanded) .heading{padding:5px 76px 5px 0}.heading .look button svg{display:none}.heading h1{font-size:20px}.clips button{font-size:12px}.name span{display:none}}
+body.expanded .mast .limit{top:9px;right:11px}
+
+
+@media(max-width:415px){
+ .heading .angles button{min-width:28px;padding:0 5px}
+ .heading .look{grid-column:1/4}
+ .heading .look button{padding-inline:8px}
+}
+@media(max-width:329px){
+ .heading .angles button{min-width:24px;padding-inline:4px}
+ .heading .zoom button{min-width:24px}
+ #scale{min-width:37px}
+}

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#103f37">
+<link rel="icon" href="data:,">
+<title>Çizim defteri · Beylikten Cihana</title>
+<style>@@CSS@@</style>
+</head>
+<body>
+@@SYMBOLS@@
+<header><div class="top">
+  <div class="brand"><svg><use href="#star"/></svg>Beylikten Cihana</div><span>Çizim defteri</span>
+  <a href="Kadro.html">3B kadro <svg><use href="#open"/></svg></a>
+</div></header>
+<main>
+  <aside><div class="listTitle"><h1>Karakterler</h1><p id="total"></p></div>
+    <label class="input"><svg><use href="#search"/></svg><input id="query" type="search" placeholder="Ad, meslek veya kod" autocomplete="off" aria-label="Karakter ara"></label>
+    <div id="list" role="group" aria-label="Karakter seçimi"></div>
+    <div id="empty" hidden>Eşleşme bulunamadı. <button id="clear">Tümünü göster</button></div>
+  </aside>
+  <article>
+    <div class="titling">
+      <div><p class="tag" id="code"></p><h2 id="name"></h2><p id="note"></p></div>
+      <div id="switch"><button id="prev" aria-label="Önceki kişi"><svg><use href="#left"/></svg></button>
+        <span id="pos"></span>
+        <button id="next" aria-label="Sonraki kişi"><svg><use href="#right"/></svg></button></div>
+    </div>
+    <nav>
+      <div id="options"><button data-tab="all" aria-pressed="true">Tümü</button><button data-tab="face" aria-pressed="false">Yüz</button><button data-tab="body" aria-pressed="false">Tam boy</button></div>
+      <div class="links"><a id="site" href="Yerlesim.html">Yerleşim <svg><use href="#open"/></svg></a>
+      <a id="hd" href="Kadro.html">3B karşılaştır <svg><use href="#open"/></svg></a></div>
+    </nav>
+    <div class="paper">
+      <section id="face" aria-label="Yüz çalışmaları"></section>
+      <section id="body" aria-label="Tripo modelleme yönleri"></section>
+    </div>
+    <p id="warn" role="alert" hidden>Görseller yüklenemedi. Cizimler klasörünü bu dosyayla aynı yerde tut.</p>
+    <p class="caption">Bir çizime dokunarak özgün PNG dosyasını açabilirsin. Codex ile hazırlanan üç portre yüz ayrıntılarını, dört tam boy çizim Tripo için modelleme açılarını gösteriyor.</p>
+  </article>
+</main>
+<dialog id="full" aria-label="Çizimi incele">
+ <div class="bar">
+   <strong id="heading"></strong>
+   <button id="zoom" aria-pressed="false">1:1</button>
+   <a id="save" href="#" download>PNG <svg><use href="#download"/></svg></a>
+   <button id="back" aria-label="Kapat"><svg><use href="#close"/></svg></button>
+ </div>
+ <div class="view"><button id="go-left" aria-label="Önceki görünüş"><svg><use href="#left"/></svg></button>
+   <div id="print"><img id="image" alt=""></div>
+   <button id="go-right" aria-label="Sonraki görünüş"><svg><use href="#right"/></svg></button></div>
+</dialog>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>@@JS@@</script>
+</body>
+</html>

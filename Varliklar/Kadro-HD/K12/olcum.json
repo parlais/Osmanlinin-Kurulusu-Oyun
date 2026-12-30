@@ -1,0 +1,1733 @@
+{
+  "yontem": [
+    "Metre, +Y yukarı, +Z ileri. Sol ve sağ karakterin kendi yönleri.",
+    "Göz çizgisi için önden bakışta görünen üçgenlerin UV doğrultusunda 1000 örnek. Renk dokusu pikseli keskinlik veya kişiye benzerlik puanı değildir.",
+    "Yüz sapması merkez bölgedeki noktaların başla birlikte katı dönüşten farkıdır. Her klibin tüm anahtar zamanlarında ölçülür.",
+    "Tabanlar dinlenme boyunun alttaki %6,2 kesiminde ayak, parmak ve baldır ağırlığı %60 üstünde kalan noktalardır.",
+    "Kayma, iki komşu zamanda da yerden en çok 12 mm uzaktaki aynı noktaların ortalama yatay hız büyüklüğüdür. Zemine en yakınlar daha yüksek ağırlık alır. Her ayağın temas süresiyle ağırlıklandırılır.",
+    "Yakın temasta 4 mm eşik kullanılır. Ortanca hız değeri, kalkış ve inişten ortalamaya göre daha az etkilenir. Örnek azsa dikkatli yorumlanmalıdır.",
+    "Uygulanan hız klipteki strideSpeedMps, elle verilmiş hız veya bunlar yoksa sıfırdır. Tabandan tahmin, basan noktaların ortalama ileri hızını sıfırlayan +Z hızıdır. Uçuşta iki ayak da yüksektedir.",
+    "Basılar, en az 80 ms süren temaslar. Döngü ucunda devam eden basış birleşir. Net ve birikimli yatay kayma milimetre cinsindendir.",
+    "Öne geçiş, ayakların kendi uyluğuna göre ileri konum farkının -2 cm altından +2 cm üstüne çıkmasıdır. Bilek hareketinin XYZ aralığı göğüs kemiğinin yerel koordinatlarındadır. Dikey fark için aynı anda bilek ve omuz kemiklerinin dünyadaki Y değerleri kullanılır.",
+    "Gerinim her üçgenin örnek zamanlardaki en büyük asal uzamasıdır. P95 ve p99 dinlenme alanıyla ağırlıklıdır. %50 üstü alan, boyu 1,5 katına çıkan üçgenlerin bölgesel alan yüzdesidir.",
+    "Kol bölgesi en az %45 kol ve el ağırlığına göre tahmin edilir. Etek boyun %9 ile %55 arasındaki kollar dışındaki bölgedir, aksesuarlar veya bacakları da içerebilir. Ölçüm tüm pozlar için çakışmasızlık garantisi değildir."
+  ],
+  "eski": {
+    "dosya": "suleyman-pasa.glb",
+    "sha256": "9bfec6bdd3357540235f784ae1e4e7afbad2c6fa717f91978f12dfde5a8cd2c9",
+    "bayt": 6780932,
+    "boy_m": 1.84,
+    "dinlenme_min_mm": -3e-06,
+    "kose": 7729,
+    "ucgen": 11804,
+    "eklem": 78,
+    "iskelet_yuzey_sayisi": 1,
+    "agirlik_toplam_sapma": 0.0,
+    "malzemeler": [
+      {
+        "renk": {
+          "px": [
+            2048,
+            2048
+          ],
+          "tip": "image/jpeg",
+          "sha256": "3bda9948c82349d007dca620a744399a866ab562e0f954b0ddf542d7d59eb5e0"
+        },
+        "pürüz_metal": {
+          "px": [
+            2048,
+            2048
+          ],
+          "tip": "image/jpeg",
+          "sha256": "130172de287a107f8663f90700f04b3ff525b0eb30c518d0442bc56afc95b0a1"
+        },
+        "normal": {
+          "px": [
+            2048,
+            2048
+          ],
+          "tip": "image/png",
+          "sha256": "16fc17dff4380d54ad1ea3ad3730673abd3618f89ef0b82820a6af4134cc6d19"
+        }
+      }
+    ],
+    "yuz": {
+      "goz_merkezleri_m": [
+        [
+          -0.046,
+          1.69096,
+          0.083772
+        ],
+        [
+          0.02576,
+          1.69096,
+          0.081144
+        ]
+      ],
+      "goz_araligi_mm": 71.808104,
+      "merkez_kose": 51,
+      "merkez_tekil_kose": 51,
+      "merkez_ucgen": 125,
+      "goz_hatti_kapsama_yuzde": 100.0,
+      "goz_hatti_ucgen": 12,
+      "goz_hatti_doku_pikseli": 76.137446
+    },
+    "klipler": {
+      "idle": {
+        "anahtar_sayisi": 461,
+        "sure_sn": 15.333334,
+        "uygulanan_ileri_hiz_m_sn": 0.0,
+        "ham_ileri_hiz_m_sn": 0,
+        "hiz_kaynagi": "strideSpeedMps",
+        "yerinde": true,
+        "kok_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kok_aralik_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_aralik_mm": [
+          311.621871,
+          18.897406,
+          77.27116
+        ],
+        "yuz_en_buyuk_sapma_mm": 0.0,
+        "alt_bolge_min_mm": -2.5e-05,
+        "alt_bolge_max_mm": 0.186999,
+        "sag": {
+          "taban_ornek_sayisi": 206,
+          "temas_sn": 14.866667,
+          "zemin_araligi_mm": [
+            -2.5e-05,
+            15.826241
+          ],
+          "temas_araligi": 446,
+          "kayma_ortalama_cm_sn": 3.383788,
+          "kayma_ortanca_cm_sn": 0.69734,
+          "kayma_p95_cm_sn": 18.727156,
+          "kayma_ileri_isaretli_cm_sn": 0.288363,
+          "tabandan_ileri_hiz_m_sn": -0.002884,
+          "kendi_tabaniyla_kayma_cm_sn": 3.406162,
+          "yakin_temas_araligi": 436,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": -0.000753,
+          "yakin_temas_kayma_ortanca_cm_sn": 0.684814,
+          "basilar": [
+            {
+              "baslangic_sn": 6.033334,
+              "sure_sn": 14.866667,
+              "net_mm": 133.368948,
+              "yol_mm": 503.056562
+            }
+          ],
+          "ayak_ileri_geri_mm": 83.328564,
+          "ayak_dikey_anatomik_mm": 39.671184,
+          "diger_ayakla_korelasyon": 0.853382,
+          "one_gecis_sayisi": 1,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            69.348662,
+            23.050203,
+            37.488478
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -551.662219,
+            -531.256412
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 8.833334,
+          "bilek_dunya_y_mm": [
+            855.953493,
+            900.895307
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            21.000626,
+            35.205054
+          ]
+        },
+        "sol": {
+          "taban_ornek_sayisi": 221,
+          "temas_sn": 15.333334,
+          "zemin_araligi_mm": [
+            -2.4e-05,
+            10.57592
+          ],
+          "temas_araligi": 460,
+          "kayma_ortalama_cm_sn": 2.946578,
+          "kayma_ortanca_cm_sn": 1.046133,
+          "kayma_p95_cm_sn": 15.600106,
+          "kayma_ileri_isaretli_cm_sn": 0.003662,
+          "tabandan_ileri_hiz_m_sn": -3.7e-05,
+          "kendi_tabaniyla_kayma_cm_sn": 2.946639,
+          "yakin_temas_araligi": 243,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 0.002238,
+          "yakin_temas_kayma_ortanca_cm_sn": 1.631735,
+          "basilar": [
+            {
+              "baslangic_sn": 0.0,
+              "sure_sn": 15.333334,
+              "net_mm": 2.272402,
+              "yol_mm": 451.808667
+            }
+          ],
+          "ayak_ileri_geri_mm": 77.115566,
+          "ayak_dikey_anatomik_mm": 51.234302,
+          "diger_ayakla_korelasyon": 0.853382,
+          "one_gecis_sayisi": 1,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            2.977581,
+            0.958961,
+            3.049692
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -516.817573,
+            -499.297986
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 8.5,
+          "bilek_dunya_y_mm": [
+            879.90306,
+            922.281092
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            25.239643,
+            25.424162
+          ]
+        },
+        "ucus_sn": 0.0,
+        "taban_zemini_mm": [
+          -2.5e-05,
+          0.186999
+        ],
+        "kayma_ortalama_cm_sn": 3.161805,
+        "tabandan_hiz_m_sn": -0.001438,
+        "taban_hizinda_kayma_cm_sn": 3.168225,
+        "tabandan_hiz_ortanca_m_sn": -2.4e-05,
+        "kayma_ortanca_cm_sn": 0.843993,
+        "yuzey": {
+          "ag_ornek_sayisi": 461,
+          "zemin_min_mm": -2.5e-05,
+          "tepe_max_m": 1.843321,
+          "dongu_kose_farki_mm": 0.0,
+          "tepe_kenar_zamani_sn": 10.966667,
+          "tepe_kenar_ucgen_koseleri": [
+            2660,
+            2653,
+            2662
+          ],
+          "tepe_kenar_ucgen_merkezi_m": [
+            -0.175827,
+            0.878948,
+            0.189444
+          ],
+          "alanlar": {
+            "tum": {
+              "ucgen": 11804,
+              "alan_cm2": 33760.444293,
+              "gerinim_p95_yuzde": 37.252809,
+              "gerinim_p99_yuzde": 65.881177,
+              "yuzde50_ustu_alan_yuzde": 2.350205,
+              "en_cok_kenar_uzamasi_mm": 26.064928
+            },
+            "sag_kol": {
+              "ucgen": 1381,
+              "alan_cm2": 3225.254775,
+              "gerinim_p95_yuzde": 18.058001,
+              "gerinim_p99_yuzde": 33.450977,
+              "yuzde50_ustu_alan_yuzde": 0.211603,
+              "en_cok_kenar_uzamasi_mm": 9.805099
+            },
+            "sol_kol": {
+              "ucgen": 1483,
+              "alan_cm2": 3637.239789,
+              "gerinim_p95_yuzde": 46.299501,
+              "gerinim_p99_yuzde": 76.671021,
+              "yuzde50_ustu_alan_yuzde": 3.994858,
+              "en_cok_kenar_uzamasi_mm": 20.219733
+            },
+            "etek": {
+              "ucgen": 4325,
+              "alan_cm2": 16357.329369,
+              "gerinim_p95_yuzde": 46.346837,
+              "gerinim_p99_yuzde": 79.665527,
+              "yuzde50_ustu_alan_yuzde": 3.740419,
+              "en_cok_kenar_uzamasi_mm": 26.064928
+            }
+          }
+        }
+      },
+      "walk": {
+        "anahtar_sayisi": 71,
+        "sure_sn": 2.333333,
+        "uygulanan_ileri_hiz_m_sn": 1.16,
+        "ham_ileri_hiz_m_sn": 1.203,
+        "hiz_kaynagi": "strideSpeedMps",
+        "yerinde": true,
+        "kok_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kok_aralik_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_aralik_mm": [
+          47.605694,
+          40.549714,
+          132.879405
+        ],
+        "yuz_en_buyuk_sapma_mm": 0.0,
+        "alt_bolge_min_mm": -2.6e-05,
+        "alt_bolge_max_mm": 1.553383,
+        "sag": {
+          "taban_ornek_sayisi": 206,
+          "temas_sn": 1.366667,
+          "zemin_araligi_mm": [
+            -1.6e-05,
+            67.871155
+          ],
+          "temas_araligi": 41,
+          "kayma_ortalama_cm_sn": 6.450963,
+          "kayma_ortanca_cm_sn": 4.116697,
+          "kayma_p95_cm_sn": 19.272946,
+          "kayma_ileri_isaretli_cm_sn": -4.033412,
+          "tabandan_ileri_hiz_m_sn": 1.200334,
+          "kendi_tabaniyla_kayma_cm_sn": 6.186846,
+          "yakin_temas_araligi": 37,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 1.186906,
+          "yakin_temas_kayma_ortanca_cm_sn": 3.221452,
+          "basilar": [
+            {
+              "baslangic_sn": 0.266667,
+              "sure_sn": 0.7,
+              "net_mm": 16.797124,
+              "yol_mm": 33.914705
+            },
+            {
+              "baslangic_sn": 1.433333,
+              "sure_sn": 0.666667,
+              "net_mm": 38.965014,
+              "yol_mm": 54.248468
+            }
+          ],
+          "ayak_ileri_geri_mm": 709.65428,
+          "ayak_dikey_anatomik_mm": 201.332671,
+          "diger_ayakla_korelasyon": -0.893885,
+          "one_gecis_sayisi": 2,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            277.375905,
+            60.3973,
+            84.764008
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -563.127891,
+            -507.632502
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 2.0,
+          "bilek_dunya_y_mm": [
+            821.391583,
+            885.16412
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            11.99527,
+            29.142204
+          ]
+        },
+        "sol": {
+          "taban_ornek_sayisi": 221,
+          "temas_sn": 1.366667,
+          "zemin_araligi_mm": [
+            -2.6e-05,
+            70.222012
+          ],
+          "temas_araligi": 41,
+          "kayma_ortalama_cm_sn": 21.672515,
+          "kayma_ortanca_cm_sn": 3.772553,
+          "kayma_p95_cm_sn": 76.221931,
+          "kayma_ileri_isaretli_cm_sn": 16.646928,
+          "tabandan_ileri_hiz_m_sn": 0.993531,
+          "kendi_tabaniyla_kayma_cm_sn": 32.343298,
+          "yakin_temas_araligi": 33,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 1.169955,
+          "yakin_temas_kayma_ortanca_cm_sn": 2.907181,
+          "basilar": [
+            {
+              "baslangic_sn": 0.8,
+              "sure_sn": 0.666667,
+              "net_mm": 91.900522,
+              "yol_mm": 114.879677
+            },
+            {
+              "baslangic_sn": 2.0,
+              "sure_sn": 0.666667,
+              "net_mm": 9.645051,
+              "yol_mm": 35.830734
+            }
+          ],
+          "ayak_ileri_geri_mm": 670.482233,
+          "ayak_dikey_anatomik_mm": 187.049878,
+          "diger_ayakla_korelasyon": -0.893885,
+          "one_gecis_sayisi": 2,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            8.078827,
+            1.601961,
+            1.411958
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -511.23079,
+            -503.73138
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 0.333333,
+          "bilek_dunya_y_mm": [
+            866.230939,
+            912.301688
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            24.909884,
+            25.442369
+          ]
+        },
+        "ucus_sn": 0.0,
+        "taban_zemini_mm": [
+          -2.6e-05,
+          1.553383
+        ],
+        "kayma_ortalama_cm_sn": 14.061739,
+        "tabandan_hiz_m_sn": 1.096932,
+        "taban_hizinda_kayma_cm_sn": 18.267018,
+        "tabandan_hiz_ortanca_m_sn": 1.170085,
+        "kayma_ortanca_cm_sn": 3.912593,
+        "yuzey": {
+          "ag_ornek_sayisi": 71,
+          "zemin_min_mm": -2.6e-05,
+          "tepe_max_m": 1.838275,
+          "dongu_kose_farki_mm": 0.0,
+          "tepe_kenar_zamani_sn": 1.1,
+          "tepe_kenar_ucgen_koseleri": [
+            1942,
+            1943,
+            1926
+          ],
+          "tepe_kenar_ucgen_merkezi_m": [
+            -0.211119,
+            0.910224,
+            0.106987
+          ],
+          "alanlar": {
+            "tum": {
+              "ucgen": 11804,
+              "alan_cm2": 33760.444293,
+              "gerinim_p95_yuzde": 74.239711,
+              "gerinim_p99_yuzde": 117.116448,
+              "yuzde50_ustu_alan_yuzde": 12.901734,
+              "en_cok_kenar_uzamasi_mm": 39.310172
+            },
+            "sag_kol": {
+              "ucgen": 1381,
+              "alan_cm2": 3225.254775,
+              "gerinim_p95_yuzde": 22.895025,
+              "gerinim_p99_yuzde": 36.249146,
+              "yuzde50_ustu_alan_yuzde": 0.307151,
+              "en_cok_kenar_uzamasi_mm": 14.078438
+            },
+            "sol_kol": {
+              "ucgen": 1483,
+              "alan_cm2": 3637.239789,
+              "gerinim_p95_yuzde": 56.865459,
+              "gerinim_p99_yuzde": 92.735907,
+              "yuzde50_ustu_alan_yuzde": 6.338445,
+              "en_cok_kenar_uzamasi_mm": 27.090402
+            },
+            "etek": {
+              "ucgen": 4325,
+              "alan_cm2": 16357.329369,
+              "gerinim_p95_yuzde": 90.420623,
+              "gerinim_p99_yuzde": 136.2471,
+              "yuzde50_ustu_alan_yuzde": 24.507359,
+              "en_cok_kenar_uzamasi_mm": 39.310172
+            }
+          }
+        }
+      },
+      "run": {
+        "anahtar_sayisi": 39,
+        "sure_sn": 1.266667,
+        "uygulanan_ileri_hiz_m_sn": 3.047,
+        "ham_ileri_hiz_m_sn": 4.326,
+        "hiz_kaynagi": "strideSpeedMps",
+        "yerinde": true,
+        "kok_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kok_aralik_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_aralik_mm": [
+          63.325488,
+          135.277208,
+          227.507949
+        ],
+        "yuz_en_buyuk_sapma_mm": 0.0,
+        "alt_bolge_min_mm": -1.4e-05,
+        "alt_bolge_max_mm": 63.920273,
+        "sag": {
+          "taban_ornek_sayisi": 206,
+          "temas_sn": 0.266667,
+          "zemin_araligi_mm": [
+            -3e-06,
+            218.501438
+          ],
+          "temas_araligi": 8,
+          "kayma_ortalama_cm_sn": 64.445099,
+          "kayma_ortanca_cm_sn": 63.702013,
+          "kayma_p95_cm_sn": 103.069299,
+          "kayma_ileri_isaretli_cm_sn": -54.576704,
+          "tabandan_ileri_hiz_m_sn": 3.592767,
+          "kendi_tabaniyla_kayma_cm_sn": 41.584809,
+          "yakin_temas_araligi": 4,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 3.60564,
+          "yakin_temas_kayma_ortanca_cm_sn": 64.012734,
+          "basilar": [
+            {
+              "baslangic_sn": 0.6,
+              "sure_sn": 0.133333,
+              "net_mm": 39.110497,
+              "yol_mm": 53.879402
+            },
+            {
+              "baslangic_sn": 1.233333,
+              "sure_sn": 0.133333,
+              "net_mm": 113.856072,
+              "yol_mm": 117.974253
+            }
+          ],
+          "ayak_ileri_geri_mm": 694.008712,
+          "ayak_dikey_anatomik_mm": 243.77623,
+          "diger_ayakla_korelasyon": -0.964059,
+          "one_gecis_sayisi": 2,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            457.069258,
+            261.934784,
+            125.079458
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -543.006771,
+            -332.661887
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 0.766667,
+          "bilek_dunya_y_mm": [
+            809.863179,
+            1148.25446
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            29.935396,
+            71.944074
+          ]
+        },
+        "sol": {
+          "taban_ornek_sayisi": 221,
+          "temas_sn": 0.4,
+          "zemin_araligi_mm": [
+            -1.4e-05,
+            189.740263
+          ],
+          "temas_araligi": 12,
+          "kayma_ortalama_cm_sn": 44.227992,
+          "kayma_ortanca_cm_sn": 46.631721,
+          "kayma_p95_cm_sn": 66.749394,
+          "kayma_ileri_isaretli_cm_sn": -9.052463,
+          "tabandan_ileri_hiz_m_sn": 3.137525,
+          "kendi_tabaniyla_kayma_cm_sn": 43.083751,
+          "yakin_temas_araligi": 8,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 3.148886,
+          "yakin_temas_kayma_ortanca_cm_sn": 59.771984,
+          "basilar": [
+            {
+              "baslangic_sn": 0.266667,
+              "sure_sn": 0.2,
+              "net_mm": 62.294219,
+              "yol_mm": 93.418144
+            },
+            {
+              "baslangic_sn": 0.9,
+              "sure_sn": 0.2,
+              "net_mm": 66.553835,
+              "yol_mm": 83.493826
+            }
+          ],
+          "ayak_ileri_geri_mm": 692.385372,
+          "ayak_dikey_anatomik_mm": 175.4521,
+          "diger_ayakla_korelasyon": -0.964059,
+          "one_gecis_sayisi": 2,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            26.347992,
+            4.78724,
+            11.433962
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -508.238877,
+            -492.504457
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 0.133333,
+          "bilek_dunya_y_mm": [
+            830.990778,
+            987.250225
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            25.354164,
+            27.09477
+          ]
+        },
+        "ucus_sn": 0.333333,
+        "taban_zemini_mm": [
+          -1.4e-05,
+          63.920273
+        ],
+        "kayma_ortalama_cm_sn": 52.314836,
+        "tabandan_hiz_m_sn": 3.319622,
+        "taban_hizinda_kayma_cm_sn": 47.79711,
+        "tabandan_hiz_ortanca_m_sn": 3.215582,
+        "kayma_ortanca_cm_sn": 50.962264,
+        "yuzey": {
+          "ag_ornek_sayisi": 39,
+          "zemin_min_mm": -1.4e-05,
+          "tepe_max_m": 1.871726,
+          "dongu_kose_farki_mm": 0.0,
+          "tepe_kenar_zamani_sn": 0.5,
+          "tepe_kenar_ucgen_koseleri": [
+            3205,
+            3206,
+            3208
+          ],
+          "tepe_kenar_ucgen_merkezi_m": [
+            -0.049859,
+            0.490874,
+            -0.09362
+          ],
+          "alanlar": {
+            "tum": {
+              "ucgen": 11804,
+              "alan_cm2": 33760.444293,
+              "gerinim_p95_yuzde": 106.984576,
+              "gerinim_p99_yuzde": 167.099087,
+              "yuzde50_ustu_alan_yuzde": 21.750429,
+              "en_cok_kenar_uzamasi_mm": 48.713795
+            },
+            "sag_kol": {
+              "ucgen": 1381,
+              "alan_cm2": 3225.254775,
+              "gerinim_p95_yuzde": 40.425997,
+              "gerinim_p99_yuzde": 82.17317,
+              "yuzde50_ustu_alan_yuzde": 2.983576,
+              "en_cok_kenar_uzamasi_mm": 26.993411
+            },
+            "sol_kol": {
+              "ucgen": 1483,
+              "alan_cm2": 3637.239789,
+              "gerinim_p95_yuzde": 81.195658,
+              "gerinim_p99_yuzde": 162.038981,
+              "yuzde50_ustu_alan_yuzde": 10.974141,
+              "en_cok_kenar_uzamasi_mm": 30.183353
+            },
+            "etek": {
+              "ucgen": 4325,
+              "alan_cm2": 16357.329369,
+              "gerinim_p95_yuzde": 129.387169,
+              "gerinim_p99_yuzde": 209.916118,
+              "yuzde50_ustu_alan_yuzde": 38.420102,
+              "en_cok_kenar_uzamasi_mm": 48.713795
+            }
+          }
+        }
+      },
+      "greet_03": {
+        "anahtar_sayisi": 274,
+        "sure_sn": 9.1,
+        "uygulanan_ileri_hiz_m_sn": 0.0,
+        "ham_ileri_hiz_m_sn": 0,
+        "hiz_kaynagi": "strideSpeedMps",
+        "yerinde": true,
+        "kok_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kok_aralik_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_aralik_mm": [
+          85.73638,
+          28.805528,
+          148.059476
+        ],
+        "yuz_en_buyuk_sapma_mm": 0.0,
+        "alt_bolge_min_mm": -1.4e-05,
+        "alt_bolge_max_mm": 0.641519,
+        "sag": {
+          "taban_ornek_sayisi": 206,
+          "temas_sn": 9.1,
+          "zemin_araligi_mm": [
+            -1.4e-05,
+            7.312464
+          ],
+          "temas_araligi": 273,
+          "kayma_ortalama_cm_sn": 13.950711,
+          "kayma_ortanca_cm_sn": 12.167824,
+          "kayma_p95_cm_sn": 33.738258,
+          "kayma_ileri_isaretli_cm_sn": -0.016481,
+          "tabandan_ileri_hiz_m_sn": 0.000165,
+          "kendi_tabaniyla_kayma_cm_sn": 13.950682,
+          "yakin_temas_araligi": 258,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 0.009323,
+          "yakin_temas_kayma_ortanca_cm_sn": 11.52968,
+          "basilar": [
+            {
+              "baslangic_sn": 0.0,
+              "sure_sn": 9.1,
+              "net_mm": 4.686688,
+              "yol_mm": 1269.514795
+            }
+          ],
+          "ayak_ileri_geri_mm": 278.615466,
+          "ayak_dikey_anatomik_mm": 20.925081,
+          "diger_ayakla_korelasyon": -0.486536,
+          "one_gecis_sayisi": 1,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            513.549705,
+            357.411641,
+            367.349592
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -570.423103,
+            -72.74634
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 4.2,
+          "bilek_dunya_y_mm": [
+            817.811089,
+            1401.318124
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            6.192275,
+            31.532869
+          ]
+        },
+        "sol": {
+          "taban_ornek_sayisi": 221,
+          "temas_sn": 7.933333,
+          "zemin_araligi_mm": [
+            -1e-05,
+            29.470981
+          ],
+          "temas_araligi": 238,
+          "kayma_ortalama_cm_sn": 14.418026,
+          "kayma_ortanca_cm_sn": 11.711823,
+          "kayma_p95_cm_sn": 31.325777,
+          "kayma_ileri_isaretli_cm_sn": -0.138368,
+          "tabandan_ileri_hiz_m_sn": 0.001384,
+          "kendi_tabaniyla_kayma_cm_sn": 14.41502,
+          "yakin_temas_araligi": 82,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 0.013527,
+          "yakin_temas_kayma_ortanca_cm_sn": 13.373725,
+          "basilar": [
+            {
+              "baslangic_sn": 5.466667,
+              "sure_sn": 0.733333,
+              "net_mm": 15.243932,
+              "yol_mm": 155.989704
+            },
+            {
+              "baslangic_sn": 6.666667,
+              "sure_sn": 2.033334,
+              "net_mm": 148.932519,
+              "yol_mm": 353.219946
+            },
+            {
+              "baslangic_sn": 8.900001,
+              "sure_sn": 5.166667,
+              "net_mm": 88.382544,
+              "yol_mm": 634.620406
+            }
+          ],
+          "ayak_ileri_geri_mm": 335.164931,
+          "ayak_dikey_anatomik_mm": 99.795694,
+          "diger_ayakla_korelasyon": -0.486536,
+          "one_gecis_sayisi": 1,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            29.9995,
+            6.725213,
+            15.008635
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -515.755234,
+            -471.783966
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 6.833333,
+          "bilek_dunya_y_mm": [
+            868.202616,
+            986.975586
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            24.839859,
+            26.051751
+          ]
+        },
+        "ucus_sn": 0.0,
+        "taban_zemini_mm": [
+          -1.4e-05,
+          0.641519
+        ],
+        "kayma_ortalama_cm_sn": 14.168365,
+        "tabandan_hiz_m_sn": 0.000733,
+        "taban_hizinda_kayma_cm_sn": 14.167551,
+        "tabandan_hiz_ortanca_m_sn": 0.006849,
+        "kayma_ortanca_cm_sn": 11.822706,
+        "yuzey": {
+          "ag_ornek_sayisi": 274,
+          "zemin_min_mm": -1.4e-05,
+          "tepe_max_m": 1.855249,
+          "dongu_kose_farki_mm": 0.0,
+          "tepe_kenar_zamani_sn": 4.133334,
+          "tepe_kenar_ucgen_koseleri": [
+            1014,
+            1017,
+            1021
+          ],
+          "tepe_kenar_ucgen_merkezi_m": [
+            -0.185003,
+            1.189784,
+            -0.006455
+          ],
+          "alanlar": {
+            "tum": {
+              "ucgen": 11804,
+              "alan_cm2": 33760.444293,
+              "gerinim_p95_yuzde": 53.667456,
+              "gerinim_p99_yuzde": 104.036158,
+              "yuzde50_ustu_alan_yuzde": 5.871737,
+              "en_cok_kenar_uzamasi_mm": 59.643917
+            },
+            "sag_kol": {
+              "ucgen": 1381,
+              "alan_cm2": 3225.254775,
+              "gerinim_p95_yuzde": 79.807843,
+              "gerinim_p99_yuzde": 166.805201,
+              "yuzde50_ustu_alan_yuzde": 8.53414,
+              "en_cok_kenar_uzamasi_mm": 59.643917
+            },
+            "sol_kol": {
+              "ucgen": 1483,
+              "alan_cm2": 3637.239789,
+              "gerinim_p95_yuzde": 38.19575,
+              "gerinim_p99_yuzde": 57.928879,
+              "yuzde50_ustu_alan_yuzde": 1.577232,
+              "en_cok_kenar_uzamasi_mm": 19.968623
+            },
+            "etek": {
+              "ucgen": 4325,
+              "alan_cm2": 16357.329369,
+              "gerinim_p95_yuzde": 53.52241,
+              "gerinim_p99_yuzde": 88.791953,
+              "yuzde50_ustu_alan_yuzde": 6.00793,
+              "en_cok_kenar_uzamasi_mm": 35.201759
+            }
+          }
+        }
+      }
+    }
+  },
+  "yeni": {
+    "dosya": "K12.glb",
+    "sha256": "33568ef75efcb22580dbd194ddfa981a37aedfbec4cfef87e56b04c35eaa830d",
+    "bayt": 22676756,
+    "boy_m": 1.84,
+    "dinlenme_min_mm": 1e-06,
+    "kose": 148874,
+    "ucgen": 265000,
+    "eklem": 92,
+    "iskelet_yuzey_sayisi": 1,
+    "agirlik_toplam_sapma": 0.0,
+    "malzemeler": [
+      {
+        "renk": {
+          "px": [
+            8192,
+            8192
+          ],
+          "tip": "image/jpeg",
+          "sha256": "d72171f243012f1fc021a6db82a966b11c139b39e2c8a1e4f9996dd1afdbeae1"
+        },
+        "pürüz_metal": {
+          "px": [
+            4096,
+            4096
+          ],
+          "tip": "image/jpeg",
+          "sha256": "43c18c22569109a322dbc3c6e5bb4855640ee6984ca80ea04bd04d0bdc89e6f9"
+        },
+        "normal": {
+          "px": [
+            4096,
+            4096
+          ],
+          "tip": "image/jpeg",
+          "sha256": "256b8ae086529dc23f956357d322de5b3881548b99dc0a82ff3bc27b186ff7d4"
+        }
+      }
+    ],
+    "yuz": {
+      "goz_merkezleri_m": [
+        [
+          -0.038721,
+          1.664536,
+          0.097086
+        ],
+        [
+          0.035135,
+          1.665408,
+          0.096367
+        ]
+      ],
+      "goz_araligi_mm": 73.864413,
+      "merkez_kose": 1478,
+      "merkez_tekil_kose": 1223,
+      "merkez_ucgen": 2623,
+      "goz_hatti_kapsama_yuzde": 100.0,
+      "goz_hatti_ucgen": 50,
+      "goz_hatti_doku_pikseli": 327.440209
+    },
+    "klipler": {
+      "idle": {
+        "anahtar_sayisi": 461,
+        "sure_sn": 15.333334,
+        "uygulanan_ileri_hiz_m_sn": 0.0,
+        "ham_ileri_hiz_m_sn": 0,
+        "hiz_kaynagi": "strideSpeedMps",
+        "yerinde": true,
+        "kok_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kok_aralik_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_aralik_mm": [
+          294.791597,
+          17.545297,
+          73.098164
+        ],
+        "yuz_en_buyuk_sapma_mm": 0.0,
+        "alt_bolge_min_mm": -2.4e-05,
+        "alt_bolge_max_mm": 0.124497,
+        "sag": {
+          "taban_ornek_sayisi": 3081,
+          "temas_sn": 14.766667,
+          "zemin_araligi_mm": [
+            -2.4e-05,
+            20.109429
+          ],
+          "temas_araligi": 443,
+          "kayma_ortalama_cm_sn": 2.778096,
+          "kayma_ortanca_cm_sn": 0.536666,
+          "kayma_p95_cm_sn": 16.504263,
+          "kayma_ileri_isaretli_cm_sn": 0.297787,
+          "tabandan_ileri_hiz_m_sn": -0.002978,
+          "kendi_tabaniyla_kayma_cm_sn": 2.817035,
+          "yakin_temas_araligi": 330,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": -0.000664,
+          "yakin_temas_kayma_ortanca_cm_sn": 0.51781,
+          "basilar": [
+            {
+              "baslangic_sn": 6.1,
+              "sure_sn": 14.766667,
+              "net_mm": 147.340341,
+              "yol_mm": 410.232238
+            }
+          ],
+          "ayak_ileri_geri_mm": 75.056637,
+          "ayak_dikey_anatomik_mm": 37.261021,
+          "diger_ayakla_korelasyon": 0.814811,
+          "one_gecis_sayisi": 1,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            39.148276,
+            23.281865,
+            73.074566
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -513.022026,
+            -493.838368
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 8.833334,
+          "bilek_dunya_y_mm": [
+            880.681049,
+            931.380512
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            21.47146,
+            37.41634
+          ]
+        },
+        "sol": {
+          "taban_ornek_sayisi": 2796,
+          "temas_sn": 15.333334,
+          "zemin_araligi_mm": [
+            -1.4e-05,
+            9.031397
+          ],
+          "temas_araligi": 460,
+          "kayma_ortalama_cm_sn": 2.587875,
+          "kayma_ortanca_cm_sn": 0.609038,
+          "kayma_p95_cm_sn": 14.131865,
+          "kayma_ileri_isaretli_cm_sn": 0.021093,
+          "tabandan_ileri_hiz_m_sn": -0.000211,
+          "kendi_tabaniyla_kayma_cm_sn": 2.587443,
+          "yakin_temas_araligi": 283,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 0.001059,
+          "yakin_temas_kayma_ortanca_cm_sn": 0.718175,
+          "basilar": [
+            {
+              "baslangic_sn": 0.0,
+              "sure_sn": 15.333334,
+              "net_mm": 12.427631,
+              "yol_mm": 396.807455
+            }
+          ],
+          "ayak_ileri_geri_mm": 74.695983,
+          "ayak_dikey_anatomik_mm": 48.336163,
+          "diger_ayakla_korelasyon": 0.814811,
+          "one_gecis_sayisi": 1,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            38.527165,
+            18.795858,
+            81.297495
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -510.682326,
+            -493.494381
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 0.0,
+          "bilek_dunya_y_mm": [
+            887.673174,
+            912.130512
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            25.875954,
+            34.754135
+          ]
+        },
+        "ucus_sn": 0.0,
+        "taban_zemini_mm": [
+          -2.4e-05,
+          0.124497
+        ],
+        "kayma_ortalama_cm_sn": 2.681195,
+        "tabandan_hiz_m_sn": -0.001568,
+        "taban_hizinda_kayma_cm_sn": 2.689816,
+        "tabandan_hiz_ortanca_m_sn": -0.00018,
+        "kayma_ortanca_cm_sn": 0.564302,
+        "yuzey": {
+          "ag_ornek_sayisi": 461,
+          "zemin_min_mm": -2.4e-05,
+          "tepe_max_m": 1.845966,
+          "dongu_kose_farki_mm": 0.0,
+          "tepe_kenar_zamani_sn": 0.033333,
+          "tepe_kenar_ucgen_koseleri": [
+            102288,
+            103442,
+            102291
+          ],
+          "tepe_kenar_ucgen_merkezi_m": [
+            0.165661,
+            0.345415,
+            0.051829
+          ],
+          "alanlar": {
+            "tum": {
+              "ucgen": 264994,
+              "alan_cm2": 36108.487618,
+              "gerinim_p95_yuzde": 24.782576,
+              "gerinim_p99_yuzde": 55.895285,
+              "yuzde50_ustu_alan_yuzde": 1.236681,
+              "en_cok_kenar_uzamasi_mm": 9.295667
+            },
+            "sag_kol": {
+              "ucgen": 22451,
+              "alan_cm2": 3165.431717,
+              "gerinim_p95_yuzde": 21.275342,
+              "gerinim_p99_yuzde": 35.549467,
+              "yuzde50_ustu_alan_yuzde": 0.229514,
+              "en_cok_kenar_uzamasi_mm": 4.480174
+            },
+            "sol_kol": {
+              "ucgen": 25871,
+              "alan_cm2": 3103.825825,
+              "gerinim_p95_yuzde": 22.304675,
+              "gerinim_p99_yuzde": 38.208617,
+              "yuzde50_ustu_alan_yuzde": 0.355044,
+              "en_cok_kenar_uzamasi_mm": 3.985378
+            },
+            "etek": {
+              "ucgen": 113476,
+              "alan_cm2": 18894.947522,
+              "gerinim_p95_yuzde": 25.449677,
+              "gerinim_p99_yuzde": 70.516212,
+              "yuzde50_ustu_alan_yuzde": 1.946584,
+              "en_cok_kenar_uzamasi_mm": 9.295667
+            }
+          }
+        }
+      },
+      "walk": {
+        "anahtar_sayisi": 71,
+        "sure_sn": 2.333333,
+        "uygulanan_ileri_hiz_m_sn": 1.1159,
+        "ham_ileri_hiz_m_sn": 1.138,
+        "hiz_kaynagi": "strideSpeedMps",
+        "yerinde": true,
+        "kok_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kok_aralik_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_aralik_mm": [
+          51.260092,
+          37.297389,
+          106.160642
+        ],
+        "yuz_en_buyuk_sapma_mm": 0.0,
+        "alt_bolge_min_mm": -1.5e-05,
+        "alt_bolge_max_mm": 1.701516,
+        "sag": {
+          "taban_ornek_sayisi": 3081,
+          "temas_sn": 1.333333,
+          "zemin_araligi_mm": [
+            -1.5e-05,
+            54.813882
+          ],
+          "temas_araligi": 40,
+          "kayma_ortalama_cm_sn": 2.040516,
+          "kayma_ortanca_cm_sn": 0.856585,
+          "kayma_p95_cm_sn": 9.080278,
+          "kayma_ileri_isaretli_cm_sn": -0.979413,
+          "tabandan_ileri_hiz_m_sn": 1.125694,
+          "kendi_tabaniyla_kayma_cm_sn": 2.182642,
+          "yakin_temas_araligi": 37,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 1.117855,
+          "yakin_temas_kayma_ortanca_cm_sn": 1.179575,
+          "basilar": [
+            {
+              "baslangic_sn": 0.3,
+              "sure_sn": 0.666667,
+              "net_mm": 6.462727,
+              "yol_mm": 9.79623
+            },
+            {
+              "baslangic_sn": 1.466667,
+              "sure_sn": 0.666667,
+              "net_mm": 12.843513,
+              "yol_mm": 17.410658
+            }
+          ],
+          "ayak_ileri_geri_mm": 671.215347,
+          "ayak_dikey_anatomik_mm": 184.694487,
+          "diger_ayakla_korelasyon": -0.894861,
+          "one_gecis_sayisi": 2,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            32.055481,
+            78.068722,
+            359.426914
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -530.318866,
+            -452.313192
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 2.0,
+          "bilek_dunya_y_mm": [
+            842.858782,
+            924.722759
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            5.554167,
+            30.17979
+          ]
+        },
+        "sol": {
+          "taban_ornek_sayisi": 2796,
+          "temas_sn": 1.2,
+          "zemin_araligi_mm": [
+            -6e-06,
+            53.916725
+          ],
+          "temas_araligi": 36,
+          "kayma_ortalama_cm_sn": 1.446501,
+          "kayma_ortanca_cm_sn": 0.741669,
+          "kayma_p95_cm_sn": 5.201276,
+          "kayma_ileri_isaretli_cm_sn": 0.501483,
+          "tabandan_ileri_hiz_m_sn": 1.110885,
+          "kendi_tabaniyla_kayma_cm_sn": 1.53244,
+          "yakin_temas_araligi": 31,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 1.116866,
+          "yakin_temas_kayma_ortanca_cm_sn": 0.813193,
+          "basilar": [
+            {
+              "baslangic_sn": 0.933333,
+              "sure_sn": 0.533333,
+              "net_mm": 2.041275,
+              "yol_mm": 5.165399
+            },
+            {
+              "baslangic_sn": 2.033334,
+              "sure_sn": 0.666667,
+              "net_mm": 6.471697,
+              "yol_mm": 12.192609
+            }
+          ],
+          "ayak_ileri_geri_mm": 635.314351,
+          "ayak_dikey_anatomik_mm": 169.915481,
+          "diger_ayakla_korelasyon": -0.894861,
+          "one_gecis_sayisi": 2,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            23.850136,
+            66.147181,
+            322.149577
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -522.900256,
+            -457.69853
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 0.266667,
+          "bilek_dunya_y_mm": [
+            847.305914,
+            912.652854
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            4.841444,
+            30.984702
+          ]
+        },
+        "ucus_sn": 0.0,
+        "taban_zemini_mm": [
+          -1.5e-05,
+          1.701516
+        ],
+        "kayma_ortalama_cm_sn": 1.759141,
+        "tabandan_hiz_m_sn": 1.118679,
+        "taban_hizinda_kayma_cm_sn": 1.77347,
+        "tabandan_hiz_ortanca_m_sn": 1.116359,
+        "kayma_ortanca_cm_sn": 0.819139,
+        "yuzey": {
+          "ag_ornek_sayisi": 71,
+          "zemin_min_mm": -1.5e-05,
+          "tepe_max_m": 1.842877,
+          "dongu_kose_farki_mm": 0.0,
+          "tepe_kenar_zamani_sn": 1.433333,
+          "tepe_kenar_ucgen_koseleri": [
+            45159,
+            45160,
+            45162
+          ],
+          "tepe_kenar_ucgen_merkezi_m": [
+            -0.090233,
+            0.366193,
+            -0.0949
+          ],
+          "alanlar": {
+            "tum": {
+              "ucgen": 264994,
+              "alan_cm2": 36108.487618,
+              "gerinim_p95_yuzde": 42.533742,
+              "gerinim_p99_yuzde": 135.684028,
+              "yuzde50_ustu_alan_yuzde": 4.028464,
+              "en_cok_kenar_uzamasi_mm": 27.447685
+            },
+            "sag_kol": {
+              "ucgen": 22451,
+              "alan_cm2": 3165.431717,
+              "gerinim_p95_yuzde": 26.276663,
+              "gerinim_p99_yuzde": 46.798242,
+              "yuzde50_ustu_alan_yuzde": 0.777219,
+              "en_cok_kenar_uzamasi_mm": 4.630901
+            },
+            "sol_kol": {
+              "ucgen": 25871,
+              "alan_cm2": 3103.825825,
+              "gerinim_p95_yuzde": 29.609729,
+              "gerinim_p99_yuzde": 52.853649,
+              "yuzde50_ustu_alan_yuzde": 1.242708,
+              "en_cok_kenar_uzamasi_mm": 5.296607
+            },
+            "etek": {
+              "ucgen": 113476,
+              "alan_cm2": 18894.947522,
+              "gerinim_p95_yuzde": 60.603237,
+              "gerinim_p99_yuzde": 184.675364,
+              "yuzde50_ustu_alan_yuzde": 6.045352,
+              "en_cok_kenar_uzamasi_mm": 27.447685
+            }
+          }
+        }
+      },
+      "run": {
+        "anahtar_sayisi": 39,
+        "sure_sn": 1.266667,
+        "uygulanan_ileri_hiz_m_sn": 3.239,
+        "ham_ileri_hiz_m_sn": 4.092,
+        "hiz_kaynagi": "strideSpeedMps",
+        "yerinde": true,
+        "kok_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kok_aralik_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_aralik_mm": [
+          40.290921,
+          86.935736,
+          102.997304
+        ],
+        "yuz_en_buyuk_sapma_mm": 0.0,
+        "alt_bolge_min_mm": -1.6e-05,
+        "alt_bolge_max_mm": 58.244299,
+        "sag": {
+          "taban_ornek_sayisi": 3081,
+          "temas_sn": 0.266667,
+          "zemin_araligi_mm": [
+            -1.6e-05,
+            119.970169
+          ],
+          "temas_araligi": 8,
+          "kayma_ortalama_cm_sn": 7.32918,
+          "kayma_ortanca_cm_sn": 8.22904,
+          "kayma_p95_cm_sn": 10.010174,
+          "kayma_ileri_isaretli_cm_sn": -4.788448,
+          "tabandan_ileri_hiz_m_sn": 3.286884,
+          "kendi_tabaniyla_kayma_cm_sn": 4.939365,
+          "yakin_temas_araligi": 8,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 3.311091,
+          "yakin_temas_kayma_ortanca_cm_sn": 9.42494,
+          "basilar": [
+            {
+              "baslangic_sn": 0.6,
+              "sure_sn": 0.133333,
+              "net_mm": 3.133565,
+              "yol_mm": 9.299212
+            },
+            {
+              "baslangic_sn": 1.233333,
+              "sure_sn": 0.133333,
+              "net_mm": 9.665476,
+              "yol_mm": 10.245273
+            }
+          ],
+          "ayak_ileri_geri_mm": 634.62564,
+          "ayak_dikey_anatomik_mm": 262.402337,
+          "diger_ayakla_korelasyon": -0.974965,
+          "one_gecis_sayisi": 2,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            289.112289,
+            524.254024,
+            533.344776
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -502.179754,
+            -124.155847
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 0.766667,
+          "bilek_dunya_y_mm": [
+            817.027325,
+            1266.777088
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            27.930487,
+            107.212088
+          ]
+        },
+        "sol": {
+          "taban_ornek_sayisi": 2796,
+          "temas_sn": 0.4,
+          "zemin_araligi_mm": [
+            -1e-06,
+            104.155171
+          ],
+          "temas_araligi": 12,
+          "kayma_ortalama_cm_sn": 6.945657,
+          "kayma_ortanca_cm_sn": 5.507766,
+          "kayma_p95_cm_sn": 14.177154,
+          "kayma_ileri_isaretli_cm_sn": -1.850659,
+          "tabandan_ileri_hiz_m_sn": 3.257507,
+          "kendi_tabaniyla_kayma_cm_sn": 6.06201,
+          "yakin_temas_araligi": 10,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 3.275609,
+          "yakin_temas_kayma_ortanca_cm_sn": 6.656809,
+          "basilar": [
+            {
+              "baslangic_sn": 0.266667,
+              "sure_sn": 0.2,
+              "net_mm": 3.782729,
+              "yol_mm": 15.44987
+            },
+            {
+              "baslangic_sn": 0.9,
+              "sure_sn": 0.2,
+              "net_mm": 4.823855,
+              "yol_mm": 12.332756
+            }
+          ],
+          "ayak_ileri_geri_mm": 652.788682,
+          "ayak_dikey_anatomik_mm": 230.009911,
+          "diger_ayakla_korelasyon": -0.974965,
+          "one_gecis_sayisi": 2,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            330.206374,
+            576.340277,
+            580.14489
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -468.856732,
+            -89.752642
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 0.466667,
+          "bilek_dunya_y_mm": [
+            854.415635,
+            1253.862736
+          ],
+          "bilek_omuz_ustunde_sn": 0.0,
+          "dirsek_bukumu_derece": [
+            24.877498,
+            98.593164
+          ]
+        },
+        "ucus_sn": 0.333333,
+        "taban_zemini_mm": [
+          -1.6e-05,
+          58.244299
+        ],
+        "kayma_ortalama_cm_sn": 7.099066,
+        "tabandan_hiz_m_sn": 3.269258,
+        "taban_hizinda_kayma_cm_sn": 5.691596,
+        "tabandan_hiz_ortanca_m_sn": 3.284285,
+        "kayma_ortanca_cm_sn": 6.812555,
+        "yuzey": {
+          "ag_ornek_sayisi": 39,
+          "zemin_min_mm": -1.6e-05,
+          "tepe_max_m": 1.771189,
+          "dongu_kose_farki_mm": 0.0,
+          "tepe_kenar_zamani_sn": 0.166667,
+          "tepe_kenar_ucgen_koseleri": [
+            25619,
+            25845,
+            25626
+          ],
+          "tepe_kenar_ucgen_merkezi_m": [
+            -0.06666,
+            0.371522,
+            0.020934
+          ],
+          "alanlar": {
+            "tum": {
+              "ucgen": 264994,
+              "alan_cm2": 36108.487618,
+              "gerinim_p95_yuzde": 71.710663,
+              "gerinim_p99_yuzde": 173.413045,
+              "yuzde50_ustu_alan_yuzde": 8.546648,
+              "en_cok_kenar_uzamasi_mm": 31.996424
+            },
+            "sag_kol": {
+              "ucgen": 22451,
+              "alan_cm2": 3165.431717,
+              "gerinim_p95_yuzde": 51.813311,
+              "gerinim_p99_yuzde": 88.675395,
+              "yuzde50_ustu_alan_yuzde": 5.357646,
+              "en_cok_kenar_uzamasi_mm": 8.363258
+            },
+            "sol_kol": {
+              "ucgen": 25871,
+              "alan_cm2": 3103.825825,
+              "gerinim_p95_yuzde": 56.48365,
+              "gerinim_p99_yuzde": 105.209485,
+              "yuzde50_ustu_alan_yuzde": 6.417156,
+              "en_cok_kenar_uzamasi_mm": 11.233641
+            },
+            "etek": {
+              "ucgen": 113476,
+              "alan_cm2": 18894.947522,
+              "gerinim_p95_yuzde": 81.363053,
+              "gerinim_p99_yuzde": 219.003446,
+              "yuzde50_ustu_alan_yuzde": 8.961475,
+              "en_cok_kenar_uzamasi_mm": 31.996424
+            }
+          }
+        }
+      },
+      "greet_03": {
+        "anahtar_sayisi": 274,
+        "sure_sn": 9.1,
+        "uygulanan_ileri_hiz_m_sn": 0.0,
+        "ham_ileri_hiz_m_sn": 0,
+        "hiz_kaynagi": "strideSpeedMps",
+        "yerinde": true,
+        "kok_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kok_aralik_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_son_eksi_ilk_mm": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "kalca_aralik_mm": [
+          215.305626,
+          28.670291,
+          395.459202
+        ],
+        "yuz_en_buyuk_sapma_mm": 0.0,
+        "alt_bolge_min_mm": -2.8e-05,
+        "alt_bolge_max_mm": 0.300632,
+        "sag": {
+          "taban_ornek_sayisi": 3081,
+          "temas_sn": 9.1,
+          "zemin_araligi_mm": [
+            -2.8e-05,
+            10.779737
+          ],
+          "temas_araligi": 273,
+          "kayma_ortalama_cm_sn": 3.210719,
+          "kayma_ortanca_cm_sn": 1.30164,
+          "kayma_p95_cm_sn": 16.632417,
+          "kayma_ileri_isaretli_cm_sn": -0.194402,
+          "tabandan_ileri_hiz_m_sn": 0.001944,
+          "kendi_tabaniyla_kayma_cm_sn": 3.195097,
+          "yakin_temas_araligi": 241,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": 0.002506,
+          "yakin_temas_kayma_ortanca_cm_sn": 1.208743,
+          "basilar": [
+            {
+              "baslangic_sn": 0.0,
+              "sure_sn": 9.1,
+              "net_mm": 17.696934,
+              "yol_mm": 292.175434
+            }
+          ],
+          "ayak_ileri_geri_mm": 250.755299,
+          "ayak_dikey_anatomik_mm": 16.055123,
+          "diger_ayakla_korelasyon": -0.480413,
+          "one_gecis_sayisi": 1,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            275.340786,
+            420.263913,
+            582.812297
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -535.084589,
+            31.476226
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 4.2,
+          "bilek_dunya_y_mm": [
+            824.191901,
+            1499.32263
+          ],
+          "bilek_omuz_ustunde_sn": 0.4,
+          "dirsek_bukumu_derece": [
+            1.414865,
+            33.075168
+          ]
+        },
+        "sol": {
+          "taban_ornek_sayisi": 2796,
+          "temas_sn": 7.866668,
+          "zemin_araligi_mm": [
+            -8e-06,
+            21.247808
+          ],
+          "temas_araligi": 236,
+          "kayma_ortalama_cm_sn": 4.252298,
+          "kayma_ortanca_cm_sn": 2.049531,
+          "kayma_p95_cm_sn": 14.233742,
+          "kayma_ileri_isaretli_cm_sn": 0.738334,
+          "tabandan_ileri_hiz_m_sn": -0.007383,
+          "kendi_tabaniyla_kayma_cm_sn": 4.121304,
+          "yakin_temas_araligi": 152,
+          "yakin_temas_ileri_hiz_ortanca_m_sn": -0.007017,
+          "yakin_temas_kayma_ortanca_cm_sn": 1.527375,
+          "basilar": [
+            {
+              "baslangic_sn": 5.5,
+              "sure_sn": 0.666667,
+              "net_mm": 47.492038,
+              "yol_mm": 77.414355
+            },
+            {
+              "baslangic_sn": 6.766667,
+              "sure_sn": 1.933334,
+              "net_mm": 60.5458,
+              "yol_mm": 95.366159
+            },
+            {
+              "baslangic_sn": 8.866667,
+              "sure_sn": 5.266667,
+              "net_mm": 71.171912,
+              "yol_mm": 161.733627
+            }
+          ],
+          "ayak_ileri_geri_mm": 311.051366,
+          "ayak_dikey_anatomik_mm": 89.117666,
+          "diger_ayakla_korelasyon": -0.480413,
+          "one_gecis_sayisi": 1,
+          "bilek_omza_gore_xyz_araligi_mm": [
+            458.049909,
+            537.18049,
+            643.78444
+          ],
+          "bilek_eksi_omuz_dunya_y_mm": [
+            -520.665058,
+            144.032062
+          ],
+          "bilek_omza_gore_en_yuksek_an_sn": 4.2,
+          "bilek_dunya_y_mm": [
+            852.479357,
+            1509.845834
+          ],
+          "bilek_omuz_ustunde_sn": 0.8,
+          "dirsek_bukumu_derece": [
+            0.711183,
+            63.199557
+          ]
+        },
+        "ucus_sn": 0.0,
+        "taban_zemini_mm": [
+          -2.8e-05,
+          0.300632
+        ],
+        "kayma_ortalama_cm_sn": 3.693651,
+        "tabandan_hiz_m_sn": -0.002381,
+        "taban_hizinda_kayma_cm_sn": 3.691336,
+        "tabandan_hiz_ortanca_m_sn": -0.001201,
+        "kayma_ortanca_cm_sn": 1.537786,
+        "yuzey": {
+          "ag_ornek_sayisi": 274,
+          "zemin_min_mm": -2.8e-05,
+          "tepe_max_m": 1.856316,
+          "dongu_kose_farki_mm": 0.0,
+          "tepe_kenar_zamani_sn": 5.9,
+          "tepe_kenar_ucgen_koseleri": [
+            35593,
+            22854,
+            22858
+          ],
+          "tepe_kenar_ucgen_merkezi_m": [
+            -0.171548,
+            0.355613,
+            0.056662
+          ],
+          "alanlar": {
+            "tum": {
+              "ucgen": 264994,
+              "alan_cm2": 36108.487618,
+              "gerinim_p95_yuzde": 76.619297,
+              "gerinim_p99_yuzde": 154.715352,
+              "yuzde50_ustu_alan_yuzde": 9.455256,
+              "en_cok_kenar_uzamasi_mm": 25.512106
+            },
+            "sag_kol": {
+              "ucgen": 22451,
+              "alan_cm2": 3165.431717,
+              "gerinim_p95_yuzde": 56.016484,
+              "gerinim_p99_yuzde": 100.697869,
+              "yuzde50_ustu_alan_yuzde": 5.873,
+              "en_cok_kenar_uzamasi_mm": 11.355499
+            },
+            "sol_kol": {
+              "ucgen": 25871,
+              "alan_cm2": 3103.825825,
+              "gerinim_p95_yuzde": 56.999473,
+              "gerinim_p99_yuzde": 101.754722,
+              "yuzde50_ustu_alan_yuzde": 6.851162,
+              "en_cok_kenar_uzamasi_mm": 7.737088
+            },
+            "etek": {
+              "ucgen": 113476,
+              "alan_cm2": 18894.947522,
+              "gerinim_p95_yuzde": 89.463262,
+              "gerinim_p99_yuzde": 188.937385,
+              "yuzde50_ustu_alan_yuzde": 10.993828,
+              "en_cok_kenar_uzamasi_mm": 25.512106
+            }
+          }
+        }
+      }
+    }
+  }
+}

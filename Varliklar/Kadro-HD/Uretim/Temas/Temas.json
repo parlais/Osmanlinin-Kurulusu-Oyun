@@ -1,0 +1,4274 @@
+{
+  "kapsam": "tam",
+  "kisi": 42,
+  "esikMm": 5,
+  "ilkOzetSha256": "27d842035de51b1c602008c7d6e39d4522ad10bcb3f4c588bcb4c5e208a3b81c",
+  "toplam": {
+    "ilk": {
+      "elKaresi": 71220,
+      "temasliEl": 71192,
+      "uzakEl": 67461,
+      "yalnizKucukEl": 3731,
+      "temizEl": 28,
+      "uzakFarkli": 161756,
+      "uzakAyni": 131275,
+      "uzakAvucParmak": 2817,
+      "uzakAvucIci": 1231,
+      "kucukFarkli": 7111,
+      "kucukAyni": 80168,
+      "kucukAvucParmak": 1892,
+      "kucukAvucIci": 24582,
+      "kucukKomsu": 7111,
+      "kucukUzunKomsu": 6782,
+      "uzakBasIsaret": 9603,
+      "uzakBasKivrimi": 12956
+    },
+    "son": {
+      "elKaresi": 71220,
+      "temasliEl": 47091,
+      "uzakEl": 0,
+      "yalnizKucukEl": 47091,
+      "temizEl": 24129,
+      "uzakFarkli": 0,
+      "uzakAyni": 0,
+      "uzakAvucParmak": 0,
+      "uzakAvucIci": 0,
+      "kucukFarkli": 8129,
+      "kucukAyni": 45512,
+      "kucukAvucParmak": 2084,
+      "kucukAvucIci": 23922,
+      "kucukKomsu": 8129,
+      "kucukUzunKomsu": 7868,
+      "uzakBasIsaret": 0,
+      "uzakBasKivrimi": 0
+    }
+  },
+  "kadro": [
+    {
+      "kod": "K01",
+      "ad": "Muhafız",
+      "ilkSha256": "fc09bcc638496ae444bf8d29a6224ac79994d3150f5b8b7d17edd2c90f3897f6",
+      "sonSha256": "50e39befb320d5fe870d91988309e3c10321a0d45d3bfdc6d2d3e7fad24a1501",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 2200,
+        "temasliEl": 2200,
+        "uzakEl": 2200,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 7020,
+        "uzakAyni": 5067,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1440,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 510,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 2200,
+        "temasliEl": 1179,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1179,
+        "temizEl": 1021,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 679,
+        "kucukAyni": 1203,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 679,
+        "kucukUzunKomsu": 679,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Index": {
+          "kare": 510,
+          "uzak": 510
+        },
+        "Index-Index": {
+          "kare": 2200,
+          "uzak": 2183
+        },
+        "Index-Mid": {
+          "kare": 2110,
+          "uzak": 2110
+        },
+        "Mid-Mid": {
+          "kare": 1671,
+          "uzak": 1380
+        },
+        "Mid-Ring": {
+          "kare": 2200,
+          "uzak": 2200
+        },
+        "Ring-Ring": {
+          "kare": 365,
+          "uzak": 294
+        },
+        "Ring-Pinky": {
+          "kare": 2200,
+          "uzak": 2200
+        },
+        "Pinky-Pinky": {
+          "kare": 2200,
+          "uzak": 1210
+        },
+        "Thumb-Thumb": {
+          "kare": 71,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Index-Index": {
+          "kare": 247,
+          "uzak": 0
+        },
+        "Index-Mid": {
+          "kare": 679,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 885,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 71,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K02",
+      "ad": "Hamal",
+      "ilkSha256": "41db54d9b2634b3e2a7e33e53d74dfc414c7085482a8ab80c25b8f99ffd82cba",
+      "sonSha256": "3135d064a8c1c0c4095681f0dbfed6859a42c683d4540a7305af40fb9ea26bce",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1504,
+        "temasliEl": 1504,
+        "uzakEl": 1504,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 5654,
+        "uzakAyni": 4363,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1394,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 71,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 1142,
+        "uzakBasKivrimi": 603
+      },
+      "son": {
+        "elKaresi": 1504,
+        "temasliEl": 1027,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1027,
+        "temizEl": 477,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1027,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Thumb": {
+          "kare": 1064,
+          "uzak": 603
+        },
+        "Thumb-Index": {
+          "kare": 1142,
+          "uzak": 1142
+        },
+        "Index-Index": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Index-Mid": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Mid-Mid": {
+          "kare": 1504,
+          "uzak": 752
+        },
+        "Mid-Ring": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Ring-Pinky": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Pinky-Pinky": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Hand-Hand": {
+          "kare": 71,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 181,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Thumb-Thumb": {
+          "kare": 94,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 933,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K03",
+      "ad": "Okçu",
+      "ilkSha256": "cfb628332b80c014ea889200cbd2d2d3969aef9ca1c79af90f029ca07480e25d",
+      "sonSha256": "55b218b28fe8a9e46348ecafd8aa1d421a7b65e0cb6b42b07e5bd2e6c1148cba",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 2080,
+        "temasliEl": 2080,
+        "uzakEl": 2080,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 7118,
+        "uzakAyni": 5030,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 13,
+        "kucukAyni": 2062,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 2080,
+        "kucukKomsu": 13,
+        "kucukUzunKomsu": 13,
+        "uzakBasIsaret": 1049,
+        "uzakBasKivrimi": 642
+      },
+      "son": {
+        "elKaresi": 2080,
+        "temasliEl": 2080,
+        "uzakEl": 0,
+        "yalnizKucukEl": 2080,
+        "temizEl": 0,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1111,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 2080,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 2080,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 859,
+          "uzak": 642
+        },
+        "Thumb-Index": {
+          "kare": 1049,
+          "uzak": 1049
+        },
+        "Index-Index": {
+          "kare": 2080,
+          "uzak": 1743
+        },
+        "Index-Mid": {
+          "kare": 1929,
+          "uzak": 1926
+        },
+        "Mid-Mid": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Mid-Ring": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Ring-Pinky": {
+          "kare": 2073,
+          "uzak": 2063
+        },
+        "Pinky-Pinky": {
+          "kare": 2073,
+          "uzak": 565
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 2080,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 1040,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 71,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K04",
+      "ad": "Denizci",
+      "ilkSha256": "619661c8ebadb24e6cfd11abe0bf8a8abd9cb68dc7fbf0a4896490389e57e7e7",
+      "sonSha256": "37b6caa7f27aecf2b1cfec94828bd4753be433937808e5395efc9da262e366d6",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1540,
+        "temasliEl": 1540,
+        "uzakEl": 841,
+        "yalnizKucukEl": 699,
+        "temizEl": 0,
+        "uzakFarkli": 877,
+        "uzakAyni": 770,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 16,
+        "kucukAyni": 1666,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 128,
+        "kucukKomsu": 16,
+        "kucukUzunKomsu": 16,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 1540,
+        "temasliEl": 1540,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1540,
+        "temizEl": 0,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 66,
+        "kucukAyni": 2300,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 475,
+        "kucukKomsu": 66,
+        "kucukUzunKomsu": 66,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Mid-Mid": {
+          "kare": 1540,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 55,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 52,
+          "uzak": 36
+        },
+        "Index-Mid": {
+          "kare": 841,
+          "uzak": 841
+        },
+        "Hand-Hand": {
+          "kare": 128,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 770,
+          "uzak": 770
+        },
+        "Thumb-Thumb": {
+          "kare": 71,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Mid-Mid": {
+          "kare": 1540,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 62,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 25,
+          "uzak": 0
+        },
+        "Index-Mid": {
+          "kare": 41,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 475,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 698,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K05",
+      "ad": "Çiftçi",
+      "ilkSha256": "40821e8aaf8722fb630b82de9466e09ceab60056e1ddc760f4bf023e4cb8f619",
+      "sonSha256": "cb0e7aab321ceeff0b62d4ba321796cbfa56e3a4275aee618290d9dbbac44826",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 2080,
+        "temasliEl": 2080,
+        "uzakEl": 1042,
+        "yalnizKucukEl": 1038,
+        "temizEl": 0,
+        "uzakFarkli": 369,
+        "uzakAyni": 1042,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 49,
+        "kucukAyni": 3654,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 4,
+        "kucukKomsu": 49,
+        "kucukUzunKomsu": 49,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 2080,
+        "temasliEl": 1585,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1585,
+        "temizEl": 495,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 673,
+        "kucukAyni": 2187,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 673,
+        "kucukUzunKomsu": 673,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Mid-Mid": {
+          "kare": 1076,
+          "uzak": 0
+        },
+        "Mid-Ring": {
+          "kare": 408,
+          "uzak": 369
+        },
+        "Ring-Ring": {
+          "kare": 2080,
+          "uzak": 1042
+        },
+        "Pinky-Pinky": {
+          "kare": 72,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 4,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 999,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 10,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 469,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Index-Mid": {
+          "kare": 621,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 1585,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 532,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 35,
+          "uzak": 0
+        },
+        "Pinky-Pinky": {
+          "kare": 53,
+          "uzak": 0
+        },
+        "Mid-Ring": {
+          "kare": 17,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 17,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K06",
+      "ad": "Öğrenci",
+      "ilkSha256": "551bedf2f2ef1971e4fc2c47f7b7207ab05c58ca91e6b95b4d856ce1c3d54a12",
+      "sonSha256": "5275da8728c74a5b56ab9e9f02aff7b8796121850714334b774a6c9f66c93fc9",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1384,
+        "temasliEl": 1384,
+        "uzakEl": 1384,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 2226,
+        "uzakAyni": 712,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 23,
+        "kucukFarkli": 77,
+        "kucukAyni": 2521,
+        "kucukAvucParmak": 430,
+        "kucukAvucIci": 1253,
+        "kucukKomsu": 77,
+        "kucukUzunKomsu": 77,
+        "uzakBasIsaret": 57,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 1384,
+        "temasliEl": 1330,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1330,
+        "temizEl": 54,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 13,
+        "kucukAyni": 2272,
+        "kucukAvucParmak": 566,
+        "kucukAvucIci": 1306,
+        "kucukKomsu": 13,
+        "kucukUzunKomsu": 13,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 1276,
+          "uzak": 23
+        },
+        "Index-Index": {
+          "kare": 423,
+          "uzak": 349
+        },
+        "Index-Mid": {
+          "kare": 728,
+          "uzak": 653
+        },
+        "Mid-Ring": {
+          "kare": 1384,
+          "uzak": 1382
+        },
+        "Ring-Pinky": {
+          "kare": 134,
+          "uzak": 134
+        },
+        "Pinky-Pinky": {
+          "kare": 683,
+          "uzak": 95
+        },
+        "Hand-Index": {
+          "kare": 31,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 760,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 736,
+          "uzak": 268
+        },
+        "Hand-Thumb": {
+          "kare": 399,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 631,
+          "uzak": 0
+        },
+        "Thumb-Index": {
+          "kare": 57,
+          "uzak": 57
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 1306,
+          "uzak": 0
+        },
+        "Pinky-Pinky": {
+          "kare": 884,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 36,
+          "uzak": 0
+        },
+        "Index-Mid": {
+          "kare": 9,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 711,
+          "uzak": 0
+        },
+        "Hand-Index": {
+          "kare": 21,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 636,
+          "uzak": 0
+        },
+        "Mid-Ring": {
+          "kare": 4,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 5,
+          "uzak": 0
+        },
+        "Hand-Thumb": {
+          "kare": 545,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K07",
+      "ad": "Köse Mihal",
+      "ilkSha256": "9a0a49b038ef2d33c0b3863f402fd133a44f8e65187d2f156aeb67fb9cc63c6d",
+      "sonSha256": "90797633670ed239d512d1e84770980d8060cac2fc39717f2d8bb42d683e7949",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 2080,
+        "temasliEl": 2080,
+        "uzakEl": 1676,
+        "yalnizKucukEl": 404,
+        "temizEl": 0,
+        "uzakFarkli": 2219,
+        "uzakAyni": 1654,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 989,
+        "kucukAyni": 3582,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 308,
+        "kucukKomsu": 989,
+        "kucukUzunKomsu": 989,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 2080,
+        "temasliEl": 1319,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1319,
+        "temizEl": 761,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 2167,
+        "kucukAyni": 2228,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 274,
+        "kucukKomsu": 2167,
+        "kucukUzunKomsu": 2167,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Index-Index": {
+          "kare": 2062,
+          "uzak": 1121
+        },
+        "Index-Mid": {
+          "kare": 1554,
+          "uzak": 1120
+        },
+        "Mid-Mid": {
+          "kare": 2080,
+          "uzak": 533
+        },
+        "Mid-Ring": {
+          "kare": 480,
+          "uzak": 461
+        },
+        "Ring-Ring": {
+          "kare": 1040,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 1174,
+          "uzak": 638
+        },
+        "Pinky-Pinky": {
+          "kare": 54,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 308,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Index-Index": {
+          "kare": 1117,
+          "uzak": 0
+        },
+        "Index-Mid": {
+          "kare": 1111,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 1040,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 1056,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 274,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 71,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K08",
+      "ad": "Akça Koca",
+      "ilkSha256": "7c41053e2a291d52203e9e11202a7a2ddfdef27337b9ffa4b5858122b15403cb",
+      "sonSha256": "7a2c25eb7874afb9d94eaf1b961cb58600b883cf2cd5154c50ca5b821dec9bc2",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1384,
+        "temasliEl": 1384,
+        "uzakEl": 1384,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 3869,
+        "uzakAyni": 4186,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 30,
+        "kucukAyni": 532,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 870,
+        "kucukKomsu": 30,
+        "kucukUzunKomsu": 30,
+        "uzakBasIsaret": 277,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 1384,
+        "temasliEl": 1248,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1248,
+        "temizEl": 136,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 2176,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 608,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 870,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 1384,
+          "uzak": 1308
+        },
+        "Index-Mid": {
+          "kare": 1324,
+          "uzak": 1319
+        },
+        "Mid-Ring": {
+          "kare": 1126,
+          "uzak": 1109
+        },
+        "Ring-Ring": {
+          "kare": 1206,
+          "uzak": 1195
+        },
+        "Ring-Pinky": {
+          "kare": 1172,
+          "uzak": 1164
+        },
+        "Pinky-Pinky": {
+          "kare": 1365,
+          "uzak": 1350
+        },
+        "Thumb-Index": {
+          "kare": 277,
+          "uzak": 277
+        },
+        "Mid-Mid": {
+          "kare": 692,
+          "uzak": 333
+        },
+        "Thumb-Thumb": {
+          "kare": 71,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 608,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 129,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 695,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 631,
+          "uzak": 0
+        },
+        "Pinky-Pinky": {
+          "kare": 650,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 71,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K09",
+      "ad": "Konuralp",
+      "ilkSha256": "4fa14a83208054446e992140fd2544b162266393e75ec72bf2f8f72ea44ba118",
+      "sonSha256": "3237f7c575acbe8491a94017c2c04a1c00a8ab2b9c101ac053aaccfdeb882c4f",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 2200,
+        "temasliEl": 2200,
+        "uzakEl": 2200,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 5600,
+        "uzakAyni": 2802,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 1105,
+        "kucukAyni": 4889,
+        "kucukAvucParmak": 994,
+        "kucukAvucIci": 1109,
+        "kucukKomsu": 1105,
+        "kucukUzunKomsu": 1105,
+        "uzakBasIsaret": 666,
+        "uzakBasKivrimi": 230
+      },
+      "son": {
+        "elKaresi": 2200,
+        "temasliEl": 2081,
+        "uzakEl": 0,
+        "yalnizKucukEl": 2081,
+        "temizEl": 119,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 53,
+        "kucukAyni": 1229,
+        "kucukAvucParmak": 348,
+        "kucukAvucIci": 1227,
+        "kucukKomsu": 53,
+        "kucukUzunKomsu": 53,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 1109,
+          "uzak": 0
+        },
+        "Hand-Thumb": {
+          "kare": 985,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 1075,
+          "uzak": 230
+        },
+        "Thumb-Index": {
+          "kare": 666,
+          "uzak": 666
+        },
+        "Index-Index": {
+          "kare": 1220,
+          "uzak": 1100
+        },
+        "Index-Mid": {
+          "kare": 1639,
+          "uzak": 748
+        },
+        "Mid-Mid": {
+          "kare": 2111,
+          "uzak": 0
+        },
+        "Mid-Ring": {
+          "kare": 2200,
+          "uzak": 2004
+        },
+        "Ring-Ring": {
+          "kare": 2200,
+          "uzak": 1463
+        },
+        "Ring-Pinky": {
+          "kare": 2200,
+          "uzak": 2182
+        },
+        "Pinky-Pinky": {
+          "kare": 1085,
+          "uzak": 9
+        },
+        "Hand-Index": {
+          "kare": 9,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 1227,
+          "uzak": 0
+        },
+        "Hand-Thumb": {
+          "kare": 331,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 307,
+          "uzak": 0
+        },
+        "Index-Mid": {
+          "kare": 28,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 28,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 894,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 25,
+          "uzak": 0
+        },
+        "Hand-Index": {
+          "kare": 17,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K10",
+      "ad": "Nilüfer Hatun",
+      "ilkSha256": "26547848f43d3d425af8d5d032e3fde8d64bf05cc2ebd7d1e2c77966ef10c0fb",
+      "sonSha256": "f3cc4c3b29bcf55d65b351d8e01aa084999eeda87fed79bf6cf0050478c21a64",
+      "ilkFarkliKemik": 2,
+      "ilk": {
+        "elKaresi": 1504,
+        "temasliEl": 1479,
+        "uzakEl": 951,
+        "yalnizKucukEl": 528,
+        "temizEl": 25,
+        "uzakFarkli": 944,
+        "uzakAyni": 1072,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 3,
+        "kucukFarkli": 599,
+        "kucukAyni": 1051,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1330,
+        "kucukKomsu": 599,
+        "kucukUzunKomsu": 599,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 135
+      },
+      "son": {
+        "elKaresi": 1504,
+        "temasliEl": 1472,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1472,
+        "temizEl": 32,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1096,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 752,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 1333,
+          "uzak": 3
+        },
+        "Index-Index": {
+          "kare": 639,
+          "uzak": 405
+        },
+        "Mid-Mid": {
+          "kare": 1345,
+          "uzak": 532
+        },
+        "Mid-Ring": {
+          "kare": 1130,
+          "uzak": 537
+        },
+        "Index-Mid": {
+          "kare": 413,
+          "uzak": 407
+        },
+        "Thumb-Thumb": {
+          "kare": 139,
+          "uzak": 135
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 752,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 642,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 454,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K11",
+      "ad": "Dâvûd-i Kayserî",
+      "ilkSha256": "a4dee312eb5f550fb8b9b85acd976ce4b0239d20c757a66c6a17975a2b84f604",
+      "sonSha256": "42be043c88fbca9d6e3809d8dae95815ac32b250abf301785d8bfd231021dba5",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1384,
+        "temasliEl": 1384,
+        "uzakEl": 1384,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 3218,
+        "uzakAyni": 3014,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 53,
+        "kucukFarkli": 162,
+        "kucukAyni": 1591,
+        "kucukAvucParmak": 45,
+        "kucukAvucIci": 681,
+        "kucukKomsu": 162,
+        "kucukUzunKomsu": 162,
+        "uzakBasIsaret": 45,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 1384,
+        "temasliEl": 1336,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1336,
+        "temizEl": 48,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 6,
+        "kucukAyni": 838,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1298,
+        "kucukKomsu": 6,
+        "kucukUzunKomsu": 6,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Index-Index": {
+          "kare": 671,
+          "uzak": 208
+        },
+        "Index-Mid": {
+          "kare": 622,
+          "uzak": 485
+        },
+        "Mid-Mid": {
+          "kare": 1170,
+          "uzak": 155
+        },
+        "Mid-Ring": {
+          "kare": 1384,
+          "uzak": 1384
+        },
+        "Ring-Ring": {
+          "kare": 1384,
+          "uzak": 1384
+        },
+        "Ring-Pinky": {
+          "kare": 1329,
+          "uzak": 1304
+        },
+        "Pinky-Pinky": {
+          "kare": 1333,
+          "uzak": 1267
+        },
+        "Hand-Hand": {
+          "kare": 734,
+          "uzak": 53
+        },
+        "Hand-Thumb": {
+          "kare": 9,
+          "uzak": 0
+        },
+        "Hand-Index": {
+          "kare": 36,
+          "uzak": 0
+        },
+        "Thumb-Index": {
+          "kare": 45,
+          "uzak": 45
+        },
+        "Thumb-Thumb": {
+          "kare": 47,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 1298,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 696,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 1,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 6,
+          "uzak": 0
+        },
+        "Pinky-Pinky": {
+          "kare": 7,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 71,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 63,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K12",
+      "ad": "Süleyman Paşa",
+      "ilkSha256": "4dc5039867dace93ee9737a8750067cf516722fdb2f79915209242a000998701",
+      "sonSha256": "33568ef75efcb22580dbd194ddfa981a37aedfbec4cfef87e56b04c35eaa830d",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1690,
+        "temasliEl": 1690,
+        "uzakEl": 1690,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 6252,
+        "uzakAyni": 4295,
+        "uzakAvucParmak": 71,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 5,
+        "kucukAyni": 1306,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1673,
+        "kucukKomsu": 5,
+        "kucukUzunKomsu": 5,
+        "uzakBasIsaret": 1438,
+        "uzakBasKivrimi": 1142
+      },
+      "son": {
+        "elKaresi": 1690,
+        "temasliEl": 1690,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1690,
+        "temizEl": 0,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 59,
+        "kucukAyni": 1430,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1677,
+        "kucukKomsu": 59,
+        "kucukUzunKomsu": 59,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 1673,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 1416,
+          "uzak": 1142
+        },
+        "Thumb-Index": {
+          "kare": 1438,
+          "uzak": 1438
+        },
+        "Index-Index": {
+          "kare": 1690,
+          "uzak": 1690
+        },
+        "Index-Mid": {
+          "kare": 1690,
+          "uzak": 1690
+        },
+        "Mid-Mid": {
+          "kare": 1690,
+          "uzak": 1463
+        },
+        "Mid-Ring": {
+          "kare": 1448,
+          "uzak": 1448
+        },
+        "Ring-Pinky": {
+          "kare": 1681,
+          "uzak": 1676
+        },
+        "Pinky-Pinky": {
+          "kare": 2,
+          "uzak": 0
+        },
+        "Hand-Thumb": {
+          "kare": 71,
+          "uzak": 71
+        },
+        "Ring-Ring": {
+          "kare": 803,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 1677,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 916,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 100,
+          "uzak": 0
+        },
+        "Index-Mid": {
+          "kare": 59,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 414,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K13",
+      "ad": "Lala Şahin Paşa",
+      "ilkSha256": "644b0a0b66c20f93b0e404998caf74ca1255f94058353d4f057490c38cf7765b",
+      "sonSha256": "2f4f04cb4ed0cb753c2852ef6a5f282a4adfd8f138ed9b7511fa997e4d1d0b6e",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 2080,
+        "temasliEl": 2080,
+        "uzakEl": 2080,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 6711,
+        "uzakAyni": 4891,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 15,
+        "kucukAyni": 2570,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1040,
+        "kucukKomsu": 15,
+        "kucukUzunKomsu": 15,
+        "uzakBasIsaret": 603,
+        "uzakBasKivrimi": 153
+      },
+      "son": {
+        "elKaresi": 2080,
+        "temasliEl": 1363,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1363,
+        "temizEl": 717,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 323,
+        "kucukAyni": 0,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1040,
+        "kucukKomsu": 323,
+        "kucukUzunKomsu": 323,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Index-Index": {
+          "kare": 1627,
+          "uzak": 1509
+        },
+        "Index-Mid": {
+          "kare": 1963,
+          "uzak": 1963
+        },
+        "Mid-Mid": {
+          "kare": 2080,
+          "uzak": 1103
+        },
+        "Mid-Ring": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Ring-Ring": {
+          "kare": 1142,
+          "uzak": 59
+        },
+        "Ring-Pinky": {
+          "kare": 2080,
+          "uzak": 2065
+        },
+        "Pinky-Pinky": {
+          "kare": 2080,
+          "uzak": 2067
+        },
+        "Thumb-Index": {
+          "kare": 603,
+          "uzak": 603
+        },
+        "Hand-Hand": {
+          "kare": 1040,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 532,
+          "uzak": 153
+        }
+      },
+      "sonCift": {
+        "Mid-Ring": {
+          "kare": 323,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 1040,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K14",
+      "ad": "Evrenos Bey",
+      "ilkSha256": "f87bd146c7e5e01a041e6c288bdf0ec00ec7bfc99d8218c610a46e42bcb5e466",
+      "sonSha256": "78ee2100c9156b7b8cce6c19778515c385c958bdf429b9bf3b651b53bcd4b221",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1504,
+        "temasliEl": 1504,
+        "uzakEl": 1504,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 5641,
+        "uzakAyni": 4104,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 7,
+        "kucukAyni": 387,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 7,
+        "kucukUzunKomsu": 7,
+        "uzakBasIsaret": 1142,
+        "uzakBasKivrimi": 583
+      },
+      "son": {
+        "elKaresi": 1504,
+        "temasliEl": 181,
+        "uzakEl": 0,
+        "yalnizKucukEl": 181,
+        "temizEl": 1323,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 0,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 181,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Thumb": {
+          "kare": 822,
+          "uzak": 583
+        },
+        "Thumb-Index": {
+          "kare": 1142,
+          "uzak": 1142
+        },
+        "Index-Index": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Index-Mid": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Mid-Mid": {
+          "kare": 1101,
+          "uzak": 1101
+        },
+        "Mid-Ring": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Ring-Pinky": {
+          "kare": 1498,
+          "uzak": 1491
+        },
+        "Pinky-Pinky": {
+          "kare": 1064,
+          "uzak": 916
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 181,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K15",
+      "ad": "Timurtaş Paşa",
+      "ilkSha256": "d6acdc54ef6431d35f71647e9318161cfa32776bb617efb024eff8f1fcf59d38",
+      "sonSha256": "3e4affb4b5f2fd91ee7da795e7046eb1b15af9fc285743ce4b488c1926f5c4a8",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 2200,
+        "temasliEl": 2200,
+        "uzakEl": 2200,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 6658,
+        "uzakAyni": 4948,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 3299,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 2200,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 96,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 2200,
+        "temasliEl": 1851,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1851,
+        "temizEl": 349,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 71,
+        "kucukAyni": 720,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1754,
+        "kucukKomsu": 71,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 2200,
+          "uzak": 0
+        },
+        "Thumb-Index": {
+          "kare": 96,
+          "uzak": 96
+        },
+        "Index-Index": {
+          "kare": 2200,
+          "uzak": 1210
+        },
+        "Index-Mid": {
+          "kare": 2200,
+          "uzak": 2200
+        },
+        "Mid-Mid": {
+          "kare": 1682,
+          "uzak": 209
+        },
+        "Mid-Ring": {
+          "kare": 2200,
+          "uzak": 2200
+        },
+        "Ring-Ring": {
+          "kare": 2200,
+          "uzak": 2200
+        },
+        "Ring-Pinky": {
+          "kare": 2162,
+          "uzak": 2162
+        },
+        "Pinky-Pinky": {
+          "kare": 2165,
+          "uzak": 1329
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 1754,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 551,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 169,
+          "uzak": 0
+        },
+        "Thumb-Index": {
+          "kare": 71,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K16",
+      "ad": "Çandarlı Ali Paşa",
+      "ilkSha256": "3be07f2a418af1a844190c7a92e90ef8927b9f6381b6f52010b4e2836aaa859a",
+      "sonSha256": "4e0d54c8bad481b7d2fd61fc4dc995488b4de78f419305fe7c9a25e0a58d7bcb",
+      "ilkFarkliKemik": 2,
+      "ilk": {
+        "elKaresi": 1504,
+        "temasliEl": 1504,
+        "uzakEl": 1504,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 4422,
+        "uzakAyni": 3059,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 14,
+        "kucukAyni": 1618,
+        "kucukAvucParmak": 125,
+        "kucukAvucIci": 180,
+        "kucukKomsu": 14,
+        "kucukUzunKomsu": 14,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 265
+      },
+      "son": {
+        "elKaresi": 1504,
+        "temasliEl": 1504,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1504,
+        "temizEl": 0,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 1504,
+        "kucukAyni": 1901,
+        "kucukAvucParmak": 134,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 1504,
+        "kucukUzunKomsu": 1504,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Index-Mid": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Mid-Mid": {
+          "kare": 1227,
+          "uzak": 629
+        },
+        "Mid-Ring": {
+          "kare": 1473,
+          "uzak": 1473
+        },
+        "Ring-Ring": {
+          "kare": 874,
+          "uzak": 721
+        },
+        "Ring-Pinky": {
+          "kare": 1459,
+          "uzak": 1445
+        },
+        "Pinky-Pinky": {
+          "kare": 1479,
+          "uzak": 1444
+        },
+        "Index-Index": {
+          "kare": 825,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 272,
+          "uzak": 265
+        },
+        "Hand-Hand": {
+          "kare": 180,
+          "uzak": 0
+        },
+        "Hand-Ring": {
+          "kare": 125,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Mid-Ring": {
+          "kare": 1504,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 897,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 752,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 252,
+          "uzak": 0
+        },
+        "Hand-Ring": {
+          "kare": 134,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K17",
+      "ad": "Bayezid Paşa",
+      "ilkSha256": "376d232b7d1a8cb88ee900b5157d4b8cdef8f66bffbc41592bdf0b7f327e6d08",
+      "sonSha256": "386be3b2ec4725b0b5a3a553b26e11c051c01334f742fa76babc4111ae747086",
+      "ilkFarkliKemik": 4,
+      "ilk": {
+        "elKaresi": 1384,
+        "temasliEl": 1384,
+        "uzakEl": 1384,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 2789,
+        "uzakAyni": 2084,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 69,
+        "kucukFarkli": 329,
+        "kucukAyni": 3768,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 145,
+        "kucukKomsu": 329,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 44,
+        "uzakBasKivrimi": 54
+      },
+      "son": {
+        "elKaresi": 1384,
+        "temasliEl": 127,
+        "uzakEl": 0,
+        "yalnizKucukEl": 127,
+        "temizEl": 1257,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 127,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Thumb": {
+          "kare": 1264,
+          "uzak": 54
+        },
+        "Thumb-Index": {
+          "kare": 373,
+          "uzak": 44
+        },
+        "Index-Index": {
+          "kare": 1233,
+          "uzak": 44
+        },
+        "Mid-Ring": {
+          "kare": 1384,
+          "uzak": 1384
+        },
+        "Ring-Ring": {
+          "kare": 1299,
+          "uzak": 642
+        },
+        "Ring-Pinky": {
+          "kare": 1361,
+          "uzak": 1361
+        },
+        "Pinky-Pinky": {
+          "kare": 1362,
+          "uzak": 1344
+        },
+        "Hand-Hand": {
+          "kare": 214,
+          "uzak": 69
+        },
+        "Mid-Mid": {
+          "kare": 694,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Thumb-Thumb": {
+          "kare": 8,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 119,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K18",
+      "ad": "Hacı İvaz Paşa",
+      "ilkSha256": "abf7cb615b036810dc7bddd1e6bd7eed3fcbb6fa12f065bdf8fd10f691d14541",
+      "sonSha256": "57cb7a9208e3f9b13d5f247174e69aacee7b3972e3036b191ba21038e96c5e25",
+      "ilkFarkliKemik": 2,
+      "ilk": {
+        "elKaresi": 2080,
+        "temasliEl": 2080,
+        "uzakEl": 2080,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 6222,
+        "uzakAyni": 9001,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 9,
+        "kucukAyni": 1399,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 89,
+        "kucukKomsu": 9,
+        "kucukUzunKomsu": 9,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 2080
+      },
+      "son": {
+        "elKaresi": 2080,
+        "temasliEl": 1040,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1040,
+        "temizEl": 1040,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 3091,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 86,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Thumb": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Index-Index": {
+          "kare": 2080,
+          "uzak": 1270
+        },
+        "Index-Mid": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Mid-Mid": {
+          "kare": 2080,
+          "uzak": 1508
+        },
+        "Mid-Ring": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Ring-Ring": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Ring-Pinky": {
+          "kare": 2071,
+          "uzak": 2062
+        },
+        "Pinky-Pinky": {
+          "kare": 2080,
+          "uzak": 2063
+        },
+        "Hand-Hand": {
+          "kare": 89,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Index-Index": {
+          "kare": 1011,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 1040,
+          "uzak": 0
+        },
+        "Pinky-Pinky": {
+          "kare": 1040,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 86,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K19",
+      "ad": "Turahan Bey",
+      "ilkSha256": "f92dd4897017e0a74672b0278dee1f217416da9d2e11e10e7b2ff01a1f477f16",
+      "sonSha256": "210632b255fe8143a26402cbfd9884c40f0e491a03609a870c12946a5f4665a4",
+      "ilkFarkliKemik": 2,
+      "ilk": {
+        "elKaresi": 2200,
+        "temasliEl": 2200,
+        "uzakEl": 2200,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 6600,
+        "uzakAyni": 5476,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1766,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 12,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 2200,
+        "temasliEl": 42,
+        "uzakEl": 0,
+        "yalnizKucukEl": 42,
+        "temizEl": 2158,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 0,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 42,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Index-Index": {
+          "kare": 2200,
+          "uzak": 2200
+        },
+        "Index-Mid": {
+          "kare": 2200,
+          "uzak": 2200
+        },
+        "Mid-Mid": {
+          "kare": 2200,
+          "uzak": 2176
+        },
+        "Mid-Ring": {
+          "kare": 2200,
+          "uzak": 2200
+        },
+        "Ring-Ring": {
+          "kare": 112,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 2200,
+          "uzak": 2200
+        },
+        "Pinky-Pinky": {
+          "kare": 1630,
+          "uzak": 1100
+        },
+        "Thumb-Thumb": {
+          "kare": 1100,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 12,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 42,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K20",
+      "ad": "Çandarlı Halil Paşa",
+      "ilkSha256": "cc7b0cd44a941610854ef96f07554da2e7d174477c29b988b4d94f613326cf01",
+      "sonSha256": "019f8d4419a4eb3c61a9c32367962972bf5958e20bcc863d7562e6df901daa02",
+      "ilkFarkliKemik": 2,
+      "ilk": {
+        "elKaresi": 1384,
+        "temasliEl": 1384,
+        "uzakEl": 1384,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 3062,
+        "uzakAyni": 3179,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 4,
+        "kucukAyni": 230,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 3,
+        "kucukKomsu": 4,
+        "kucukUzunKomsu": 4,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 1150
+      },
+      "son": {
+        "elKaresi": 1384,
+        "temasliEl": 153,
+        "uzakEl": 0,
+        "yalnizKucukEl": 153,
+        "temizEl": 1231,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 129,
+        "kucukAvucParmak": 58,
+        "kucukAvucIci": 82,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 3,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 1264,
+          "uzak": 1150
+        },
+        "Index-Mid": {
+          "kare": 298,
+          "uzak": 298
+        },
+        "Mid-Ring": {
+          "kare": 1384,
+          "uzak": 1384
+        },
+        "Ring-Pinky": {
+          "kare": 1384,
+          "uzak": 1380
+        },
+        "Pinky-Pinky": {
+          "kare": 638,
+          "uzak": 579
+        },
+        "Index-Index": {
+          "kare": 123,
+          "uzak": 123
+        },
+        "Mid-Mid": {
+          "kare": 692,
+          "uzak": 692
+        },
+        "Ring-Ring": {
+          "kare": 692,
+          "uzak": 635
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 82,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 129,
+          "uzak": 0
+        },
+        "Hand-Thumb": {
+          "kare": 58,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K21",
+      "ad": "Zağanos Paşa",
+      "ilkSha256": "ec351ca19cdcba23edf9c471dd804d68ad6e9177ae83b9406309033515b7ddd1",
+      "sonSha256": "ff96cbfe02042b22fa69f212a984b465fc8de32dc3fa26837396b10b56ebe788",
+      "ilkFarkliKemik": 2,
+      "ilk": {
+        "elKaresi": 1312,
+        "temasliEl": 1312,
+        "uzakEl": 1312,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 3927,
+        "uzakAyni": 3792,
+        "uzakAvucParmak": 125,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 6,
+        "kucukAyni": 1759,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 202,
+        "kucukKomsu": 6,
+        "kucukUzunKomsu": 6,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 1312,
+        "temasliEl": 295,
+        "uzakEl": 0,
+        "yalnizKucukEl": 295,
+        "temizEl": 1017,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 293,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 12,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Thumb": {
+          "kare": 1047,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 1312,
+          "uzak": 1312
+        },
+        "Index-Mid": {
+          "kare": 1312,
+          "uzak": 1312
+        },
+        "Mid-Mid": {
+          "kare": 1312,
+          "uzak": 1273
+        },
+        "Mid-Ring": {
+          "kare": 1312,
+          "uzak": 1312
+        },
+        "Ring-Ring": {
+          "kare": 1309,
+          "uzak": 1207
+        },
+        "Ring-Pinky": {
+          "kare": 1309,
+          "uzak": 1303
+        },
+        "Hand-Hand": {
+          "kare": 202,
+          "uzak": 0
+        },
+        "Hand-Mid": {
+          "kare": 60,
+          "uzak": 60
+        },
+        "Hand-Ring": {
+          "kare": 65,
+          "uzak": 65
+        },
+        "Pinky-Pinky": {
+          "kare": 571,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 12,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 293,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K22",
+      "ad": "Ali Kuşçu",
+      "ilkSha256": "f28764e2ec2855d9bf42450573c96757066aa0b431d784d5b3c66f6a9f742b67",
+      "sonSha256": "90f1698029760e667e3e8bc777bcf3dceaa0e1fb269abc4acfb7b77fa90de344",
+      "ilkFarkliKemik": 2,
+      "ilk": {
+        "elKaresi": 2080,
+        "temasliEl": 2080,
+        "uzakEl": 2080,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 4282,
+        "uzakAyni": 2611,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 3397,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 1040
+      },
+      "son": {
+        "elKaresi": 2080,
+        "temasliEl": 1040,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1040,
+        "temizEl": 1040,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1571,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Thumb": {
+          "kare": 1245,
+          "uzak": 1040
+        },
+        "Mid-Mid": {
+          "kare": 1643,
+          "uzak": 0
+        },
+        "Mid-Ring": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Ring-Pinky": {
+          "kare": 2060,
+          "uzak": 2060
+        },
+        "Pinky-Pinky": {
+          "kare": 2080,
+          "uzak": 1571
+        },
+        "Index-Mid": {
+          "kare": 142,
+          "uzak": 142
+        },
+        "Ring-Ring": {
+          "kare": 1040,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Thumb-Thumb": {
+          "kare": 531,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 1040,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K23",
+      "ad": "Gedik Ahmed Paşa",
+      "ilkSha256": "daa2e959266c97887e41ee3280a140e8d0c824106e27320425bedb83484e22b7",
+      "sonSha256": "c1ced99c61de9cdccb56ce0726c50219db7fdfa090a731417ba0c836cedb3b30",
+      "ilkFarkliKemik": 2,
+      "ilk": {
+        "elKaresi": 1504,
+        "temasliEl": 1504,
+        "uzakEl": 1504,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 4512,
+        "uzakAyni": 4693,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1377,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1504,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 933
+      },
+      "son": {
+        "elKaresi": 1504,
+        "temasliEl": 959,
+        "uzakEl": 0,
+        "yalnizKucukEl": 959,
+        "temizEl": 545,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 959,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 933,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 1504,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 1504,
+          "uzak": 933
+        },
+        "Index-Index": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Index-Mid": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Mid-Mid": {
+          "kare": 1504,
+          "uzak": 752
+        },
+        "Mid-Ring": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Ring-Ring": {
+          "kare": 806,
+          "uzak": 752
+        },
+        "Ring-Pinky": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Pinky-Pinky": {
+          "kare": 752,
+          "uzak": 752
+        }
+      },
+      "sonCift": {
+        "Ring-Ring": {
+          "kare": 778,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 933,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 181,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K24",
+      "ad": "Kemal Reis",
+      "ilkSha256": "508c72b40a16b163d6a0c79e88fdc13415fe74440b07911b53d03988e402941e",
+      "sonSha256": "efbd08fab168ecce4e07eec83bff013ea38eab233ab6c5d7ebc0c763908d51c8",
+      "ilkFarkliKemik": 2,
+      "ilk": {
+        "elKaresi": 1498,
+        "temasliEl": 1498,
+        "uzakEl": 1498,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 2983,
+        "uzakAyni": 3009,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 71,
+        "kucukAyni": 1211,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 44,
+        "kucukKomsu": 71,
+        "kucukUzunKomsu": 71,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 13
+      },
+      "son": {
+        "elKaresi": 1498,
+        "temasliEl": 521,
+        "uzakEl": 0,
+        "yalnizKucukEl": 521,
+        "temizEl": 977,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 521,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 43,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Index-Index": {
+          "kare": 1498,
+          "uzak": 1498
+        },
+        "Index-Mid": {
+          "kare": 1485,
+          "uzak": 1485
+        },
+        "Mid-Mid": {
+          "kare": 1498,
+          "uzak": 1498
+        },
+        "Mid-Ring": {
+          "kare": 1498,
+          "uzak": 1498
+        },
+        "Thumb-Thumb": {
+          "kare": 413,
+          "uzak": 13
+        },
+        "Ring-Ring": {
+          "kare": 578,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 71,
+          "uzak": 0
+        },
+        "Pinky-Pinky": {
+          "kare": 233,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 44,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Thumb-Thumb": {
+          "kare": 521,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 43,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K25",
+      "ad": "Pîrî Reis",
+      "ilkSha256": "4db35105520fe4a12b453879b705159a744bcd110b4b75bd885ad0d633a20bcc",
+      "sonSha256": "62b969f8fa9ca2b35d8a5e510e600165f00157a5accb2f6f29608f2391156ca4",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 2080,
+        "temasliEl": 2080,
+        "uzakEl": 2080,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 4160,
+        "uzakAyni": 5217,
+        "uzakAvucParmak": 647,
+        "uzakAvucIci": 439,
+        "kucukFarkli": 0,
+        "kucukAyni": 1507,
+        "kucukAvucParmak": 43,
+        "kucukAvucIci": 176,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 1140
+      },
+      "son": {
+        "elKaresi": 2080,
+        "temasliEl": 204,
+        "uzakEl": 0,
+        "yalnizKucukEl": 204,
+        "temizEl": 1876,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 71,
+        "kucukAyni": 204,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1,
+        "kucukKomsu": 71,
+        "kucukUzunKomsu": 71,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Thumb": {
+          "kare": 1524,
+          "uzak": 1140
+        },
+        "Index-Index": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Index-Mid": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Mid-Mid": {
+          "kare": 2080,
+          "uzak": 1997
+        },
+        "Mid-Ring": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Pinky-Pinky": {
+          "kare": 1040,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 615,
+          "uzak": 439
+        },
+        "Hand-Thumb": {
+          "kare": 690,
+          "uzak": 647
+        }
+      },
+      "sonCift": {
+        "Index-Index": {
+          "kare": 204,
+          "uzak": 0
+        },
+        "Index-Mid": {
+          "kare": 71,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 1,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K26",
+      "ad": "Hadım Sinan Paşa",
+      "ilkSha256": "cdf65035958dafd796c26b15034c134c29fd2d5a8e87eae146f5bf46bff0292b",
+      "sonSha256": "7c4b42928eac3cb829bce5d477f6a39bbb5a40b316eaf31aebe76af84d005dee",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1480,
+        "temasliEl": 1480,
+        "uzakEl": 1480,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 4536,
+        "uzakAyni": 3740,
+        "uzakAvucParmak": 71,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 243,
+        "kucukAvucParmak": 110,
+        "kucukAvucIci": 262,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 160,
+        "uzakBasKivrimi": 71
+      },
+      "son": {
+        "elKaresi": 1480,
+        "temasliEl": 1480,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1480,
+        "temizEl": 0,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 740,
+        "kucukAyni": 1552,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 39,
+        "kucukKomsu": 740,
+        "kucukUzunKomsu": 740,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Index": {
+          "kare": 160,
+          "uzak": 160
+        },
+        "Index-Index": {
+          "kare": 1449,
+          "uzak": 1449
+        },
+        "Index-Mid": {
+          "kare": 1416,
+          "uzak": 1416
+        },
+        "Mid-Ring": {
+          "kare": 1480,
+          "uzak": 1480
+        },
+        "Ring-Pinky": {
+          "kare": 1480,
+          "uzak": 1480
+        },
+        "Pinky-Pinky": {
+          "kare": 1480,
+          "uzak": 1480
+        },
+        "Hand-Thumb": {
+          "kare": 181,
+          "uzak": 71
+        },
+        "Thumb-Thumb": {
+          "kare": 181,
+          "uzak": 71
+        },
+        "Hand-Hand": {
+          "kare": 262,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 133,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 740,
+          "uzak": 740
+        }
+      },
+      "sonCift": {
+        "Mid-Mid": {
+          "kare": 740,
+          "uzak": 0
+        },
+        "Mid-Ring": {
+          "kare": 740,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 39,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 72,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 740,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K27",
+      "ad": "İdrîs-i Bitlisî",
+      "ilkSha256": "74a2bf17ee7f401aa938481c8e26d841b4f59f370cc64f5efb87da3f639b40aa",
+      "sonSha256": "34d201d56e57df77b10bb6de1fcdf0162652161b4dd5f870c89ef5faebe1d4af",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1504,
+        "temasliEl": 1504,
+        "uzakEl": 1504,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 4908,
+        "uzakAyni": 3785,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 2117,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1126,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 271,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 1504,
+        "temasliEl": 1440,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1440,
+        "temizEl": 64,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 213,
+        "kucukAyni": 751,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1282,
+        "kucukKomsu": 213,
+        "kucukUzunKomsu": 213,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 1126,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 1213,
+          "uzak": 789
+        },
+        "Index-Mid": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Mid-Mid": {
+          "kare": 1504,
+          "uzak": 0
+        },
+        "Mid-Ring": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Ring-Ring": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Ring-Pinky": {
+          "kare": 1497,
+          "uzak": 1497
+        },
+        "Pinky-Pinky": {
+          "kare": 1499,
+          "uzak": 1492
+        },
+        "Thumb-Index": {
+          "kare": 271,
+          "uzak": 271
+        },
+        "Thumb-Mid": {
+          "kare": 132,
+          "uzak": 132
+        },
+        "Thumb-Thumb": {
+          "kare": 182,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 1282,
+          "uzak": 0
+        },
+        "Index-Mid": {
+          "kare": 213,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 478,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 144,
+          "uzak": 0
+        },
+        "Pinky-Pinky": {
+          "kare": 129,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K28",
+      "ad": "Barbaros Hayreddin Paşa",
+      "ilkSha256": "f0c080c8676229dee7487e4345123804958f2e4748eac8d3fd489b6ba239c99c",
+      "sonSha256": "bf5c95867684150c258772e4989932f65272bd8d5cf656064fe64098a66554a8",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1384,
+        "temasliEl": 1384,
+        "uzakEl": 1384,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 3907,
+        "uzakAyni": 1941,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 124,
+        "kucukAyni": 1714,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 494,
+        "kucukKomsu": 124,
+        "kucukUzunKomsu": 124,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 1384,
+        "temasliEl": 777,
+        "uzakEl": 0,
+        "yalnizKucukEl": 777,
+        "temizEl": 607,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 139,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 639,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 494,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 975,
+          "uzak": 692
+        },
+        "Index-Mid": {
+          "kare": 1384,
+          "uzak": 1384
+        },
+        "Mid-Ring": {
+          "kare": 1384,
+          "uzak": 1384
+        },
+        "Ring-Pinky": {
+          "kare": 1263,
+          "uzak": 1139
+        },
+        "Pinky-Pinky": {
+          "kare": 1244,
+          "uzak": 557
+        },
+        "Mid-Mid": {
+          "kare": 740,
+          "uzak": 692
+        },
+        "Ring-Ring": {
+          "kare": 696,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 639,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 139,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K29",
+      "ad": "Hürrem Sultan",
+      "ilkSha256": "3b85834e7b0325e370bdf61316ad39427776d01e7fe0c784b445026a91d5658c",
+      "sonSha256": "e7d0c819a9e6f134400442fa7e0086e7c1481ebcbcc966a38da6ec170a05de7a",
+      "ilkFarkliKemik": 6,
+      "ilk": {
+        "elKaresi": 1384,
+        "temasliEl": 1384,
+        "uzakEl": 1384,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 1484,
+        "uzakAyni": 3294,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 174,
+        "kucukFarkli": 14,
+        "kucukAyni": 1814,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 152,
+        "kucukKomsu": 14,
+        "kucukUzunKomsu": 14,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 929
+      },
+      "son": {
+        "elKaresi": 1384,
+        "temasliEl": 700,
+        "uzakEl": 0,
+        "yalnizKucukEl": 700,
+        "temizEl": 684,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 752,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 662,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Thumb": {
+          "kare": 1106,
+          "uzak": 929
+        },
+        "Index-Index": {
+          "kare": 1044,
+          "uzak": 981
+        },
+        "Index-Mid": {
+          "kare": 114,
+          "uzak": 100
+        },
+        "Mid-Mid": {
+          "kare": 882,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 1384,
+          "uzak": 1384
+        },
+        "Pinky-Pinky": {
+          "kare": 1384,
+          "uzak": 1384
+        },
+        "Hand-Hand": {
+          "kare": 326,
+          "uzak": 174
+        },
+        "Ring-Ring": {
+          "kare": 692,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Mid-Mid": {
+          "kare": 4,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 696,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 662,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 52,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K30",
+      "ad": "Mimar Sinan",
+      "ilkSha256": "5e95eae0bc41016114ea7556f5eb79c86fdd1907fc61c90da0798586d6b4e3a5",
+      "sonSha256": "555609c6ef56d3aaaa798cd50c169ddb853e9c8925461cf48f158dd66217c09e",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 2080,
+        "temasliEl": 2080,
+        "uzakEl": 2080,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 6689,
+        "uzakAyni": 5215,
+        "uzakAvucParmak": 71,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 2246,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 2080,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 449,
+        "uzakBasKivrimi": 442
+      },
+      "son": {
+        "elKaresi": 2080,
+        "temasliEl": 2078,
+        "uzakEl": 0,
+        "yalnizKucukEl": 2078,
+        "temizEl": 2,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 247,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 2078,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 2080,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Index-Mid": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Mid-Mid": {
+          "kare": 2080,
+          "uzak": 1653
+        },
+        "Mid-Ring": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Ring-Ring": {
+          "kare": 1040,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Pinky-Pinky": {
+          "kare": 1150,
+          "uzak": 1040
+        },
+        "Thumb-Thumb": {
+          "kare": 1111,
+          "uzak": 442
+        },
+        "Thumb-Index": {
+          "kare": 449,
+          "uzak": 449
+        },
+        "Hand-Thumb": {
+          "kare": 71,
+          "uzak": 71
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 2078,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 247,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K31",
+      "ad": "Ayşe Hatun",
+      "ilkSha256": "43afc4dcae46779a25cbdc94ad103c78d2d5dfe8361675cf8db576957030f1fa",
+      "sonSha256": "c9417a20fb917210df2868746c4fd7cf8b19155c474c09402acfee29a278316a",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1354,
+        "temasliEl": 1351,
+        "uzakEl": 1012,
+        "yalnizKucukEl": 339,
+        "temizEl": 3,
+        "uzakFarkli": 1011,
+        "uzakAyni": 1061,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1351,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 6,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 71,
+        "uzakBasKivrimi": 71
+      },
+      "son": {
+        "elKaresi": 1354,
+        "temasliEl": 1330,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1330,
+        "temizEl": 24,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1661,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 18,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Thumb": {
+          "kare": 1115,
+          "uzak": 71
+        },
+        "Index-Index": {
+          "kare": 1297,
+          "uzak": 990
+        },
+        "Index-Mid": {
+          "kare": 940,
+          "uzak": 940
+        },
+        "Thumb-Index": {
+          "kare": 71,
+          "uzak": 71
+        },
+        "Hand-Hand": {
+          "kare": 6,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Thumb-Thumb": {
+          "kare": 1142,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 507,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 18,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 7,
+          "uzak": 0
+        },
+        "Pinky-Pinky": {
+          "kare": 5,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K32",
+      "ad": "Ali Usta",
+      "ilkSha256": "3e3b46827166629f0844016ad153c9db74f80852d6b22249e7dc720a6dc47bf3",
+      "sonSha256": "604347f9dea39ac7c59cc07348191af781e858cdcdb89be287f7f8cbf67c3790",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1384,
+        "temasliEl": 1384,
+        "uzakEl": 1384,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 3226,
+        "uzakAyni": 2569,
+        "uzakAvucParmak": 142,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 164,
+        "kucukAyni": 1506,
+        "kucukAvucParmak": 2,
+        "kucukAvucIci": 15,
+        "kucukKomsu": 164,
+        "kucukUzunKomsu": 164,
+        "uzakBasIsaret": 248,
+        "uzakBasKivrimi": 148
+      },
+      "son": {
+        "elKaresi": 1384,
+        "temasliEl": 750,
+        "uzakEl": 0,
+        "yalnizKucukEl": 750,
+        "temizEl": 634,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 22,
+        "kucukAyni": 1368,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 22,
+        "kucukUzunKomsu": 22,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Thumb": {
+          "kare": 708,
+          "uzak": 148
+        },
+        "Thumb-Index": {
+          "kare": 248,
+          "uzak": 248
+        },
+        "Index-Mid": {
+          "kare": 460,
+          "uzak": 335
+        },
+        "Mid-Mid": {
+          "kare": 1311,
+          "uzak": 693
+        },
+        "Mid-Ring": {
+          "kare": 1384,
+          "uzak": 1384
+        },
+        "Ring-Pinky": {
+          "kare": 1298,
+          "uzak": 1259
+        },
+        "Pinky-Pinky": {
+          "kare": 685,
+          "uzak": 568
+        },
+        "Hand-Thumb": {
+          "kare": 144,
+          "uzak": 142
+        },
+        "Index-Index": {
+          "kare": 679,
+          "uzak": 626
+        },
+        "Hand-Hand": {
+          "kare": 15,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 692,
+          "uzak": 534
+        }
+      },
+      "sonCift": {
+        "Thumb-Thumb": {
+          "kare": 693,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 22,
+          "uzak": 0
+        },
+        "Pinky-Pinky": {
+          "kare": 675,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K33",
+      "ad": "Selma Ana",
+      "ilkSha256": "b29a345c0e6ab64dde5a51d5caae9b57b73f342a3e1a47dfaa500467d5f82141",
+      "sonSha256": "3fa02fa2622fbeae6759322a668057cc0c17d7f314c891c1fbcefda4543fe6c2",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 2080,
+        "temasliEl": 2080,
+        "uzakEl": 2080,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 2151,
+        "uzakAyni": 72,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1204,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 71,
+        "uzakBasKivrimi": 71
+      },
+      "son": {
+        "elKaresi": 2080,
+        "temasliEl": 1286,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1286,
+        "temizEl": 794,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 1205,
+        "kucukAyni": 1818,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 1205,
+        "kucukUzunKomsu": 1205,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Index-Index": {
+          "kare": 673,
+          "uzak": 1
+        },
+        "Index-Mid": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Thumb-Thumb": {
+          "kare": 603,
+          "uzak": 71
+        },
+        "Thumb-Index": {
+          "kare": 71,
+          "uzak": 71
+        }
+      },
+      "sonCift": {
+        "Index-Index": {
+          "kare": 246,
+          "uzak": 0
+        },
+        "Index-Mid": {
+          "kare": 165,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 603,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 969,
+          "uzak": 0
+        },
+        "Mid-Ring": {
+          "kare": 1040,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K34",
+      "ad": "Kervancı Sinan",
+      "ilkSha256": "4507c7e6fd537291dd1577f2e990a5722c6f67a8d88782e5d2a8a2d3f72eef94",
+      "sonSha256": "d6db7661a4319a4842d5cf508fd3fddb76e23103fb2a19572233dc7cddd901f8",
+      "ilkFarkliKemik": 2,
+      "ilk": {
+        "elKaresi": 1480,
+        "temasliEl": 1480,
+        "uzakEl": 1457,
+        "yalnizKucukEl": 23,
+        "temizEl": 0,
+        "uzakFarkli": 3733,
+        "uzakAyni": 3570,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 186,
+        "kucukAyni": 980,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1010,
+        "kucukKomsu": 186,
+        "kucukUzunKomsu": 186,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 1480,
+        "temasliEl": 1096,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1096,
+        "temizEl": 384,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 481,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 844,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 1010,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 185,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 1428,
+          "uzak": 1414
+        },
+        "Index-Mid": {
+          "kare": 1021,
+          "uzak": 1021
+        },
+        "Mid-Mid": {
+          "kare": 1457,
+          "uzak": 711
+        },
+        "Mid-Ring": {
+          "kare": 1437,
+          "uzak": 1268
+        },
+        "Ring-Pinky": {
+          "kare": 1461,
+          "uzak": 1444
+        },
+        "Pinky-Pinky": {
+          "kare": 1480,
+          "uzak": 1445
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 844,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 481,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K35",
+      "ad": "Eleni Usta",
+      "ilkSha256": "83fe3d3171ce5b8f0b1f0f541e9342db675592c8878c11cede63662fb82a2e2a",
+      "sonSha256": "afa264ae19d3ae06baf3e887e45668eee132ec1a5ddeea150dc6d8446fbe654a",
+      "ilkFarkliKemik": 2,
+      "ilk": {
+        "elKaresi": 1384,
+        "temasliEl": 1384,
+        "uzakEl": 1384,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 1391,
+        "uzakAyni": 208,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1197,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 43
+      },
+      "son": {
+        "elKaresi": 1384,
+        "temasliEl": 813,
+        "uzakEl": 0,
+        "yalnizKucukEl": 813,
+        "temizEl": 571,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 5,
+        "kucukAyni": 748,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 72,
+        "kucukKomsu": 5,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Mid-Mid": {
+          "kare": 29,
+          "uzak": 29
+        },
+        "Mid-Ring": {
+          "kare": 1384,
+          "uzak": 1384
+        },
+        "Ring-Ring": {
+          "kare": 1224,
+          "uzak": 85
+        },
+        "Thumb-Thumb": {
+          "kare": 46,
+          "uzak": 43
+        },
+        "Index-Index": {
+          "kare": 106,
+          "uzak": 51
+        },
+        "Index-Mid": {
+          "kare": 7,
+          "uzak": 7
+        }
+      },
+      "sonCift": {
+        "Ring-Ring": {
+          "kare": 692,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 72,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 51,
+          "uzak": 0
+        },
+        "Thumb-Index": {
+          "kare": 5,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 5,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K36",
+      "ad": "Yusuf Reis",
+      "ilkSha256": "ac1f158b29c1d3b39aa4769175bda0628c062f98147525e505c2b466d2263759",
+      "sonSha256": "84632607692af70c4c53154d15fef229b8bbfb409eaa744faeaab9f235013ed5",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1690,
+        "temasliEl": 1690,
+        "uzakEl": 1690,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 2975,
+        "uzakAyni": 2639,
+        "uzakAvucParmak": 1333,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 2002,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1154,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 706,
+        "uzakBasKivrimi": 71
+      },
+      "son": {
+        "elKaresi": 1690,
+        "temasliEl": 1690,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1690,
+        "temizEl": 0,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 60,
+        "kucukAyni": 2460,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1435,
+        "kucukKomsu": 60,
+        "kucukUzunKomsu": 60,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 1154,
+          "uzak": 0
+        },
+        "Hand-Thumb": {
+          "kare": 488,
+          "uzak": 488
+        },
+        "Hand-Mid": {
+          "kare": 845,
+          "uzak": 845
+        },
+        "Thumb-Index": {
+          "kare": 706,
+          "uzak": 706
+        },
+        "Index-Index": {
+          "kare": 1190,
+          "uzak": 1110
+        },
+        "Index-Mid": {
+          "kare": 1131,
+          "uzak": 1131
+        },
+        "Mid-Mid": {
+          "kare": 1690,
+          "uzak": 1458
+        },
+        "Mid-Ring": {
+          "kare": 1138,
+          "uzak": 1138
+        },
+        "Ring-Ring": {
+          "kare": 1690,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 71,
+          "uzak": 71
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 1435,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 505,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 1690,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 265,
+          "uzak": 0
+        },
+        "Index-Mid": {
+          "kare": 60,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K37",
+      "ad": "Marko Usta",
+      "ilkSha256": "ae332991c5424da050f812f068dfa8f8c7d20677ee4fefc07bd0d94a74a40c93",
+      "sonSha256": "e5c392bdb177ddceb8685bc9677e06f6abb86eec3ae6102fddd832f49d1a5657",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 2080,
+        "temasliEl": 2080,
+        "uzakEl": 2080,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 5367,
+        "uzakAyni": 3346,
+        "uzakAvucParmak": 357,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 125,
+        "kucukAyni": 1844,
+        "kucukAvucParmak": 68,
+        "kucukAvucIci": 499,
+        "kucukKomsu": 125,
+        "kucukUzunKomsu": 125,
+        "uzakBasIsaret": 558,
+        "uzakBasKivrimi": 226
+      },
+      "son": {
+        "elKaresi": 2080,
+        "temasliEl": 959,
+        "uzakEl": 0,
+        "yalnizKucukEl": 959,
+        "temizEl": 1121,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 0,
+        "kucukAvucParmak": 959,
+        "kucukAvucIci": 959,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Index-Index": {
+          "kare": 2080,
+          "uzak": 1040
+        },
+        "Index-Mid": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Mid-Mid": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Mid-Ring": {
+          "kare": 2080,
+          "uzak": 2080
+        },
+        "Ring-Ring": {
+          "kare": 571,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 774,
+          "uzak": 649
+        },
+        "Hand-Thumb": {
+          "kare": 425,
+          "uzak": 357
+        },
+        "Thumb-Thumb": {
+          "kare": 349,
+          "uzak": 226
+        },
+        "Thumb-Index": {
+          "kare": 558,
+          "uzak": 558
+        },
+        "Pinky-Pinky": {
+          "kare": 110,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 499,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Hand-Hand": {
+          "kare": 959,
+          "uzak": 0
+        },
+        "Hand-Thumb": {
+          "kare": 959,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K38",
+      "ad": "Zehra",
+      "ilkSha256": "f1189ec1e3574c2615fe005752f1243ec8def852486f91673dce77d5892c21e7",
+      "sonSha256": "b66ead38adf5bda4aafd282406938504c341a030ff4c1bc2f4ed1b05aa602bbe",
+      "ilkFarkliKemik": 4,
+      "ilk": {
+        "elKaresi": 1504,
+        "temasliEl": 1504,
+        "uzakEl": 1450,
+        "yalnizKucukEl": 54,
+        "temizEl": 0,
+        "uzakFarkli": 2212,
+        "uzakAyni": 847,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 78,
+        "kucukFarkli": 537,
+        "kucukAyni": 1915,
+        "kucukAvucParmak": 4,
+        "kucukAvucIci": 1002,
+        "kucukKomsu": 537,
+        "kucukUzunKomsu": 537,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 1504,
+        "temasliEl": 1324,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1324,
+        "temizEl": 180,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 4,
+        "kucukAyni": 1327,
+        "kucukAvucParmak": 1,
+        "kucukAvucIci": 1,
+        "kucukKomsu": 4,
+        "kucukUzunKomsu": 4,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 1080,
+          "uzak": 78
+        },
+        "Mid-Ring": {
+          "kare": 1467,
+          "uzak": 1440
+        },
+        "Ring-Pinky": {
+          "kare": 1282,
+          "uzak": 772
+        },
+        "Pinky-Pinky": {
+          "kare": 1355,
+          "uzak": 585
+        },
+        "Index-Index": {
+          "kare": 644,
+          "uzak": 262
+        },
+        "Mid-Mid": {
+          "kare": 752,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 11,
+          "uzak": 0
+        },
+        "Hand-Thumb": {
+          "kare": 4,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Thumb-Thumb": {
+          "kare": 571,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 1,
+          "uzak": 0
+        },
+        "Hand-Thumb": {
+          "kare": 1,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 752,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 4,
+          "uzak": 0
+        },
+        "Pinky-Pinky": {
+          "kare": 4,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K39",
+      "ad": "Ester",
+      "ilkSha256": "bb6bde7d9385ca795c5b64ad4a280482ca2e015d1b3793a2fbe6987234c145ac",
+      "sonSha256": "bee8fa45f5df9e5420cd367bb0443883f2c441c7c552c996821c066f7cfd4e7f",
+      "ilkFarkliKemik": 8,
+      "ilk": {
+        "elKaresi": 1504,
+        "temasliEl": 1504,
+        "uzakEl": 858,
+        "yalnizKucukEl": 646,
+        "temizEl": 0,
+        "uzakFarkli": 417,
+        "uzakAyni": 63,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 392,
+        "kucukFarkli": 1157,
+        "kucukAyni": 2849,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 328,
+        "kucukKomsu": 1157,
+        "kucukUzunKomsu": 1157,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 25
+      },
+      "son": {
+        "elKaresi": 1504,
+        "temasliEl": 1504,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1504,
+        "temizEl": 0,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 10,
+        "kucukAyni": 1839,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 282,
+        "kucukKomsu": 10,
+        "kucukUzunKomsu": 10,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Hand-Hand": {
+          "kare": 720,
+          "uzak": 392
+        },
+        "Thumb-Thumb": {
+          "kare": 701,
+          "uzak": 25
+        },
+        "Mid-Mid": {
+          "kare": 137,
+          "uzak": 29
+        },
+        "Mid-Ring": {
+          "kare": 1143,
+          "uzak": 417
+        },
+        "Ring-Ring": {
+          "kare": 770,
+          "uzak": 9
+        },
+        "Pinky-Pinky": {
+          "kare": 552,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 752,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 431,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Thumb-Thumb": {
+          "kare": 154,
+          "uzak": 0
+        },
+        "Ring-Ring": {
+          "kare": 752,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 933,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 282,
+          "uzak": 0
+        },
+        "Ring-Pinky": {
+          "kare": 10,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K40",
+      "ad": "Niko",
+      "ilkSha256": "d8f056b51813c0dd2a3cea950feb2612a88753a911dac84c981f2ca097eb07d0",
+      "sonSha256": "004f233cdab4b6f593bc50c1c95d1a6ff4494da2bbc747436234979f87dcde0f",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 1504,
+        "temasliEl": 1504,
+        "uzakEl": 1504,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 1866,
+        "uzakAyni": 1004,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 702,
+        "kucukAyni": 2704,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 0,
+        "kucukKomsu": 702,
+        "kucukUzunKomsu": 702,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 1504,
+        "temasliEl": 823,
+        "uzakEl": 0,
+        "yalnizKucukEl": 823,
+        "temizEl": 681,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 1085,
+        "kucukAvucParmak": 17,
+        "kucukAvucIci": 104,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Index-Index": {
+          "kare": 993,
+          "uzak": 252
+        },
+        "Index-Mid": {
+          "kare": 1064,
+          "uzak": 362
+        },
+        "Mid-Mid": {
+          "kare": 993,
+          "uzak": 752
+        },
+        "Mid-Ring": {
+          "kare": 1504,
+          "uzak": 1504
+        },
+        "Ring-Ring": {
+          "kare": 752,
+          "uzak": 0
+        },
+        "Pinky-Pinky": {
+          "kare": 700,
+          "uzak": 0
+        },
+        "Thumb-Thumb": {
+          "kare": 270,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Thumb-Thumb": {
+          "kare": 333,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 104,
+          "uzak": 0
+        },
+        "Hand-Thumb": {
+          "kare": 17,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 752,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K41",
+      "ad": "Meryem",
+      "ilkSha256": "3a0a80d99acc7da3bea3d1b6d838443869a5af913d9dbdbf46c95c0df22c8f99",
+      "sonSha256": "9fc6ef4cb8c00dc1e0af3e0cdaf7ebc2e53c0985cc89b11b3b4f432803cd7174",
+      "ilkFarkliKemik": 4,
+      "ilk": {
+        "elKaresi": 1384,
+        "temasliEl": 1384,
+        "uzakEl": 1384,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 2496,
+        "uzakAyni": 2896,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 98,
+        "kucukAyni": 2315,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 252,
+        "kucukKomsu": 98,
+        "kucukUzunKomsu": 98,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 696
+      },
+      "son": {
+        "elKaresi": 1384,
+        "temasliEl": 703,
+        "uzakEl": 0,
+        "yalnizKucukEl": 703,
+        "temizEl": 681,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 185,
+        "kucukAyni": 514,
+        "kucukAvucParmak": 1,
+        "kucukAvucIci": 536,
+        "kucukKomsu": 185,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Thumb": {
+          "kare": 1336,
+          "uzak": 696
+        },
+        "Mid-Ring": {
+          "kare": 1244,
+          "uzak": 1148
+        },
+        "Ring-Ring": {
+          "kare": 1243,
+          "uzak": 806
+        },
+        "Ring-Pinky": {
+          "kare": 1350,
+          "uzak": 1348
+        },
+        "Pinky-Pinky": {
+          "kare": 1355,
+          "uzak": 1348
+        },
+        "Hand-Hand": {
+          "kare": 252,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 700,
+          "uzak": 46
+        },
+        "Mid-Mid": {
+          "kare": 577,
+          "uzak": 0
+        }
+      },
+      "sonCift": {
+        "Thumb-Thumb": {
+          "kare": 514,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 536,
+          "uzak": 0
+        },
+        "Thumb-Index": {
+          "kare": 185,
+          "uzak": 0
+        },
+        "Hand-Mid": {
+          "kare": 1,
+          "uzak": 0
+        }
+      }
+    },
+    {
+      "kod": "K42",
+      "ad": "Hasan",
+      "ilkSha256": "81eb4e36d2abd831b0d1404382d01dab017fd1a90e0b4dc6f081531b07862037",
+      "sonSha256": "ce149fcf8990ab0d370e19d2a8fa0b357d4cc9197e328b6fb8c7297bc4ce5563",
+      "ilkFarkliKemik": 0,
+      "ilk": {
+        "elKaresi": 2200,
+        "temasliEl": 2200,
+        "uzakEl": 2200,
+        "yalnizKucukEl": 0,
+        "temizEl": 0,
+        "uzakFarkli": 6052,
+        "uzakAyni": 4954,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 504,
+        "kucukAyni": 2191,
+        "kucukAvucParmak": 71,
+        "kucukAvucIci": 1100,
+        "kucukKomsu": 504,
+        "kucukUzunKomsu": 504,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "son": {
+        "elKaresi": 2200,
+        "temasliEl": 1171,
+        "uzakEl": 0,
+        "yalnizKucukEl": 1171,
+        "temizEl": 1029,
+        "uzakFarkli": 0,
+        "uzakAyni": 0,
+        "uzakAvucParmak": 0,
+        "uzakAvucIci": 0,
+        "kucukFarkli": 0,
+        "kucukAyni": 157,
+        "kucukAvucParmak": 0,
+        "kucukAvucIci": 1100,
+        "kucukKomsu": 0,
+        "kucukUzunKomsu": 0,
+        "uzakBasIsaret": 0,
+        "uzakBasKivrimi": 0
+      },
+      "ilkCift": {
+        "Thumb-Thumb": {
+          "kare": 1645,
+          "uzak": 0
+        },
+        "Index-Index": {
+          "kare": 2200,
+          "uzak": 2200
+        },
+        "Index-Mid": {
+          "kare": 2200,
+          "uzak": 2200
+        },
+        "Mid-Ring": {
+          "kare": 2200,
+          "uzak": 2200
+        },
+        "Ring-Pinky": {
+          "kare": 2156,
+          "uzak": 1652
+        },
+        "Pinky-Pinky": {
+          "kare": 2200,
+          "uzak": 1654
+        },
+        "Hand-Index": {
+          "kare": 71,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 1100,
+          "uzak": 0
+        },
+        "Mid-Mid": {
+          "kare": 1100,
+          "uzak": 1100
+        }
+      },
+      "sonCift": {
+        "Thumb-Thumb": {
+          "kare": 157,
+          "uzak": 0
+        },
+        "Hand-Hand": {
+          "kare": 1100,
+          "uzak": 0
+        }
+      }
+    }
+  ]
+}

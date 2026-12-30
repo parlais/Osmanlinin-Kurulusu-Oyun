@@ -1,0 +1,31 @@
+{
+  "op": "image_to_model",
+  "args": {
+    "family": "hd",
+    "model_version": "v3.5-20261108",
+    "geometry_quality": "detailed",
+    "face_limit": 60000,
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "detailed",
+    "texture_mode": "traditional",
+    "delight": true
+  },
+  "inputs": {
+    "image_key": {
+      "file": "Varliklar/Ayse-Hatun/Codex/Kese.png",
+      "size": 1867815,
+      "sha256": "16cd251e9774d2f9db704449563338ea28eeba5e71992e6c0587f99bdb047d2c"
+    }
+  },
+  "request": "beylik-k31-v2-20261230-kese-ana",
+  "task_id": "01a2c74d-9d39-76ec-8da2-baf06c8f8948",
+  "status": "success",
+  "task_type": "image_to_model",
+  "model_ids": [
+    "01a2c750-9070-7d68-bae6-350a378e1a0d"
+  ],
+  "model_version": "v3.5-20261108",
+  "create_time": "2026-12-30T14:14:42.819Z",
+  "finish_time": "2026-12-30T14:17:55.57Z"
+}

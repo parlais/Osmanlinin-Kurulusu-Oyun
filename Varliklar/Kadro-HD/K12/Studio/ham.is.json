@@ -1,0 +1,20 @@
+{
+  "op": "export_model",
+  "args": {
+    "source_model_id": "01a2c7d9-c36e-7078-bc8f-9de454e5b193",
+    "format": "glb",
+    "name": "k12-ham",
+    "pack_uv": false,
+    "texture_size": 8192
+  },
+  "inputs": {},
+  "request": "beylik-k12-v2-20261230-ham",
+  "task_id": "01a2c7eb-c53e-74d7-9682-f6af5a9eb871",
+  "status": "success",
+  "task_type": "export_model",
+  "model_ids": [],
+  "model_version": "default",
+  "create_time": "2026-12-30T17:07:27.207Z",
+  "export_id": "01a2c7ec-4f79-782b-b045-c894b220528d",
+  "finish_time": "2026-12-30T17:08:02.553Z"
+}

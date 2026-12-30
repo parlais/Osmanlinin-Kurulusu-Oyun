@@ -1,0 +1,40 @@
+{
+  "sha256": "6a299a4558a912ad5e185408064f0480e310f15c4b52542e4740f747ad68d2b9",
+  "clips": {
+    "bind": {
+      "keys": 1,
+      "bagMaxPairs": 0,
+      "armMaxPairs": 0,
+      "strapTorsoKeys": 1,
+      "reviewSeconds": []
+    },
+    "idle": {
+      "keys": 461,
+      "bagMaxPairs": 0,
+      "armMaxPairs": 0,
+      "strapTorsoKeys": 461,
+      "reviewSeconds": []
+    },
+    "walk": {
+      "keys": 71,
+      "bagMaxPairs": 0,
+      "armMaxPairs": 0,
+      "strapTorsoKeys": 71,
+      "reviewSeconds": []
+    },
+    "run": {
+      "keys": 39,
+      "bagMaxPairs": 0,
+      "armMaxPairs": 0,
+      "strapTorsoKeys": 39,
+      "reviewSeconds": []
+    },
+    "greet_01": {
+      "keys": 106,
+      "bagMaxPairs": 0,
+      "armMaxPairs": 0,
+      "strapTorsoKeys": 106,
+      "reviewSeconds": []
+    }
+  }
+}

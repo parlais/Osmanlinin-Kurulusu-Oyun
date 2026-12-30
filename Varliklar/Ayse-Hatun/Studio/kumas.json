@@ -1,0 +1,15 @@
+{
+  "asset": "kumas",
+  "source_model_id": "01a2c754-e44c-7936-adbb-dbc19a2c300d",
+  "export_id": "01a2c755-0af4-7f21-b4cc-af809c09c0fc",
+  "task_id": "01a2c754-f050-72b4-beff-53df73630ea0",
+  "bytes": 10527108,
+  "sha256": "e86cd17baa3559c02d1ba4f7a7d9ad42d0359540432c26264adfd43e68a3c291",
+  "triangles": 91944,
+  "materials": 1,
+  "images": 3,
+  "extensions": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ]
+}

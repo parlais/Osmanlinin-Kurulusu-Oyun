@@ -1,0 +1,20 @@
+{
+  "op": "export_model",
+  "args": {
+    "source_model_id": "01a2c750-9070-7d68-bae6-350a378e1a0d",
+    "format": "glb",
+    "name": "kese",
+    "pack_uv": false,
+    "texture_size": 4096
+  },
+  "inputs": {},
+  "request": "beylik-k31-v2-20261230-kese",
+  "task_id": "01a2c750-ba33-72cb-a72b-542cf818a13e",
+  "status": "success",
+  "task_type": "export_model",
+  "model_ids": [],
+  "model_version": "default",
+  "create_time": "2026-12-30T14:18:06.305Z",
+  "export_id": "01a2c750-d350-750a-9e0d-9e34c29d5171",
+  "finish_time": "2026-12-30T14:18:12.689Z"
+}
